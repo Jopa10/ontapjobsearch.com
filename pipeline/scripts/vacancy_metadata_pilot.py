@@ -33,8 +33,25 @@ EXPERIENCE_PRACTICE = re.compile(r"\b"+NUMBER+r"(?:[-–]"+NUMBER+r")?\s+years?\
 EXPERIENCE_IN = re.compile(r"\b(?:work(?:ing|ed)?|done|practi[cs](?:e|ing|ed))\s+(?:in\s+)?[A-Za-z][A-Za-z ’'&/-]{1,45}\s+for\s+(?:at least\s+|minimum\s+)?"+NUMBER+r"\s+years?\b",re.I)
 
 EXPERIENCE_DOMAIN = re.compile(r"\b"+NUMBER+r"(?:\s*[-–]\s*"+NUMBER+r")?\s*\+?\s*years?\s*\+?\s+(?:in (?:marketing|accounting|finance|conveyancing|clinical practice|nursing|[A-Za-z]+ law)|(?:of )?(?:B2B|B2C) marketing experience)\b|\b(?:Preferred|Required|Minimum) Experience\s*:\s*"+NUMBER+r"\s*\+?\s*(?:years?|months?)\b|\b"+NUMBER+r"\s+years? prior (?:Registered Nurse|RN|[A-Za-z]+) experience\b",re.I)
+# Candidate experience can be explicit without a duration. Keep the whole line
+# so that the subject, sector and strength of the requirement are not lost.
+EXPERIENCE_UNTIMED = re.compile(
+    r"\b(?:previous|prior|relevant|proven|demonstrable|practical|hands[- ]on|strong|solid|substantial|extensive|some|recent|commercial|professional|significant)\s+(?:[A-Za-z][A-Za-z/&-]*\s+){0,3}experience\b"
+    r"|^(?:[•●▪*–-]\s*)?(?:experience|experienced)\s+(?:in|of|with|using|working|within|as|managing|supporting|handling|is|would|preferred|required|desirable|essential|not)\b"
+    r"|\b(?:you (?:will |should )?(?:have|bring|possess)|candidates? (?:must|should) have|we (?:are looking for|require) (?:someone with|candidates? with)?)\s+(?:[A-Za-z][A-Za-z/&-]*\s+){0,4}experience\b"
+    r"|\bexperience\s+(?:is |would be |will be )?(?:required|essential|mandatory|preferred|desirable|beneficial|advantageous|helpful|not (?:required|essential|necessary|mandatory)|a plus)\b"
+    r"|\b(?:no|without)\s+(?:previous |prior |relevant |work |professional )?experience(?:\s+(?:is )?(?:required|needed|necessary|essential|welcome[d]?))?\b"
+    r"|\b(?:SAP|Sage|Xero|Excel|QuickBooks|Microsoft Office|payroll|accounts|finance|accounting|administration|reception|conveyancing|paralegal|marketing|clinical|nursing|hospital|office)\s+experience\b", re.I)
+EXPERIENCE_NOISE = re.compile(
+    r"\b(?:customer|client|patient|user|employee|candidate|guest|visitor|shopping|digital user) experience\b"
+    r"|\b(?:our|their|the company['’]s|the agency['’]s)\s+(?:extensive |combined |years of )?experience\b"
+    r"|\b(?:we (?:have|bring|offer|boast)|(?:company|agency|firm|business|team) (?:has|have|brings|boasts))\b"
+    r"|\b(?:salary|pay|rate|remuneration|compensation)\s+(?:will be |is )?(?:based on|dependent on|depending on|commensurate with)\s+experience\b"
+    r"|\bdepending on experience\b|\bexperience (?:for our|for customers|for patients|for users|of our customers)\b", re.I)
+NOT_ESSENTIAL = re.compile(
+    r"\b(?:not (?:strictly )?(?:essential|required|necessary|mandatory)|need not|do(?:es)? not need|no (?:previous |prior |relevant |work |professional )?experience (?:is )?(?:required|needed|necessary|essential)|no (?:formal |specific |professional )?qualifications? (?:are |is )?(?:required|needed|necessary))\b", re.I)
 REQUIRED = re.compile(r"\b(?:required|must|essential|mandatory|at least|minimum|no new grads)\b",re.I)
-PREFERRED = re.compile(r"\b(?:preferred|desirable|ideally|beneficial|advantageous|a plus|nice to have|not required|welcomed|helpful|preferably)\b",re.I)
+PREFERRED = re.compile(r"\b(?:preferred|desirable|ideally|beneficial|advantageous|a plus|nice to have|welcomed|helpful|preferably)\b",re.I)
 CONDITIONAL = re.compile(r"\b(?:may be required|if required|where required|or obtained|within \d+ days|requirements may vary|most .* positions prefer|if not |if applicable|as applicable|or (?:possessing|equivalent|relevant)|in lieu of|or willingness to obtain|or obtain during orientation|eligible for/active|or be willing to obtain|or successful completion|or (?:the ability|eligible|ability) to obtain|or be working towards|working towards (?:one|the qualification)|eligible to obtain|ability to obtain|within \d+ (?:months|years))\b",re.I)
 WORK = re.compile(r"\b(?:full[- ]?time|part[- ]?time|hybrid|remote(?:ly)?|locums?(?: tenens)?|permanent|temporary|fixed[- ]term|maternity cover|\d+(?:\.\d+)?(?:[-–]\d+)?[ -]+hours?\s+(?:per|a|each)\s+week|\d+(?:\.\d+)?[- ]hour work week|work(?:ing)? from home)\b",re.I)
 WORK_HEADING = re.compile(r"^(?:hours|schedule|scheduling|work(?:ing)? (?:hours|pattern|arrangement)|contract(?: type)?|employment type|job type|position type|type|shift|position details|location)\s*:",re.I)
@@ -103,6 +120,29 @@ def _segments(text):
 
 SECTION = re.compile(r"^(?:requirements|qualifications(?: required)?|required qualifications|minimum requirements|required certifications (?:&|and) licensure|essential qualifications|what (?:you(?:'ll| will) need|we(?:'re| are) looking for)|essential(?: criteria)?|preferred(?: qualifications)?|desirable|ideal candidate|skills and experience)\s*:?$",re.I)
 
+def criterion_status(line, field, context=None):
+    negative = NOT_ESSENTIAL.search(line)
+    # "not required" is not a positive requirement. Strip the entire matched
+    # negative phrase before testing the positive words.
+    required = REQUIRED.search(NOT_ESSENTIAL.sub("", line))
+    preferred = PREFERRED.search(line)
+    experience_count = len(re.findall(r"\bexperience\b", line, re.I))
+    qualification_count = len(QUAL.findall(line))
+    cross = qualification_count and (EXPERIENCE.search(line) or EXPERIENCE_UNTIMED.search(line))
+    mixed = field == "qualification" and bool(preferred or negative) and (
+        qualification_count > 1 or cross or WORK.search(line))
+    mixed = mixed or field == "experience" and bool(preferred or negative) and (
+        experience_count > 1 or cross)
+    if CONDITIONAL.search(line) or mixed or (required and (preferred or negative)):
+        return "conditional_or_conflict"
+    if negative:
+        return "not_essential"
+    if preferred:
+        return "preferred"
+    if required:
+        return "required"
+    return context or "unspecified"
+
 def evidence(description):
     p=_Text();p.feed(str(description or ""));p.close()
     lines=[part for line in "".join(p.parts).splitlines() for part in _segments(line)]
@@ -122,28 +162,23 @@ def evidence(description):
             context=None;experience_section=False
         # preserve entire source line; refuse overlong paragraphs instead of attributing distant words.
         if len(line)>450: continue
-        for field,found in [('qualification',QUAL.search(line)),('experience',EXPERIENCE.search(line) or EXPERIENCE_AS.search(line) or EXPERIENCE_IN.search(line) or EXPERIENCE_PRACTICE.search(line) or EXPERIENCE_DOMAIN.search(line) or (experience_section and re.search(r'^(?:Required|Preferred)\s*:\s*'+NUMBER+r'\s*(?:years?|months?)\b',line,re.I)))]:
+        for field,found in [('qualification',QUAL.search(line) or re.search(r'\bno (?:formal |specific |professional )?qualifications? (?:are |is )?(?:required|needed|necessary)\b',line,re.I)),('experience',EXPERIENCE.search(line) or EXPERIENCE_AS.search(line) or EXPERIENCE_IN.search(line) or EXPERIENCE_PRACTICE.search(line) or EXPERIENCE_DOMAIN.search(line) or (EXPERIENCE_UNTIMED.search(line) and not EXPERIENCE_NOISE.search(line)) or (experience_section and re.search(r'^(?:Required|Preferred)\s*:\s*'+NUMBER+r'\s*(?:years?|months?)\b',line,re.I)))]:
             if not found: continue
             if field=='experience' and re.search(r'years? of (?:service|employment)|years?[\'’]? experience, we (?:are|have|provide)|years? (?:of )?experience (?:in the industry|of our)|founded|company has|program automatically offered|\b[A-Z][A-Za-z]+ has \d+ years? of experience|years? of experience (?:as a company)|salary (?:based|depending) on experience',line,re.I): continue
             if field=='qualification':
+                if re.search(r'\bstudy support\b',line,re.I) and not (REQUIRED.search(line) or PREFERRED.search(line) or NOT_ESSENTIAL.search(line)): continue
                 if re.search(r"\b(?:FNP|ACNP|BSN)\b",line,re.I) and not re.search(r"\b(?:education|degree|diploma|certif\w*|licen[cs]\w*|preferred|required|school of nursing|graduat\w*|DEA|BLS|ACLS|APRN)\b",line,re.I) and not re.search(r"\bBC/BE\b",line,re.I): continue
                 if re.search(r"\b(?:licensed beds|reimbursement for|malpractice or licensure history|licensing concierge)\b",line,re.I): continue
                 if re.fullmatch(r"(?:required certifications (?:&|and) licensure|licen[cs](?:e|ure)|certifications?|license & certifications|licensure/certification/registration|education, experience, and licensure requirements|licensure/certification/listing)\s*:?",line,re.I): continue
                 # Reject non-academic degree, invoice certificates, or credentials of other staff.
                 if re.search(r"\b(?:degree of (?:accuracy|precision|autonomy|independence|flexibility|attention|detail|confidence)|customer certifications?|(?:payment|invoice|supplier|contract|account) certifications?|certified values|(?:reconcile|reconciliation) [^.!?]{0,100}certifications?|licensed (?:nursing staff|practical nurses|personnel|clinical social workers)|unlicensed assistive personnel|updated CV[^.!?]{0,100}(?:license details|certification information))\b",line,re.I): continue
-                if re.search(r"top of your license|certification support|support to obtain professional qualifications|study support towards|maintaining licensing|scope of (?:practice|your license)|within your licensure scope|costs covered|recruitment incentives|paid (?:training|fellowship)|fellowship programs? offered|education benefits|tuition assistance|reimbursement for professional licenses|we provide.*(?:training|fellowship)|fellowship directors|licen[cs]e reimbursement|loan forgiveness|student loan|benefits for |company benefits|free training|paid CME|paid education",line,re.I): continue
-            # Mixed criteria can have different statuses; never treat every credential on a line as preferred or required.
-            mixed = field=="qualification" and PREFERRED.search(line) and (len(QUAL.findall(line))>1 or EXPERIENCE.search(line) or WORK.search(line))
-            if CONDITIONAL.search(line) or mixed or (field=="experience" and PREFERRED.search(line) and len(re.findall(r"experience",line,re.I))>1) or (REQUIRED.search(line) and PREFERRED.search(line)):
-                status='conditional_or_conflict'
-            elif PREFERRED.search(line): status='preferred'
-            elif REQUIRED.search(line): status='required'
-            else: status=context or 'unspecified'
+                if re.search(r"top of your license|certification support|support to obtain professional qualifications|maintaining licensing|scope of (?:practice|your license)|within your licensure scope|costs covered|recruitment incentives|paid (?:training|fellowship)|fellowship programs? offered|education benefits|tuition assistance|reimbursement for professional licenses|we provide.*(?:training|fellowship)|fellowship directors|licen[cs]e reimbursement|loan forgiveness|student loan|benefits for |company benefits|free training|paid CME|paid education",line,re.I): continue
+            status = criterion_status(line, field, context)
             out[field].append({'status':status,'evidence':line})
         work_candidate=(WORK.search(line) and (re.match(r"^Position Details\s+",line,re.I) or WORK_HEADING.search(line) or WORK_ROLE.search(line) or WORK_PREFIX.search(line) or WORK_EXPLICIT.search(line) or WORK_DIRECT.search(line) or WORK_ADDITIONAL.search(line))) or WORK_HOURS.search(line) or WORK_ADDITIONAL.search(line) or WORK_ABBREV.search(line) or WORK_FUSED.search(line) or WORK_SCOPED.search(line) or WORK_CONTEXTUAL.search(line) or WORK_PATTERN.search(line) or WORK_DAY.search(line) or WORK_TIME.search(line) or WORK_EXTRA.search(line) or WORK_TITLE_LINE.search(line)
         work_noise=re.search(r"\b(?:full[- ]time and part[- ]time positions from day one|benefits for|full[- ]time employees|part[- ]time employees|employees on a permanent|employees on a fixed[- ]term|if applying for a remote or hybrid role|annual total cash compensation|compensation for this role assumes|salary (?:is )?based on full[- ]time|eligible to work in the UK full[- ]?time|right to work full[- ]?time|benefits for full[- ]time|medical benefits for full[- ]time|full[- ]time clinicians have the opportunity|summer hours in August|flexible scheduling for work/life balance|recruitment agency|employment agency|permanent recruitment|temporary workers|career opportunities|our vacancies|other jobs|part[- ]time assistant|full[- ]time assistant|generalized description|positions are temporary assignments|career site)\b",line,re.I)
         if work_candidate and not work_noise:
-            out['work_arrangement'].append({'status':'conditional' if re.search(r'\b(?:possibility|potential(?:ly)? (?:to become|for|hybrid|remote)|possible|dependent|may|consider(?:ed|ing)?|scope for|open to|view to|if|TBC|to be confirmed|ideally|temporary[- ]to[- ]permanent|temp[- ]to[- ]perm|not available|not offered|no remote|not remote)\b',line,re.I) or re.search(r'\bor\b',line) else 'stated','evidence':line})
+            out['work_arrangement'].append({'status':'conditional' if re.search(r'\b(?:possibility|potential(?:ly)? (?:to become|for|hybrid|remote)|possible|dependent|may|consider(?:ed|ing)?|scope for|open to|view to|if|TBC|to be confirmed|ideally|temporary[- ]to[- ]permanent|temp[- ]to[- ]perm|not available|not offered|no remote|not remote|subject to|after (?:your )?(?:probation|onboarding|training|induction))\b',line,re.I) or re.search(r'\bor\b',line) else 'stated','evidence':line})
         if FACILITY.search(line) or FACILITY_CUE.search(line):
             for m in list(FACILITY.finditer(line))+list(FACILITY_CUE.finditer(line)):
                 if not re.search(r'federally qualified health center|community hospital|acute care hospital|care hospital|hospital review|private hospital|dermatology clinic|weight loss clinic|outpatient clinic|primary care clinic|family practice clinic|specialty clinic|medical clinic|hospital permanent|administration private|trauma center|medical center of excellence|health center of excellence|medical school|hospital system|work setting|facility type|hospital medicine|men.s clinic|women.s clinic|cardiology clinic|world.s best hospital|care center of excellence',m.group(),re.I) and not re.search(r'^(?:Facility Type|Work Setting):|Becker.s Hospital Review|\bHospital Medicine (?:Team|Advanced Providers|physician assistants|nurse practitioners)\b|world-famous .*?Medical Center \(\d+ miles? away\)',line,re.I):

@@ -20,7 +20,11 @@ PRIVATE = re.compile(r"https?://|www\.|\b[^\s@]+@[^\s@]+\.[a-z]{2,}\b|(?:passwor
 def normalize(s):
     return " ".join(s.split())
 
-def public_evidence(description, extractor):
+# Same category keys, plus optional per-excerpt annotations. No new vacancy
+# categories and no change to the version-1 fields arrays.
+CRITERIA_STATUSES = {"required", "preferred", "not_essential", "conditional_or_conflict", "unspecified"}
+
+def public_evidence(description, extractor, include_criteria_status=False):
     if not isinstance(description, str) or not description or len(description)>60000:
         return {}
     try:
@@ -28,26 +32,46 @@ def public_evidence(description, extractor):
         normalized = normalize(description)
         candidate = extractor(html.escape(description, quote=False))
         fields = {}
+        statuses = {}
         for field in LABELS:
             excerpts = []
-            for item in candidate.get(field, []):
+            items = candidate.get(field, [])
+            if field == "work_arrangement":
+                # Prefer actual candidate working patterns over a generic
+                # permanent/temporary contract when the three-excerpt cap bites.
+                items = sorted(items, key=lambda item: not bool(re.search(
+                    r"\b(?:hybrid|remote|work(?:ing)? from home|part[- ]?time|flexible (?:work(?:ing)?|hours))\b",
+                    item.get("evidence", ""), re.I)))
+            for item in items:
                 quote = normalize(item.get("evidence", ""))
                 if (not 5 <= len(quote) <= 450 or quote not in normalized or
                         PRIVATE.search(quote) or quote in excerpts):
                     continue
                 excerpts.append(quote)
+                if field in ("qualification", "experience") and include_criteria_status:
+                    from vacancy_metadata_pilot import criterion_status
+                    # Only tag status from the excerpt itself, never an
+                    # unshown heading or the absence of a word.
+                    status = criterion_status(quote, field)
+                    statuses.setdefault(field, []).append(status if status in CRITERIA_STATUSES else "unspecified")
                 if len(excerpts) == 3:
                     break
             if excerpts:
                 fields[field] = excerpts
+        if statuses:
+            fields["criteria_status"] = statuses
         return fields
     except Exception:
         # Enrichment is optional and must never block publication.
         return {}
 
 def payload(fields):
-    return {"version": 1, "source": "published_advert_description",
-            "interpretation": "unverified_excerpts_not_eligibility", "note": NOTE, "fields": fields}
+    result = {"version": 1, "source": "published_advert_description",
+              "interpretation": "unverified_excerpts_not_eligibility", "note": NOTE,
+              "fields": {k: v for k, v in fields.items() if k in LABELS}}
+    if fields.get("criteria_status"):
+        result["criteria_status"] = fields["criteria_status"]
+    return result
 
 def render_html(fields):
     if not fields:
@@ -55,7 +79,7 @@ def render_html(fields):
     groups = "".join(
         '<h3>'+html.escape(LABELS[field])+'</h3><ul data-evidence-field="'+field+'">'+
         "".join("<li>"+html.escape(quote)+"</li>" for quote in quotes)+"</ul>"
-        for field, quotes in fields.items())
+        for field, quotes in fields.items() if field in LABELS)
     data = json.dumps(payload(fields), ensure_ascii=True).replace("<", "\\u003c")
     return ('<section aria-label="Advert evidence" id="ontap-advert-evidence-section">'
             '<h2>Advert evidence</h2><p>'+html.escape(NOTE)+'</p>'+groups+
@@ -67,7 +91,7 @@ def main():
     rows = json.loads(input_path.read_text(encoding="utf-8"))
     result = {}
     for row in rows:
-        fields = public_evidence(row.get("description"), evidence)
+        fields = public_evidence(row.get("description"), evidence, include_criteria_status=True)
         if fields:
             result[row["job_id"]] = fields
     output_path.write_text(json.dumps(result, ensure_ascii=True), encoding="utf-8")
