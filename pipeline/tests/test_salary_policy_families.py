@@ -50,5 +50,22 @@ class SalaryPolicyFamilyTests(unittest.TestCase):
         self.assertEqual("review", support_worker.status)
 
 
+    def test_explicit_full_time_below_37_5_hours_is_not_part_time(self):
+        from scripts.service_admin_pipeline_core import assess_part_time_finance
+        from types import SimpleNamespace
+        pay = SimpleNamespace(annual_upper_gbp=None, annual_lower_gbp=None)
+        for description, expected in (
+            ("This is a <strong>full-time</strong> role. Working hours: 37 hours per week.", False),
+            ("This is a part-time role. 20 hours per week.", True),
+            ("Full-time or part-time considered. 35 hours per week.", True),
+            ("This is a full-time role. 20 hours per week.", True),
+            ("Working hours: 37 hours per week.", True),
+        ):
+            with self.subTest(description=description):
+                result = assess_part_time_finance(
+                    title="Credit Controller", employment_type="Permanent", description=description,
+                    salary_period="Annual", salary_text="", salary_assessment=pay)
+                self.assertEqual(expected, result[0])
+
 if __name__ == "__main__":
     unittest.main()
