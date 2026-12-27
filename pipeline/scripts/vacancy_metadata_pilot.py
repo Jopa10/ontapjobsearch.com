@@ -17,11 +17,11 @@ class _Text(HTMLParser):
         if tag in {'p','li','div','h1','h2','h3','h4','tr'}:
             self.parts.append('\n')
 
-QUAL = re.compile(r"\b(?:AAT|ACCA|ACA|CIMA|GCSEs?|degree|board[- ]certifi(?:ed|cation)|board[- ]eligible|licen[cs](?:e|ed|ure)|BLS|ACLS|PALS|DEA|certifications?|fellowship)\b",re.I)
+QUAL = re.compile(r"\b(?:AAT|ACCA|ACA|CIMA|CILEX|GCSEs?|degree|diploma|qualified bookkeeper|specialty training program[- ]nursing|board[- ]certifi(?:ed|cation)|board[- ]eligible|licen[cs](?:e|ed|ure)|BLS|ACLS|PALS|DEA|certifications?|fellowship)\b",re.I)
 EXPERIENCE = re.compile(r"\b(?:(?:at least|minimum of|minimum|more than|one or more|two or more)\s+)?(?:\d+|one|two|three|four|five|six|six months)\s*\+?\s*(?:years?|months?)(?:\(s\))?['’]?\s*(?:of\s+)?(?:relevant\s+|clinical\s+|conveyancing\s+|professional\s+)?experience\b",re.I)
 REQUIRED = re.compile(r"\b(?:required|must|essential|mandatory|at least|minimum|no new grads)\b",re.I)
 PREFERRED = re.compile(r"\b(?:preferred|desirable|ideally|beneficial|advantageous|a plus|nice to have|not required)\b",re.I)
-CONDITIONAL = re.compile(r"\b(?:may be required|if required|where required|or obtained|within \d+ days|requirements may vary|most .* positions prefer|or be willing to obtain|or successful completion|or (?:the ability|eligible) to obtain)\b",re.I)
+CONDITIONAL = re.compile(r"\b(?:may be required|if required|where required|or obtained|within \d+ days|requirements may vary|most .* positions prefer|if not |if applicable|as applicable|or (?:possessing|equivalent|relevant)|in lieu of|or willingness to obtain|or obtain during orientation|eligible for/active|or be willing to obtain|or successful completion|or (?:the ability|eligible) to obtain)\b",re.I)
 WORK = re.compile(r"\b(?:full[- ]time|part[- ]time|hybrid|remote|locum(?: tenens)?|permanent|temporary|\d+(?:\.\d+)?\s+hours\s+(?:per|a|each)\s+week)\b",re.I)
 WORK_HEADING = re.compile(r"^(?:hours|schedule|scheduling|work(?:ing)? (?:hours|pattern|arrangement)|contract(?: type)?|job type|shift|position details)\s*:",re.I)
 WORK_ROLE = re.compile(r"\b(?:this (?:role|position|job)|(?:the|this) (?:role|position) (?:is|offers)|(?:working|work) hours|(?:on a|on either a) (?:full|part)[- ]time|hybrid working)\b",re.I)
@@ -44,9 +44,11 @@ def evidence(description):
         for field,found in [('qualification',QUAL.search(line)),('experience',EXPERIENCE.search(line))]:
             if not found: continue
             if field=='qualification':
-                if re.fullmatch(r"(?:licen[cs](?:e|ure)|certifications?|license & certifications)\s*:?",line,re.I): continue
-                if re.search(r"top of your license|certification support|maintaining licensing|scope of (?:practice|your license)|within your licensure scope|costs covered|recruitment incentives|paid (?:training|fellowship)|we provide.*(?:training|fellowship)|fellowship directors",line,re.I): continue
-            if CONDITIONAL.search(line) or (REQUIRED.search(line) and PREFERRED.search(line)):
+                if re.fullmatch(r"(?:licen[cs](?:e|ure)|certifications?|license & certifications|education, experience, and licensure requirements)\s*:?",line,re.I): continue
+                if re.search(r"top of your license|certification support|maintaining licensing|scope of (?:practice|your license)|within your licensure scope|costs covered|recruitment incentives|paid (?:training|fellowship)|fellowship programs? offered|education benefits|tuition assistance|reimbursement for professional licenses|we provide.*(?:training|fellowship)|fellowship directors",line,re.I): continue
+            # Mixed criteria can have different statuses; never treat every credential on a line as preferred or required.
+            mixed = field=="qualification" and PREFERRED.search(line) and len(QUAL.findall(line))>1
+            if CONDITIONAL.search(line) or mixed or (REQUIRED.search(line) and PREFERRED.search(line)):
                 status='conditional_or_conflict'
             elif PREFERRED.search(line): status='preferred'
             elif REQUIRED.search(line): status='required'
