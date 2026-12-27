@@ -1,6 +1,6 @@
 # Support-worker manual review
 
-feed_date: 2026-12-26
+feed_date: 2026-12-27
 
 Edit only the `action:` line in each block:
 
@@ -40,7 +40,7 @@ job_id: 2730499
 ---
 action:
 POSS - YORKSHIRE - WEST | Yorkshire - West | Huddersfield | £15.40 per hour | Relief Worker - Care Assistant
-job_id: 2707097
+job_id: 2734409
 ---
 
 ## SOUTH YORKSHIRE — SELECTED
@@ -59,20 +59,20 @@ job_id: 2706996
 
 ---
 action:
-SELECTED | Yorkshire - South | Rotherham | £15 - £22 per hour | Healthcare Assistant
-job_id: 2709405
+SELECTED | Yorkshire - South | Barnsley | £13.45 per hour | Waking Night Rehabilitation Support Worker
+job_id: 2718978
 ---
 
 ---
 action:
 SELECTED | Yorkshire - South | Sheffield | £13.15 Per Hour | Support Worker
-job_id: 2710824
+job_id: 2736312
 ---
 
 ---
 action:
-SELECTED | Yorkshire - South | Barnsley | £13.45 per hour | Waking Night Rehabilitation Support Worker
-job_id: 2718978
+SELECTED | Yorkshire - South | Rotherham | £15 - £22 per hour | Healthcare Assistant
+job_id: 2735551
 ---
 
 ## SOUTH YORKSHIRE — POSSIBLES
@@ -259,41 +259,13 @@ SELECTED | Sussex | Littlehampton | £13.67 - £16.12 per hour | Day Care Assist
 job_id: 2718866
 ---
 
----
-action:
-SELECTED | Sussex | Hastings | £12.75 per hour | Residential Support Worker
-job_id: 23643_225467693
----
-
----
-action:
-SELECTED | Sussex | Hove | £13.45 - £14.75 per hour | Female Community Care Assistant
-job_id: 23643_225883715
----
-
 ## SUSSEX — POSSIBLES
 
 _No jobs in this group._
 
 ## CUMBRIA SOUTH — SELECTED
 
----
-action:
-SELECTED | Cumbria - South | Appleby-in-westmorland | £ | Childrens Residential Support Worker
-job_id: 108474143
----
-
----
-action:
-SELECTED | Cumbria - South | Kirkby Stephen | £ | Childrens Residential Support Worker
-job_id: 108474148
----
-
----
-action:
-SELECTED | Cumbria - South | Ulverston | £12.85 per hour (plus rolled up holiday pay) | Relief Support Worker
-job_id: 108496337
----
+_No jobs in this group._
 
 ## CUMBRIA SOUTH — POSSIBLES
 
@@ -319,12 +291,6 @@ job_id: 2583364
 
 ---
 action:
-SELECTED | Hampshire | Winchester | £13 - £13.15 per hour | Specialist Care Support Worker
-job_id: 108454840
----
-
----
-action:
 SELECTED | Hampshire | Alton | £12.85 - £18.4 per hour (weekly pay) | Support Worker
 job_id: 23643_225943120
 ---
@@ -343,12 +309,6 @@ job_id: 23643_225943648
 
 ---
 action:
-SELECTED | Hampshire | Totton | £13 - £13.15 per hour | Specialist Care Support Worker
-job_id: 108467809
----
-
----
-action:
 SELECTED | Hampshire | Alton | £13.31 - £24.61 per hour | Healthcare Assistant
 job_id: 23643_225948161
 ---
@@ -357,12 +317,6 @@ job_id: 23643_225948161
 action:
 SELECTED | Hampshire | Waterlooville | £12.71 per hour | Care Assistant
 job_id: 2658228
----
-
----
-action:
-SELECTED | Hampshire | Waterlooville | £13.00 - £13.20 per hour | Healthcare Assistant
-job_id: 2711745
 ---
 
 ---
@@ -379,17 +333,11 @@ job_id: 2608530
 
 ---
 action:
-SELECTED | Hampshire | Tadley | £27456 per year | Waking Night Support Worker
-job_id: 108481452
+SELECTED | Hampshire | Waterlooville | £13.00 - £13.20 per hour | Healthcare Assistant
+job_id: 2736664
 ---
 
 ## HAMPSHIRE — POSSIBLES
-
----
-action:
-POSS - HAMPSHIRE | Hampshire | Andover | £13999 per year | Care Assistant - Female Only - Driver Only
-job_id: 108494445
----
 
 ---
 action:
@@ -501,26 +449,8 @@ job_id: 2555670
 
 ---
 action:
-SELECTED | Dorset | Dorchester | £13999 per year | Domestic Care Assistant
-job_id: 108458879
----
-
----
-action:
 SELECTED | Dorset | Dorset | £13.15 per hour | Support Worker
 job_id: 23643_225661054
----
-
----
-action:
-SELECTED | Dorset | Dorchester | £13999 per year | Weekend Domestic Care Assistant
-job_id: 108476043
----
-
----
-action:
-SELECTED | Dorset | Bournemouth | £12.79 - £14.5 per hour | Residential Childcare Support Worker
-job_id: 108473406
 ---
 
 ## DORSET — POSSIBLES
@@ -607,18 +537,6 @@ job_id: 23643_225942657
 action:
 SELECTED | Kent | Ashford | £90 - £105 per daily | ASD Support Worker
 job_id: 2608558
----
-
----
-action:
-SELECTED | Kent | Dover | £14.8 per hour | Female Bengali-Speaking Relief Extra Care Worker
-job_id: 108490747
----
-
----
-action:
-SELECTED | Kent | Tunbridge Wells | £13.78 - £14.2 per hour | Care Assistant - Halliwell
-job_id: 108502792
 ---
 
 ## KENT — POSSIBLES
@@ -731,12 +649,6 @@ job_id: 2701269
 
 ---
 action:
-SELECTED | London | Bromley | £14.25 per hour | Community Care Assistant
-job_id: 2709186
----
-
----
-action:
 SELECTED | London | London | £30,784.00 per annum | LSFRC Support Worker
 job_id: 2715651
 ---
@@ -757,6 +669,12 @@ job_id: 2726670
 action:
 SELECTED | London | London | £33,180.78 per annum | Specialist Support Worker
 job_id: 2732929
+---
+
+---
+action:
+SELECTED | London | Bromley | £14.25 per hour | Community Care Assistant
+job_id: 2735303
 ---
 
 ## LONDON — POSSIBLES
@@ -919,12 +837,6 @@ SELECTED | Oxfordshire | Abingdon | £90 - £100 per daily | Behaviour Support A
 job_id: 2555666
 ---
 
----
-action:
-SELECTED | Oxfordshire | Oxford | £28900 per year | Mental Health Support Worker, Oxford
-job_id: 108502682
----
-
 ## OXFORDSHIRE — POSSIBLES
 
 ---
@@ -993,12 +905,6 @@ job_id: 2608620
 action:
 SELECTED | Surrey | Guildford | £28,031.56 per annum | Floating Support Worker
 job_id: 2723198
----
-
----
-action:
-SELECTED | Surrey | Cranleigh | £32624 per year | Residential Childcare Support Worker
-job_id: 108489969
 ---
 
 ## SURREY — POSSIBLES
