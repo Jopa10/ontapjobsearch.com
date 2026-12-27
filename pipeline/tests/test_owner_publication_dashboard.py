@@ -5,7 +5,7 @@ import tempfile
 import unittest
 from pypdf import PdfReader
 from scripts.owner_publication_dashboard import parse_report, render
-from scripts.send_owner_publication_dashboard import payload, RECIPIENT
+from scripts.send_owner_publication_dashboard import payload, RECIPIENT, SENDER
 
 DAY=date(2026,12,22)
 SHA="a"*40
@@ -80,8 +80,10 @@ class DashboardTest(unittest.TestCase):
             self.assertIn("core-family regions",content)
             self.assertIn("cities / towns",content)
             body=payload(path,DAY)
-            self.assertEqual(RECIPIENT,"jobs@ontapjobsearch.com")
-            self.assertEqual(body["to"],[{"email":"jobs@ontapjobsearch.com"}])
+            self.assertEqual(RECIPIENT,"john@ontapcreative.co.uk")
+            self.assertEqual(SENDER,"jobs@ontapjobsearch.com")
+            self.assertEqual(body["sender"]["email"],"jobs@ontapjobsearch.com")
+            self.assertEqual(body["to"],[{"email":"john@ontapcreative.co.uk"}])
             self.assertNotIn("cc",body)
             self.assertNotIn("bcc",body)
             self.assertEqual(base64.b64decode(body["attachment"][0]["content"]),path.read_bytes())
