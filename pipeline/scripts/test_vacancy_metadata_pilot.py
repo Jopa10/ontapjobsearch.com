@@ -29,4 +29,14 @@ class EvidenceTests(unittest.TestCase):
             self.assertNotIn('qualification',evidence(line))
     def test_generic_requirement_not_mandatory(self):
         self.assertEqual(evidence('While specific requirements may vary, most locum NP positions prefer candidates with at least one year of experience')['experience'][0]['status'],'conditional_or_conflict')
+    def test_optional_fellowship_training_not_requirement(self):
+        self.assertNotIn('qualification', evidence('Fellowship programs offered to hone in on new skills.'))
+    def test_nursing_program_qualification(self):
+        self.assertEqual(evidence('Graduate from Specialty Training Program-Nursing (Required)')['qualification'][0]['status'],'required')
+    def test_multiple_credentials_with_preference(self):
+        self.assertEqual(evidence('Active RN license, national board certification (ACNP preferred), and active state license.')['qualification'][0]['status'],'conditional_or_conflict')
+    def test_conditional_credential_alternatives(self):
+        self.assertEqual(evidence('CPR certification upon hire or obtain during orientation.')['qualification'][0]['status'],'conditional_or_conflict')
+    def test_qualification_heading_not_evidence(self):
+        self.assertNotIn('qualification',evidence('Education, Experience, and Licensure Requirements'))
 if __name__=='__main__':unittest.main()
