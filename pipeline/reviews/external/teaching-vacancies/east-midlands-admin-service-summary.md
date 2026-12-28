@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — East Midlands
 
-review_date: 2026-12-27
+review_date: 2026-12-28
 review_fingerprint: bb457d2fccfc281668d367c49e406f951e1af5f339790a88cd4ed8d6ce85244e
-routing_manifest_sha256: dff6d71d128096ff206ff61b5a0ff75769551862faa5da6cc8cb5e7378477041
+routing_manifest_sha256: c8464fe23a85ad4b5b391cc9c47daf5e4c6fbde3b0317f490ecd0fbe5595c14c
 ontap_region: East Midlands
 slice_category: admin_service
 slice_status: UNREGISTERED

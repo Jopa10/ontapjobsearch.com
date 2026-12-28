@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Yorkshire - South
 
-review_date: 2026-12-27
+review_date: 2026-12-28
 review_fingerprint: 5ce3575a9543d8f5974d9693d15f8e5bf8e3c99d64c67a811fb9e07177c234a8
-routing_manifest_sha256: dff6d71d128096ff206ff61b5a0ff75769551862faa5da6cc8cb5e7378477041
+routing_manifest_sha256: c8464fe23a85ad4b5b391cc9c47daf5e4c6fbde3b0317f490ecd0fbe5595c14c
 ontap_region: Yorkshire - South
 slice_category: admin_service
 slice_status: LIVE
