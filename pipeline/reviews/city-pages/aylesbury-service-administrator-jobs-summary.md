@@ -235,6 +235,18 @@ action:
 decision: review
 automatic_decision: review
 title: Assistant Accountant
+company: Debbie Burbage Recruitment - Agency - Permanent
+location: Milton Keynes
+source: JobG8
+job_id: jobg8-2742080
+reason: No exact Aylesbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Assistant Accountant
 company: Robert Half - Agency - Permanent
 location: High Wycombe
 source: JobG8
@@ -515,18 +527,6 @@ company: Marc Daniels - Agency - Permanent
 location: Buckinghamshire
 source: JobG8
 job_id: jobg8-2730605
-reason: No exact Aylesbury workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Individual Giving Coordinator
-company: Toybox - Agency - Permanent
-location: Milton Keynes
-source: JobG8
-job_id: jobg8-2733760
 reason: No exact Aylesbury workplace matched; local geographic review is required.
 ---
 

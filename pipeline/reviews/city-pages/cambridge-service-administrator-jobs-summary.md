@@ -4,7 +4,7 @@
 - Live route: `/cambridge/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 45
+- Effective included jobs: 43
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 45
-- automatic review: 9
+- automatic include: 43
+- automatic review: 10
 - automatic exclude: 19
-- effective include: 45
-- effective review: 9
+- effective include: 43
+- effective review: 10
 - effective exclude: 19
 
-## INCLUDE (45)
+## INCLUDE (43)
 
 ---
 action: 
@@ -212,7 +212,7 @@ title: Finance Assistant
 company: Heap & Co - Agency - Permanent
 location: Cambridge
 source: JobG8
-job_id: jobg8-2723153
+job_id: jobg8-2743088
 reason: Approved conservative Cambridge launch catchment.
 ---
 
@@ -297,18 +297,6 @@ company: Reed - Agency - Permanent
 location: Cambridge
 source: JobG8
 job_id: jobg8-2735511
-reason: Approved conservative Cambridge launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Marketing Officer-Retention
-company: CBM UK - Agency - Permanent
-location: Cambridgeshire
-source: JobG8
-job_id: jobg8-2683043
 reason: Approved conservative Cambridge launch catchment.
 ---
 
@@ -552,19 +540,7 @@ job_id: jobg8-23643_225941549
 reason: Approved conservative Cambridge launch catchment.
 ---
 
----
-action: 
-decision: include
-automatic_decision: include
-title: Trustee (Marketing & Development)
-company: PHG Cambridge - Agency - Permanent
-location: Cambridgeshire
-source: JobG8
-job_id: jobg8-2705018
-reason: Approved conservative Cambridge launch catchment.
----
-
-## REVIEW (9)
+## REVIEW (10)
 
 ---
 action: 
@@ -671,6 +647,18 @@ company: Infinity Recruitment Consultancy Limited - Agency - Permanent
 location: St. Ives
 source: JobG8
 job_id: jobg8-23643_225847106
+reason: No approved Cambridge catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Marketing Executive
+company: INTRAROW LIMITED
+location: st neots
+source: WhatJobs
+job_id: whatjobs-7886aa6bb7fb132026781396c5ed53070d535087b2bc933d71f5931d1200ccc3
 reason: No approved Cambridge catchment rule matched; local review required.
 ---
 
@@ -828,7 +816,7 @@ title: Credit Controller
 company: CWC Recruitment Ltd - Agency - Permanent
 location: Peterborough
 source: JobG8
-job_id: jobg8-2723197
+job_id: jobg8-2743133
 reason: Separate employment market.
 ---
 

@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 1
-- automatic review: 73
+- automatic review: 72
 - automatic exclude: 0
 - effective include: 1
-- effective review: 73
+- effective review: 72
 - effective exclude: 0
 
 ## INCLUDE (1)
@@ -36,7 +36,7 @@ job_id: jobg8-2712528
 reason: Exact approved Watford workplace.
 ---
 
-## REVIEW (73)
+## REVIEW (72)
 
 ---
 action: 
@@ -82,7 +82,7 @@ title: Accounts Assistant
 company: Michael Page Finance - Agency - Permanent
 location: Hertfordshire
 source: JobG8
-job_id: jobg8-2722916
+job_id: jobg8-2742864
 reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
 ---
 
@@ -94,7 +94,7 @@ title: Accounts Assistant
 company: Specialist Aviation Holdings - Agency - Permanent
 location: Hertfordshire
 source: JobG8
-job_id: jobg8-2718916
+job_id: jobg8-2740874
 reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
 ---
 
@@ -334,7 +334,7 @@ title: Credit Control
 company: Reed - Agency - Permanent
 location: Hertfordshire
 source: JobG8
-job_id: jobg8-2717029
+job_id: jobg8-2719836
 reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
 ---
 
@@ -346,7 +346,7 @@ title: Credit Control
 company: Reed - Agency - Permanent
 location: Hertfordshire
 source: JobG8
-job_id: jobg8-2719836
+job_id: jobg8-2739794
 reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
 ---
 
@@ -526,7 +526,7 @@ title: Finance Assistant
 company: Mission 4 Recruitment Ltd - Agency - Permanent
 location: St. Albans
 source: JobG8
-job_id: jobg8-2716604
+job_id: jobg8-2739440
 reason: No approved Watford employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -702,18 +702,6 @@ reason: No approved Watford employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
-title: Office Coordinator
-company: Herts Young Homeless - Agency - Permanent
-location: Hertfordshire
-source: JobG8
-job_id: jobg8-2715641
-reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Paralegal
 company: Reed - Agency - Permanent
 location: Hertfordshire
@@ -850,7 +838,7 @@ title: Sales Ledger Clerk
 company: Think Accountancy and Finance - Agency - Permanent
 location: Kings Langley
 source: JobG8
-job_id: jobg8-2722928
+job_id: jobg8-2742932
 reason: No approved Watford employment-market rule matched the stated location; local geographic review is required.
 ---
 

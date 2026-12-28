@@ -118,7 +118,7 @@ title: Accounts Semi Senior
 company: Rekroot - Agency - Permanent
 location: Dudley
 source: JobG8
-job_id: jobg8-2721316
+job_id: jobg8-2741799
 reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
 

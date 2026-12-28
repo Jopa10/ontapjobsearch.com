@@ -4,7 +4,7 @@
 - Live route: `/barnsley/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 3
+- Effective included jobs: 4
 - Threshold currently met: no
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 3
+- automatic include: 4
 - automatic review: 17
-- automatic exclude: 46
-- effective include: 3
+- automatic exclude: 45
+- effective include: 4
 - effective review: 17
-- effective exclude: 46
+- effective exclude: 45
 
-## INCLUDE (3)
+## INCLUDE (4)
 
 ---
 action: 
@@ -45,6 +45,18 @@ company: Reed - Agency - Permanent
 location: Barnsley
 source: JobG8
 job_id: jobg8-2699545
+reason: Approved Barnsley catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Digital Administration Assistant
+company: Back 2 Work
+location: barnsley
+source: WhatJobs
+job_id: whatjobs-917277b20b415c371aee8b7d3ee4c04a1d9e03b6ebe5f23cc53dbbb9bc8c7a47
 reason: Approved Barnsley catchment.
 ---
 
@@ -266,7 +278,7 @@ job_id: jobg8-2733533
 reason: No approved Barnsley catchment rule matched; local review required.
 ---
 
-## EXCLUDE (46)
+## EXCLUDE (45)
 
 ---
 action: 
@@ -324,7 +336,7 @@ title: Accounts Receivable Officer
 company: PRATAP PARTNERSHIP LTD - Agency - Permanent
 location: Doncaster
 source: JobG8
-job_id: jobg8-2718619
+job_id: jobg8-2740812
 reason: Separate employment market.
 ---
 
@@ -572,18 +584,6 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Income & Engagement Coordinator
-company: Bluebell Wood Children's Hospice - Agency - Permanent
-location: Sheffield
-source: JobG8
-job_id: jobg8-2728690
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Logistics Coordinator
 company: Elevation Recruitment Group - Agency - Permanent
 location: Doncaster
@@ -684,7 +684,7 @@ title: Payroll Controls Officer - Local Authority
 company: Reed - Agency - Permanent
 location: Sheffield
 source: JobG8
-job_id: jobg8-2716410
+job_id: jobg8-2739356
 reason: Separate employment market.
 ---
 
@@ -720,7 +720,7 @@ title: Purchase Ledger Clerk
 company: PRATAP PARTNERSHIP LTD - Agency - Permanent
 location: Sheffield
 source: JobG8
-job_id: jobg8-2721298
+job_id: jobg8-2741860
 reason: Separate employment market.
 ---
 
@@ -732,7 +732,7 @@ title: Purchase Ledger Clerk
 company: Sharp Consultancy - Agency - Permanent
 location: Sheffield
 source: JobG8
-job_id: jobg8-2722173
+job_id: jobg8-2742484
 reason: Separate employment market.
 ---
 

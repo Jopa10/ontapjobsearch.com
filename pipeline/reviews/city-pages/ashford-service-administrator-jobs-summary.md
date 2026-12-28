@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 4
-- automatic review: 128
+- automatic review: 129
 - automatic exclude: 0
 - effective include: 4
-- effective review: 128
+- effective review: 129
 - effective exclude: 0
 
 ## INCLUDE (4)
@@ -72,7 +72,7 @@ job_id: teaching-vacancies-finance-officer-the-norton-knatchbull-school-ashford-
 reason: Exact approved Ashford workplace.
 ---
 
-## REVIEW (128)
+## REVIEW (129)
 
 ---
 action: 
@@ -143,6 +143,18 @@ company: Rainsford Contracts - Agency - Permanent
 location: Kent
 source: JobG8
 job_id: jobg8-23643_225918504
+reason: No exact Ashford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant Part-time (30 hours)
+company: Farrer Barnes Limited - Agency - Permanent
+location: Kent
+source: JobG8
+job_id: jobg8-2741398
 reason: No exact Ashford workplace matched; local geographic review is required.
 ---
 
@@ -371,6 +383,18 @@ company: TPF Recruitment - Agency - Permanent
 location: Kent
 source: JobG8
 job_id: jobg8-2732047
+reason: No exact Ashford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Bookkeeper/ Management Accounts Assistant
+company: Farrer Barnes Limited - Agency - Permanent
+location: Kent
+source: JobG8
+job_id: jobg8-2739308
 reason: No exact Ashford workplace matched; local geographic review is required.
 ---
 
@@ -706,7 +730,7 @@ title: Finance Support Officer
 company: rated traders ltd - Agency - Permanent
 location: Kent
 source: JobG8
-job_id: jobg8-2721236
+job_id: jobg8-2741730
 reason: No exact Ashford workplace matched; local geographic review is required.
 ---
 
@@ -826,7 +850,7 @@ title: Litigation Paralegal
 company: GerrardWhite - Agency - Permanent
 location: Kent
 source: JobG8
-job_id: jobg8-2718244
+job_id: jobg8-2740581
 reason: No exact Ashford workplace matched; local geographic review is required.
 ---
 
@@ -1006,7 +1030,7 @@ title: Paralegal
 company: Julie Rose Recruitment - Agency - Permanent
 location: Kent
 source: JobG8
-job_id: jobg8-2721898
+job_id: jobg8-2742267
 reason: No exact Ashford workplace matched; local geographic review is required.
 ---
 
@@ -1198,7 +1222,7 @@ title: Private Client Legal Secretary
 company: TN Recruits - Agency - Permanent
 location: Tonbridge
 source: JobG8
-job_id: jobg8-2717300
+job_id: jobg8-2739943
 reason: No exact Ashford workplace matched; local geographic review is required.
 ---
 
@@ -1210,7 +1234,7 @@ title: Private Client Legal Secretary - Sevenoaks
 company: qed legal - Agency - Permanent
 location: Kent
 source: JobG8
-job_id: jobg8-2717498
+job_id: jobg8-2739992
 reason: No exact Ashford workplace matched; local geographic review is required.
 ---
 
@@ -1235,18 +1259,6 @@ company: ECS Resource Group Ltd - Agency - Contract
 location: Dartford
 source: JobG8
 job_id: jobg8-23643_225950078
-reason: No exact Ashford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Purchase Ledger Clerk
-company: Cobb & Jones Recruitment Limited - Agency - Permanent
-location: Kent
-source: JobG8
-job_id: jobg8-2715489
 reason: No exact Ashford workplace matched; local geographic review is required.
 ---
 
@@ -1414,7 +1426,7 @@ title: Sales Ledger Clerk
 company: Michael Page Finance - Agency - Permanent
 location: Kent
 source: JobG8
-job_id: jobg8-2717332
+job_id: jobg8-2740037
 reason: No exact Ashford workplace matched; local geographic review is required.
 ---
 
@@ -1570,7 +1582,7 @@ title: Term Time School Finance Officer
 company: Farrer Barnes Limited - Agency - Permanent
 location: Tonbridge
 source: JobG8
-job_id: jobg8-2722538
+job_id: jobg8-2742689
 reason: No exact Ashford workplace matched; local geographic review is required.
 ---
 

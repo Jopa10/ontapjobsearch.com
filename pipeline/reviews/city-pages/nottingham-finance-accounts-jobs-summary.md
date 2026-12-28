@@ -56,7 +56,7 @@ title: Assistant Accountant -12mnth FTC
 company: Macildowie Recruitment and Retention - Agency - Permanent
 location: Nottingham
 source: JobG8
-job_id: jobg8-2718819
+job_id: jobg8-2740920
 reason: Exact approved Nottingham workplace.
 ---
 

@@ -4,7 +4,7 @@
 - Live route: `/cardiff/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 13
+- Effective included jobs: 14
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 13
+- automatic include: 14
 - automatic review: 0
 - automatic exclude: 0
-- effective include: 13
+- effective include: 14
 - effective review: 0
 - effective exclude: 0
 
-## INCLUDE (13)
+## INCLUDE (14)
 
 ---
 action: 
@@ -57,6 +57,18 @@ company: Rubicon Recruitment - Agency - Permanent
 location: Cardiff
 source: JobG8
 job_id: jobg8-23643_225943384
+reason: Approved conservative Cardiff launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Credit Controller
+company: Morwell Talent Solutions
+location: cardiff / caerdydd
+source: WhatJobs
+job_id: whatjobs-90287c5ae5143a0a5ee685e6940a0459f93ec079621a491d76d6339fb1b1efc3
 reason: Approved conservative Cardiff launch catchment.
 ---
 
@@ -128,7 +140,7 @@ title: Part Time Secretary
 company: Pertemps Cardiff - Agency - Permanent
 location: Cardiff
 source: JobG8
-job_id: jobg8-2718704
+job_id: jobg8-2740764
 reason: Approved conservative Cardiff launch catchment.
 ---
 
@@ -140,7 +152,7 @@ title: Secretary
 company: Pertemps Cardiff - Agency - Permanent
 location: Cardiff
 source: JobG8
-job_id: jobg8-2718572
+job_id: jobg8-2740668
 reason: Approved conservative Cardiff launch catchment.
 ---
 

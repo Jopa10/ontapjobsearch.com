@@ -130,7 +130,7 @@ title: Marketing Coordinator
 company: Reed - Agency - Permanent
 location: Evesham
 source: JobG8
-job_id: jobg8-2720073
+job_id: jobg8-2741639
 reason: No exact Worcester workplace matched; local geographic review is required.
 ---
 

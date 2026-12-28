@@ -274,7 +274,7 @@ title: Brand Support Manager
 company: Rubicon Recruitment - Agency - Permanent
 location: Dorset
 source: JobG8
-job_id: jobg8-2717030
+job_id: jobg8-2739795
 reason: No exact Bournemouth workplace matched; local geographic review is required.
 ---
 
@@ -382,7 +382,7 @@ title: Junior Accountant - Payroll & Finance - REMOTE - up to &;42,000
 company: Bond Williams - Agency - Permanent
 location: Dorset
 source: JobG8
-job_id: jobg8-2723160
+job_id: jobg8-2743095
 reason: No exact Bournemouth workplace matched; local geographic review is required.
 ---
 
@@ -478,7 +478,7 @@ title: Payroll Clerk
 company: McGinnis Loy Associates Ltd - Agency - Permanent
 location: Poole
 source: JobG8
-job_id: jobg8-2716570
+job_id: jobg8-2739425
 reason: No exact Bournemouth workplace matched; local geographic review is required.
 ---
 

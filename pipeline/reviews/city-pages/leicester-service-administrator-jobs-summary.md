@@ -44,7 +44,7 @@ title: Accounts Payable Administrator
 company: Macildowie Recruitment and Retention - Agency - Permanent
 location: Leicester
 source: JobG8
-job_id: jobg8-2722458
+job_id: jobg8-2742551
 reason: Exact approved Leicester workplace.
 ---
 
@@ -68,7 +68,7 @@ title: Assistant Management Accountant
 company: Ethos Talent - Agency - Permanent
 location: Leicester
 source: JobG8
-job_id: jobg8-2717750
+job_id: jobg8-2740321
 reason: Exact approved Leicester workplace.
 ---
 

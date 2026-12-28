@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 10
-- automatic review: 59
+- automatic review: 58
 - automatic exclude: 0
 - effective include: 10
-- effective review: 59
+- effective review: 58
 - effective exclude: 0
 
 ## INCLUDE (10)
@@ -144,7 +144,7 @@ job_id: jobg8-23643_225941230
 reason: Exact approved Gloucester workplace.
 ---
 
-## REVIEW (59)
+## REVIEW (58)
 
 ---
 action: 
@@ -226,7 +226,7 @@ title: Accounts Assistant
 company: i2i Recruitment Consultancy - Agency - Permanent
 location: Gloucestershire
 source: JobG8
-job_id: jobg8-2717519
+job_id: jobg8-2740013
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 
@@ -263,18 +263,6 @@ company: Autograph Recruitment Ltd - Agency - Permanent
 location: Gloucestershire
 source: JobG8
 job_id: jobg8-2660191
-reason: No exact Gloucester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administration Officer
-company: GARAS - Agency - Permanent
-location: Gloucestershire
-source: JobG8
-job_id: jobg8-2715578
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 
@@ -370,7 +358,7 @@ title: Assistant Management Accountant
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Gloucestershire
 source: JobG8
-job_id: jobg8-2723645
+job_id: jobg8-2743437
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 
@@ -850,7 +838,7 @@ title: Wellbeing Coordinator
 company: Caring Homes Group - Agency - Permanent
 location: Gloucestershire
 source: JobG8
-job_id: jobg8-2718964
+job_id: jobg8-2740884
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 

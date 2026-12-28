@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 5
-- automatic review: 61
+- automatic review: 60
 - automatic exclude: 0
 - effective include: 5
-- effective review: 61
+- effective review: 60
 - effective exclude: 0
 
 ## INCLUDE (5)
@@ -84,7 +84,7 @@ job_id: jobg8-2729603
 reason: Exact approved Warwick workplace.
 ---
 
-## REVIEW (61)
+## REVIEW (60)
 
 ---
 action: 
@@ -262,7 +262,7 @@ title: Accounts Semi Senior
 company: Rekroot - Agency - Permanent
 location: Coventry
 source: JobG8
-job_id: jobg8-2721317
+job_id: jobg8-2741800
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 
@@ -438,18 +438,6 @@ reason: No exact Warwick workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Events and Volunteer Coordinator
-company: Historic Coventry Trust - Agency - Permanent
-location: Warwickshire
-source: JobG8
-job_id: jobg8-2665540
-reason: No exact Warwick workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Finance administrator
 company: Michael Page Finance - Agency - Permanent
 location: Warwickshire
@@ -514,7 +502,7 @@ title: Jaguar Land Rover Service Advisor
 company: Sytner Group - Agency - Permanent
 location: Warwickshire
 source: JobG8
-job_id: jobg8-2719893
+job_id: jobg8-2741465
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 
@@ -610,7 +598,7 @@ title: PPC Manager
 company: Thefutureworks - Agency - Permanent
 location: Warwickshire
 source: JobG8
-job_id: jobg8-2719534
+job_id: jobg8-2741329
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 
@@ -742,7 +730,7 @@ title: Senior Bookkeeper
 company: Rekroot - Agency - Permanent
 location: Coventry
 source: JobG8
-job_id: jobg8-2721479
+job_id: jobg8-2741881
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 

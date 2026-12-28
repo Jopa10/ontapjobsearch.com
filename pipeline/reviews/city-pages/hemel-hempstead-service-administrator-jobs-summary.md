@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 7
-- automatic review: 67
+- automatic review: 66
 - automatic exclude: 0
 - effective include: 7
-- effective review: 67
+- effective review: 66
 - effective exclude: 0
 
 ## INCLUDE (7)
@@ -108,7 +108,7 @@ job_id: jobg8-23643_225941935
 reason: Exact approved Hemel Hempstead workplace.
 ---
 
-## REVIEW (67)
+## REVIEW (66)
 
 ---
 action: 
@@ -142,7 +142,7 @@ title: Accounts Assistant
 company: Michael Page Finance - Agency - Permanent
 location: Hertfordshire
 source: JobG8
-job_id: jobg8-2722916
+job_id: jobg8-2742864
 reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
 ---
 
@@ -154,7 +154,7 @@ title: Accounts Assistant
 company: Specialist Aviation Holdings - Agency - Permanent
 location: Hertfordshire
 source: JobG8
-job_id: jobg8-2718916
+job_id: jobg8-2740874
 reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
 ---
 
@@ -346,7 +346,7 @@ title: Credit Control
 company: Reed - Agency - Permanent
 location: Hertfordshire
 source: JobG8
-job_id: jobg8-2717029
+job_id: jobg8-2719836
 reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
 ---
 
@@ -358,7 +358,7 @@ title: Credit Control
 company: Reed - Agency - Permanent
 location: Hertfordshire
 source: JobG8
-job_id: jobg8-2719836
+job_id: jobg8-2739794
 reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
 ---
 
@@ -538,7 +538,7 @@ title: Finance Assistant
 company: Mission 4 Recruitment Ltd - Agency - Permanent
 location: St. Albans
 source: JobG8
-job_id: jobg8-2716604
+job_id: jobg8-2739440
 reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
 ---
 
@@ -714,18 +714,6 @@ reason: No exact Hemel Hempstead workplace matched; local geographic review is r
 action: 
 decision: review
 automatic_decision: review
-title: Office Coordinator
-company: Herts Young Homeless - Agency - Permanent
-location: Hertfordshire
-source: JobG8
-job_id: jobg8-2715641
-reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Paralegal
 company: Reed - Agency - Permanent
 location: Hertfordshire
@@ -874,7 +862,7 @@ title: Sales Ledger Clerk
 company: Think Accountancy and Finance - Agency - Permanent
 location: Kings Langley
 source: JobG8
-job_id: jobg8-2722928
+job_id: jobg8-2742932
 reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
 ---
 

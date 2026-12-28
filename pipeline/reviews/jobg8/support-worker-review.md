@@ -1,6 +1,6 @@
 # Support-worker manual review
 
-feed_date: 2026-12-27
+feed_date: 2026-12-28
 
 Edit only the `action:` line in each block:
 
@@ -10,12 +10,6 @@ Edit only the `action:` line in each block:
 - Manual edits are matched by `job_id`.
 
 ## WEST YORKSHIRE — SELECTED
-
----
-action:
-SELECTED | Yorkshire - West | Bradford | £25,585 - £31,239 per annum | Floating Support Worker
-job_id: 2665508
----
 
 ---
 action:
@@ -59,12 +53,6 @@ job_id: 2706996
 
 ---
 action:
-SELECTED | Yorkshire - South | Barnsley | £13.45 per hour | Waking Night Rehabilitation Support Worker
-job_id: 2718978
----
-
----
-action:
 SELECTED | Yorkshire - South | Sheffield | £13.15 Per Hour | Support Worker
 job_id: 2736312
 ---
@@ -73,6 +61,12 @@ job_id: 2736312
 action:
 SELECTED | Yorkshire - South | Rotherham | £15 - £22 per hour | Healthcare Assistant
 job_id: 2735551
+---
+
+---
+action:
+SELECTED | Yorkshire - South | Barnsley | £13.45 per hour | Waking Night Rehabilitation Support Worker
+job_id: 2741051
 ---
 
 ## SOUTH YORKSHIRE — POSSIBLES
@@ -285,12 +279,6 @@ job_id: 23643_225942341
 
 ---
 action:
-SELECTED | Hampshire | Southampton | £26,986 per annum | Emergency Bed Support Worker
-job_id: 2583364
----
-
----
-action:
 SELECTED | Hampshire | Alton | £12.85 - £18.4 per hour (weekly pay) | Support Worker
 job_id: 23643_225943120
 ---
@@ -453,6 +441,12 @@ SELECTED | Dorset | Dorset | £13.15 per hour | Support Worker
 job_id: 23643_225661054
 ---
 
+---
+action:
+SELECTED | Dorset | Christchurch | £12.71 per hour | Care Assistant
+job_id: 2743067
+---
+
 ## DORSET — POSSIBLES
 
 _No jobs in this group._
@@ -502,7 +496,7 @@ job_id: 23643_225942369
 ---
 action:
 SELECTED | Greater Manchester - Manchester & Salford | Manchester | £28,031.56 per annum | Floating Support Worker
-job_id: 2723223
+job_id: 2743143
 ---
 
 ## GREATER MANCHESTER - MANCHESTER & SALFORD — POSSIBLES
@@ -645,12 +639,6 @@ job_id: 2708673
 action:
 SELECTED | London | London | £95 - £115 per daily | Behaviour Support Assistant
 job_id: 2701269
----
-
----
-action:
-SELECTED | London | London | £30,784.00 per annum | LSFRC Support Worker
-job_id: 2715651
 ---
 
 ---
@@ -837,6 +825,12 @@ SELECTED | Oxfordshire | Abingdon | £90 - £100 per daily | Behaviour Support A
 job_id: 2555666
 ---
 
+---
+action:
+SELECTED | Oxfordshire | Wallingford | £12.71 per hour | Care Assistant
+job_id: 2739687
+---
+
 ## OXFORDSHIRE — POSSIBLES
 
 ---
@@ -904,7 +898,7 @@ job_id: 2608620
 ---
 action:
 SELECTED | Surrey | Guildford | £28,031.56 per annum | Floating Support Worker
-job_id: 2723198
+job_id: 2743154
 ---
 
 ## SURREY — POSSIBLES
@@ -968,7 +962,7 @@ job_id: 2524211
 ---
 action:
 SELECTED | Wiltshire | Salisbury | £12.71 per hour | Care Assistant
-job_id: 2721444
+job_id: 2741931
 ---
 
 ## WILTSHIRE — POSSIBLES

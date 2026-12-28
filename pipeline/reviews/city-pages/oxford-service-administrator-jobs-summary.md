@@ -16,11 +16,11 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 9
-- automatic review: 17
-- automatic exclude: 29
+- automatic review: 18
+- automatic exclude: 27
 - effective include: 9
-- effective review: 17
-- effective exclude: 29
+- effective review: 18
+- effective exclude: 27
 
 ## INCLUDE (9)
 
@@ -32,7 +32,7 @@ title: Accounts Payable Clerk
 company: In2 Consult - Agency - Permanent
 location: Oxford
 source: JobG8
-job_id: jobg8-2723151
+job_id: jobg8-2743086
 reason: Approved conservative Oxford launch catchment.
 ---
 
@@ -132,7 +132,7 @@ job_id: nhs-5796563
 reason: Approved conservative Oxford launch catchment.
 ---
 
-## REVIEW (17)
+## REVIEW (18)
 
 ---
 action: 
@@ -142,7 +142,7 @@ title: Accounts Assistant
 company: Adecco - Agency - Permanent
 location: Kidlington
 source: JobG8
-job_id: jobg8-2718114
+job_id: jobg8-2740381
 reason: No approved Oxford catchment rule matched; local review required.
 ---
 
@@ -214,7 +214,7 @@ title: Finance Assistant
 company: The Employment Network - Agency - Permanent
 location: Kidlington
 source: JobG8
-job_id: jobg8-2723163
+job_id: jobg8-2743098
 reason: No approved Oxford catchment rule matched; local review required.
 ---
 
@@ -251,6 +251,18 @@ company: Bartholomew School
 location: Witney
 source: Teaching Vacancies
 job_id: teaching-vacancies-part-time-receptionist-bartholomew-school
+reason: No approved Oxford catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Payroll & HR Administrator
+company: Morson Edge Professional Services
+location: enstone
+source: WhatJobs
+job_id: whatjobs-e215534c4aa81fba8b933e6d911fcff1585b4ae1649ec485cb1395ebf42c2837
 reason: No approved Oxford catchment rule matched; local review required.
 ---
 
@@ -338,7 +350,7 @@ job_id: jobg8-2696042
 reason: No approved Oxford catchment rule matched; local review required.
 ---
 
-## EXCLUDE (29)
+## EXCLUDE (27)
 
 ---
 action: 
@@ -421,18 +433,6 @@ company: K2 Recruitment - Agency - Temporary
 location: Oxfordshire
 source: JobG8
 job_id: jobg8-23643_225937860
-reason: Broad county location; not Oxford-city evidence.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Digital Communications Officer
-company: International Mission To Jewish People - Agency - Permanent
-location: Oxfordshire
-source: JobG8
-job_id: jobg8-2723411
 reason: Broad county location; not Oxford-city evidence.
 ---
 
@@ -541,18 +541,6 @@ company: Plus One Recruitment - Agency - Permanent
 location: Oxfordshire
 source: JobG8
 job_id: jobg8-2734466
-reason: Broad county location; not Oxford-city evidence.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Mission HR Officer (Maternity Cover)
-company: BMS World Mission - Agency - Permanent
-location: Oxfordshire
-source: JobG8
-job_id: jobg8-2683996
 reason: Broad county location; not Oxford-city evidence.
 ---
 

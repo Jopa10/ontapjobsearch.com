@@ -84,7 +84,7 @@ title: E-Commerce Executive
 company: Michael Page Business Support - Agency - Permanent
 location: Lancashire
 source: JobG8
-job_id: jobg8-2721383
+job_id: jobg8-2741810
 reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
 ---
 
@@ -132,7 +132,7 @@ title: Performance Marketing Manager
 company: Crystal Ball Ltd - Agency - Permanent
 location: Lancashire
 source: JobG8
-job_id: jobg8-2722737
+job_id: jobg8-2742761
 reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
 ---
 
@@ -156,7 +156,7 @@ title: SEO Manager
 company: Mandeville Recruitment Group - Agency - Permanent
 location: Lancashire
 source: JobG8
-job_id: jobg8-2718355
+job_id: jobg8-2740529
 reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
 ---
 

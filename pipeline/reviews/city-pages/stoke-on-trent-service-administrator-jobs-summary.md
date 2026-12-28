@@ -118,7 +118,7 @@ title: Accounts Payable Clerk - temp to perm
 company: Gleeson Recruitment Group - Agency - Permanent
 location: Staffordshire
 source: JobG8
-job_id: jobg8-2719985
+job_id: jobg8-2730256
 reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
 ---
 
@@ -130,7 +130,7 @@ title: Accounts Payable Clerk - temp to perm
 company: Gleeson Recruitment Group - Agency - Permanent
 location: Staffordshire
 source: JobG8
-job_id: jobg8-2730256
+job_id: jobg8-2741568
 reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
 ---
 

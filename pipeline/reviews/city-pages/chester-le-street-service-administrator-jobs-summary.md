@@ -166,7 +166,7 @@ title: Accounts Payable Clerk
 company: Paul Card Recruitment Ltd - Agency - Permanent
 location: County Durham
 source: JobG8
-job_id: jobg8-2717745
+job_id: jobg8-2740222
 reason: No exact Chester Le Street workplace matched; local geographic review is required.
 ---
 
@@ -430,7 +430,7 @@ title: Care Coordinator
 company: Loomer Medical Ltd - Agency - Permanent
 location: Newcastle
 source: JobG8
-job_id: jobg8-2722136
+job_id: jobg8-2742305
 reason: No exact Chester Le Street workplace matched; local geographic review is required.
 ---
 
@@ -454,7 +454,7 @@ title: Client Administrator
 company: IDEX Consulting Ltd - Agency - Permanent
 location: Newcastle
 source: JobG8
-job_id: jobg8-2718719
+job_id: jobg8-2740778
 reason: No exact Chester Le Street workplace matched; local geographic review is required.
 ---
 
@@ -750,18 +750,6 @@ reason: No exact Chester Le Street workplace matched; local geographic review is
 action: 
 decision: review
 automatic_decision: review
-title: Finance Resources Coordinator
-company: Diocese of Durham - Agency - Permanent
-location: Durham
-source: JobG8
-job_id: jobg8-2622890
-reason: No exact Chester Le Street workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Financial Services Administrator
 company: Reed - Agency - Permanent
 location: Durham
@@ -802,7 +790,7 @@ title: Management Accountant/ Graduate Management Accountant
 company: Nigel Wright Group - Agency - Permanent
 location: Tyne And Wear
 source: JobG8
-job_id: jobg8-2718822
+job_id: jobg8-2740923
 reason: No exact Chester Le Street workplace matched; local geographic review is required.
 ---
 
@@ -1066,7 +1054,7 @@ title: Payroll Executive
 company: Nigel Wright Group - Agency - Permanent
 location: County Durham
 source: JobG8
-job_id: jobg8-2720083
+job_id: jobg8-2741396
 reason: No exact Chester Le Street workplace matched; local geographic review is required.
 ---
 
@@ -1139,6 +1127,18 @@ company: Si Recruitment - Agency - Permanent
 location: County Durham
 source: JobG8
 job_id: jobg8-2543825
+reason: No exact Chester Le Street workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Purchase Ledger Clerk
+company: Elix Sourcing Solutions Limited - Agency - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-2740364
 reason: No exact Chester Le Street workplace matched; local geographic review is required.
 ---
 
@@ -1234,7 +1234,7 @@ title: Tax Administrator
 company: Paul Card Recruitment Ltd - Agency - Permanent
 location: County Durham
 source: JobG8
-job_id: jobg8-2721122
+job_id: jobg8-2741770
 reason: No exact Chester Le Street workplace matched; local geographic review is required.
 ---
 
@@ -1258,7 +1258,7 @@ title: Trainee Accounting & Finance Administrator
 company: Nigel Wright Group - Agency - Permanent
 location: Tyne And Wear
 source: JobG8
-job_id: jobg8-2722072
+job_id: jobg8-2742387
 reason: No exact Chester Le Street workplace matched; local geographic review is required.
 ---
 

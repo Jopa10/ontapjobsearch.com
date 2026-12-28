@@ -226,7 +226,7 @@ title: Purchase Ledger Clerk
 company: Kenneth Brian Associates Limited - Agency - Permanent
 location: Wilmslow
 source: JobG8
-job_id: jobg8-2719805
+job_id: jobg8-2741406
 reason: No exact Macclesfield workplace matched; local geographic review is required.
 ---
 

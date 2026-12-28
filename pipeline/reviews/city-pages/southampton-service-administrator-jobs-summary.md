@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 15
-- automatic review: 55
+- automatic review: 54
 - automatic exclude: 17
 - effective include: 15
-- effective review: 55
+- effective review: 54
 - effective exclude: 17
 
 ## INCLUDE (15)
@@ -204,7 +204,7 @@ job_id: jobg8-23643_225948966
 reason: Approved Southampton catchment.
 ---
 
-## REVIEW (55)
+## REVIEW (54)
 
 ---
 action: 
@@ -264,18 +264,6 @@ location: Waterlooville
 source: JobG8
 job_id: jobg8-2722837
 reason: No approved Southampton catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administrator
-company: Victim Support - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2704972
-reason: Broad location; review before city inclusion.
 ---
 
 ---
@@ -888,7 +876,7 @@ title: Accounts Assistant
 company: Sheridan Maine - Agency - Permanent
 location: Portsmouth
 source: JobG8
-job_id: jobg8-2720072
+job_id: jobg8-2741619
 reason: Separate employment market.
 ---
 
@@ -1032,7 +1020,7 @@ title: Payroll Administrator
 company: Portfolio Payroll - Agency - Permanent
 location: Basingstoke
 source: JobG8
-job_id: jobg8-2722346
+job_id: jobg8-2742595
 reason: Separate employment market.
 ---
 

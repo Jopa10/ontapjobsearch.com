@@ -128,7 +128,7 @@ title: Finance Assistant & Office Administrator
 company: DBCharles Recruitment Limited - Agency - Permanent
 location: Lincoln
 source: JobG8
-job_id: jobg8-2722195
+job_id: jobg8-2742503
 reason: Exact approved Lincoln workplace.
 ---
 
@@ -344,7 +344,7 @@ title: Payroll Coordinator
 company: Reed - Agency - Permanent
 location: Lincolnshire
 source: JobG8
-job_id: jobg8-2718892
+job_id: jobg8-2740850
 reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
 ---
 

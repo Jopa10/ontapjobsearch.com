@@ -202,7 +202,7 @@ title: Accounts Receivable Officer
 company: PRATAP PARTNERSHIP LTD - Agency - Permanent
 location: Doncaster
 source: JobG8
-job_id: jobg8-2718619
+job_id: jobg8-2740812
 reason: No exact Rotherham workplace matched; local geographic review is required.
 ---
 
@@ -438,6 +438,18 @@ reason: No exact Rotherham workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
+title: Digital Administration Assistant
+company: Back 2 Work
+location: barnsley
+source: WhatJobs
+job_id: whatjobs-917277b20b415c371aee8b7d3ee4c04a1d9e03b6ebe5f23cc53dbbb9bc8c7a47
+reason: No exact Rotherham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: E-Commerce Marketing Assistant
 company: Back TO Work - Agency - Permanent
 location: Sheffield
@@ -515,18 +527,6 @@ company: Ariya Neurocare - Agency - Permanent
 location: Brinsworth
 source: JobG8
 job_id: jobg8-23643_225937837
-reason: No exact Rotherham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Income & Engagement Coordinator
-company: Bluebell Wood Children's Hospice - Agency - Permanent
-location: Sheffield
-source: JobG8
-job_id: jobg8-2728690
 reason: No exact Rotherham workplace matched; local geographic review is required.
 ---
 
@@ -682,7 +682,7 @@ title: Payroll Controls Officer - Local Authority
 company: Reed - Agency - Permanent
 location: Sheffield
 source: JobG8
-job_id: jobg8-2716410
+job_id: jobg8-2739356
 reason: No exact Rotherham workplace matched; local geographic review is required.
 ---
 
@@ -730,7 +730,7 @@ title: Purchase Ledger Clerk
 company: PRATAP PARTNERSHIP LTD - Agency - Permanent
 location: Sheffield
 source: JobG8
-job_id: jobg8-2721298
+job_id: jobg8-2741860
 reason: No exact Rotherham workplace matched; local geographic review is required.
 ---
 
@@ -742,7 +742,7 @@ title: Purchase Ledger Clerk
 company: Sharp Consultancy - Agency - Permanent
 location: Sheffield
 source: JobG8
-job_id: jobg8-2722173
+job_id: jobg8-2742484
 reason: No exact Rotherham workplace matched; local geographic review is required.
 ---
 

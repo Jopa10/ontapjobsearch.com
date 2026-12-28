@@ -44,7 +44,7 @@ title: Finance Officer
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Swansea
 source: JobG8
-job_id: jobg8-2720046
+job_id: jobg8-2741593
 reason: Exact approved Swansea workplace.
 ---
 

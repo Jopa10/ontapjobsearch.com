@@ -70,8 +70,22 @@ class PublicationResilience(unittest.TestCase):
 
     def test_report_consumers_require_same_cycle(self):
         w=(WORKFLOWS/"build-daily-region-overview.yml").read_text()
-        self.assertIn('receipt["run_id"]==expected',w)
+        helper=(ROOT/"pipeline/scripts/verify_overview_production.py").read_text()
+        self.assertIn("expected=latest_cycle",w)
+        self.assertIn('--wait-analytics "$date" "$expected"',w)
+        self.assertIn("receipt.get('date') == date and receipt.get('run_id') == run_id",helper)
+        self.assertIn('git show "$report_revision:$path"',w)
         self.assertIn("jobg8-analytical-source.json",w)
+        self.assertIn('jobg8-analytical-source.json',helper)
+        self.assertIn('timeout-minutes: 12',w)
+        owner=workflow("build-daily-region-overview.yml")["jobs"]["owner-publication-dashboard"]
+        self.assertEqual(owner["needs"],"build-overview")
+        self.assertTrue(owner["continue-on-error"])
+        self.assertIn("github.event_name == 'schedule'",owner["if"])
+        gate=by_name(owner["steps"],"Verify current morning receipt and reserve only unsent dates")["run"]
+        self.assertIn("verified-production-sha",gate)
+        self.assertIn("needs_rebuild(sha, report)",gate)
+        self.assertIn('if [ "$prior" != 0 ]',gate)
 
     def test_shell_syntax(self):
         relevant=["run-full-jobg8-daily-process.yml","jobg8-independent-analytical-reports.yml","publish-verified-pages.yml","verified-publication-analytical-reports.yml","publish-production-from-neon.yml","deploy-vercel-after-publish.yml","ontap-daily-review.yml","apply-publish-ontap-daily-review.yml","build-daily-region-overview.yml"]

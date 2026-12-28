@@ -32,7 +32,7 @@ title: Accounts Receivable Officer
 company: PRATAP PARTNERSHIP LTD - Agency - Permanent
 location: Doncaster
 source: JobG8
-job_id: jobg8-2718619
+job_id: jobg8-2740812
 reason: Approved Doncaster catchment.
 ---
 
@@ -572,6 +572,18 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Digital Administration Assistant
+company: Back 2 Work
+location: barnsley
+source: WhatJobs
+job_id: whatjobs-917277b20b415c371aee8b7d3ee4c04a1d9e03b6ebe5f23cc53dbbb9bc8c7a47
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: E-Commerce Marketing Assistant
 company: Back TO Work - Agency - Permanent
 location: Sheffield
@@ -644,18 +656,6 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Income & Engagement Coordinator
-company: Bluebell Wood Children's Hospice - Agency - Permanent
-location: Sheffield
-source: JobG8
-job_id: jobg8-2728690
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Marketing Executive
 company: Sue Ross Recruitment Ltd - Agency - Permanent
 location: Sheffield
@@ -708,7 +708,7 @@ title: Payroll Controls Officer - Local Authority
 company: Reed - Agency - Permanent
 location: Sheffield
 source: JobG8
-job_id: jobg8-2716410
+job_id: jobg8-2739356
 reason: Separate employment market.
 ---
 
@@ -744,7 +744,7 @@ title: Purchase Ledger Clerk
 company: PRATAP PARTNERSHIP LTD - Agency - Permanent
 location: Sheffield
 source: JobG8
-job_id: jobg8-2721298
+job_id: jobg8-2741860
 reason: Separate employment market.
 ---
 
@@ -756,7 +756,7 @@ title: Purchase Ledger Clerk
 company: Sharp Consultancy - Agency - Permanent
 location: Sheffield
 source: JobG8
-job_id: jobg8-2722173
+job_id: jobg8-2742484
 reason: Separate employment market.
 ---
 

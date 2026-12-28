@@ -27,7 +27,26 @@ def count(value):
     value = str(value).replace(",", "").strip()
     return int(value) if value.isdigit() else "CHECK" if value == "CHECK" else None
 
-def parse_report(text, data, day, sha):
+def jobg8_feed_size(text, day, published):
+    """Use only the received total explicitly dated to this publication."""
+    match = re.search(r"^\*\*JobG8 jobs received: ([\d,]+)\*\* \(feed date: (\d{4}-\d{2}-\d{2})\)$", text, re.M)
+    if match and match.group(2) == str(day):
+        received = count(match.group(1))
+        if type(received) is int and received >= published:
+            return received
+    return None
+
+def whatjobs_feed_size(summary, day, published):
+    """The optional report-only supplier ledger must be current and consistent."""
+    if not isinstance(summary, dict) or summary.get("date") != str(day):
+        return None
+    raw, distinct, qualified, capped = (summary.get(k) for k in
+        ("raw_count", "distinct_count", "qualified_count", "within_cap_count"))
+    if all(type(v) is int for v in (raw, distinct, qualified, capped)) and 0 <= published <= capped <= qualified <= distinct <= raw:
+        return raw
+    return None
+
+def parse_report(text, data, day, sha, whatjobs_summary=None):
     if f"Production source commit: `{sha}`" not in text:
         raise ValueError("Report does not match exact verified source")
     match = re.search(r"^Generated: (.+)$", text, re.M)
@@ -88,6 +107,7 @@ def parse_report(text, data, day, sha):
         if len(row)==9 and row[0]=="Live slice placements":
             legacy = [(label,row[i]) for label,i in (("Support",2),("Sales",3),("HR",7),("Customer Service",8))]
     return {"day":day, "sha":sha, "total":total, "jobg8":jobg8, "non":non, "whatjobs":whatjobs, "other":other,
+            "jobg8_feed":jobg8_feed_size(text,day,jobg8), "whatjobs_feed":whatjobs_feed_size(whatjobs_summary,day,whatjobs),
             "regions":regions, "cities":sorted(cities.items(),key=lambda x:x[0].casefold()),
             "city_routes":len(city_routes), "uk":[(r["name"],r["count"]) for r in data["occupations"] if not r["london"]],
             "london":[(r["name"],r["count"]) for r in data["london"]]+[(r["name"],r["count"]) for r in data["occupations"] if r["london"]],
@@ -131,6 +151,11 @@ def render(d, output):
     for i,(v,label) in enumerate(vals):
         x = m + i*(cardw+gap)
         rect(x,top-sh,cardw,sh,"#E9F0F3"); txt(x+8,top-17,f"{v:,}",16,True,navy); txt(x+8,top-28,label,7.9,False,muted)
+        if label in ("JobG8", "WhatJobs"):
+            feed=d["jobg8_feed" if label=="JobG8" else "whatjobs_feed"]
+            suffix="n/a" if feed is None else f"{feed:,}"
+            txt(x+cardw-7,top-13,"Feed size:",7.2,False,muted,"right")
+            txt(x+cardw-7,top-23,suffix,8.1,True,muted,"right")
     title_y=top-sh-17; y0=title_y-5
     txt(xs[0],title_y,f"REGIONS  /  {len(d['regions'])} active core-family markets",9.4,True,navy)
     txt(xs[2],title_y,f"CITIES & TOWNS  /  {len(d['cities'])} locations · {d['city_routes']} city routes (all families)",9.4,True,navy)
@@ -170,6 +195,15 @@ def render(d, output):
 def main():
     p=argparse.ArgumentParser(); p.add_argument("--report",type=Path,required=True); p.add_argument("--counts",type=Path,required=True)
     p.add_argument("--date",type=date.fromisoformat,required=True); p.add_argument("--sha",required=True); p.add_argument("--output",type=Path,required=True)
-    a=p.parse_args(); d=parse_report(a.report.read_text(),json.loads(a.counts.read_text()),a.date,a.sha); render(d,a.output)
+    p.add_argument("--whatjobs-summary",type=Path)
+    a=p.parse_args()
+    summary=None
+    if a.whatjobs_summary is not None:
+        try:
+            summary=json.loads(a.whatjobs_summary.read_text(encoding="utf-8"))
+        except (OSError,ValueError):
+            print("Optional WhatJobs feed size unavailable; report will show n/a.")
+    d=parse_report(a.report.read_text(),json.loads(a.counts.read_text()),a.date,a.sha,summary)
+    render(d,a.output)
     print(f"One-page A4: {d['total']} unique jobs; {len(d['regions'])} regions; {len(d['cities'])} cities")
 if __name__=="__main__": main()
