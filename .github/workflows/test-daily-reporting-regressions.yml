@@ -11,6 +11,8 @@ on:
       - 'pipeline/scripts/live_job_source_counter.py'
       - 'pipeline/scripts/published_job_daily_ledger.py'
       - 'pipeline/scripts/build_verified_region_overview.py'
+      - 'pipeline/scripts/verify_overview_production.py'
+      - 'pipeline/tests/test_verify_overview_production.py'
       - '.github/workflows/build-daily-region-overview.yml'
       - 'pipeline/scripts/owner_publication_dashboard.py'
       - 'pipeline/scripts/send_owner_publication_dashboard.py'
@@ -37,8 +39,8 @@ jobs:
           node-version: '24'
       - name: Run isolated reporting and status regressions
         run: |
-          python -m pip install pytest openpyxl reportlab pypdf
-          PYTHONPATH=.:pipeline python -m pytest -q tests/test_live_job_source_counter.py pipeline/tests/test_published_job_daily_ledger.py pipeline/tests/test_owner_daily_status.py pipeline/tests/test_owner_publication_dashboard.py
+          python -m pip install pytest pandas openpyxl reportlab pypdf
+          PYTHONPATH=.:pipeline python -m pytest -q tests/test_live_job_source_counter.py pipeline/tests/test_published_job_daily_ledger.py pipeline/tests/test_owner_daily_status.py pipeline/tests/test_owner_publication_dashboard.py pipeline/tests/test_verify_overview_production.py
 
       - name: Build canonical inventory from the PR checkout only
         run: npm exec --yes --package=tsx -- tsx scripts/generate-search-index.ts

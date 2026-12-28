@@ -100,25 +100,25 @@ jobs:
 
       - name: Preserve latest saved report history
         if: steps.deployed.outputs.rebuild == 'true'
+        timeout-minutes: 12
         run: |
           set -euo pipefail
-          git fetch origin main --quiet
-          # The analytical reports are not part of the deployed commit. Accept
-          # only the exact completed JobG8 cycle that supplied this inventory.
-          git show origin/main:pipeline/reports-daily/jobg8-analytical-source.json > "$RUNNER_TEMP/analytical-source.json"
-          python - "$RUNNER_TEMP/analytical-source.json" <<'PYCODE'
+          # Wait only in this downstream report, never in selection/publication.
+          # Match the immutable deployed inventory's completed JobG8 cycle.
+          read -r date expected < <(python - <<'PYCODE'
           import json,sys
           from datetime import datetime
           from zoneinfo import ZoneInfo
           sys.path.insert(0,"pipeline/scripts")
           from jobg8_fast_path_evidence import latest_cycle
-          receipt=json.load(open(sys.argv[1]))
           date=datetime.now(ZoneInfo("Europe/London")).date().isoformat()
           expected=latest_cycle(json.load(open("pipeline/reports-daily/jobg8-daily-cycle-state.json")),date)
-          assert receipt["date"]==date and receipt["run_id"]==expected, "Current analytical reports not ready; hourly reporting recovery may retry."
+          print(date, expected)
           PYCODE
+          )
+          report_revision="$(python "$RUNNER_TEMP/verify-overview-production.py" --wait-analytics "$date" "$expected" "$RUNNER_TEMP/analytical-source.json")"
           for path in pipeline/reports-daily/jobg8-feed-history.csv pipeline/reports-daily/daily-family-coverage.csv pipeline/reports-daily/daily-family-coverage-history.json pipeline/reports-daily/jobg8-feed-category-profile.csv; do
-            git show "origin/main:$path" > "$path"
+            git show "$report_revision:$path" > "$path"
           done
 
       - name: Set up Python
@@ -284,7 +284,7 @@ jobs:
   owner-publication-dashboard:
     name: Email owner single-page publication overview
     needs: build-overview
-    if: ${{ github.event_name == 'workflow_dispatch' && inputs.deployment_run_id != '' && needs.build-overview.result == 'success' }}
+    if: ${{ needs.build-overview.result == 'success' && github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.deployment_run_id != '')) }}
     continue-on-error: true
     runs-on: ubuntu-latest
     timeout-minutes: 8
@@ -308,31 +308,56 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          [[ "$DEPLOYMENT_RUN_ID" =~ ^[0-9]+$ ]]
           [[ "$VERIFIED_SHA" =~ ^[0-9a-f]{40}$ ]]
-          gh run view "$DEPLOYMENT_RUN_ID" --json name,headBranch,conclusion,status,createdAt > "$RUNNER_TEMP/dashboard-deploy.json"
-          python - <<'PY'
-          import json, os
-          from pathlib import Path
-          from pipeline.scripts.jobg8_daily_cycle import eligible_deployment, london_now
-          from pipeline.scripts.verify_overview_production import resolve
-          now = london_now()
-          if not eligible_deployment(json.loads(Path(os.environ["RUNNER_TEMP"], "dashboard-deploy.json").read_text()), now):
-              raise SystemExit("Not an eligible current morning publication")
-          resolve(expected=os.environ["VERIFIED_SHA"])
-          with open(os.environ["GITHUB_OUTPUT"], "a") as out:
-              print("date="+now.date().isoformat(), file=out)
-          PY
           day="$(TZ=Europe/London date +%F)"
+          echo "date=$day" >> "$GITHUB_OUTPUT"
           name="ontap-owner-publication-dashboard-$day"
           prior="$(gh api --method GET "repos/$GITHUB_REPOSITORY/actions/artifacts" -f name="$name" --jq '.total_count')"
           [[ "$prior" =~ ^[0-9]+$ ]]
           if [ "$prior" != 0 ]; then
             echo "Owner dashboard already reserved today; no repeat email." >> "$GITHUB_STEP_SUMMARY"
             echo "send=false" >> "$GITHUB_OUTPUT"
-          else
-            echo "send=true" >> "$GITHUB_OUTPUT"
+            exit 0
           fi
+          # The hourly recovery may deliver an unsent report, but only when
+          # today's successful deployment receipt matches live production.
+          if [[ "$GITHUB_EVENT_NAME" == "schedule" ]]; then
+            DEPLOYMENT_RUN_ID="$(gh run list --workflow deploy-vercel-after-publish.yml --branch main --status success --limit 1 --json databaseId --jq '.[0].databaseId // empty')"
+            if [[ -z "$DEPLOYMENT_RUN_ID" ]]; then
+              echo "send=false" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+          fi
+          [[ "$DEPLOYMENT_RUN_ID" =~ ^[0-9]+$ ]]
+          gh run view "$DEPLOYMENT_RUN_ID" --json name,headBranch,conclusion,status,createdAt > "$RUNNER_TEMP/dashboard-deploy.json"
+          eligible="$(python - <<'PY'
+          import json, os
+          from pathlib import Path
+          from pipeline.scripts.jobg8_daily_cycle import eligible_deployment, london_now
+          print(str(eligible_deployment(json.loads(Path(os.environ["RUNNER_TEMP"], "dashboard-deploy.json").read_text()), london_now())).lower())
+          PY
+          )"
+          if [[ "$eligible" != "true" ]]; then
+            if [[ "$GITHUB_EVENT_NAME" == "schedule" ]]; then
+              echo "No eligible current morning publication yet." >> "$GITHUB_STEP_SUMMARY"
+              echo "send=false" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+            echo "::error::Not an eligible current morning publication"
+            exit 1
+          fi
+          gh run download "$DEPLOYMENT_RUN_ID" --name verified-production-sha --dir "$RUNNER_TEMP/dashboard-deployment"
+          python - <<'PY'
+          import os
+          from pathlib import Path
+          from pipeline.scripts.verify_overview_production import resolve, needs_rebuild
+          receipt=Path(os.environ["RUNNER_TEMP"],"dashboard-deployment","verified-production-sha.txt")
+          sha=resolve(receipt=receipt, expected=os.environ["VERIFIED_SHA"])
+          report=Path("pipeline/reports-daily/daily-region-overview.md")
+          if needs_rebuild(sha, report) or "JobG8 feed reconciliation: PASS" not in report.read_text(encoding="utf-8"):
+              raise SystemExit("Current overview is not verified and reconciled")
+          PY
+          echo "send=true" >> "$GITHUB_OUTPUT"
 
       - name: Preserve verified report and reporting-only tools
         if: steps.gate.outputs.send == 'true'
@@ -382,6 +407,16 @@ jobs:
           python "$RUNNER_TEMP/owner-dashboard/send_owner_publication_dashboard.py" --pdf "$target" --date "$REPORT_DATE" --dry-run
           python "$RUNNER_TEMP/owner-dashboard/verify_overview_production.py" --check-sha "$VERIFIED_SHA"
           echo "Owner PDF generation took $((SECONDS-started)) seconds, including dependencies and inventory." >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Check email configuration before claiming delivery
+        if: steps.gate.outputs.send == 'true'
+        env:
+          BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
+        run: |
+          if [ -z "$BREVO_API_KEY" ]; then
+            echo "::error::Owner PDF generated; email delivery not configured."
+            exit 1
+          fi
 
       # A private date-named artifact is an at-most-once reservation. No
       # automatic retry after an uncertain Brevo send; the PDF remains downloadable.
