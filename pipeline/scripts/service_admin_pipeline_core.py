@@ -2446,8 +2446,23 @@ def _process_batch(
             title_priority = CLASSIFICATION_PRIORITY[title_classification]
             title_classification_reason = "salary-backed operational business support title"
         if title_classification in {"HARD_PASS", "OUT_OF_SCOPE"}:
-            drop("title classification: " + title_classification + " - " + title_classification_reason, region)
-            continue
+            # Re-evaluate only title-boundary rejects, never agreed owner
+            # exclusions. Normal duty, context, qualification and salary
+            # review checks still run below, with the original advertised title.
+            try:
+                from .description_led_early_career import description_led_reason
+            except ImportError:
+                from description_led_early_career import description_led_reason
+            alternative = (description_led_reason(title, raw_description, "admin_service")
+                           if not norm(title_rule.get("review_status")).startswith("AGREED_")
+                           and not absolute_hard_fail_hits(normalise_title_for_register(title)) else "")
+            if alternative:
+                title_classification = "ELASTIC_FIT"
+                title_priority = CLASSIFICATION_PRIORITY[title_classification]
+                title_classification_reason = alternative
+            else:
+                drop("title classification: " + title_classification + " - " + title_classification_reason, region)
+                continue
         if (
             (
                 LANGUAGE_REQUIRED_DESCRIPTION_RE.search(raw_description)

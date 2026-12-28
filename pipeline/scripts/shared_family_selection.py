@@ -56,7 +56,24 @@ def family_candidate_decision(row, region, category, classifier, config, *, conf
                             row.get(c["salary_min"], ""), row.get(c["salary_max"], ""),
                             config, region=region)
     if not ok:
-        return False, "classifier:"+str(reason)
+        # Only occupational title-boundary holds may receive a second look.
+        # All other classifier decisions (salary, training, qualifications,
+        # etc.) and all downstream quality checks remain binding.
+        from .description_led_early_career import description_led_reason
+        occupational_holds = {
+            "outside frozen Accounts & Finance Operations boundary",
+            "accountant title outside approved operational or early-career boundary",
+            "specialist/senior title boundary",
+            "outside frozen Legal family boundary",
+            "outside frozen Marketing candidate boundary",
+            "outside frozen Marketing family boundary",
+            "ambiguous title lacks substantive Marketing delivery evidence",
+        }
+        alternative = (description_led_reason(title, description, category)
+                       if reason in occupational_holds else "")
+        if not alternative:
+            return False, "classifier:"+str(reason)
+        reason = alternative
     if conflict_check is not None and conflict_check(title, description, region):
         return False, "location_conflict"
     if norm(row.get(c["job_id"], "")) in salary_review_ids:
