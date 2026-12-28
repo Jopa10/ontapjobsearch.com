@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect } from "react";
-import { initializeSessionReferral, touchSessionReferral } from "@/lib/session-referral";
+import { initializeSessionReferral, isGoogleAiUkLanding, touchSessionReferral } from "@/lib/session-referral";
 import {
   ANALYTICS_MEASUREMENT_ID,
   ANALYTICS_READY_EVENT,
@@ -85,7 +85,15 @@ export default function Analytics() {
     if (typeof gtag !== "function") return;
     window.dispatchEvent(new Event(ANALYTICS_READY_EVENT));
 
-    initializeSessionReferral(sessionStorage, document.referrer, window.location.search);
+    const referral = initializeSessionReferral(sessionStorage, document.referrer, window.location.search);
+    if (isGoogleAiUkLanding(window.location.search)) {
+      // Count GA4 sessions bearing this diagnostic event, not raw event counts.
+      gtag("event", "google_ai_uk_landing", {
+        ...referral,
+        page_path: window.location.pathname,
+        page_context: pageContext(window.location.pathname),
+      });
+    }
 
     const now = Date.now();
     const firstSeen = readNumber(localStorage, FIRST_SEEN_KEY);
