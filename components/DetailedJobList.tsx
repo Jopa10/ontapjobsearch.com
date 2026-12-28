@@ -1,5 +1,6 @@
 import ResultsJobLink from "@/components/ResultsJobLink";
 import ApplyButton from "@/components/ApplyButton";
+import { publicApplyUrl } from "@/lib/whatjobs-apply";
 import JobFacts from "@/components/JobFacts";
 import { sourceLabel } from "@/lib/job-facts";
 import { getJobPath } from "@/lib/job-path";
@@ -171,7 +172,7 @@ export default function DetailedJobList({
 
             <div style={{ marginTop: applicationSource ? 6 : 12 }}>
               <ApplyButton
-                apply_url={job.apply_url}
+                apply_url={publicApplyUrl(job.source, job.apply_url)}
                 job_id={job.job_id}
                 title={job.title}
                 employer={job.company}

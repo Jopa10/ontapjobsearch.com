@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import ApplyButton from "@/components/ApplyButton";
+import { publicApplyUrl } from "@/lib/whatjobs-apply";
 import BackToResults from "@/components/BackToResults";
 import JobDescription from "@/components/JobDescription";
 import { AdvertEvidence } from "@/components/AdvertEvidence";
@@ -230,7 +231,7 @@ export default async function JobPage({ params }: PageProps) {
 
           <div style={{ marginBottom: 22 }}>
             <ApplyButton
-              apply_url={job.apply_url}
+              apply_url={publicApplyUrl(job.source, job.apply_url)}
               job_id={job.job_id}
               title={job.title}
               employer={job.company}
@@ -302,7 +303,7 @@ export default async function JobPage({ params }: PageProps) {
 
           <div style={{ marginTop: 24 }}>
             <ApplyButton
-              apply_url={job.apply_url}
+              apply_url={publicApplyUrl(job.source, job.apply_url)}
               job_id={job.job_id}
               title={job.title}
               employer={job.company}
