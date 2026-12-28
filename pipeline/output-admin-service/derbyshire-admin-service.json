@@ -683,11 +683,7 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A1617-26-00000",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A1617-26-00000",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A",
-    "advertiser_type": "",
-    "work_pattern": "",
-    "salary_period": "",
-    "posted_date_basis": "source"
+    "hc_tier": "A"
   },
   {
     "job_id": "nhs-5795082",
@@ -705,11 +701,7 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A5287-26-00005",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A5287-26-00005",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A",
-    "advertiser_type": "",
-    "work_pattern": "",
-    "salary_period": "",
-    "posted_date_basis": "source"
+    "hc_tier": "A"
   },
   {
     "job_id": "nhs-5791736",
@@ -727,11 +719,7 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0045-26-00017",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0045-26-00017",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A",
-    "advertiser_type": "",
-    "work_pattern": "",
-    "salary_period": "",
-    "posted_date_basis": "source"
+    "hc_tier": "A"
   },
   {
     "job_id": "nhs-5791699",
@@ -749,11 +737,7 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0045-26-00016",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0045-26-00016",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A",
-    "advertiser_type": "",
-    "work_pattern": "",
-    "salary_period": "",
-    "posted_date_basis": "source"
+    "hc_tier": "A"
   },
   {
     "job_id": "nhs-5800164",
@@ -771,10 +755,6 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A3573-26-000026",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A3573-26-000026",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B",
-    "advertiser_type": "",
-    "work_pattern": "",
-    "salary_period": "",
-    "posted_date_basis": "source"
+    "hc_tier": "B"
   }
 ]

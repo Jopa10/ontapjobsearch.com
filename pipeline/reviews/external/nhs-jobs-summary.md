@@ -2,11 +2,11 @@
 
 review_date: 2026-12-28
 
-- Open Administrative & Clerical rows reviewed: 2220
-- Auto/remembered selected: 336
-- Selected HC Tier A: 169
+- Open Administrative & Clerical rows reviewed: 2215
+- Auto/remembered selected: 335
+- Selected HC Tier A: 168
 - Selected HC Tier B: 167
-- POSS awaiting decision: 1770
+- POSS awaiting decision: 1766
 - Excluded: 0
 - HARD_PASS: 114
 
@@ -3422,18 +3422,6 @@ factual_fingerprint: 0c672b993fffe5626f074b71357efd5aec9e6f7eb4ff4105ced43696529
 
 ---
 action:
-POSS | NHS Jobs | — | Chelsea, SW3 6JJ | £38488.00 to £46852.00 | Imaging Support Manager
-source_job_id: 5808406
-title: Imaging Support Manager
-employer: The Royal Marsden NHS Foundation Trust
-region: 
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9282-26-00127
-factual_fingerprint: d165bb324e9cb32a3992fd540cfece99fa6d3a8dc82a32950b1f9cc4d8c4cedc
----
-
----
-action:
 POSS | NHS Jobs | Cornwall | Bodmin, PL31 2QT | £25760.00 to £27476.00 | Inpatient Medical Secretary
 source_job_id: 5804887
 title: Inpatient Medical Secretary
@@ -3898,18 +3886,6 @@ region: Bristol & Bath
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/A3566-26-00002
 factual_fingerprint: 2cef9a7108885609c1b289f618678e7cee8c2159f1dff74742516f4c575f1c6b
----
-
----
-action:
-POSS | NHS Jobs | London | Stanmore, HA7 4LP | £33262.00 to £36027.00 | Patient Pathway Coordinator
-source_job_id: 5807785
-title: Patient Pathway Coordinator
-employer: Royal National Orthopaedic Hospital NHS Trust
-region: London
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9392-26-00025
-factual_fingerprint: 063c74642cf9385d4f2ed3a45081fac2ce880f15a18b141995389b92697a0555
 ---
 
 ---
@@ -5218,18 +5194,6 @@ region: Essex
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9390-26-00402
 factual_fingerprint: 64b218ad66baacf77fe7d2e7943060ce1911cbd00673e5ef9afe617bfa16a480
----
-
----
-action:
-POSS | NHS Jobs | West Midlands - Black Country | Dudley, DY1 2HQ | £25272.00 | Ward Clerk - Day Case Theatre Ward
-source_job_id: 5806347
-title: Ward Clerk - Day Case Theatre Ward
-employer: The Dudley Group NHS Foundation Trust
-region: West Midlands - Black Country
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9253-26-00079
-factual_fingerprint: 2177cb202314de9c321dd74d2b4dea61cc1039a26cd6a633aaca1762ef2f6e30
 ---
 
 ---
@@ -14254,18 +14218,6 @@ region: Derbyshire
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9842-26-00046
 factual_fingerprint: c3a92ad97d5963553200257bce5598f808c7b2cea8007d8984dcf6695c84c033
----
-
----
-action:
-POSS | NHS Jobs | Kent | Ashford, TN24 0LZ | £25760.00 to £27476.00 | Maternity Patient Pathway Coordinator
-source_job_id: 5791181
-title: Maternity Patient Pathway Coordinator
-employer: East Kent Hospitals University NHS Foundation Trust
-region: Kent
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9344-26-00092
-factual_fingerprint: a9b5e463163440e4f71782613fc7ab765b16ee53960c17a6c4d9919c98c4286f
 ---
 
 ---
