@@ -27,6 +27,9 @@ Generated: 2026-12-22T08:20:47+00:00
 | WhatJobs | 1 | 1 | 1 |
 | NHS Jobs | 1 | 0 | 0 |
 
+## JOBG8 FEED RECEIVED
+**JobG8 jobs received: 47,943** (feed date: 2026-12-22)
+
 ## PAGES
 | Detail | City | Chesterfield | All roles | /chesterfield/jobs | 1 | | Yes |
 | Detail | City | Altrincham | admin and office jobs | /altrincham/service-administrator-jobs | 1 | 4 | Yes |
@@ -42,7 +45,22 @@ Generated: 2026-12-22T08:20:47+00:00
 COUNTS={"total":7,"broad":{"/chesterfield/jobs":3,"/redditch/jobs":0},
         "dedicated":{"/altrincham/service-administrator-jobs":4},"occupations":[{"name":"Accounts Assistant","london":False,"count":1}],"london":[]}
 
+WHATJOBS={"date":str(DAY),"raw_count":27855,"distinct_count":27000,"qualified_count":12,"within_cap_count":10}
+
 class DashboardTest(unittest.TestCase):
+    def test_feed_sizes_are_current_and_keep_published_totals(self):
+        d=parse_report(REPORT,COUNTS,DAY,SHA,WHATJOBS)
+        self.assertEqual((d["jobg8_feed"],d["whatjobs_feed"]),(47943,27855))
+        self.assertEqual((d["jobg8"],d["whatjobs"]),(5,1))
+        stale=REPORT.replace("feed date: 2026-12-22","feed date: 2026-12-21")
+        d=parse_report(stale,COUNTS,DAY,SHA,{**WHATJOBS,"date":"2026-12-21"})
+        self.assertIsNone(d["jobg8_feed"])
+        self.assertIsNone(d["whatjobs_feed"])
+        for invalid in (None, [], {**WHATJOBS,"raw_count":0},{**WHATJOBS,"within_cap_count":0}):
+            self.assertIsNone(parse_report(REPORT,COUNTS,DAY,SHA,invalid)["whatjobs_feed"])
+        missing=REPORT.replace("**JobG8 jobs received: 47,943** (feed date: 2026-12-22)","")
+        self.assertIsNone(parse_report(missing,COUNTS,DAY,SHA)["jobg8_feed"])
+
     def test_distinguishes_page_absent_empty_and_broad(self):
         d=parse_report(REPORT,COUNTS,DAY,SHA)
         cities=dict(d["cities"])
@@ -68,7 +86,7 @@ class DashboardTest(unittest.TestCase):
     def test_pdf_and_private_payload(self):
         with tempfile.TemporaryDirectory() as tmp:
             path=Path(tmp)/"Ontap-Daily-Publication-Overview-2026-12-22.pdf"
-            render(parse_report(REPORT,COUNTS,DAY,SHA),path)
+            render(parse_report(REPORT,COUNTS,DAY,SHA,WHATJOBS),path)
             pdf=PdfReader(path)
             self.assertEqual(len(pdf.pages),1)
             self.assertAlmostEqual(float(pdf.pages[0].mediabox.width),841.89,places=1)
@@ -76,6 +94,9 @@ class DashboardTest(unittest.TestCase):
             content=pdf.pages[0].extract_text()
             self.assertIn("Chesterfield",content)
             self.assertIn("WhatJobs",content)
+            self.assertEqual(content.count("Feed size:"),2)
+            self.assertIn("47,943",content)
+            self.assertIn("27,855",content)
             self.assertIn("Other sources",content)
             self.assertIn("core-family regions",content)
             self.assertIn("cities / towns",content)
