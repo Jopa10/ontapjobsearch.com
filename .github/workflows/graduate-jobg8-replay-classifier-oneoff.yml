@@ -1,0 +1,133 @@
+name: JobG8 graduate family reason replay
+on:
+  push:
+    branches: ['audit/whatjobs-xml-taxonomy-20261228']
+    paths: ['.github/workflows/graduate-jobg8-replay-classifier-oneoff.yml']
+permissions:
+  contents: read
+  actions: read
+  id-token: write
+jobs:
+  audit:
+    if: github.ref == 'refs/heads/audit/whatjobs-xml-taxonomy-20261228'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 4ab2e62941a7b9f9b804ccba0aac42fec510ef3e
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: ontap-prod-daily-input-52248394942
+          run-id: 52248394942
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/verified-master
+      - name: Configure existing archive access
+        continue-on-error: true
+        uses: aws-actions/configure-aws-credentials@v6
+        with:
+          role-to-assume: arn:aws:iam::179402568934:role/OntapJobG8ArchiveGitHubRole
+          aws-region: eu-west-2
+          retry-max-attempts: 2
+      - name: Restore archive or obtain current feed
+        env:
+          JOBG8_FEED_URL: ${{ secrets.JOBG8_FEED_URL }}
+        run: |
+          set -euo pipefail
+          if ! aws s3api get-object --bucket ontap-jobg8-archive-179402568934-eu-west-2-an --key jobg8/raw/2026-12-28.zip "$RUNNER_TEMP/jobg8.zip" >/dev/null 2>&1; then
+            curl --fail --silent --show-error --location --connect-timeout 30 --max-time 180 "$JOBG8_FEED_URL" --output "$RUNNER_TEMP/jobg8.zip"
+          fi
+          test -s "$RUNNER_TEMP/jobg8.zip"
+      - run: python -m pip install pandas openpyxl
+      - name: Screen titles and full descriptions against today's ledger
+        run: |
+          cd pipeline
+          python - <<'PY'
+          import csv, json, os, pathlib, gzip, zipfile, re, html, hashlib, collections, subprocess, secrets
+          from xml.etree import ElementTree as ET
+          t=pathlib.Path(os.environ["RUNNER_TEMP"])
+          b=t/"verified-master"
+          package=(b/"selected-review-payloads.json").read_bytes()
+          assert hashlib.sha256(package).hexdigest()==json.loads((b/"daily-source.json").read_text())["payloadPackageSha256"]
+          p=json.loads(package)
+          assert p["feedDate"]=="2026-12-28" and p["productionWorkflowRunId"]==52248394942
+          actual=hashlib.sha256((t/"jobg8.zip").read_bytes()).hexdigest()
+          exact=actual==p["archiveSha256"]
+          decisions=collections.defaultdict(list)
+          for f in pathlib.Path("reports-daily").glob("decision-report-*.csv"):
+              if "whatjobs" in f.name: continue
+              for d in csv.DictReader(f.open(encoding="utf-8-sig",newline="")):
+                  if d.get("job_id"):
+                      decisions[d["job_id"]].append({k:v for k,v in d.items() if k not in {"description_preview"}}|{"ledger":f.name})
+          selected={r["public_id"]:r["decision"] for r in p["records"]}
+          def tag(s): return s.rsplit("}",1)[-1].lower()
+          def clean(s): return re.sub(r"\s+"," ",re.sub(r"<[^>]*>"," ",html.unescape(s or ""))).strip()
+          title_signal=re.compile(r"\b(?:graduate|graduates|grad|junior|trainee|apprentice(?:ship)?|entry[\s-]*level|early[\s-]*career|intern(?:ship)?)\b",re.I)
+          desc_signal=re.compile(r"\b(?:graduate(?:s)?|grad scheme|degree[- ]educated|degree (?:in|level|qualified)|entry[\s-]*level|early[\s-]*career|newly qualified|no (?:prior |previous |relevant )?experience (?:is )?(?:necessary|required|needed)|without (?:prior |previous )?experience|first (?:career|role|job|step)|school leaver|university leaver|trainee|apprentice(?:ship)?)\b",re.I)
+
+          from scripts import finance_accounts_pipeline as fin, legal_assistant_pipeline as leg, marketing_pipeline as mkt
+          from scripts.shared_family_selection import family_candidate_decision
+          from scripts.jobg8_family_discovery import load_geo_lookups, ontap_region, norm
+          from scripts.customer_sales_production_refine import load_location_lookup, location_conflict
+          from scripts.slice_registry import live_slices
+          from scripts.jobg8_cross_family_salary_review import salary_review_holds
+          import pandas as pd
+          area_lookup,fallback_lookup=load_geo_lookups(fin.GEO_PATH)
+          location_lookup=load_location_lookup(fin.GEO_PATH)
+          live=set(live_slices())
+          holds=salary_review_holds(pathlib.Path("reports-daily/decision-report-admin-service.csv"))
+          configs=[(fin,fin.classify,fin._load_config(),fin._load_rollups()),(leg,leg._include,leg._load_config(),leg._load_rollups()),(mkt,mkt.classify,mkt._load_config(),mkt._load_rollups())]
+          def replay(job):
+              row={}
+              def flatten(node,path):
+                  children=list(node)
+                  if not children:
+                      row["/"+"/".join(path)]=(node.text or "").strip()
+                  else:
+                      for child in children: flatten(child,path+[child.tag.rsplit("}",1)[-1]])
+              for c in job: flatten(c,["Job",c.tag.rsplit("}",1)[-1]])
+              r=pd.Series(row)
+              area=norm(row.get("/Job/Area",""))
+              location=norm(row.get("/Job/Location",""))
+              raw_region=ontap_region(area,location,area_lookup,fallback_lookup)
+              result={}
+              for mod, classifier,cfg,rollups in configs:
+                  region=rollups.get(raw_region) or raw_region
+                  conflict=None if mod is leg else lambda ti,de,re: location_conflict(ti,de,re,location_lookup) or mod._based_in_conflict(de,re,location_lookup)
+                  ok,reason=family_candidate_decision(r,region,mod.CATEGORY,classifier,cfg,conflict_check=conflict,salary_review_ids=holds)
+                  result[mod.CATEGORY]={"region":region,"active":(region,mod.CATEGORY) in live,"eligible":ok,"reason":reason}
+              return result
+
+          rows=[]; n=0; seen=set(); counts=collections.Counter()
+          with zipfile.ZipFile(t/"jobg8.zip") as z:
+              names=[f for f in z.namelist() if pathlib.Path(f).name.lower()=="jobs.xml"];assert len(names)==1
+              with z.open(names[0]) as src:
+                  for _,job in ET.iterparse(src,events=("end",)):
+                      if tag(job.tag)!="job": continue
+                      d={tag(c.tag):"".join(c.itertext()).strip() for c in job}
+                      ident=d.get("displayreference",""); title=clean(d.get("position","")); desc=clean(d.get("description",""))
+                      n+=1; seen.add(ident)
+                      ts=bool(title_signal.search(title)); ds=bool(desc_signal.search(desc))
+                      counts["title_signal"]+=ts;counts["description_signal"]+=ds;counts["either_signal"]+=ts or ds
+                      if ts or ds:
+                          rows.append({"id":ident,"title":title,"description":desc,"title_signal":ts,"description_signal":ds,"employer":d.get("advertisername",""),"advertiser_type":d.get("advertisertype",""),"location":d.get("location",""),"area":d.get("area",""),"postalcode":d.get("postalcode",""),"employment_type":d.get("employmenttype",""),"salary_fields":{k:v for k,v in d.items() if "salary" in k or "pay" in k or "date" in k},"decisions":decisions.get(ident,[]),"publication_decision":selected.get(ident,"NOT_IN_MASTER"),"family_replay":replay(job)})
+                      job.clear()
+          result={"raw_count":n,"unique_ids":len(seen),"archive_exact":exact,"raw_feed_expected":p["rawFeedJobNodes"],"counts":dict(counts),"ledger_ids":len(decisions),"rows":rows}
+          out=t/"graduate-jobg8-replay.json.gz";out.write_bytes(gzip.compress(json.dumps(result,ensure_ascii=False).encode(),mtime=0))
+          pub=t/"audit-public.pem";pub.write_text("-----BEGIN PUBLIC KEY-----\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAx18zITqDTrRGqlTCIWXx\nxvsVJAGwtK58wbLSsDfhPq+pKS3rOWja5I8crHRsyi1YDxOI5mXpoQ0MwGwiF9m6\nSzC+qRG7mjwFCSHyxuT78FS103S6FoPQAGtfWeJbcBQpgUHiNnMEcgu81r4fBQ5v\nLkTKeN6OdmMu+ZueetJmbUYfyS4Ao/o4S+ctmmyuDdzgT7U/y9K5S57ATUcL6c68\nbS7fVva49Pr4G6e8AAaRKd8QVKvPnHYuMIhqpDDKuH2FxLulzk+816rBf+HXfB9J\ntkpOm/S3ALozUVmsQEonVw0luZsiBSogbLpB3J76kD60Ylmk2TjwapMuSHlr6FoH\nrwIDAQAB\n-----END PUBLIC KEY-----\n")
+          password=secrets.token_hex(32)
+          wrapped=subprocess.run(["openssl","pkeyutl","-encrypt","-pubin","-inkey",str(pub),"-pkeyopt","rsa_padding_mode:oaep","-pkeyopt","rsa_oaep_md:sha256"],input=password.encode(),stdout=subprocess.PIPE,check=True).stdout
+          (t/"audit-key.enc").write_bytes(wrapped)
+          env=os.environ.copy();env["AUDIT_PASSWORD"]=password
+          subprocess.run(["openssl","enc","-aes-256-cbc","-salt","-pbkdf2","-iter","100000","-in",str(out),"-out",str(t/"graduate-jobg8-replay.enc"),"-pass","env:AUDIT_PASSWORD"],env=env,check=True)
+          print("GRADUATE_JOBG8",n,len(seen),len(rows),"exact archive",exact,"ledger",len(decisions))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: graduate-jobg8-replay-encrypted
+          path: |
+            ${{ runner.temp }}/graduate-jobg8-replay.enc
+            ${{ runner.temp }}/audit-key.enc
+          retention-days: 1
+          if-no-files-found: error
