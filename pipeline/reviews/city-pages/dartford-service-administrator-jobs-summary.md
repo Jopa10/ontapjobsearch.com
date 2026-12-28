@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 8
-- automatic review: 93
+- automatic review: 94
 - automatic exclude: 31
 - effective include: 8
-- effective review: 93
+- effective review: 94
 - effective exclude: 31
 
 ## INCLUDE (8)
@@ -120,7 +120,7 @@ job_id: nhs-5744526
 reason: Exact approved Dartford workplace.
 ---
 
-## REVIEW (93)
+## REVIEW (94)
 
 ---
 action: 
@@ -179,6 +179,18 @@ company: Rainsford Contracts - Agency - Permanent
 location: Kent
 source: JobG8
 job_id: jobg8-23643_225918504
+reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant Part-time (30 hours)
+company: Farrer Barnes Limited - Agency - Permanent
+location: Kent
+source: JobG8
+job_id: jobg8-2741398
 reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
 ---
 
@@ -347,6 +359,18 @@ company: TPF Recruitment - Agency - Permanent
 location: Kent
 source: JobG8
 job_id: jobg8-2732047
+reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Bookkeeper/ Management Accounts Assistant
+company: Farrer Barnes Limited - Agency - Permanent
+location: Kent
+source: JobG8
+job_id: jobg8-2739308
 reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
 ---
 
@@ -622,7 +646,7 @@ title: Finance Support Officer
 company: rated traders ltd - Agency - Permanent
 location: Kent
 source: JobG8
-job_id: jobg8-2721236
+job_id: jobg8-2741730
 reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
 ---
 
@@ -706,7 +730,7 @@ title: Litigation Paralegal
 company: GerrardWhite - Agency - Permanent
 location: Kent
 source: JobG8
-job_id: jobg8-2718244
+job_id: jobg8-2740581
 reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
 ---
 
@@ -838,7 +862,7 @@ title: Paralegal
 company: Julie Rose Recruitment - Agency - Permanent
 location: Kent
 source: JobG8
-job_id: jobg8-2721898
+job_id: jobg8-2742267
 reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
 ---
 
@@ -958,7 +982,7 @@ title: Private Client Legal Secretary
 company: TN Recruits - Agency - Permanent
 location: Tonbridge
 source: JobG8
-job_id: jobg8-2717300
+job_id: jobg8-2739943
 reason: No approved Dartford employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -970,7 +994,7 @@ title: Private Client Legal Secretary - Sevenoaks
 company: qed legal - Agency - Permanent
 location: Kent
 source: JobG8
-job_id: jobg8-2717498
+job_id: jobg8-2739992
 reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
 ---
 
@@ -983,18 +1007,6 @@ company: Insight Select Ltd - Agency - Permanent
 location: Kent
 source: JobG8
 job_id: jobg8-2673634
-reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Purchase Ledger Clerk
-company: Cobb & Jones Recruitment Limited - Agency - Permanent
-location: Kent
-source: JobG8
-job_id: jobg8-2715489
 reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
 ---
 
@@ -1078,7 +1090,7 @@ title: Sales Ledger Clerk
 company: Michael Page Finance - Agency - Permanent
 location: Kent
 source: JobG8
-job_id: jobg8-2717332
+job_id: jobg8-2740037
 reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
 ---
 
@@ -1222,7 +1234,7 @@ title: Term Time School Finance Officer
 company: Farrer Barnes Limited - Agency - Permanent
 location: Tonbridge
 source: JobG8
-job_id: jobg8-2722538
+job_id: jobg8-2742689
 reason: No approved Dartford employment-market rule matched the stated location; local geographic review is required.
 ---
 

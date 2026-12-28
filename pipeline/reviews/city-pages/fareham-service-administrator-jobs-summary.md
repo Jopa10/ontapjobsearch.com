@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 3
-- automatic review: 55
+- automatic review: 54
 - automatic exclude: 29
 - effective include: 3
-- effective review: 55
+- effective review: 54
 - effective exclude: 29
 
 ## INCLUDE (3)
@@ -60,7 +60,7 @@ job_id: jobg8-2711668
 reason: Exact approved Fareham workplace.
 ---
 
-## REVIEW (55)
+## REVIEW (54)
 
 ---
 action: 
@@ -120,18 +120,6 @@ location: Waterlooville
 source: JobG8
 job_id: jobg8-2722837
 reason: No approved Fareham employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administrator
-company: Victim Support - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2704972
-reason: The stated location is broader or less specific than the approved Fareham employment market and needs review.
 ---
 
 ---
@@ -744,7 +732,7 @@ title: Accounts Assistant
 company: Sheridan Maine - Agency - Permanent
 location: Portsmouth
 source: JobG8
-job_id: jobg8-2720072
+job_id: jobg8-2741619
 reason: The stated workplace belongs outside the approved Fareham employment market.
 ---
 
@@ -960,7 +948,7 @@ title: Payroll Administrator
 company: Portfolio Payroll - Agency - Permanent
 location: Basingstoke
 source: JobG8
-job_id: jobg8-2722346
+job_id: jobg8-2742595
 reason: The stated workplace belongs outside the approved Fareham employment market.
 ---
 

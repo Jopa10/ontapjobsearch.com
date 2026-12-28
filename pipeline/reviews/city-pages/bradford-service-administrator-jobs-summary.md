@@ -4,7 +4,7 @@
 - Live route: `/bradford/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 19
+- Effective included jobs: 18
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 19
+- automatic include: 18
 - automatic review: 38
-- automatic exclude: 82
-- effective include: 19
+- automatic exclude: 83
+- effective include: 18
 - effective review: 38
-- effective exclude: 82
+- effective exclude: 83
 
-## INCLUDE (19)
+## INCLUDE (18)
 
 ---
 action: 
@@ -76,18 +76,6 @@ reason: Approved Bradford catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Administration Assistant
-company: Bradford District Care NHS Foundation Trust
-location: Bradford, BD18 3LD
-source: NHS Jobs
-job_id: nhs-5811181
-reason: Approved Bradford catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Administrator
 company: Reed - Agency - Permanent
 location: Bradford
@@ -116,7 +104,7 @@ title: Conveyancing Assistant - Fantastic Commercial Firm - Bradford
 company: qed legal - Agency - Permanent
 location: Bradford
 source: JobG8
-job_id: jobg8-2716980
+job_id: jobg8-2739770
 reason: Approved Bradford catchment.
 ---
 
@@ -334,7 +322,7 @@ title: Assistant Accountant + Study Support
 company: RG Consultancy Ltd - Agency - Permanent
 location: Yorkshire
 source: JobG8
-job_id: jobg8-2722028
+job_id: jobg8-2742344
 reason: No approved Bradford catchment rule matched; local review required.
 ---
 
@@ -394,7 +382,7 @@ title: Corporate Paralegal
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Yorkshire
 source: JobG8
-job_id: jobg8-2720212
+job_id: jobg8-2741660
 reason: No approved Bradford catchment rule matched; local review required.
 ---
 
@@ -706,11 +694,11 @@ title: Social Media Manager
 company: Elevation Recruitment Group - Agency - Permanent
 location: Yorkshire
 source: JobG8
-job_id: jobg8-2718133
+job_id: jobg8-2740400
 reason: No approved Bradford catchment rule matched; local review required.
 ---
 
-## EXCLUDE (82)
+## EXCLUDE (83)
 
 ---
 action: 
@@ -744,7 +732,7 @@ title: Accounts Assistant
 company: RG Consultancy Ltd - Agency - Permanent
 location: Huddersfield
 source: JobG8
-job_id: jobg8-2718581
+job_id: jobg8-2740725
 reason: Separate employment market.
 ---
 
@@ -804,7 +792,7 @@ title: Administrator
 company: Marks Sattin - Agency - Permanent
 location: Leeds
 source: JobG8
-job_id: jobg8-2723186
+job_id: jobg8-2743112
 reason: Separate employment market.
 ---
 
@@ -865,6 +853,18 @@ company: Agility - Agency - Permanent
 location: Leeds
 source: JobG8
 job_id: jobg8-2730474
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Assistant Management Accountant
+company: Elevation Recruitment Group - Agency - Permanent
+location: Wakefield
+source: JobG8
+job_id: jobg8-2741955
 reason: Separate employment market.
 ---
 
@@ -1021,6 +1021,18 @@ company: Sharp Consultancy - Agency - Permanent
 location: Leeds
 source: JobG8
 job_id: jobg8-2701886
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Credit Controller
+company: SOPRA STERIA LIMITED
+location: leeds
+source: WhatJobs
+job_id: whatjobs-30ee92766577ffab580f78fecf4901ef791b853174a675ebc4122e4395391dac
 reason: Separate employment market.
 ---
 
@@ -1681,17 +1693,5 @@ company: Sharp Consultancy - Agency - Permanent
 location: Leeds
 source: JobG8
 job_id: jobg8-2702409
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Ward Clerk
-company: The Mid Yorkshire Teaching NHS Trust
-location: Wakefield, WF1 4DG
-source: NHS Jobs
-job_id: nhs-5800338
 reason: Separate employment market.
 ---

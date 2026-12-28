@@ -17,10 +17,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 ## Counts
 - automatic include: 9
 - automatic review: 3
-- automatic exclude: 54
+- automatic exclude: 53
 - effective include: 9
 - effective review: 3
-- effective exclude: 54
+- effective exclude: 53
 
 ## INCLUDE (9)
 
@@ -44,7 +44,7 @@ title: Accounts Semi Senior
 company: Rekroot - Agency - Permanent
 location: Coventry
 source: JobG8
-job_id: jobg8-2721317
+job_id: jobg8-2741800
 reason: Approved Coventry catchment.
 ---
 
@@ -116,7 +116,7 @@ title: Senior Bookkeeper
 company: Rekroot - Agency - Permanent
 location: Coventry
 source: JobG8
-job_id: jobg8-2721479
+job_id: jobg8-2741881
 reason: Approved Coventry catchment.
 ---
 
@@ -170,7 +170,7 @@ job_id: nhs-5787999
 reason: No approved Coventry catchment rule matched; local review required.
 ---
 
-## EXCLUDE (54)
+## EXCLUDE (53)
 
 ---
 action: 
@@ -500,18 +500,6 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Events and Volunteer Coordinator
-company: Historic Coventry Trust - Agency - Permanent
-location: Warwickshire
-source: JobG8
-job_id: jobg8-2665540
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Finance administrator
 company: Michael Page Finance - Agency - Permanent
 location: Warwickshire
@@ -564,7 +552,7 @@ title: Jaguar Land Rover Service Advisor
 company: Sytner Group - Agency - Permanent
 location: Warwickshire
 source: JobG8
-job_id: jobg8-2719893
+job_id: jobg8-2741465
 reason: Separate employment market.
 ---
 
@@ -660,7 +648,7 @@ title: PPC Manager
 company: Thefutureworks - Agency - Permanent
 location: Warwickshire
 source: JobG8
-job_id: jobg8-2719534
+job_id: jobg8-2741329
 reason: Separate employment market.
 ---
 

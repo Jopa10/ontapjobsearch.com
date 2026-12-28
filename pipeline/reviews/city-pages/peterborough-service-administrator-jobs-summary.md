@@ -16,11 +16,11 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 15
-- automatic review: 9
-- automatic exclude: 49
+- automatic review: 10
+- automatic exclude: 47
 - effective include: 15
-- effective review: 9
-- effective exclude: 49
+- effective review: 10
+- effective exclude: 47
 
 ## INCLUDE (15)
 
@@ -128,7 +128,7 @@ title: Credit Controller
 company: CWC Recruitment Ltd - Agency - Permanent
 location: Peterborough
 source: JobG8
-job_id: jobg8-2723197
+job_id: jobg8-2743133
 reason: Approved conservative Peterborough launch catchment.
 ---
 
@@ -204,7 +204,7 @@ job_id: jobg8-2701193
 reason: Approved conservative Peterborough launch catchment.
 ---
 
-## REVIEW (9)
+## REVIEW (10)
 
 ---
 action: 
@@ -314,7 +314,19 @@ job_id: jobg8-23643_225847106
 reason: No approved Peterborough catchment rule matched; local review required.
 ---
 
-## EXCLUDE (49)
+---
+action: 
+decision: review
+automatic_decision: review
+title: Marketing Executive
+company: INTRAROW LIMITED
+location: st neots
+source: WhatJobs
+job_id: whatjobs-7886aa6bb7fb132026781396c5ed53070d535087b2bc933d71f5931d1200ccc3
+reason: No approved Peterborough catchment rule matched; local review required.
+---
+
+## EXCLUDE (47)
 
 ---
 action: 
@@ -552,7 +564,7 @@ title: Finance Assistant
 company: Heap & Co - Agency - Permanent
 location: Cambridge
 source: JobG8
-job_id: jobg8-2723153
+job_id: jobg8-2743088
 reason: Separate employment market.
 ---
 
@@ -637,18 +649,6 @@ company: Reed - Agency - Permanent
 location: Cambridge
 source: JobG8
 job_id: jobg8-2735511
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Marketing Officer-Retention
-company: CBM UK - Agency - Permanent
-location: Cambridgeshire
-source: JobG8
-job_id: jobg8-2683043
 reason: Separate employment market.
 ---
 
@@ -889,17 +889,5 @@ company: BDS (Northern) Limited - Agency - Permanent
 location: Cambridge
 source: JobG8
 job_id: jobg8-23643_225941549
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Trustee (Marketing & Development)
-company: PHG Cambridge - Agency - Permanent
-location: Cambridgeshire
-source: JobG8
-job_id: jobg8-2705018
 reason: Separate employment market.
 ---

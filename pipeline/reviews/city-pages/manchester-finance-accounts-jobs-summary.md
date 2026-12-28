@@ -17,10 +17,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 ## Counts
 - automatic include: 6
 - automatic review: 0
-- automatic exclude: 32
+- automatic exclude: 31
 - effective include: 6
 - effective review: 0
-- effective exclude: 32
+- effective exclude: 31
 
 ## INCLUDE (6)
 
@@ -44,7 +44,7 @@ title: Credit Controller
 company: NC Associates - Agency - Permanent
 location: Manchester
 source: JobG8
-job_id: jobg8-2722449
+job_id: jobg8-2742542
 reason: Exact approved Manchester workplace.
 ---
 
@@ -98,7 +98,7 @@ reason: Exact approved Manchester workplace.
 
 ## REVIEW (0)
 
-## EXCLUDE (32)
+## EXCLUDE (31)
 
 ---
 action: 
@@ -132,7 +132,7 @@ title: Accounts Payable Assistant
 company: Michael Page Finance - Agency - Permanent
 location: Lancashire
 source: JobG8
-job_id: jobg8-2722176
+job_id: jobg8-2742487
 reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
 ---
 
@@ -144,7 +144,7 @@ title: Accounts Receivable
 company: Recruitment Solutions (North West) Ltd - Agency - Permanent
 location: Lancashire
 source: JobG8
-job_id: jobg8-2719314
+job_id: jobg8-2741117
 reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
 ---
 
@@ -252,7 +252,7 @@ title: Credit Controller
 company: Michael Page Finance - Agency - Permanent
 location: Lancashire
 source: JobG8
-job_id: jobg8-2722171
+job_id: jobg8-2742482
 reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
 ---
 
@@ -276,7 +276,7 @@ title: Credit Controller
 company: Reed - Agency - Permanent
 location: Lancashire
 source: JobG8
-job_id: jobg8-2716813
+job_id: jobg8-2739515
 reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
 ---
 
@@ -404,18 +404,6 @@ reason: Only an exact stated city locality is approved; no wider catchment or si
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Office and Finance Administrator
-company: The Boaz Trust - Agency - Permanent
-location: Lancashire
-source: JobG8
-job_id: jobg8-2729111
-reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Part-Qualified Management Accountant
 company: Platinum Recruitment Group - Agency - Permanent
 location: Lancashire
@@ -432,7 +420,7 @@ title: Payroll Administrator
 company: Portfolio Payroll - Agency - Permanent
 location: Lancashire
 source: JobG8
-job_id: jobg8-2717877
+job_id: jobg8-2740289
 reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
 ---
 
@@ -468,7 +456,7 @@ title: Payroll Coordinator
 company: Portfolio Payroll - Agency - Permanent
 location: Lancashire
 source: JobG8
-job_id: jobg8-2721971
+job_id: jobg8-2742222
 reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
 ---
 
@@ -480,6 +468,6 @@ title: Purchase Ledger Clerk
 company: MCR Property Group - Agency - Permanent
 location: Lancashire
 source: JobG8
-job_id: jobg8-2717909
+job_id: jobg8-2740353
 reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
 ---

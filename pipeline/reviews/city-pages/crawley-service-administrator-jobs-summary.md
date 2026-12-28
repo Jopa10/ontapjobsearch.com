@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 12
-- automatic review: 91
+- automatic review: 90
 - automatic exclude: 38
 - effective include: 12
-- effective review: 91
+- effective review: 90
 - effective exclude: 38
 
 ## INCLUDE (12)
@@ -168,7 +168,7 @@ job_id: teaching-vacancies-people-administrator-southgate-primary
 reason: Exact approved Crawley workplace.
 ---
 
-## REVIEW (91)
+## REVIEW (90)
 
 ---
 action: 
@@ -226,7 +226,7 @@ title: Accounts Assistant
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Sussex
 source: JobG8
-job_id: jobg8-2719241
+job_id: jobg8-2741190
 reason: The stated location is broader or less specific than the approved Crawley employment market and needs review.
 ---
 
@@ -418,7 +418,7 @@ title: Bookkeeper Accounts Assistant
 company: Kevin Theobald Recruitment Agency - Agency - Permanent
 location: Sussex
 source: JobG8
-job_id: jobg8-2722731
+job_id: jobg8-2742755
 reason: The stated location is broader or less specific than the approved Crawley employment market and needs review.
 ---
 
@@ -767,18 +767,6 @@ company: First Recruitment Services - Agency - Permanent
 location: Sussex
 source: JobG8
 job_id: jobg8-23643_225845508
-reason: The stated location is broader or less specific than the approved Crawley employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Marketing Manager
-company: St Michael's Hospice - Agency - Permanent
-location: Sussex
-source: JobG8
-job_id: jobg8-2673226
 reason: The stated location is broader or less specific than the approved Crawley employment market and needs review.
 ---
 
@@ -1560,7 +1548,7 @@ title: Legal Secretary - Temporary
 company: Reed - Agency - Permanent
 location: Horsham
 source: JobG8
-job_id: jobg8-2719988
+job_id: jobg8-2741572
 reason: The stated workplace belongs outside the approved Crawley employment market.
 ---
 

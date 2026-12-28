@@ -64,6 +64,18 @@ reason: Exact approved Milton Keynes workplace.
 action: 
 decision: include
 automatic_decision: include
+title: Assistant Accountant
+company: Debbie Burbage Recruitment - Agency - Permanent
+location: Milton Keynes
+source: JobG8
+job_id: jobg8-2742080
+reason: Exact approved Milton Keynes workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Commercial Property Paralegal
 company: ACS Recruitment Solutions Ltd - Agency - Permanent
 location: Milton Keynes
@@ -81,18 +93,6 @@ company: Kents Hill Park all-through school
 location: Milton Keynes
 source: Teaching Vacancies
 job_id: teaching-vacancies-exams-officer-kents-hill-park-all-through-school
-reason: Exact approved Milton Keynes workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Individual Giving Coordinator
-company: Toybox - Agency - Permanent
-location: Milton Keynes
-source: JobG8
-job_id: jobg8-2733760
 reason: Exact approved Milton Keynes workplace.
 ---
 

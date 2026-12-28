@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 9
-- automatic review: 18
+- automatic review: 17
 - automatic exclude: 0
 - effective include: 9
-- effective review: 18
+- effective review: 17
 - effective exclude: 0
 
 ## INCLUDE (9)
@@ -116,7 +116,7 @@ title: Mortgage Administrator
 company: GCB Recruitment - Agency - Permanent
 location: Shrewsbury
 source: JobG8
-job_id: jobg8-2722595
+job_id: jobg8-2742633
 reason: Exact approved Shrewsbury workplace.
 ---
 
@@ -132,7 +132,7 @@ job_id: jobg8-2730517
 reason: Exact approved Shrewsbury workplace.
 ---
 
-## REVIEW (18)
+## REVIEW (17)
 
 ---
 action: 
@@ -251,18 +251,6 @@ company: Barchester Healthcare
 location: Church Stretton, SY6 7AA
 source: NHS Jobs
 job_id: nhs-5765913
-reason: No exact Shrewsbury workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Digital Marketing Coordinator
-company: Lingen Davies Cancer Support - Agency - Permanent
-location: Shropshire
-source: JobG8
-job_id: jobg8-2723425
 reason: No exact Shrewsbury workplace matched; local geographic review is required.
 ---
 

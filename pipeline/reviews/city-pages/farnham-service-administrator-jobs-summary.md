@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 5
-- automatic review: 137
+- automatic review: 136
 - automatic exclude: 0
 - effective include: 5
-- effective review: 137
+- effective review: 136
 - effective exclude: 0
 
 ## INCLUDE (5)
@@ -84,7 +84,7 @@ job_id: jobg8-2721145
 reason: Exact approved Farnham workplace.
 ---
 
-## REVIEW (137)
+## REVIEW (136)
 
 ---
 action: 
@@ -142,7 +142,7 @@ title: Accounts Assistant
 company: Robert Half - Agency - Permanent
 location: Surrey
 source: JobG8
-job_id: jobg8-2716948
+job_id: jobg8-2739666
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 
@@ -166,7 +166,7 @@ title: Accounts Payable
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Leatherhead
 source: JobG8
-job_id: jobg8-2721903
+job_id: jobg8-2742269
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 
@@ -322,7 +322,7 @@ title: Assistant Accountant
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Surrey
 source: JobG8
-job_id: jobg8-2721886
+job_id: jobg8-2742256
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 
@@ -550,7 +550,7 @@ title: Credit Control Clerk
 company: Robert Half - Agency - Permanent
 location: Leatherhead
 source: JobG8
-job_id: jobg8-2721587
+job_id: jobg8-2742026
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 
@@ -634,7 +634,7 @@ title: D2C Digital Developer & Marketer
 company: Reed - Agency - Permanent
 location: Surrey
 source: JobG8
-job_id: jobg8-2719540
+job_id: jobg8-2741021
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 
@@ -646,7 +646,7 @@ title: Digital Marketing & E-Commerce Specialist
 company: Reed - Agency - Permanent
 location: Surrey
 source: JobG8
-job_id: jobg8-2719545
+job_id: jobg8-2741322
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 
@@ -730,7 +730,7 @@ title: ECommerce Marketer
 company: Reed - Agency - Permanent
 location: Surrey
 source: JobG8
-job_id: jobg8-2719546
+job_id: jobg8-2741024
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 
@@ -898,7 +898,7 @@ title: Finance Assistant
 company: Specialist Recruit - Agency - Permanent
 location: Redhill
 source: JobG8
-job_id: jobg8-2719613
+job_id: jobg8-2741303
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 
@@ -1006,7 +1006,7 @@ title: Insurance Administrator
 company: YourRecruit Ltd - Agency - Permanent
 location: Redhill
 source: JobG8
-job_id: jobg8-2717481
+job_id: jobg8-2739976
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 
@@ -1079,18 +1079,6 @@ company: Enterprise Mobility - Company - Permanent
 location: Surrey
 source: JobG8
 job_id: jobg8-2690031
-reason: No exact Farnham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Marketing Manager
-company: Guildford Cathedral - Agency - Permanent
-location: Surrey
-source: JobG8
-job_id: jobg8-2715606
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 
@@ -1210,7 +1198,7 @@ title: Paralegal (Property and Private Client)
 company: 2i Recruit Ltd - Agency - Permanent
 location: Surrey
 source: JobG8
-job_id: jobg8-2719481
+job_id: jobg8-2741213
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 
@@ -1654,7 +1642,7 @@ title: Service Advisor - JLR Guildford
 company: Group 1 Automotive - Company - Permanent
 location: Surrey
 source: JobG8
-job_id: jobg8-2721249
+job_id: jobg8-2741743
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 

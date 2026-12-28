@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 7
-- automatic review: 90
+- automatic review: 89
 - automatic exclude: 44
 - effective include: 7
-- effective review: 90
+- effective review: 89
 - effective exclude: 44
 
 ## INCLUDE (7)
@@ -108,7 +108,7 @@ job_id: teaching-vacancies-trust-receptionist-admin-assistant
 reason: Exact approved Eastbourne workplace.
 ---
 
-## REVIEW (90)
+## REVIEW (89)
 
 ---
 action: 
@@ -166,7 +166,7 @@ title: Accounts Assistant
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Sussex
 source: JobG8
-job_id: jobg8-2719241
+job_id: jobg8-2741190
 reason: The stated location is broader or less specific than the approved Eastbourne employment market and needs review.
 ---
 
@@ -358,7 +358,7 @@ title: Bookkeeper Accounts Assistant
 company: Kevin Theobald Recruitment Agency - Agency - Permanent
 location: Sussex
 source: JobG8
-job_id: jobg8-2722731
+job_id: jobg8-2742755
 reason: The stated location is broader or less specific than the approved Eastbourne employment market and needs review.
 ---
 
@@ -707,18 +707,6 @@ company: First Recruitment Services - Agency - Permanent
 location: Sussex
 source: JobG8
 job_id: jobg8-23643_225845508
-reason: The stated location is broader or less specific than the approved Eastbourne employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Marketing Manager
-company: St Michael's Hospice - Agency - Permanent
-location: Sussex
-source: JobG8
-job_id: jobg8-2673226
 reason: The stated location is broader or less specific than the approved Eastbourne employment market and needs review.
 ---
 
@@ -1572,7 +1560,7 @@ title: Legal Secretary - Temporary
 company: Reed - Agency - Permanent
 location: Horsham
 source: JobG8
-job_id: jobg8-2719988
+job_id: jobg8-2741572
 reason: The stated workplace belongs outside the approved Eastbourne employment market.
 ---
 

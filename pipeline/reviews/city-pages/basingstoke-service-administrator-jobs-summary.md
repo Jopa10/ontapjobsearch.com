@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 6
-- automatic review: 81
+- automatic review: 80
 - automatic exclude: 0
 - effective include: 6
-- effective review: 81
+- effective review: 80
 - effective exclude: 0
 
 ## INCLUDE (6)
@@ -80,7 +80,7 @@ title: Payroll Administrator
 company: Portfolio Payroll - Agency - Permanent
 location: Basingstoke
 source: JobG8
-job_id: jobg8-2722346
+job_id: jobg8-2742595
 reason: Exact approved Basingstoke workplace.
 ---
 
@@ -96,7 +96,7 @@ job_id: jobg8-2726663
 reason: Exact approved Basingstoke workplace.
 ---
 
-## REVIEW (81)
+## REVIEW (80)
 
 ---
 action: 
@@ -142,7 +142,7 @@ title: Accounts Assistant
 company: Sheridan Maine - Agency - Permanent
 location: Portsmouth
 source: JobG8
-job_id: jobg8-2720072
+job_id: jobg8-2741619
 reason: No exact Basingstoke workplace matched; local geographic review is required.
 ---
 
@@ -239,18 +239,6 @@ company: Inclusion
 location: Aldershot, GU11 3HU
 source: NHS Jobs
 job_id: nhs-5787196
-reason: No exact Basingstoke workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administrator
-company: Victim Support - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2704972
 reason: No exact Basingstoke workplace matched; local geographic review is required.
 ---
 

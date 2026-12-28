@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 10
-- automatic review: 31
+- automatic review: 32
 - automatic exclude: 0
 - effective include: 10
-- effective review: 31
+- effective review: 32
 - effective exclude: 0
 
 ## INCLUDE (10)
@@ -68,7 +68,7 @@ title: Payroll administrator
 company: Robert Walters - Agency - Permanent
 location: Northampton
 source: JobG8
-job_id: jobg8-2721297
+job_id: jobg8-2741859
 reason: Exact approved Northampton workplace.
 ---
 
@@ -144,7 +144,7 @@ job_id: teaching-vacancies-send-administrator-moulton-primary-school-northampton
 reason: Exact approved Northampton workplace.
 ---
 
-## REVIEW (31)
+## REVIEW (32)
 
 ---
 action: 
@@ -167,6 +167,18 @@ company: Broster Buchanan - Agency - Permanent
 location: Northamptonshire
 source: JobG8
 job_id: jobg8-2737398
+reason: No exact Northampton workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant
+company: Debbie Burbage Recruitment - Agency - Permanent
+location: Northamptonshire
+source: JobG8
+job_id: jobg8-2742199
 reason: No exact Northampton workplace matched; local geographic review is required.
 ---
 
@@ -274,7 +286,7 @@ title: Finance Administrator
 company: GXO Logistics - Company - Permanent
 location: Daventry
 source: JobG8
-job_id: jobg8-2716842
+job_id: jobg8-2739559
 reason: No exact Northampton workplace matched; local geographic review is required.
 ---
 
@@ -394,7 +406,7 @@ title: Marketing Executive
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Northamptonshire
 source: JobG8
-job_id: jobg8-2722031
+job_id: jobg8-2742347
 reason: No exact Northampton workplace matched; local geographic review is required.
 ---
 

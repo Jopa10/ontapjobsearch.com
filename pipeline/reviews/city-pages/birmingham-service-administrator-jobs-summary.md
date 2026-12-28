@@ -4,7 +4,7 @@
 - Live route: `/birmingham/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 89
+- Effective included jobs: 88
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 89
+- automatic include: 88
 - automatic review: 11
-- automatic exclude: 15
-- effective include: 89
+- automatic exclude: 16
+- effective include: 88
 - effective review: 11
-- effective exclude: 15
+- effective exclude: 16
 
-## INCLUDE (89)
+## INCLUDE (88)
 
 ---
 action: 
@@ -212,7 +212,7 @@ title: Assistant Accountant
 company: Sheridan Maine - Agency - Permanent
 location: Birmingham
 source: JobG8
-job_id: jobg8-2718977
+job_id: jobg8-2741050
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -224,7 +224,7 @@ title: Assistant Management Accountant
 company: Flora Partners - Agency - Permanent
 location: Birmingham
 source: JobG8
-job_id: jobg8-2719920
+job_id: jobg8-2741555
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -304,18 +304,6 @@ reason: Approved conservative Birmingham launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Business Support Administrator
-company: Birmingham Women's and Children's NHS Foundation Trust
-location: Birmingham, B4 6DF
-source: NHS Jobs
-job_id: nhs-5802759
-reason: Approved conservative Birmingham launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Business Support Officer for Finance
 company: The Olive School, Small Heath
 location: Birmingham
@@ -368,7 +356,7 @@ title: Credit Control - interim
 company: Gleeson Recruitment Group - Agency - Permanent
 location: Birmingham
 source: JobG8
-job_id: jobg8-2719505
+job_id: jobg8-2741235
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -452,7 +440,7 @@ title: Customer Support Advisor
 company: AX UK - Agency - Permanent
 location: Birmingham
 source: JobG8
-job_id: jobg8-2719396
+job_id: jobg8-2741263
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -464,7 +452,7 @@ title: Debt Recovery Paralegal
 company: Workstreet - Agency - Permanent
 location: Birmingham
 source: JobG8
-job_id: jobg8-2723901
+job_id: jobg8-2743478
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -476,7 +464,7 @@ title: Document Controller
 company: Russell Taylor - Agency - Permanent
 location: Birmingham
 source: JobG8
-job_id: jobg8-2719771
+job_id: jobg8-2741487
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -740,7 +728,7 @@ title: Paralegal
 company: Thompsons Solicitors - Agency - Permanent
 location: Birmingham
 source: JobG8
-job_id: jobg8-2718408
+job_id: jobg8-2740696
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -752,7 +740,7 @@ title: Paralegal (Debt Recovery)
 company: eNL Legal Recruitment - Agency - Permanent
 location: Birmingham
 source: JobG8
-job_id: jobg8-2719971
+job_id: jobg8-2741533
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -812,7 +800,7 @@ title: Payroll Coordinator
 company: Michael Page Finance - Agency - Permanent
 location: Birmingham
 source: JobG8
-job_id: jobg8-2718219
+job_id: jobg8-2740576
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -1226,7 +1214,7 @@ job_id: jobg8-2731493
 reason: Broad regional location; review before Birmingham inclusion.
 ---
 
-## EXCLUDE (15)
+## EXCLUDE (16)
 
 ---
 action: 
@@ -1280,11 +1268,23 @@ reason: Separate exact-city market at launch.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Accounts Payable Assistant
+company: Mitchell Adam - Agency - Permanent
+location: Solihull
+source: JobG8
+job_id: jobg8-2741338
+reason: Separate exact-city market at launch.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Accounts Semi Senior
 company: Rekroot - Agency - Permanent
 location: Solihull
 source: JobG8
-job_id: jobg8-2723189
+job_id: jobg8-2743115
 reason: Separate exact-city market at launch.
 ---
 
@@ -1332,7 +1332,7 @@ title: Digital Marketing Manager
 company: Tirebuck Recruitment - Agency - Permanent
 location: Solihull
 source: JobG8
-job_id: jobg8-2717721
+job_id: jobg8-2740157
 reason: Separate exact-city market at launch.
 ---
 

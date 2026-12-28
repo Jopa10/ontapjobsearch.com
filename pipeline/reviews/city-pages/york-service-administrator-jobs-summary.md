@@ -4,7 +4,7 @@
 - Live route: `/york/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 12
+- Effective included jobs: 13
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 12
-- automatic review: 16
-- automatic exclude: 26
-- effective include: 12
-- effective review: 16
-- effective exclude: 26
+- automatic include: 13
+- automatic review: 17
+- automatic exclude: 28
+- effective include: 13
+- effective review: 17
+- effective exclude: 28
 
-## INCLUDE (12)
+## INCLUDE (13)
 
 ---
 action: 
@@ -33,6 +33,18 @@ company: Edwards & Pearce - Doncaster - Agency - Permanent
 location: York
 source: JobG8
 job_id: jobg8-2702142
+reason: Approved York catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Accounts Assistant
+company: Edwards & Pearce Limited
+location: york
+source: WhatJobs
+job_id: whatjobs-c2ac71085c512b66abb36bb2f0f1cb13d02a05371af8aa0d4721b6f29cb81ca5
 reason: Approved York catchment.
 ---
 
@@ -168,7 +180,7 @@ job_id: jobg8-23643_225940821
 reason: Approved York catchment.
 ---
 
-## REVIEW (16)
+## REVIEW (17)
 
 ---
 action: 
@@ -251,6 +263,18 @@ company: Job Box Recruitment Limited - Agency - Permanent
 location: Surrey
 source: JobG8
 job_id: jobg8-2725319
+reason: No approved York catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Legal Assistant / Secretary
+company: IMPRESSION RECRUITMENT LIMITED - Agency - Permanent
+location: Bedale
+source: JobG8
+job_id: jobg8-2739371
 reason: No approved York catchment rule matched; local review required.
 ---
 
@@ -362,7 +386,7 @@ job_id: jobg8-2727923
 reason: No approved York catchment rule matched; local review required.
 ---
 
-## EXCLUDE (26)
+## EXCLUDE (28)
 
 ---
 action: 
@@ -504,7 +528,19 @@ title: Employment Law Paralegal
 company: qed legal - Agency - Permanent
 location: Harrogate
 source: JobG8
-job_id: jobg8-2718140
+job_id: jobg8-2740407
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Finance Accounts Assistant
+company: SI RECRUITMENT LIMITED
+location: harrogate
+source: WhatJobs
+job_id: whatjobs-4aeef4cd5510858b94c253b3a2e63a30380bddc95a6c00ef0f4ae8477f522eac
 reason: Separate employment market.
 ---
 
@@ -584,11 +620,23 @@ reason: Broad regional label; not York-city evidence.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Marketing Executive
+company: Inicio Funding Solutions Ltd_2026-10-19-08:21:16.112
+location: harrogate
+source: WhatJobs
+job_id: whatjobs-759c268d5e8448f8fa3414fe8b918041b564a6cad507035eb0888dd71568e5c2
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Marketing Manager
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Yorkshire
 source: JobG8
-job_id: jobg8-2721410
+job_id: jobg8-2741838
 reason: Broad regional label; not York-city evidence.
 ---
 

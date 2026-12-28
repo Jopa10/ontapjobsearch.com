@@ -120,7 +120,7 @@ title: Digital Marketing Manager
 company: Tirebuck Recruitment - Agency - Permanent
 location: Solihull
 source: JobG8
-job_id: jobg8-2717721
+job_id: jobg8-2740157
 reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
 ---
 

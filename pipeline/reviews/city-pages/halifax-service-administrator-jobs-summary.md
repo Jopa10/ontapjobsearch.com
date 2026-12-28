@@ -166,7 +166,7 @@ title: Assistant Accountant + Study Support
 company: RG Consultancy Ltd - Agency - Permanent
 location: Yorkshire
 source: JobG8
-job_id: jobg8-2722028
+job_id: jobg8-2742344
 reason: No approved Halifax employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -226,7 +226,7 @@ title: Corporate Paralegal
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Yorkshire
 source: JobG8
-job_id: jobg8-2720212
+job_id: jobg8-2741660
 reason: No approved Halifax employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -502,7 +502,7 @@ title: Social Media Manager
 company: Elevation Recruitment Group - Agency - Permanent
 location: Yorkshire
 source: JobG8
-job_id: jobg8-2718133
+job_id: jobg8-2740400
 reason: No approved Halifax employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -576,7 +576,7 @@ title: Accounts Assistant
 company: RG Consultancy Ltd - Agency - Permanent
 location: Huddersfield
 source: JobG8
-job_id: jobg8-2718581
+job_id: jobg8-2740725
 reason: The stated workplace belongs outside the approved Halifax employment market.
 ---
 
@@ -621,18 +621,6 @@ action:
 decision: exclude
 automatic_decision: exclude
 title: Administration Assistant
-company: Bradford District Care NHS Foundation Trust
-location: Bradford, BD18 3LD
-source: NHS Jobs
-job_id: nhs-5811181
-reason: The stated workplace belongs outside the approved Halifax employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Administration Assistant
 company: Horbury Academy
 location: Wakefield
 source: Teaching Vacancies
@@ -660,7 +648,7 @@ title: Administrator
 company: Marks Sattin - Agency - Permanent
 location: Leeds
 source: JobG8
-job_id: jobg8-2723186
+job_id: jobg8-2743112
 reason: The stated workplace belongs outside the approved Halifax employment market.
 ---
 
@@ -733,6 +721,18 @@ company: Agility - Agency - Permanent
 location: Leeds
 source: JobG8
 job_id: jobg8-2730474
+reason: The stated workplace belongs outside the approved Halifax employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Assistant Management Accountant
+company: Elevation Recruitment Group - Agency - Permanent
+location: Wakefield
+source: JobG8
+job_id: jobg8-2741955
 reason: The stated workplace belongs outside the approved Halifax employment market.
 ---
 
@@ -816,7 +816,7 @@ title: Conveyancing Assistant - Fantastic Commercial Firm - Bradford
 company: qed legal - Agency - Permanent
 location: Bradford
 source: JobG8
-job_id: jobg8-2716980
+job_id: jobg8-2739770
 reason: The stated workplace belongs outside the approved Halifax employment market.
 ---
 
@@ -901,6 +901,18 @@ company: Sharp Consultancy - Agency - Permanent
 location: Leeds
 source: JobG8
 job_id: jobg8-2701886
+reason: The stated workplace belongs outside the approved Halifax employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Credit Controller
+company: SOPRA STERIA LIMITED
+location: leeds
+source: WhatJobs
+job_id: whatjobs-30ee92766577ffab580f78fecf4901ef791b853174a675ebc4122e4395391dac
 reason: The stated workplace belongs outside the approved Halifax employment market.
 ---
 
@@ -1681,17 +1693,5 @@ company: Sharp Consultancy - Agency - Permanent
 location: Bradford
 source: JobG8
 job_id: jobg8-2736997
-reason: The stated workplace belongs outside the approved Halifax employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Ward Clerk
-company: The Mid Yorkshire Teaching NHS Trust
-location: Wakefield, WF1 4DG
-source: NHS Jobs
-job_id: nhs-5800338
 reason: The stated workplace belongs outside the approved Halifax employment market.
 ---

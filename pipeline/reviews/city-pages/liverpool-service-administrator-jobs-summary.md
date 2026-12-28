@@ -4,7 +4,7 @@
 - Live route: `/liverpool/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 25
+- Effective included jobs: 23
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 25
+- automatic include: 23
 - automatic review: 9
 - automatic exclude: 0
-- effective include: 25
+- effective include: 23
 - effective review: 9
 - effective exclude: 0
 
-## INCLUDE (25)
+## INCLUDE (23)
 
 ---
 action: 
@@ -124,18 +124,6 @@ reason: Approved conservative Liverpool launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Engagement and Employment Coach
-company: Transform Lives Company - Agency - Permanent
-location: Liverpool
-source: JobG8
-job_id: jobg8-2673260
-reason: Approved conservative Liverpool launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Finance Tutor
 company: Reed - Agency - Permanent
 location: Liverpool
@@ -200,7 +188,7 @@ title: OIC Legal Assistant
 company: Bond Turner - Agency - Permanent
 location: Liverpool
 source: JobG8
-job_id: jobg8-2722029
+job_id: jobg8-2742345
 reason: Approved conservative Liverpool launch catchment.
 ---
 
@@ -212,7 +200,7 @@ title: Payroll Administrator
 company: Michael Page Finance - Agency - Permanent
 location: Liverpool
 source: JobG8
-job_id: jobg8-2722945
+job_id: jobg8-2742992
 reason: Approved conservative Liverpool launch catchment.
 ---
 
@@ -297,18 +285,6 @@ company: Reed - Agency - Permanent
 location: Liverpool
 source: JobG8
 job_id: jobg8-2696285
-reason: Approved conservative Liverpool launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Senior Coordinator
-company: IRIS Recruitment - Agency - Permanent
-location: Liverpool
-source: JobG8
-job_id: jobg8-2683081
 reason: Approved conservative Liverpool launch catchment.
 ---
 

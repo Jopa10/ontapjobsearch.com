@@ -4,7 +4,7 @@
 - Live route: `/glasgow/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 20
+- Effective included jobs: 21
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 20
+- automatic include: 21
 - automatic review: 5
 - automatic exclude: 0
-- effective include: 20
+- effective include: 21
 - effective review: 5
 - effective exclude: 0
 
-## INCLUDE (20)
+## INCLUDE (21)
 
 ---
 action: 
@@ -69,6 +69,18 @@ company: Reed - Agency - Permanent
 location: Glasgow
 source: JobG8
 job_id: jobg8-2729663
+reason: Approved conservative Glasgow launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Administrator
+company: The FCA
+location: glasgow
+source: WhatJobs
+job_id: whatjobs-eca8c53ac03a42ff547662acc91136829806a901808448dd950c7110a966e81b
 reason: Approved conservative Glasgow launch catchment.
 ---
 
@@ -274,7 +286,7 @@ title: Banking & Finance Paralegal Central Belt
 company: qed legal - Agency - Permanent
 location: Lanarkshire
 source: JobG8
-job_id: jobg8-2716408
+job_id: jobg8-2739354
 reason: No approved Glasgow catchment rule matched; local review required.
 ---
 

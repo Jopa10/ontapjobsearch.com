@@ -4,7 +4,7 @@
 - Live route: `/bath/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 9
+- Effective included jobs: 8
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 9
+- automatic include: 8
 - automatic review: 102
 - automatic exclude: 0
-- effective include: 9
+- effective include: 8
 - effective review: 102
 - effective exclude: 0
 
-## INCLUDE (9)
+## INCLUDE (8)
 
 ---
 action: 
@@ -33,18 +33,6 @@ company: Reed - Agency - Permanent
 location: Bath
 source: JobG8
 job_id: jobg8-2736335
-reason: Exact approved Bath workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Finance Officer
-company: Bath Cats & Dogs Home - Agency - Permanent
-location: Bath
-source: JobG8
-job_id: jobg8-2683012
 reason: Exact approved Bath workplace.
 ---
 
@@ -274,7 +262,7 @@ title: Accounts Receivable Clerk
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Bristol
 source: JobG8
-job_id: jobg8-2721872
+job_id: jobg8-2742150
 reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -298,7 +286,7 @@ title: Accounts Senior
 company: Trial Balance Consulting - Agency - Permanent
 location: Somerset
 source: JobG8
-job_id: jobg8-2719607
+job_id: jobg8-2741297
 reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -502,7 +490,7 @@ title: Credit Controller
 company: Office Angels - Agency - Permanent
 location: Bristol
 source: JobG8
-job_id: jobg8-2717092
+job_id: jobg8-2739739
 reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -730,7 +718,7 @@ title: Interim AR & Credit Control Assistant
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Somerset
 source: JobG8
-job_id: jobg8-2721421
+job_id: jobg8-2741878
 reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -742,7 +730,7 @@ title: Interim Assistant Accountant
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Somerset
 source: JobG8
-job_id: jobg8-2721685
+job_id: jobg8-2742046
 reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -754,7 +742,7 @@ title: Interim Purchase Ledger Clerk
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Somerset
 source: JobG8
-job_id: jobg8-2721167
+job_id: jobg8-2741795
 reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -983,6 +971,18 @@ company: G2 Legal Limited - Agency - Permanent
 location: Somerset
 source: JobG8
 job_id: jobg8-2660019
+reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Patent Paralegal
+company: Sacco Mann
+location: bristol
+source: WhatJobs
+job_id: whatjobs-a4adb2f5220485fcd71a4b3d3d8ca917ad2f35e33c1fde2b75539c19ac00cc5d
 reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -1223,18 +1223,6 @@ company: St Bonaventure's Catholic Primary School
 location: Bristol
 source: Teaching Vacancies
 job_id: teaching-vacancies-school-administrator-school-office-level-2-st-bonaventure-s-catholic-primary-school
-reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Senior Communications Manager
-company: Caring in Bristol - Agency - Permanent
-location: Gloucestershire
-source: JobG8
-job_id: jobg8-2728663
 reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
 ---
 

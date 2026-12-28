@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 3
-- automatic review: 113
+- automatic review: 112
 - automatic exclude: 0
 - effective include: 3
-- effective review: 113
+- effective review: 112
 - effective exclude: 0
 
 ## INCLUDE (3)
@@ -32,7 +32,7 @@ title: Marketing Executive
 company: Rutherford Briant - Agency - Permanent
 location: Chelmsford
 source: JobG8
-job_id: jobg8-2717853
+job_id: jobg8-2740265
 reason: Exact approved Chelmsford workplace.
 ---
 
@@ -60,7 +60,7 @@ job_id: nhs-5772715
 reason: Exact approved Chelmsford workplace.
 ---
 
-## REVIEW (113)
+## REVIEW (112)
 
 ---
 action: 
@@ -118,7 +118,7 @@ title: Accounts Assistant
 company: Reed - Agency - Permanent
 location: Essex
 source: JobG8
-job_id: jobg8-2718159
+job_id: jobg8-2740539
 reason: No exact Chelmsford workplace matched; local geographic review is required.
 ---
 
@@ -262,7 +262,7 @@ title: Assistant Accountant
 company: HR GO Recruitment - Agency - Permanent
 location: Harlow
 source: JobG8
-job_id: jobg8-2722131
+job_id: jobg8-2742300
 reason: No exact Chelmsford workplace matched; local geographic review is required.
 ---
 
@@ -370,7 +370,7 @@ title: Commercial Property Legal Secretary
 company: The Recruiter Specialists Group Ltd - Agency - Permanent
 location: Essex
 source: JobG8
-job_id: jobg8-2719898
+job_id: jobg8-2741470
 reason: No exact Chelmsford workplace matched; local geographic review is required.
 ---
 
@@ -694,7 +694,7 @@ title: Finance Assistant/Credit Controller
 company: Adecco - Agency - Permanent
 location: Southend-On-Sea
 source: JobG8
-job_id: jobg8-2718571
+job_id: jobg8-2740667
 reason: No exact Chelmsford workplace matched; local geographic review is required.
 ---
 
@@ -898,7 +898,7 @@ title: Marketing Executive (Graphic Design)
 company: Adecco - Agency - Permanent
 location: Essex
 source: JobG8
-job_id: jobg8-2719608
+job_id: jobg8-2741298
 reason: No exact Chelmsford workplace matched; local geographic review is required.
 ---
 
@@ -1319,18 +1319,6 @@ company: Remedy Recruitment Group - Agency - Permanent
 location: Essex
 source: JobG8
 job_id: jobg8-2660519
-reason: No exact Chelmsford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Senior Apprenticeships Learning and Development Coordinator
-company: Harris Federation - Company - Permanent
-location: Essex
-source: JobG8
-job_id: jobg8-2646230
 reason: No exact Chelmsford workplace matched; local geographic review is required.
 ---
 

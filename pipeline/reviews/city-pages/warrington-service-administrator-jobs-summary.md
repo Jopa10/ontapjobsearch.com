@@ -17,10 +17,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 ## Counts
 - automatic include: 12
 - automatic review: 4
-- automatic exclude: 3
+- automatic exclude: 2
 - effective include: 12
 - effective review: 4
-- effective exclude: 3
+- effective exclude: 2
 
 ## INCLUDE (12)
 
@@ -80,7 +80,7 @@ title: Estimating Technical Administrator
 company: PHS Group Limited - Company - Permanent
 location: Warrington
 source: JobG8
-job_id: jobg8-2717265
+job_id: jobg8-2739843
 reason: Approved conservative Warrington launch catchment.
 ---
 
@@ -218,19 +218,7 @@ job_id: jobg8-2663202
 reason: No approved Warrington catchment rule matched; local review required.
 ---
 
-## EXCLUDE (3)
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Administration Officer (Part-Time)
-company: Wellbeing Enterprises - Agency - Permanent
-location: Runcorn
-source: JobG8
-job_id: jobg8-2728658
-reason: Separate employment market.
----
+## EXCLUDE (2)
 
 ---
 action: 

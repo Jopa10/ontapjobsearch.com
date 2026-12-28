@@ -370,7 +370,7 @@ title: Credit Controller
 company: Isca Recruitment Ltd - Agency - Permanent
 location: Devon
 source: JobG8
-job_id: jobg8-2722189
+job_id: jobg8-2742499
 reason: No exact Exeter workplace matched; local geographic review is required.
 ---
 

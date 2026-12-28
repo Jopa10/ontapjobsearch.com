@@ -4,7 +4,7 @@
 - Live route: `/bristol/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 81
+- Effective included jobs: 82
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 81
-- automatic review: 21
-- automatic exclude: 9
-- effective include: 81
-- effective review: 21
-- effective exclude: 9
+- automatic include: 82
+- automatic review: 20
+- automatic exclude: 8
+- effective include: 82
+- effective review: 20
+- effective exclude: 8
 
-## INCLUDE (81)
+## INCLUDE (82)
 
 ---
 action: 
@@ -104,7 +104,7 @@ title: Accounts Receivable Clerk
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Bristol
 source: JobG8
-job_id: jobg8-2721872
+job_id: jobg8-2742150
 reason: Approved conservative Bristol launch catchment.
 ---
 
@@ -308,7 +308,7 @@ title: Credit Controller
 company: Office Angels - Agency - Permanent
 location: Bristol
 source: JobG8
-job_id: jobg8-2717092
+job_id: jobg8-2739739
 reason: Approved conservative Bristol launch catchment.
 ---
 
@@ -676,6 +676,18 @@ reason: Approved conservative Bristol launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Patent Paralegal
+company: Sacco Mann
+location: bristol
+source: WhatJobs
+job_id: whatjobs-a4adb2f5220485fcd71a4b3d3d8ca917ad2f35e33c1fde2b75539c19ac00cc5d
+reason: Approved conservative Bristol launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Payroll Administrator
 company: Ashley Rees Associates - Agency - Permanent
 location: Bristol
@@ -996,7 +1008,7 @@ job_id: jobg8-23643_225945970
 reason: Approved conservative Bristol launch catchment.
 ---
 
-## REVIEW (21)
+## REVIEW (20)
 
 ---
 action: 
@@ -1066,7 +1078,7 @@ title: Accounts Senior
 company: Trial Balance Consulting - Agency - Permanent
 location: Somerset
 source: JobG8
-job_id: jobg8-2719607
+job_id: jobg8-2741297
 reason: No approved Bristol catchment rule matched; local review required.
 ---
 
@@ -1102,7 +1114,7 @@ title: Interim AR & Credit Control Assistant
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Somerset
 source: JobG8
-job_id: jobg8-2721421
+job_id: jobg8-2741878
 reason: No approved Bristol catchment rule matched; local review required.
 ---
 
@@ -1114,7 +1126,7 @@ title: Interim Assistant Accountant
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Somerset
 source: JobG8
-job_id: jobg8-2721685
+job_id: jobg8-2742046
 reason: No approved Bristol catchment rule matched; local review required.
 ---
 
@@ -1126,7 +1138,7 @@ title: Interim Purchase Ledger Clerk
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Somerset
 source: JobG8
-job_id: jobg8-2721167
+job_id: jobg8-2741795
 reason: No approved Bristol catchment rule matched; local review required.
 ---
 
@@ -1218,18 +1230,6 @@ reason: No approved Bristol catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Senior Communications Manager
-company: Caring in Bristol - Agency - Permanent
-location: Gloucestershire
-source: JobG8
-job_id: jobg8-2728663
-reason: No approved Bristol catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: SEO Executive
 company: Digital Tonic - Agency - Permanent
 location: Somerset
@@ -1250,7 +1250,7 @@ job_id: jobg8-2733519
 reason: No approved Bristol catchment rule matched; local review required.
 ---
 
-## EXCLUDE (9)
+## EXCLUDE (8)
 
 ---
 action: 
@@ -1261,18 +1261,6 @@ company: Reed - Agency - Permanent
 location: Bath
 source: JobG8
 job_id: jobg8-2736335
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Finance Officer
-company: Bath Cats & Dogs Home - Agency - Permanent
-location: Bath
-source: JobG8
-job_id: jobg8-2683012
 reason: Separate employment market.
 ---
 

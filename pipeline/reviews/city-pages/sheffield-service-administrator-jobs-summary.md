@@ -4,7 +4,7 @@
 - Live route: `/sheffield/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 27
+- Effective included jobs: 26
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 27
+- automatic include: 26
 - automatic review: 17
-- automatic exclude: 22
-- effective include: 27
+- automatic exclude: 23
+- effective include: 26
 - effective review: 17
-- effective exclude: 22
+- effective exclude: 23
 
-## INCLUDE (27)
+## INCLUDE (26)
 
 ---
 action: 
@@ -220,18 +220,6 @@ reason: Approved Sheffield catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Income & Engagement Coordinator
-company: Bluebell Wood Children's Hospice - Agency - Permanent
-location: Sheffield
-source: JobG8
-job_id: jobg8-2728690
-reason: Approved Sheffield catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Marketing Executive
 company: Sue Ross Recruitment Ltd - Agency - Permanent
 location: Sheffield
@@ -260,7 +248,7 @@ title: Payroll Controls Officer - Local Authority
 company: Reed - Agency - Permanent
 location: Sheffield
 source: JobG8
-job_id: jobg8-2716410
+job_id: jobg8-2739356
 reason: Approved Sheffield catchment.
 ---
 
@@ -296,7 +284,7 @@ title: Purchase Ledger Clerk
 company: PRATAP PARTNERSHIP LTD - Agency - Permanent
 location: Sheffield
 source: JobG8
-job_id: jobg8-2721298
+job_id: jobg8-2741860
 reason: Approved Sheffield catchment.
 ---
 
@@ -308,7 +296,7 @@ title: Purchase Ledger Clerk
 company: Sharp Consultancy - Agency - Permanent
 location: Sheffield
 source: JobG8
-job_id: jobg8-2722173
+job_id: jobg8-2742484
 reason: Approved Sheffield catchment.
 ---
 
@@ -554,7 +542,7 @@ job_id: jobg8-2733533
 reason: No approved Sheffield catchment rule matched; local review required.
 ---
 
-## EXCLUDE (22)
+## EXCLUDE (23)
 
 ---
 action: 
@@ -600,7 +588,7 @@ title: Accounts Receivable Officer
 company: PRATAP PARTNERSHIP LTD - Agency - Permanent
 location: Doncaster
 source: JobG8
-job_id: jobg8-2718619
+job_id: jobg8-2740812
 reason: Separate employment market.
 ---
 
@@ -649,6 +637,18 @@ company: CRA Consulting - Agency - Permanent
 location: Doncaster
 source: JobG8
 job_id: jobg8-2638988
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Digital Administration Assistant
+company: Back 2 Work
+location: barnsley
+source: WhatJobs
+job_id: whatjobs-917277b20b415c371aee8b7d3ee4c04a1d9e03b6ebe5f23cc53dbbb9bc8c7a47
 reason: Separate employment market.
 ---
 

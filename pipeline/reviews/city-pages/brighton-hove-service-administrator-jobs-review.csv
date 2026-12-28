@@ -19,7 +19,7 @@ review,jobg8-23643_225915275,Account Manager,First Recruitment Services - Agency
 review,jobg8-23643_225892276,Account Manager,Lloyd Recruitment - East Grinstead - Agency - Permanent,Burgess Hill,JobG8,review,review,No approved Brighton & Hove catchment rule matched; local review required.,fallback,brighton-hove-service-administrator-jobs
 review,jobg8-2732777,Accounts Administrator,Dennis and Robinson T/A Paula Rosa Manhattan - Agency - Permanent,Lancing,JobG8,review,review,No approved Brighton & Hove catchment rule matched; local review required.,fallback,brighton-hove-service-administrator-jobs
 review,jobg8-2639916,Accounts and Payroll,Tony Alan Recruitment - Agency - Permanent,Sussex,JobG8,review,review,Broad location; review before city inclusion.,sussex,brighton-hove-service-administrator-jobs
-review,jobg8-2719241,Accounts Assistant,Hays Specialist Recruitment Limited - Agency - Permanent,Sussex,JobG8,review,review,Broad location; review before city inclusion.,sussex,brighton-hove-service-administrator-jobs
+review,jobg8-2741190,Accounts Assistant,Hays Specialist Recruitment Limited - Agency - Permanent,Sussex,JobG8,review,review,Broad location; review before city inclusion.,sussex,brighton-hove-service-administrator-jobs
 review,jobg8-2703320,Accounts Assistant,NC Associates - Agency - Permanent,Sussex,JobG8,review,review,Broad location; review before city inclusion.,sussex,brighton-hove-service-administrator-jobs
 review,jobg8-2654996,Accounts Assistant,Reed - Agency - Permanent,Sussex,JobG8,review,review,Broad location; review before city inclusion.,sussex,brighton-hove-service-administrator-jobs
 review,jobg8-2680398,Accounts Assistant,Reed - Agency - Permanent,Sussex,JobG8,review,review,Broad location; review before city inclusion.,sussex,brighton-hove-service-administrator-jobs
@@ -35,7 +35,7 @@ review,jobg8-2727732,Assistant Accountant,Hays Specialist Recruitment Limited - 
 review,jobg8-2735781,Assistant Accountant,Reed - Agency - Permanent,Sussex,JobG8,review,review,Broad location; review before city inclusion.,sussex,brighton-hove-service-administrator-jobs
 review,jobg8-2706757,Bookkeeper,Kenneth Brian Associates Limited - Agency - Permanent,Sussex,JobG8,review,review,Broad location; review before city inclusion.,sussex,brighton-hove-service-administrator-jobs
 review,jobg8-2736138,Bookkeeper 6-Month Contract,Marks Sattin - Agency - Permanent,Sussex,JobG8,review,review,Broad location; review before city inclusion.,sussex,brighton-hove-service-administrator-jobs
-review,jobg8-2722731,Bookkeeper Accounts Assistant,Kevin Theobald Recruitment Agency - Agency - Permanent,Sussex,JobG8,review,review,Broad location; review before city inclusion.,sussex,brighton-hove-service-administrator-jobs
+review,jobg8-2742755,Bookkeeper Accounts Assistant,Kevin Theobald Recruitment Agency - Agency - Permanent,Sussex,JobG8,review,review,Broad location; review before city inclusion.,sussex,brighton-hove-service-administrator-jobs
 review,jobg8-23643_225890695,Bookkeeping & Payroll Assistant,Alexander Lloyd - Agency - Permanent,Sussex,JobG8,review,review,Broad location; review before city inclusion.,sussex,brighton-hove-service-administrator-jobs
 review,jobg8-2699301,Bookkeeping & Payroll Assistant,Alexander Lloyd - Agency - Permanent,Sussex,JobG8,review,review,Broad location; review before city inclusion.,sussex,brighton-hove-service-administrator-jobs
 review,jobg8-23643_225961684,Business Development Executive,Lloyd Recruitment - East Grinstead - Agency - Permanent,East Grinstead,JobG8,review,review,No approved Brighton & Hove catchment rule matched; local review required.,fallback,brighton-hove-service-administrator-jobs
@@ -66,7 +66,6 @@ review,jobg8-2711636,Finance Assistant (Accounts Payable),Harvey John - Agency -
 review,nhs-5789422,GP receptionist,Buxted Medical Centre,"Buxted, TN22 5FD, Heathfield, TN21 0DS",NHS Jobs,review,review,No approved Brighton & Hove catchment rule matched; local review required.,fallback,brighton-hove-service-administrator-jobs
 review,jobg8-2691681,Junior Accountant - Part Time,Manpower - Agency - Permanent,Sussex,JobG8,review,review,Broad location; review before city inclusion.,sussex,brighton-hove-service-administrator-jobs
 review,jobg8-23643_225845508,Legal Administrator,First Recruitment Services - Agency - Permanent,Sussex,JobG8,review,review,Broad location; review before city inclusion.,sussex,brighton-hove-service-administrator-jobs
-review,jobg8-2673226,Marketing Manager,St Michael's Hospice - Agency - Permanent,Sussex,JobG8,review,review,Broad location; review before city inclusion.,sussex,brighton-hove-service-administrator-jobs
 review,jobg8-23643_225885412,Medical Reception,Hamilton Mayday - Agency - Temporary,Sussex,JobG8,review,review,Broad location; review before city inclusion.,sussex,brighton-hove-service-administrator-jobs
 review,jobg8-23643_225952128,Medical Receptionist,Focus Recruitment - Agency - Temporary,Sussex,JobG8,review,review,Broad location; review before city inclusion.,sussex,brighton-hove-service-administrator-jobs
 review,jobg8-23643_225934368,Onboarding Coordinator,UK Power Networks (Operations) Ltd - Company - Contract,Sussex,JobG8,review,review,Broad location; review before city inclusion.,sussex,brighton-hove-service-administrator-jobs
@@ -131,7 +130,7 @@ exclude,jobg8-23643_225930103,Customer Service Advisor - Immediate Start before 
 exclude,jobg8-23643_225934432,Finance Assistant,Academics - Agency - Permanent,Crawley,JobG8,exclude,exclude,Separate employment market.,crawley,brighton-hove-service-administrator-jobs
 exclude,jobg8-23643_225916453,HR Coordinator,Liberty HR Recruitment - Agency - Permanent,Chichester,JobG8,exclude,exclude,Separate employment market.,chichester,brighton-hove-service-administrator-jobs
 exclude,jobg8-2709880,Internal Sales Advisor Telecommunications,TELECOM ACQUISITIONS LTD - Agency - Permanent,Horsham,JobG8,exclude,exclude,Separate employment market.,horsham,brighton-hove-service-administrator-jobs
-exclude,jobg8-2719988,Legal Secretary - Temporary,Reed - Agency - Permanent,Horsham,JobG8,exclude,exclude,Separate employment market.,horsham,brighton-hove-service-administrator-jobs
+exclude,jobg8-2741572,Legal Secretary - Temporary,Reed - Agency - Permanent,Horsham,JobG8,exclude,exclude,Separate employment market.,horsham,brighton-hove-service-administrator-jobs
 exclude,jobg8-2688006,Marketing Assistant,Reed - Agency - Permanent,Worthing,JobG8,exclude,exclude,Separate employment market.,worthing,brighton-hove-service-administrator-jobs
 exclude,nhs-5804495,Patient Administrator,Horder Healthcare,"Eastbourne, BN21 4QU",NHS Jobs,exclude,exclude,Separate employment market.,eastbourne,brighton-hove-service-administrator-jobs
 exclude,teaching-vacancies-people-administrator-southgate-primary,People Administrator,Southgate Primary,Crawley,Teaching Vacancies,exclude,exclude,Separate employment market.,crawley,brighton-hove-service-administrator-jobs
