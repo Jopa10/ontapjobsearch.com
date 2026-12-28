@@ -71,6 +71,40 @@ class SalaryDescriptionFallbackTests(unittest.TestCase):
             "£13.35 per hour rising to £13.66 per hour",
         )
 
+    def test_currency_salary_upper_and_lower_bounds_are_preserved(self):
+        for description, expected in (
+            ("Salary: Up to £25,400", "Up to £25,400 per year"),
+            ("An annual salary of up to £28k (depending on experience)", "Up to £28,000 per year"),
+            ("Salary: starting from £30,000, depending on experience", "From £30,000 per year"),
+            ("Pay from £14.50 per hour", "From £14.50 per hour"),
+        ):
+            with self.subTest(description=description):
+                self.assertEqual(core.extract_salary_from_description(description), expected)
+
+    def test_explicit_range_is_preserved_even_with_a_later_cap(self):
+        self.assertEqual(core.extract_salary_from_description(
+            "Salary: £27,000 - £35,000 DOE\nSalary up to £35,000"), "£27,000 - £35,000 per year")
+
+    def test_salary_range_with_missing_separator_or_terminal_punctuation(self):
+        self.assertEqual(core.extract_salary_from_description(
+            "Salary: £28,000 £32,000 depending on experience"), "£28,000 - £32,000 per year")
+        self.assertEqual(core.extract_salary_from_description(
+            "Salary: £28,000 to £32,000, depending on experience."), "£28,000 - £32,000 per year")
+
+    def test_adjacent_money_without_salary_label_is_not_inferred_as_range(self):
+        self.assertEqual(core.extract_salary_from_description("Budget £28,000 £32,000"), "")
+
+    def test_matching_structured_single_amount_retains_advertised_bound(self):
+        row = pd.Series({
+            core.COL["salary_min"]: "35000",
+            core.COL["salary_max"]: "",
+            core.COL["salary_period"]: "Annual",
+            core.COL["description"]: "Salary: up to £35,000, depending on experience.",
+        })
+        self.assertEqual(core.build_salary_details(row), ("Up to £35000 per year", "structured"))
+        row[core.COL["salary_max"]] = "40000"
+        self.assertEqual(core.build_salary_details(row), ("£35000 - £40000 per year", "structured"))
+
 
 if __name__ == "__main__":
     unittest.main()

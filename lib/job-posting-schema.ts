@@ -127,6 +127,40 @@ function physicalLocation(job: PublishedJob) {
   };
 }
 
+// A supplier's salary fields may disagree with explicitly advertised pay.
+// Compare only salary-labelled amounts, not benefits, budgets or other money.
+function descriptionSalaryConflicts(description: string, min: number, max: number, unit: string): boolean {
+  const amount = String.raw`£\s*(\d[\d,]*(?:\.\d+)?)(k)?`;
+  const salary = new RegExp(String.raw`\b(?:salary|pay|remuneration)\s*(?:(?:of|is|:|=|-|range|offered)\s*)*(?:(up\s+to|from|starting\s+(?:at|from)|at\s+least)\s+)?`
+    + amount + String.raw`(?:\s*(?:[-–—]|to|\s+)\s*` + amount + String.raw`)?\s*(?:(?:per\s+|/\s*|an?\s+)(annum|year|hour|hr|day|week|month)|p\.?a\.?|ph\b)?`, 'gi');
+  for (const match of description.matchAll(salary)) {
+    const number = (value: string, k?: string) => Number(value.replace(/,/g, '')) * (k ? 1000 : 1);
+    const rawFirst = number(match[2], match[3]);
+    const rawSecond = match[4] ? number(match[4], match[5]) : undefined;
+    const explicitUnit = match[6]?.toLowerCase();
+    const advertisedUnit = explicitUnit
+      ? ({annum:'YEAR',year:'YEAR',hour:'HOUR',hr:'HOUR',day:'DAY',week:'WEEK',month:'MONTH'} as Record<string,string>)[explicitUnit]
+      : rawFirst >= 10000 ? 'YEAR' : undefined;
+    if (advertisedUnit !== unit || !Number.isFinite(rawFirst)) continue;
+    // Match the visible site's existing whole-pound annual salary format.
+    const first = unit === 'YEAR' ? Math.round(rawFirst) : rawFirst;
+    const second = rawSecond === undefined ? undefined : unit === 'YEAR' ? Math.round(rawSecond) : rawSecond;
+    const following = description.slice((match.index ?? 0) + match[0].length);
+    // OTE, bonuses, FTE and pro-rata statements are not directly comparable.
+    if (/^\s*(?:OTE|bonus|commission|FTE|pro[- ]?rata)\b/i.test(following)) continue;
+    if (second !== undefined) {
+      if (second >= first && (first !== min || second !== max)) return true;
+    } else if (match[1]) {
+      // A corroborating cap/floor is compatible with a genuine range.
+      const cap = /^up/i.test(match[1]);
+      if (min === max || (cap ? first !== max : first !== min)) return true;
+    } else if (min === max && first !== min) {
+      return true;
+    }
+  }
+  return false;
+}
+
 // Only use an explicit, visible GBP salary supplied with the advert. Never
 // estimate, annualise or use a commission/OTE/pro-rata-only figure in markup.
 export function explicitBaseSalary(job: PublishedJob): Record<string, unknown> | undefined {
@@ -144,6 +178,7 @@ export function explicitBaseSalary(job: PublishedJob): Record<string, unknown> |
   const period = text(job.salary_period).toLowerCase();
   const sourceUnit = ({annual:'YEAR',annually:'YEAR',year:'YEAR',yearly:'YEAR',annum:'YEAR',hour:'HOUR',hourly:'HOUR',hr:'HOUR',day:'DAY',daily:'DAY',week:'WEEK',weekly:'WEEK',month:'MONTH',monthly:'MONTH'} as Record<string,string>)[period];
   if (period && sourceUnit !== unitText) return undefined;
+  if (descriptionSalaryConflicts(text(job.description), min, max, unitText)) return undefined;
   return { '@type': 'MonetaryAmount', currency: 'GBP', value: {
     '@type': 'QuantitativeValue', unitText, ...(min === max ? {value:min} : {minValue:min,maxValue:max}),
   }};
