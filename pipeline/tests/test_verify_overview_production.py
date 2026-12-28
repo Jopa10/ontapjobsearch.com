@@ -1,8 +1,9 @@
+import json
 import tempfile
 import unittest
 from pathlib import Path
 from unittest.mock import patch
-from scripts.verify_overview_production import resolve, needs_rebuild
+from scripts.verify_overview_production import resolve, needs_rebuild, wait_for_analytical_source
 
 SHA = 'c' * 40
 
@@ -54,3 +55,29 @@ class CanonicalInventoryTests(unittest.TestCase):
         self.assertEqual(len(inventory.jobs), 1)
         self.assertEqual([p.canonical_job_id for p in inventory.placements], ['1', '1'])
         self.assertEqual([p.category for p in inventory.placements], ['Admin', 'Finance'])
+
+class AnalyticalReadinessTests(unittest.TestCase):
+    @patch('scripts.verify_overview_production.time.sleep')
+    @patch('scripts.verify_overview_production.read_analytical_source')
+    def test_waits_for_exact_feed_and_pins_report_revision(self, read, sleep):
+        ready = json.dumps({'date': '2026-12-28', 'run_id': '42', 'attempt': '1'})
+        read.side_effect = [None,
+                            ('a' * 40, json.dumps({'date': '2026-12-27', 'run_id': '41'})),
+                            ('b' * 40, json.dumps({'date': '2026-12-28', 'run_id': '41'})),
+                            (SHA, ready)]
+        with tempfile.TemporaryDirectory() as folder:
+            receipt = Path(folder) / 'receipt.json'
+            self.assertEqual(wait_for_analytical_source('2026-12-28', '42', receipt, attempts=4), SHA)
+            self.assertEqual(receipt.read_text(), ready)
+        self.assertEqual(sleep.call_count, 3)
+
+    @patch('scripts.verify_overview_production.time.sleep')
+    @patch('scripts.verify_overview_production.read_analytical_source', return_value=None)
+    def test_timeout_never_writes_stale_receipt(self, read, sleep):
+        with tempfile.TemporaryDirectory() as folder:
+            receipt = Path(folder) / 'receipt.json'
+            with self.assertRaisesRegex(RuntimeError, 'bounded wait'):
+                wait_for_analytical_source('2026-12-28', '42', receipt, attempts=2)
+            self.assertFalse(receipt.exists())
+        self.assertEqual(read.call_count, 2)
+        self.assertEqual(sleep.call_count, 1)
