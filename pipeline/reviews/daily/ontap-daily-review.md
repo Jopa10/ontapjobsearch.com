@@ -3,8 +3,8 @@
 > **NOT READY TO REVIEW — waiting for: NEJobs, VONNE, Teaching Vacancies**
 > Do not start reviewing yet. Rebuild this review after those source refreshes complete.
 
-review_date: 2026-12-27
-generated_at: 2026-12-27T07:54:34+00:00
+review_date: 2026-12-28
+generated_at: 2026-12-28T07:54:49+00:00
 
 **94 job(s) await a human decision; 0 already answered (94 review rows).**
 
@@ -21,11 +21,11 @@ Edit only each `action:` line:
 
 | Source | Status | Review date | Needs review | Note |
 |---|---|---|---:|---|
-| JobG8 | OK | 2026-12-27 | 94 | — |
+| JobG8 | OK | 2026-12-28 | 94 | — |
 | NEJobs | STALE | 2026-09-18 | 0 | — |
-| VONNE | STALE | 2026-12-26 | 0 | — |
-| Teaching Vacancies | STALE | 2026-12-26 | 0 | — |
-| NHS Jobs | OK | 2026-12-27 | 0 | automatic Tier A/B publish; NHS POSS stays in the NHS-specific review and is optional |
+| VONNE | STALE | 2026-12-27 | 0 | — |
+| Teaching Vacancies | STALE | 2026-12-27 | 0 | — |
+| NHS Jobs | OK | 2026-12-28 | 0 | automatic Tier A/B publish; NHS POSS stays in the NHS-specific review and is optional |
 
 > **Attention:** one or more active source reviews are stale or missing. Those sources contribute no jobs to this file and must not be treated as zero inventory.
 
@@ -505,7 +505,7 @@ POSS | JobG8 | Leicestershire | Leicestershire | £40000 per year | Facilities &
 source_key: jobg8
 source: JobG8
 category: admin_service
-source_job_id: 2722336
+source_job_id: 2742520
 title: Facilities & Procurement Coordinator
 employer: 
 location: Leicestershire
@@ -514,7 +514,7 @@ salary: £40000 per year
 closing_date: 
 reason: manual review required: title classification: ELASTIC_FIT - elastic-fit title pattern: coordinator; manual review required: annualised upper salary £40,000 exceeds regional review point £37,000
 source_url: 
-hub_fingerprint: eaa84cfc9814b9bdf682c7d85cf98f4840b0c9602d60a21940a71afae7be247f
+hub_fingerprint: 7df4fac32d765f36ca68310ebbe20c1c9e4aa8485cce762a8f557f0d9fa1b1a4
 ---
 
 ---
@@ -757,7 +757,7 @@ POSS | JobG8 | London | London | — | Finance Manager
 source_key: jobg8
 source: JobG8
 category: admin_service
-source_job_id: 2716949
+source_job_id: 2739667
 title: Finance Manager
 employer: 
 location: London
@@ -766,7 +766,7 @@ salary:
 closing_date: 
 reason: manual review required: title classification: HIGH_CONFIDENCE - explicit part-time finance role rule; manual review required: part-time earnings are unclear
 source_url: 
-hub_fingerprint: e4fbd2a0e960d9703029370ba5459be394cb5ee46573ba0121e0e53a8a27849a
+hub_fingerprint: 7d8a11852c031c97bc681f1ca27bb4b29cebc3216d8dfb698dadb832c2e6777c
 ---
 
 ---
@@ -1621,7 +1621,7 @@ POSS | JobG8 | West Midlands - Black Country | Walsall | — | Finance Manager (
 source_key: jobg8
 source: JobG8
 category: admin_service
-source_job_id: 2717737
+source_job_id: 2740215
 title: Finance Manager (Part Time)
 employer: 
 location: Walsall
@@ -1630,7 +1630,7 @@ salary:
 closing_date: 
 reason: manual review required: title classification: HIGH_CONFIDENCE - explicit part-time finance role rule; manual review required: part-time earnings are unclear
 source_url: 
-hub_fingerprint: 37babd520a5c56419fdbb25997ece828d3c95c98b2e33d96d1c3f2cd7f352308
+hub_fingerprint: b405376a0b8887b6c7315f78ba57890f1adc7cbb56c4751ce808420e54c935c4
 ---
 
 ---
