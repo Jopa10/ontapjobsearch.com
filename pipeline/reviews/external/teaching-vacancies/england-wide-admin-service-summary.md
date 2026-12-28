@@ -12,14 +12,14 @@ Edit only the `action:` line in each unresolved block:
 
 ## TOTALS
 
-- All routed roles: **855**
-- REVIEW NOW (LIVE regions): **830**
-- EDITABLE NOW (no remembered action): **830**
+- All routed roles: **857**
+- REVIEW NOW (LIVE regions): **832**
+- EDITABLE NOW (no remembered action): **832**
 - REMEMBERED / RESOLVED: **0**
 - DEFERRED - REGION NOT LIVE: **25**
-- SELECTED: **311**
+- SELECTED: **312**
 - POSS: **72**
-- HARD PASS / EXCLUDED: **447**
+- HARD PASS / EXCLUDED: **448**
 
 ## BEDFORDSHIRE — SELECTED
 
@@ -2178,9 +2178,9 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-officer-langl
 action:
 POSS | London | London, London, NW6 6HJ | £15,738 - £17,652 Actual per year | Finance Officer (Maternity Cover)
 employer: Ark Franklin Primary Academy
-closing_date: 2027-12-27T13:00:09+00:00
+closing_date: 2027-12-28T17:00:09+00:00
 reason: Part-time finance requires actual earnings/hours and qualification checks
-factual_fingerprint: 2cd4e2657de3be6350006c875a4079ab6677372ac5a3b8e0c273e13af224754e
+factual_fingerprint: 8c47b55e5844cc5c1cd310f69f1635785660bc3d2567ea18d0cea83a10eea98c
 source_job_id: finance-officer-maternity-cover-ark-franklin-primary-academy
 source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-officer-maternity-cover-ark-franklin-primary-academy
 ---
@@ -3200,6 +3200,17 @@ reason: Owner-approved reception/finance role within salary limit
 factual_fingerprint: c87888c79e1194d0a7a3347ae4859e862012e50f4788a96d005ffda691226ac4
 source_job_id: receptionist-and-administrative-assistant-oakwood-primary-academy-eastbourne-east-sussex
 source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-and-administrative-assistant-oakwood-primary-academy-eastbourne-east-sussex
+---
+
+---
+action:
+SELECTED | Sussex | Brighton, South East, BN1 6WQ | £29,636 per annum | Safeguarding Support Administrator
+employer: Varndean College
+closing_date: 2027-01-04T12:00:00+00:00
+reason: Clear admin/service title: administrator
+factual_fingerprint: c41a016ee98d1d3799dc679b7cd326a21c039747d6d6cb5f67d37b192ccf3060
+source_job_id: safeguarding-support-administrator-varndean-college
+source_url: https://teaching-vacancies.service.gov.uk/jobs/safeguarding-support-administrator-varndean-college
 ---
 
 ---

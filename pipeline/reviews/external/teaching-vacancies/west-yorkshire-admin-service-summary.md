@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Yorkshire - West
 
-review_date: 2026-12-27
+review_date: 2026-12-28
 review_fingerprint: ae5688ce65a877a1e7c721b85cdefaace2bbe0504e06898e42af3f54afcf3d16
-routing_manifest_sha256: dff6d71d128096ff206ff61b5a0ff75769551862faa5da6cc8cb5e7378477041
+routing_manifest_sha256: c8464fe23a85ad4b5b391cc9c47daf5e4c6fbde3b0317f490ecd0fbe5595c14c
 ontap_region: Yorkshire - West
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 66
+- Records: 67
 - Selected: 29
 - POSS awaiting decision: 5
 - Excluded: 0
-- Hard pass: 32
+- Hard pass: 33
 
 ## SELECTED
 
@@ -546,6 +546,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/sen-support-officer-s
 - [Deputy SENDCo](https://teaching-vacancies.service.gov.uk/jobs/deputy-sendco-belle-vue-girls-academy) — Insufficient admin/service evidence.
 - [Exam Invigilator](https://teaching-vacancies.service.gov.uk/jobs/exam-invigilator-leeds-city-academy-leeds-west-yorkshire) — No usable numeric salary.
 - [Exam Invigilators](https://teaching-vacancies.service.gov.uk/jobs/exam-invigilators-ossett-academy-and-sixth-form-college) — No usable numeric salary.
+- [Exams and Data Manager](https://teaching-vacancies.service.gov.uk/jobs/exams-and-data-manager-spen-valley-high-school) — Excluded senior/management title.
 - [FE Admissions Manager](https://teaching-vacancies.service.gov.uk/jobs/fe-admissions-manager) — Excluded senior/management title.
 - [Finance Business Partner](https://teaching-vacancies.service.gov.uk/jobs/finance-business-partner-dixons-academies-trust-bradford-not-recorded) — Salary over £50k.
 - [Finance Manager - Central Trust and External Partners](https://teaching-vacancies.service.gov.uk/jobs/finance-manager-central-trust-and-external-partners) — Excluded senior/management title.
