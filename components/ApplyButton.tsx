@@ -5,6 +5,7 @@ import { googleAiUkDiagnosticEventName, sessionReferralForApplyClick } from "@/l
 import { buildApplyClickParameters, type ApplyClickDetails } from "@/lib/apply-click-tracking";
 import { isCpcJobAlertEligible } from "@/lib/cpc-job-alerts";
 import { JOB_ALERT_CONSENT_TEXT } from "@/lib/job-alert-consent";
+import { isWhatJobs, WHATJOBS_APPLY_PATH, WHATJOBS_ANALYTICS_ORIGIN } from "@/lib/whatjobs-apply";
 
 type AlertState = "editing" | "saving" | "saved" | "failed";
 
@@ -26,6 +27,7 @@ function minimumPayFromAdvert(value: string): string {
 export default function ApplyButton({
   apply_url, job_id, title, employer, location, region, source, slice_path, salary_text = "",
 }: ApplyClickDetails) {
+  const gatedWhatJobs = isWhatJobs(source);
   const [open, setOpen] = useState(false);
   const [state, setState] = useState<AlertState>("editing");
   const [email, setEmail] = useState("");
@@ -76,7 +78,7 @@ export default function ApplyButton({
     const referral = sessionReferralForApplyClick(sessionStorage, document.referrer, window.location.search);
     const parameters = {
       ...buildApplyClickParameters(
-        { apply_url, job_id, title, employer, location, region, source, slice_path },
+        { apply_url: gatedWhatJobs ? WHATJOBS_ANALYTICS_ORIGIN : apply_url, job_id, title, employer, location, region, source, slice_path },
         window.location.pathname
       ),
       ...referral,
@@ -140,6 +142,22 @@ export default function ApplyButton({
       setState("failed");
     }
   };
+
+  // A native submit opens the supplier destination in a new tab even without JS.
+  // No browser-visible tracking URL, prefetchable redirect or extra confirmation.
+  if (gatedWhatJobs) {
+    return (
+      <form action={WHATJOBS_APPLY_PATH} method="post" target="_blank" rel="noopener"
+        onSubmit={() => { trackClick(); trackClick("apply_onward_click"); recordRecommendation("apply_click"); }}
+        style={{ display: "inline-block", margin: 0 }}>
+        <input type="hidden" name="job_id" value={job_id} />
+        <button type="submit"
+          style={{ display: "inline-block", background: "#2563eb", color: "#fff", border: "none", borderRadius: 8, padding: "10px 16px", cursor: "pointer", fontSize: 16, fontFamily: "inherit" }}>
+          Apply Now
+        </button>
+      </form>
+    );
+  }
 
   return (
     <>
