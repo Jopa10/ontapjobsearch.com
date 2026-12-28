@@ -20,15 +20,15 @@ LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar descript
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2647465,2647447,AAT / Accounting Lecturer,Yorkshire,Reed,Reed,25.00 | 25.00 | Hourly,25.00 | 25.00 | Hourly,0.987
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2647465,2647462,AAT / Accounting Lecturer,Yorkshire,Reed,Reed,25.00 | 25.00 | Hourly,25.00 | 25.00 | Hourly,0.987
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2700274,2700268,Account Executive,Yorkshire,Stride Resource Management,Stride Resource Management,65000.00 | 65000.00 | Annual,65000.00 | 65000.00 | Annual,0.953
-LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2721246,2733368,Account Handler,Sussex,"Everywhen, part of the Ardonagh Group","Everywhen, part of the Ardonagh Group",Annual,Annual,0.955
+LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2733368,2741740,Account Handler,Sussex,"Everywhen, part of the Ardonagh Group","Everywhen, part of the Ardonagh Group",Annual,Annual,0.956
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2635358,2635490,"Accounts and Audit Semi Senior, or Senior",Devon,Michael Page Finance,Michael Page Finance,Annual,Annual,0.973
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2644250,2644229,Accounts Assistant,Cornwall,Michael Page Finance,Michael Page Finance,30000.00 | 33000.00 | Annual,30000.00 | 33000.00 | Annual,0.979
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2635815,2635812,Accounts Assistant,Devon,Michael Page Finance,Michael Page Finance,Annual,Annual,0.980
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2699457,2696020,Accounts Assistant,Lanarkshire,Reed,Reed,28000.00 | 32000.00 | Annual,28000.00 | 32000.00 | Annual,0.907
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2726184,23643_225962916,Accounts Assistant,Sussex,Alexander Lloyd,Alexander Lloyd,25000.00 | 28000.00 | Annual,25000.00 | 28000.00 | Annual,0.979
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,23643_225943437,2728147,Accounts Payable,Warwickshire,Gleeson Recruitment Group,Gleeson Recruitment Group,30000.00 | 35000.00 | Annual,30000.00 | 35000.00 | Annual,0.978
-LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,23643_225939021,2722882,Accounts Payable Assistant,Middlesex,Marc Daniels,Marc Daniels,25000.00 | 28000.00 | Annual,25000.00 | 28000.00 | Annual,0.987
-LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2719985,2730256,Accounts Payable Clerk - temp to perm,Staffordshire,Gleeson Recruitment Group,Gleeson Recruitment Group,Annual,Annual,0.975
+LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,23643_225939021,2742830,Accounts Payable Assistant,Middlesex,Marc Daniels,Marc Daniels,25000.00 | 28000.00 | Annual,25000.00 | 28000.00 | Annual,0.989
+LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2730256,2741568,Accounts Payable Clerk - temp to perm,Staffordshire,Gleeson Recruitment Group,Gleeson Recruitment Group,Annual,Annual,0.980
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2735809,2735204,Accounts Semi Senior,Kent,TPF Recruitment,TPF Recruitment,Annual,Annual,0.986
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2660191,2735172,Accounts Senior,Gloucestershire,Autograph Recruitment Ltd,Autograph Recruitment Ltd,37000.00 | 45000.00 | Annual,37000.00 | 45000.00 | Annual,0.990
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2642932,2585527,Accounts Senior Manager,Hampshire,Clear Legal & Financial Recruitment,Clear Legal & Financial Recruitment,Annual,Annual,0.966
@@ -69,16 +69,16 @@ LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar descript
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,23643_225915362,2587600,Aspiring Speech and Language Therapist,Sussex,Academics,Academics,93.00 | 105.00 | Daily,93.00 | 105.00 | Daily,0.979
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,23643_225907980,23643_225907970,Aspiring Youth Justice Worker,Sussex,Academics,Academics,102.00 | 110.00 | Daily,102.00 | 110.00 | Daily,0.978
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2555732,2555727,Aspiring Youth Justice Worker,Sussex,Academics,Academics,Daily,Daily,0.979
-LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,23643_225938384,2722131,Assistant Accountant,Essex,HR GO Recruitment,HR GO Recruitment,32000.00 | 35000.00 | Annual,32000.00 | 35000.00 | Annual,0.984
-LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2651079,2721548,Audi Sales Executive,Yorkshire,Sytner Group,Sytner Group,Annual,Annual,0.986
+LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,23643_225938384,2742300,Assistant Accountant,Essex,HR GO Recruitment,HR GO Recruitment,32000.00 | 35000.00 | Annual,32000.00 | 35000.00 | Annual,0.984
+LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2651079,2741914,Audi Sales Executive,Yorkshire,Sytner Group,Sytner Group,Annual,Annual,0.985
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,23643_225949517,23643_225949492,Audit Manager,Oxfordshire,Focus Resourcing,Focus Resourcing,Annual,Annual,0.993
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,23643_225949503,23643_225949508,Audit Semi Senior,Oxfordshire,Focus Resourcing,Focus Resourcing,Annual,Annual,0.986
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2737905,2738086,Audit Senior,Cheshire,Reed,Reed,35000.00 | 45000.00 | Annual,35000.00 | 45000.00 | Annual,0.985
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,23643_225896127,2524863,Autism Support Worker - Cheltenham,Gloucestershire,Academics,Academics,90.00 | 105.00 | Daily,90.00 | 105.00 | Daily,0.988
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,23643_225900622,23643_225935679,B2B Field Sales Representative,Sussex,Optima Site Solutions Ltd,Optima Site Solutions Ltd,32000.00 | 50000.00 | Annual,32000.00 | 50000.00 | Annual,0.988
-LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2722893,2722798,Band 5 School Nurse,Essex,HCRG Care Group,HCRG Care Group,100000.00 | 100000.00 | Annual,100000.00 | 100000.00 | Annual,0.994
+LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2742896,2742841,Band 5 School Nurse,Essex,HCRG Care Group,HCRG Care Group,100000.00 | 100000.00 | Annual,100000.00 | 100000.00 | Annual,0.994
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2727910,2727909,Band 6 Sexual Health Nurse,Lancashire,HCRG Care Group,HCRG Care Group,Annual,Annual,0.981
-LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2717491,2732300,Bank Occupational Therapist,Surrey,HCRG Care Group,HCRG Care Group,Annual,Annual,0.994
+LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2732300,2739985,Bank Occupational Therapist,Surrey,HCRG Care Group,HCRG Care Group,Annual,Annual,0.993
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2731326,2731325,Bank Senior Occupational Therapist,Surrey,HCRG Care Group,HCRG Care Group,Annual,Annual,0.990
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2727822,23643_225963418,Bank Sonographer,Sussex,Medical Imaging Partnership,Medical Imaging Partnership,Annual,Annual,0.945
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,21582_129108176,21582_129108174,BD Manager - M&A,Essex,A&O Shearman,A&O Shearman,Annual,Annual,0.996
@@ -101,7 +101,6 @@ LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar descript
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2700534,2700533,Behaviour Mentor - Primary,Lancashire,Aspire People Limited,Aspire People Limited,105.00 | 115.00 | Daily,105.00 | 115.00 | Daily,0.973
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,23643_225898134,2629261,Bookkeeper,Sussex,Window Mart,Window Mart,25.00 | 25.00 | Hourly,25.00 | 25.00 | Hourly,0.990
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2662135,2659778,"Branch Manager - Blackpool, Financial Services",Lancashire,Sanderson,Sanderson,Annual,Annual,0.990
-LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2702762,2731681,Building Technician (Subsidence),Worcestershire,Davies Group,Davies Group,Annual,Annual,0.994
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2667136,2667134,Bursar,Lancashire,Reed,Reed,Annual,Annual,0.979
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2667138,2667134,Bursar,Lancashire,Reed,Reed,Annual,Annual,0.981
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2667138,2667136,Bursar,Lancashire,Reed,Reed,Annual,Annual,0.978
@@ -166,7 +165,7 @@ LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar descript
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,23643_225932955,2735416,Car Sales Controller / Business Manager,Gloucestershire,CCA Recruitment Group,CCA Recruitment Group,35000.00 | 35000.00 | Annual,35000.00 | 35000.00 | Annual,0.992
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2554957,2691160,Care Assistant,Cambridgeshire,Excelcare Holdings,Excelcare Holdings,Hourly,Hourly,0.954
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,23643_225897867,23643_225896525,Care Assistant,Gloucestershire,R&V Recruitment Ltd,R&V Recruitment Ltd,13.50 | 22.00 | Hourly,13.50 | 22.00 | Hourly,0.985
-LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2717125,2721284,Care Assistant,Norfolk,Caring Homes Group,Caring Homes Group,Hourly,Hourly,0.961
+LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2741851,2739876,Care Assistant,Norfolk,Caring Homes Group,Caring Homes Group,Hourly,Hourly,0.967
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2728323,2730178,Care assistant/ Support worker,Cambridgeshire,PROXYCARE LIMITED,PROXYCARE LIMITED,Annual,Annual,0.987
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2668256,2668255,Careers Advisor,Yorkshire,Reed,Reed,16.00 | 16.00 | Hourly,16.00 | 16.00 | Hourly,0.992
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2668258,2668255,Careers Advisor,Yorkshire,Reed,Reed,16.00 | 16.00 | Hourly,16.00 | 16.00 | Hourly,0.993
@@ -252,6 +251,7 @@ LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar descript
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2591732,2591729,Class 1 LGV Driver,Yorkshire,Bulkhaul,Bulkhaul,Annual,Annual,0.979
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2590750,23643_225916519,Class 1 Multi Drop Day Driver,Derbyshire,Andy File Associates Limited,Andy File Associates Ltd,37960.00 | 37960.00 | Annual,37960.00 | 37960.00 | Annual,0.984
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,23643_225950329,2679928,Class 2 HGV Driver,Kent,Ernest Gordon Recruitment Limited,Ernest Gordon Recruitment Limited,41000.00 | 47000.00 | Annual,41000.00 | 47000.00 | Annual,0.985
+LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2667395,2739193,Class 2 HIAB Driver,Yorkshire,GXO Logistics,GXO Logistics,35000.00 | 35000.00 | Annual,35000.00 | 35000.00 | Annual,0.834
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2539684,2612904,Class Teacher / Primary Teacher (Year 1 - 6),London,EdEx - Education Recruitment,EdEx - Education Recruitment,41456.00 | 57678.00 | Annual,41456.00 | 57678.00 | Annual,0.966
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,23643_225942538,2727378,Client Payroll Specialist (Part time),Shropshire,Carter Jonas,Carter Jonas,Annual,Annual,0.989
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2725292,2725284,Clinical Negligence Solicitor/Fee Earner,Yorkshire,Reed,Reed,Annual,Annual,0.982
@@ -327,7 +327,6 @@ LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar descript
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2624702,2729788,Conveyancing Solicitor,Kent,G2 Legal Limited,G2 Legal Limited,Annual,Annual,0.979
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2729507,2729788,Conveyancing Solicitor,Kent,G2 Legal Limited,G2 Legal Limited,Annual,Annual,0.972
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2625530,2625529,Corporate & Commercial Solicitor/Associate,Cambridgeshire,Reed,Reed,Annual,Annual,0.976
-LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2673240,23643_225948347,Corporate Partnership Manager,Buckinghamshire,Medical Detection Dogs,Medical Detection Dogs,Annual,Annual,0.995
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2690970,2688853,Corporate Solicitor,Gwent,Reed,Reed,Annual,Annual,0.983
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2601828,2601826,Cover Supervisor,Dyfed,Prospero Teaching,Prospero Teaching,Annual,Annual,0.929
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2601831,2601826,Cover Supervisor,Dyfed,Prospero Teaching,Prospero Teaching,Annual,Annual,0.935
@@ -465,8 +464,6 @@ LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar descript
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,23643_225944364,2731278,Debt Advice Support Officer,Birmingham,Money Advice Trust,Money Advice Trust,26489.00 | 26489.00 | Annual,26489.00 | 26489.00 | Annual,0.960
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2661737,2661734,Delivery Van Driver,Hampshire,Delivery Mates,Delivery Mates,215.00 | 215.00 | Daily,215.00 | 215.00 | Daily,0.979
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,23643_225082778,23643_223238798,Dental Nurse Training Course,Yorkshire,Harriet Ellis Training & Recruitment Group,Harriet Ellis Training & Recruitment Group,22000.00 | 25000.00 | Annual,22000.00 | 25000.00 | Annual,0.981
-LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2656420,2652853,Deputy Payroll Manager,London,Harris Federation,Harris Federation,Annual,Annual,0.830
-LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2715625,2715617,Deputy Supported Housing Manager,Sussex,YMCA Downslink Group,YMCA Downslink Group,Annual,Annual,0.852
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2641266,2641382,Design,Gloucestershire,Hays Specialist Recruitment Limited,Hays Specialist Recruitment Limited,Annual,Annual,0.984
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2679317,2679291,Desktop Support Engineer,Norfolk,Venn Group,Venn Group,Annual,Annual,0.983
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2698553,2736366,Development Executive,Sussex,Stride Resource Management,Stride Resource Management,50000.00 | 60000.00 | Annual,50000.00 | 60000.00 | Annual,0.959
@@ -3181,7 +3178,7 @@ LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar descript
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2644839,2644835,"Employed IFA, Client Base, Retiring IFA",Surrey,Astral Recruitment,Astral Recruitment,Annual,Annual,0.971
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2644839,2644837,"Employed IFA, Client Base, Retiring IFA",Surrey,Astral Recruitment,Astral Recruitment,Annual,Annual,0.966
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2719700,2719699,"Employed Independent Financial Adviser (IFA), Client Portfolio",Sussex,Astral Recruitment,Astral Recruitment,75000.00 | 75000.00 | Annual,75000.00 | 75000.00 | Annual,0.967
-LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2717813,2717047,"Employed Independent Financial Adviser, Great client bank",Sussex,Astral Recruitment,Astral Recruitment,65000.00 | 75000.00 | Annual,65000.00 | 75000.00 | Annual,0.955
+LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2717047,2740260,"Employed Independent Financial Adviser, Great client bank",Sussex,Astral Recruitment,Astral Recruitment,65000.00 | 75000.00 | Annual,65000.00 | 75000.00 | Annual,0.956
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2736402,2736401,"Employed Independent Financial Adviser, Retiring Directors client base",Surrey,Astral Recruitment,Astral Recruitment,50000.00 | 60000.00 | Annual,50000.00 | 60000.00 | Annual,0.968
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2736403,2736401,"Employed Independent Financial Adviser, Retiring Directors client base",Surrey,Astral Recruitment,Astral Recruitment,50000.00 | 60000.00 | Annual,50000.00 | 60000.00 | Annual,0.967
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2736403,2736402,"Employed Independent Financial Adviser, Retiring Directors client base",Surrey,Astral Recruitment,Astral Recruitment,50000.00 | 60000.00 | Annual,50000.00 | 60000.00 | Annual,0.969
@@ -3216,7 +3213,8 @@ LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar descript
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2675402,2616669,English Teacher,Surrey,Academics,Academics,Annual,Annual,0.904
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2678235,2618837,English Teacher,Surrey,Academics,Academics,35602.00 | 54328.00 | Annual,35602.00 | 54328.00 | Annual,0.898
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2695498,2729171,English Teacher,West Midlands,The Education Network Birmingham,The Education Network Birmingham,175.00 | 250.00 | Daily,175.00 | 250.00 | Daily,0.892
-LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2560492,2722638,Estate Agent,Dyfed,John Francis,John Francis,Annual,Annual,0.988
+LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2713461,2743653,Estate Agent,Cheshire,Bridgfords,Bridgfords,Annual,Annual,0.986
+LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2560492,2742795,Estate Agent,Dyfed,John Francis,John Francis,Annual,Annual,0.988
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2693477,2693471,Estate Agent Property Valuer / Property Lister,Kent,Kings Permanent Recruitment for Estate Agents & Financial Services Professionals,Kings Permanent Recruitment for Estate Agents & Financial Services Professionals,Annual,Annual,0.978
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2693482,2660610,Estate Agent Senior Branch Manager,Kent,Kings Permanent Recruitment for Estate Agents & Financial Services Professionals,Kings Permanent Recruitment for Estate Agents & Financial Services Professionals,Annual,Annual,0.994
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,23643_225944467,2667019,Estates Officer,London,Aldridge Education,Aldridge Education,30843.00 | 36693.00 | Annual,30843.00 | 36693.00 | Annual,0.992
@@ -3286,7 +3284,7 @@ LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar descript
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,23643_225936285,23643_225936275,Field Sales Account Manager (Agriculture),Gloucestershire,GBR Recruitment Limited,GBR Recruitment Limited,55000.00 | 58000.00 | Annual,55000.00 | 58000.00 | Annual,0.994
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2675772,2730746,Field Waste Representative - Class 2,Kent,Safetykleen UK,Safetykleen UK,Annual,Annual,0.989
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,23643_225947537,2738418,Finance & Operations Coordinator,Kent,Consortium Professional Recruitment Ltd,Consortium Professional Recruitment,Annual,Annual,0.985
-LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,23643_225960084,2718607,Finance Manager,Sussex,Gleeson Recruitment Group,Gleeson Recruitment Group,50000.00 | 65000.00 | Annual,50000.00 | 65000.00 | Annual,0.991
+LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,23643_225960084,2740801,Finance Manager,Sussex,Gleeson Recruitment Group,Gleeson Recruitment Group,50000.00 | 65000.00 | Annual,50000.00 | 65000.00 | Annual,0.992
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,23643_225930037,2722555,Finance Manager - ASAP Start,Sussex,Office Angels,Office Angels,17.00 | 20.00 | Hourly,17.00 | 20.00 | Hourly,0.992
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,23643_225947119,2732253,Financial Controller,Surrey,Howett Thorpe,Howett Thorpe,55000.00 | 60000.00 | Annual,55000.00 | 60000.00 | Annual,0.990
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2638419,2638416,Financial Planner,Norfolk,Resource Matters Ltd,Resource Matters Ltd,60000.00 | 70000.00 | Annual,60000.00 | 70000.00 | Annual,0.978
@@ -3335,7 +3333,6 @@ LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar descript
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,23643_225927237,2616112,FLT Driver/Warehouse,Birmingham,ASC Connections,ASC Connections Ltd,14.00 | 14.00 | Hourly,14.00 | 14.00 | Hourly,0.958
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,23643_225934398,2644518,Forest School Lead,Sussex,Conifers House School,Conifers House School,Annual,Annual,0.990
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,23643_225940169,23643_225940155,Forklift Operator,Oxfordshire,ITS (Aylesbury) Ltd,ITS (Aylesbury) Ltd,20.00 | 22.00 | Hourly,20.00 | 22.00 | Hourly,0.965
-LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2727474,2727473,Foster Carer Home Based,Tyne And Wear,Interbright Ltd,Interbright Ltd,440.00 | 440.00 | Weekly,440.00 | 440.00 | Weekly,0.978
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2598417,2587881,French Teacher,Surrey,Academics,Academics,Annual,Annual,0.983
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2653497,2587881,French Teacher,Surrey,Academics,Academics,Annual,Annual,0.976
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2653497,2598417,French Teacher,Surrey,Academics,Academics,Annual,Annual,0.978
@@ -3345,9 +3342,9 @@ LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar descript
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,23643_225950282,2679760,GCSE English Teacher,London,Academics,Academics,40.00 | 50.00 | Hourly,40.00 | 50.00 | Hourly,0.989
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,23643_225950334,2679942,GCSE Maths Teacher,London,Academics,Academics,40.00 | 50.00 | Hourly,40.00 | 50.00 | Hourly,0.984
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2709422,2709368,General Haulage- Night Trunk Driver- Class 1,Hampshire,Get Staff,Get Staff,Hourly,Hourly,0.982
-LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2691173,2718316,General Practitioner,Essex,Operose Health,Operose Health,Annual,Annual,0.807
+LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2691173,2740494,General Practitioner,Essex,Operose Health,Operose Health,Annual,Annual,0.807
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2691181,2691173,General Practitioner,Essex,Operose Health,Operose Health,Annual,Annual,0.823
-LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2691181,2718316,General Practitioner,Essex,Operose Health,Operose Health,Annual,Annual,0.936
+LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2691181,2740494,General Practitioner,Essex,Operose Health,Operose Health,Annual,Annual,0.935
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2691176,2689373,General Practitioner,Yorkshire,Operose Health,Operose Health,112500.00 | 112500.00 | Annual,112500.00 | 112500.00 | Annual,0.817
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2556698,2556735,Geography Teacher,Berkshire,Academics,Academics,Annual,Annual,0.975
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,23643_225947453,2672245,Geography Teacher,Kent,TLTP Education,TLTP Education,170.00 | 220.00 | Daily,170.00 | 220.00 | Daily,0.984
@@ -3359,8 +3356,6 @@ LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar descript
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2618872,2618870,Graduate Teaching Assistant,Lancashire,Aspire People Limited,Aspire People Limited,Annual,Annual,0.881
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2618872,2618871,Graduate Teaching Assistant,Lancashire,Aspire People Limited,Aspire People Limited,Annual,Annual,0.844
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,23643_225805608,23643_225805577,Graduate/Graduate Calibre Sales Consultant,London,Celsius Graduate Recruitment,Celsius Graduate Recruitment,27000.00 | 50000.00 | Annual,27000.00 | 50000.00 | Annual,0.988
-LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,21582_129177592,21582_129177595,Group Financial Controller,Kent,A&O Shearman,A&O Shearman,Annual,Annual,0.997
-LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,21582_129177596,21582_129177594,Group Financial Controller,London,A&O Shearman,A&O Shearman,Annual,Annual,0.997
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,23643_225939642,23643_225939663,"HCW, Band 2 and band 3",Cumbria,MSI Recruitment,MSI Recruitment,14.55 | 22.25 | Hourly,14.55 | 22.25 | Hourly,0.986
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,23643_225945746,2730642,Head of Brand Studio,London,Imperial War Museums,Imperial war museums,60000.00 | 75000.00 | Annual,60000.00 | 75000.00 | Annual,0.995
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,23643_225945752,2730649,Head of Commercial Property,Birmingham,Gleeson Recruitment Group,Gleeson Recruitment Group,Annual,Annual,0.982
@@ -3372,8 +3367,8 @@ LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar descript
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2647703,2647701,Health & Social Care Lecturer,Yorkshire,Reed,Reed,25.00 | 25.00 | Hourly,25.00 | 25.00 | Hourly,0.989
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2647703,2647732,Health & Social Care Lecturer,Yorkshire,Reed,Reed,25.00 | 25.00 | Hourly,25.00 | 25.00 | Hourly,0.988
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2722249,2737864,Health Visitor,Essex,HCRG Care Group,HCRG Care Group,Annual,Annual,0.886
-LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2722892,2722249,Health Visitor,Essex,HCRG Care Group,HCRG Care Group,Annual,Annual,0.875
-LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2722892,2737864,Health Visitor,Essex,HCRG Care Group,HCRG Care Group,Annual,Annual,0.966
+LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2722249,2742840,Health Visitor,Essex,HCRG Care Group,HCRG Care Group,Annual,Annual,0.876
+LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2737864,2742840,Health Visitor,Essex,HCRG Care Group,HCRG Care Group,Annual,Annual,0.966
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2704001,2731324,Health Visitor,Surrey,HCRG Care Group,HCRG Care Group,Annual,Annual,0.979
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,23643_225949163,23643_225949155,Healthcare Assiatnt,Hampshire,JoRecruitment Limited,JoRecruitment Limited,13.75 | 16.78 | Hourly,13.75 | 16.78 | Hourly,0.984
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,23643_225949178,23643_225949155,Healthcare Assiatnt,Hampshire,JoRecruitment Limited,JoRecruitment Limited,13.75 | 16.78 | Hourly,13.75 | 16.78 | Hourly,0.982
@@ -3401,7 +3396,7 @@ LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar descript
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2728757,2728749,"Healthcare Practitioner - Nurse, UK",Yorkshire,Maximus,Maximus,39500.00 | 39500.00 | Annual,39500.00 | 39500.00 | Annual,0.975
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2728758,2728749,"Healthcare Practitioner - Nurse, UK",Yorkshire,Maximus,Maximus,39500.00 | 39500.00 | Annual,39500.00 | 39500.00 | Annual,0.991
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2728758,2728757,"Healthcare Practitioner - Nurse, UK",Yorkshire,Maximus,Maximus,39500.00 | 39500.00 | Annual,39500.00 | 39500.00 | Annual,0.978
-LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2722184,2722183,Healthcare Support Worker,Somerset,HCRG Care Group,HCRG Care Group,Annual,Annual,0.948
+LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2742495,2742494,Healthcare Support Worker,Somerset,HCRG Care Group,HCRG Care Group,Annual,Annual,0.949
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,23643_225921732,2603793,HGV 1 & 2 Drivers,Derbyshire,Precept Recruit,Precept Recruit,Annual,Annual,0.976
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,23643_225923077,23643_225948492,"HGV Class 1 C+E Drivers - Days, Nights & Tramping",Cambridgeshire,Greyson Carter Recruitment,Greyson Carter Recruitment,18.00 | 23.00 | Hourly,18.00 | 23.00 | Hourly,0.984
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2696578,2644314,HGV Class 1 Driver,Staffordshire,GXO Logistics,GXO Logistics,Hourly,Hourly,0.988
@@ -3447,21 +3442,21 @@ LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar descript
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2658010,2657914,Higher Level Teaching Assistant (HLTA),Sussex,Randstad Education,Randstad Education,Daily,Daily,0.992
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2658010,2657918,Higher Level Teaching Assistant (HLTA),Sussex,Randstad Education,Randstad Education,Daily,Daily,0.991
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2665639,2665638,HNW Mortgage Broker,Hertfordshire,Pure Resourcing Limited,Pure Resourcing Limited,150000.00 | 150000.00 | Annual,150000.00 | 150000.00 | Annual,0.973
-LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2722511,2722509,Home Visits Optical Assistant,Lincolnshire,Specsavers,Specsavers,Annual,Annual,0.991
-LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2722514,2722509,Home Visits Optical Assistant,Lincolnshire,Specsavers,Specsavers,Annual,Annual,0.990
-LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2722514,2722511,Home Visits Optical Assistant,Lincolnshire,Specsavers,Specsavers,Annual,Annual,0.991
-LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2722516,2722509,Home Visits Optical Assistant,Lincolnshire,Specsavers,Specsavers,Annual,Annual,0.990
-LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2722516,2722511,Home Visits Optical Assistant,Lincolnshire,Specsavers,Specsavers,Annual,Annual,0.990
-LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2722516,2722514,Home Visits Optical Assistant,Lincolnshire,Specsavers,Specsavers,Annual,Annual,0.990
-LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2722519,2722509,Home Visits Optical Assistant,Lincolnshire,Specsavers,Specsavers,Annual,Annual,0.990
-LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2722519,2722511,Home Visits Optical Assistant,Lincolnshire,Specsavers,Specsavers,Annual,Annual,0.989
-LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2722519,2722514,Home Visits Optical Assistant,Lincolnshire,Specsavers,Specsavers,Annual,Annual,0.990
-LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2722519,2722516,Home Visits Optical Assistant,Lincolnshire,Specsavers,Specsavers,Annual,Annual,0.990
-LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2722528,2722509,Home Visits Optical Assistant,Lincolnshire,Specsavers,Specsavers,Annual,Annual,0.991
-LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2722528,2722511,Home Visits Optical Assistant,Lincolnshire,Specsavers,Specsavers,Annual,Annual,0.989
-LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2722528,2722514,Home Visits Optical Assistant,Lincolnshire,Specsavers,Specsavers,Annual,Annual,0.990
-LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2722528,2722516,Home Visits Optical Assistant,Lincolnshire,Specsavers,Specsavers,Annual,Annual,0.991
-LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2722528,2722519,Home Visits Optical Assistant,Lincolnshire,Specsavers,Specsavers,Annual,Annual,0.990
+LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2742661,2742659,Home Visits Optical Assistant,Lincolnshire,Specsavers,Specsavers,Annual,Annual,0.989
+LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2742664,2742659,Home Visits Optical Assistant,Lincolnshire,Specsavers,Specsavers,Annual,Annual,0.991
+LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2742664,2742661,Home Visits Optical Assistant,Lincolnshire,Specsavers,Specsavers,Annual,Annual,0.990
+LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2742666,2742659,Home Visits Optical Assistant,Lincolnshire,Specsavers,Specsavers,Annual,Annual,0.991
+LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2742666,2742661,Home Visits Optical Assistant,Lincolnshire,Specsavers,Specsavers,Annual,Annual,0.991
+LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2742666,2742664,Home Visits Optical Assistant,Lincolnshire,Specsavers,Specsavers,Annual,Annual,0.990
+LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2742670,2742659,Home Visits Optical Assistant,Lincolnshire,Specsavers,Specsavers,Annual,Annual,0.990
+LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2742670,2742661,Home Visits Optical Assistant,Lincolnshire,Specsavers,Specsavers,Annual,Annual,0.990
+LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2742670,2742664,Home Visits Optical Assistant,Lincolnshire,Specsavers,Specsavers,Annual,Annual,0.991
+LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2742670,2742666,Home Visits Optical Assistant,Lincolnshire,Specsavers,Specsavers,Annual,Annual,0.990
+LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2742679,2742659,Home Visits Optical Assistant,Lincolnshire,Specsavers,Specsavers,Annual,Annual,0.990
+LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2742679,2742661,Home Visits Optical Assistant,Lincolnshire,Specsavers,Specsavers,Annual,Annual,0.991
+LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2742679,2742664,Home Visits Optical Assistant,Lincolnshire,Specsavers,Specsavers,Annual,Annual,0.990
+LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2742679,2742666,Home Visits Optical Assistant,Lincolnshire,Specsavers,Specsavers,Annual,Annual,0.991
+LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2742679,2742670,Home Visits Optical Assistant,Lincolnshire,Specsavers,Specsavers,Annual,Annual,0.990
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2728923,2728904,Home Visits Optical Assistant,London,Specsavers,Specsavers,Annual,Annual,0.990
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2728930,2728904,Home Visits Optical Assistant,London,Specsavers,Specsavers,Annual,Annual,0.990
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2728930,2728923,Home Visits Optical Assistant,London,Specsavers,Specsavers,Annual,Annual,0.991
@@ -3478,12 +3473,12 @@ LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar descript
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2665614,2665597,Home Visits Optical Assistant,Norfolk,Specsavers,Specsavers,27000.00 | 27000.00 | Annual,27000.00 | 27000.00 | Annual,0.989
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2665614,2665598,Home Visits Optical Assistant,Norfolk,Specsavers,Specsavers,27000.00 | 27000.00 | Annual,27000.00 | 27000.00 | Annual,0.989
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2665614,2665608,Home Visits Optical Assistant,Norfolk,Specsavers,Specsavers,27000.00 | 27000.00 | Annual,27000.00 | 27000.00 | Annual,0.991
-LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2665603,2723312,Home Visits Optical Assistant,Suffolk,Specsavers,Specsavers,27000.00 | 27000.00 | Annual,27000.00 | 27000.00 | Annual,0.989
+LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2665603,2743219,Home Visits Optical Assistant,Suffolk,Specsavers,Specsavers,27000.00 | 27000.00 | Annual,27000.00 | 27000.00 | Annual,0.989
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2665615,2665603,Home Visits Optical Assistant,Suffolk,Specsavers,Specsavers,27000.00 | 27000.00 | Annual,27000.00 | 27000.00 | Annual,0.989
-LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2665615,2723312,Home Visits Optical Assistant,Suffolk,Specsavers,Specsavers,27000.00 | 27000.00 | Annual,27000.00 | 27000.00 | Annual,0.992
+LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2665615,2743219,Home Visits Optical Assistant,Suffolk,Specsavers,Specsavers,27000.00 | 27000.00 | Annual,27000.00 | 27000.00 | Annual,0.989
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2665629,2665603,Home Visits Optical Assistant,Suffolk,Specsavers,Specsavers,27000.00 | 27000.00 | Annual,27000.00 | 27000.00 | Annual,0.988
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2665629,2665615,Home Visits Optical Assistant,Suffolk,Specsavers,Specsavers,27000.00 | 27000.00 | Annual,27000.00 | 27000.00 | Annual,0.989
-LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2665629,2723312,Home Visits Optical Assistant,Suffolk,Specsavers,Specsavers,27000.00 | 27000.00 | Annual,27000.00 | 27000.00 | Annual,0.989
+LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2665629,2743219,Home Visits Optical Assistant,Suffolk,Specsavers,Specsavers,27000.00 | 27000.00 | Annual,27000.00 | 27000.00 | Annual,0.989
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2670256,2670164,HR Business Partner - Employee Relations,Surrey,Reed,Reed,Annual,Annual,0.989
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,23643_225951615,2728860,HR Manager,Oxfordshire,Smurfit Westrock,Smurfit Westrock,Annual,Annual,0.992
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,23643_225937161,2650787,Hub Sortation Manager (Nights) 20:00 - 04:00 Mon to Fri,Staffordshire,Loom Talent,Loom Talent Limited,38000.00 | 40000.00 | Annual,38000.00 | 40000.00 | Annual,0.986
@@ -3790,7 +3785,7 @@ LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar descript
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2641528,2641558,Law Lecturer,Yorkshire,Reed,Reed,25.00 | 25.00 | Hourly,25.00 | 25.00 | Hourly,0.985
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2641531,2641528,Law Lecturer,Yorkshire,Reed,Reed,25.00 | 25.00 | Hourly,25.00 | 25.00 | Hourly,0.986
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2641531,2641558,Law Lecturer,Yorkshire,Reed,Reed,25.00 | 25.00 | Hourly,25.00 | 25.00 | Hourly,0.985
-LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2718758,2718806,Lead Complaints Handler,Surrey,ARC,ARC,45000.00 | 45000.00 | Annual,45000.00 | 45000.00 | Annual,0.992
+LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2740531,2740530,Lead Complaints Handler,Surrey,ARC,ARC,45000.00 | 45000.00 | Annual,45000.00 | 45000.00 | Annual,0.991
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2653396,2653395,Learning Support Assistant,Cheshire,Reed,Reed,Annual,Annual,0.990
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2653397,2653395,Learning Support Assistant,Cheshire,Reed,Reed,Annual,Annual,0.989
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2653397,2653396,Learning Support Assistant,Cheshire,Reed,Reed,Annual,Annual,0.989
@@ -3816,7 +3811,7 @@ LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar descript
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2645010,2645005,Learning Support Assistant,Yorkshire,Reed,Reed,Annual,Annual,0.989
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,23643_225944578,2667593,Lecturer in Childcare,Yorkshire,RNN Group,RNN Group,34660.00 | 34660.00 | Annual,34660.00 | 34660.00 | Annual,0.974
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2644426,2644424,Legal Assistant - Commercial Property,Wiltshire,360 Recruitment,360 Recruitment,Annual,Annual,0.990
-LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2723485,2723484,Lettings Manager,Tyne And Wear,Sequence HQ,Sequence HQ,Annual,Annual,0.988
+LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2743280,2743279,Lettings Manager,Tyne And Wear,Sequence HQ,Sequence HQ,Annual,Annual,0.988
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2577407,2577385,Level 3 Early Years Practitioner,Yorkshire,Reed,Reed,Annual,Annual,0.980
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,23643_225942527,2662463,Level 3 Early Years Practitioner (Full-Time Nursery Role),London,Tradewind Recruitment,Tradewind Recruitment,27000.00 | 34000.00 | Annual,27000.00 | 34000.00 | Annual,0.994
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2680855,2680852,Level 3 Nursery Assistant,Lancashire,Reed,Reed,Annual,Annual,0.991
@@ -3838,7 +3833,7 @@ LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar descript
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2738683,2738682,Managing Director,Lancashire,Aston Charles Ltd,Aston Charles Ltd,Annual,Annual,0.987
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,23643_225940014,2717670,Marketing Assistant,Yorkshire,Get-Recruited (UK) Ltd,Get Recruited (UK) Ltd,30000.00 | 30000.00 | Annual,30000.00 | 30000.00 | Annual,0.993
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,23643_225946091,2731138,Marketing Coordinator,Somerset,Office Angels,Office Angels,30000.00 | 40000.00 | Annual,30000.00 | 40000.00 | Annual,0.990
-LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2719863,2721410,Marketing Manager,Yorkshire,Hays Specialist Recruitment Limited,Hays Specialist Recruitment Limited,Annual,Annual,0.988
+LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2741838,2741436,Marketing Manager,Yorkshire,Hays Specialist Recruitment Limited,Hays Specialist Recruitment Limited,Annual,Annual,0.986
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,23643_225944333,2666877,Maths Teacher,Cheshire,Academics,Academics,170.00 | 230.00 | Daily,170.00 | 230.00 | Daily,0.910
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2675251,2675220,Maths Teacher,Surrey,Academics,Academics,Annual,Annual,0.971
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2695499,2725151,Maths Teacher,West Midlands,The Education Network Birmingham,The Education Network Birmingham,Annual,Annual,0.872
@@ -4022,7 +4017,7 @@ LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar descript
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2694004,2711184,Occupational Therapist - Band 5,Wiltshire,HCRG Care Group,HCRG Care Group,Annual,Annual,0.927
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,23643_225956926,2709650,Ocean Export Operator,Essex,DivalentineCalver Recruitment,DivalentineCalver Recruitment Ltd,35000.00 | 40000.00 | Annual,35000.00 | 40000.00 | Annual,0.989
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,23643_225950262,2679709,OPAL Play Coordinator,Norfolk,Sapientia Education Trust,Sapientia Education Trust,26016.00 | 26847.00 | Annual,26016.00 | 26847.00 | Annual,0.992
-LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2716238,2716237,Optical Assistant,Surrey,Specsavers,Specsavers,Annual,Annual,0.933
+LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2739241,2739240,Optical Assistant,Surrey,Specsavers,Specsavers,Annual,Annual,0.933
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2728937,2728936,Optometrist,Cambridgeshire,Specsavers,Specsavers,65000.00 | 65000.00 | Annual,65000.00 | 65000.00 | Annual,0.911
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,1402269876,1402269961,Optometrist,County Durham,Vision Express,Vision Express,Annual,Annual,0.919
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,1402269416,1402269899,Optometrist,Dyfed,Vision Express,Vision Express,Annual,Annual,0.926
@@ -4050,8 +4045,11 @@ LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar descript
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,1402269913,1402269905,Optometrist,Somerset,Vision Express,Vision Express,Annual,Annual,0.931
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,1402269914,1402269905,Optometrist,Somerset,Vision Express,Vision Express,Annual,Annual,0.930
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,1402269914,1402269913,Optometrist,Somerset,Vision Express,Vision Express,Annual,Annual,0.982
-LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2717760,2717758,Optometrist,Surrey,Specsavers,Specsavers,70000.00 | 70000.00 | Annual,70000.00 | 70000.00 | Annual,0.982
+LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2739254,2739250,Optometrist,Surrey,Specsavers,Specsavers,70000.00 | 70000.00 | Annual,70000.00 | 70000.00 | Annual,0.981
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,1402269650,1402269927,Optometrist,Sussex,Vision Express,Vision Express,Annual,Annual,0.934
+LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2684398,2743497,Optometrist,Tyne And Wear,ASDA,ASDA,Annual,Annual,0.977
+LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2684398,2743501,Optometrist,Tyne And Wear,ASDA,ASDA,Annual,Annual,0.979
+LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2743501,2743497,Optometrist,Tyne And Wear,ASDA,ASDA,Annual,Annual,0.990
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,1402269194,1402269525,Optometrist,Yorkshire,Vivid Optical,Vivid Optical,Annual,Annual,0.870
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,1402269174,1402269470,"Optometrist Opportunity Exeter!/ Independent Practice / £65,000+!",Devon,Vivid Optical,Vivid Optical,Annual,Annual,0.989
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,23643_225944215,23643_225944338,Outbound Sales Representative - Remote,Yorkshire,Pertemps SSDC DDT,Pertemps SSDC DDT,25500.00 | 25500.00 | Annual,25500.00 | 25500.00 | Annual,0.983
@@ -4137,7 +4135,8 @@ LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar descript
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2654089,2733083,People Business Partner,Yorkshire,Impact Food Group,Impact Food Group,Annual,Annual,0.991
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2699356,2699355,Performance Marketing Manager,Kent,Reed,Reed,Annual,Annual,0.986
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2700721,2736128,Peripatetic Nurse RGN,Sussex,Barchester Healthcare,Barchester Healthcare,Annual,Annual,0.984
-LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2727288,2727284,Pharmacy Manager,Lincolnshire,WM Morrisons,WM Morrisons,Annual,Annual,0.992
+LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2737233,2743494,Pharmacist - 30 hours,Wiltshire,ASDA,ASDA,Annual,Annual,0.980
+LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2743456,2743453,Pharmacy Manager,Lincolnshire,WM Morrisons,WM Morrisons,Annual,Annual,0.993
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2733553,2733552,Pharmacy Technician,Somerset,HCRG Care Group,HCRG Care Group,100000.00 | 100000.00 | Annual,100000.00 | 100000.00 | Annual,0.906
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2738462,2738461,Phlebotomist,Yorkshire,Randox Laboratories,Randox Laboratories,Annual,Annual,0.993
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2738465,2738461,Phlebotomist,Yorkshire,Randox Laboratories,Randox Laboratories,Annual,Annual,0.993
@@ -4164,6 +4163,7 @@ LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar descript
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2708452,2727746,Polish Speaking Customer Sales Consultant,London,Calibre Candidates,Calibre Candidates,Annual,Annual,0.986
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,23643_225927778,2617054,Positive Connections Mentor,Sussex,Academics,Academics,141.00 | 141.00 | Daily,141.00 | 141.00 | Daily,0.984
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,23643_225945955,2735866,Practice Accountant,London,French Selection,French Selection UK,50000.00 | 50000.00 | Annual,50000.00 | 50000.00 | Annual,0.960
+LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2731809,2743522,Practice Manager,Kent,ASDA,ASDA,Annual,Annual,0.987
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2625754,2731882,Practice Manager,Sussex,ASDA,ASDA,Annual,Annual,0.987
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2668259,2668332,Primary - HLTA,Kent,Reed,Reed,Annual,Annual,0.979
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2668259,2668333,Primary - HLTA,Kent,Reed,Reed,Annual,Annual,0.979
@@ -4271,6 +4271,7 @@ LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar descript
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2714462,2710977,Property Manager,Essex,Kings Permanent Recruitment for Estate Agents & Financial Services Professionals,Kings Permanent Recruitment for Estate Agents & Financial Services Professionals,30000.00 | 30000.00 | Annual,30000.00 | 30000.00 | Annual,0.988
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2714462,2710978,Property Manager,Essex,Kings Permanent Recruitment for Estate Agents & Financial Services Professionals,Kings Permanent Recruitment for Estate Agents & Financial Services Professionals,30000.00 | 30000.00 | Annual,30000.00 | 30000.00 | Annual,0.987
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,23643_225946053,2669179,Property Manager,London,Dove & Hawk,Dove & Hawk,30000.00 | 40000.00 | Annual,30000.00 | 40000.00 | Annual,0.980
+LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,23643_225954460,23643_225963977,Property Surveyor,Gloucestershire,Build Recruitment,Build Recruitment,28.00 | 33.00 | Hourly,28.00 | 33.00 | Hourly,0.980
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,23643_225940199,23643_225950457,QTS Primary Teacher - SUPPLY,Lincolnshire,Aspire People,Aspire People,140.00 | 180.00 | Daily,140.00 | 180.00 | Daily,0.984
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2652329,2652328,QTS Primary Teacher - SUPPLY,Lincolnshire,Aspire People Limited,Aspire People Limited,Annual,Annual,0.984
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2655588,2652328,QTS Primary Teacher - SUPPLY,Lincolnshire,Aspire People Limited,Aspire People Limited,Annual,Annual,0.983
@@ -4310,31 +4311,35 @@ LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar descript
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2680921,2680916,Reception/Year 1 Teaching Assistant,Lancashire,Reed,Reed,Annual,Annual,0.990
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,23643_225917781,2593781,Regional Operations Manager,West Midlands,SF Partners,SF Partners,50000.00 | 55000.00 | Annual,50000.00 | 55000.00 | Annual,0.994
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2728326,2730171,Registered General Nurse / RGN,Cambridgeshire,PROXYCARE LIMITED,PROXYCARE LIMITED,Annual,Annual,0.985
-LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2723039,2738381,Registered General Nurse / RGN,Northamptonshire,PROXYCARE LIMITED,PROXYCARE LIMITED,Annual,Annual,0.985
+LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2738381,2742956,Registered General Nurse / RGN,Northamptonshire,PROXYCARE LIMITED,PROXYCARE LIMITED,Annual,Annual,0.986
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2728327,2730175,Registered Mental Health Nurse/RMN,Cambridgeshire,PROXYCARE LIMITED,PROXYCARE LIMITED,Annual,Annual,0.986
-LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2645182,2722889,Registered Mental Health Nurse/RMN,Northamptonshire,PROXYCARE LIMITED,PROXYCARE LIMITED,Annual,Annual,0.986
-LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2722814,2722804,Registered Nurse,Northumberland,Akari Care,Akari Care,Annual,Annual,0.989
+LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2645182,2742837,Registered Mental Health Nurse/RMN,Northamptonshire,PROXYCARE LIMITED,PROXYCARE LIMITED,Annual,Annual,0.986
+LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2742912,2742902,Registered Nurse,Northumberland,Akari Care,Akari Care,Annual,Annual,0.987
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,23643_225892854,23643_225893024,Registered Nurse,Sussex,Nurseplus UK Ltd,Nurseplus UK Ltd,22.00 | 37.50 | Hourly,22.00 | 37.50 | Hourly,0.989
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,23643_225892910,23643_225892854,Registered Nurse,Sussex,Nurseplus UK Ltd,Nurseplus UK Ltd,22.00 | 37.50 | Hourly,22.00 | 37.50 | Hourly,0.991
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,23643_225892910,23643_225893024,Registered Nurse,Sussex,Nurseplus UK Ltd,Nurseplus UK Ltd,22.00 | 37.50 | Hourly,22.00 | 37.50 | Hourly,0.990
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2633872,2738195,Registered Nurse,Sussex,Caring Homes Group,Caring Homes Group,Hourly,Hourly,0.958
-LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2722807,2729122,Registered Nurse,Tyne And Wear,Akari Care,Akari Care,Annual,Annual,0.987
-LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2722807,2737141,Registered Nurse,Tyne And Wear,Akari Care,Akari Care,Annual,Annual,0.988
-LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2722808,2722807,Registered Nurse,Tyne And Wear,Akari Care,Akari Care,Annual,Annual,0.985
-LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2722808,2729122,Registered Nurse,Tyne And Wear,Akari Care,Akari Care,Annual,Annual,0.987
-LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2722808,2737141,Registered Nurse,Tyne And Wear,Akari Care,Akari Care,Annual,Annual,0.989
-LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2722810,2722807,Registered Nurse,Tyne And Wear,Akari Care,Akari Care,Annual,Annual,0.986
-LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2722810,2722808,Registered Nurse,Tyne And Wear,Akari Care,Akari Care,Annual,Annual,0.988
-LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2722810,2729122,Registered Nurse,Tyne And Wear,Akari Care,Akari Care,Annual,Annual,0.987
-LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2722810,2737141,Registered Nurse,Tyne And Wear,Akari Care,Akari Care,Annual,Annual,0.987
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2729122,2737141,Registered Nurse,Tyne And Wear,Akari Care,Akari Care,Annual,Annual,0.986
+LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2729122,2742905,Registered Nurse,Tyne And Wear,Akari Care,Akari Care,Annual,Annual,0.988
+LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2729122,2742906,Registered Nurse,Tyne And Wear,Akari Care,Akari Care,Annual,Annual,0.986
+LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2729122,2742908,Registered Nurse,Tyne And Wear,Akari Care,Akari Care,Annual,Annual,0.986
+LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2737141,2742905,Registered Nurse,Tyne And Wear,Akari Care,Akari Care,Annual,Annual,0.986
+LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2737141,2742906,Registered Nurse,Tyne And Wear,Akari Care,Akari Care,Annual,Annual,0.986
+LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2737141,2742908,Registered Nurse,Tyne And Wear,Akari Care,Akari Care,Annual,Annual,0.987
+LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2742906,2742905,Registered Nurse,Tyne And Wear,Akari Care,Akari Care,Annual,Annual,0.988
+LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2742908,2742905,Registered Nurse,Tyne And Wear,Akari Care,Akari Care,Annual,Annual,0.987
+LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2742908,2742906,Registered Nurse,Tyne And Wear,Akari Care,Akari Care,Annual,Annual,0.989
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2661426,2727021,Registered Nurse RGN - Bank - Care Home,Angus,Barchester Healthcare,Barchester Healthcare,Annual,Annual,0.988
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2693137,2731066,Registered Nurse RGN - Bank - Care Home,Hampshire,Barchester Healthcare,Barchester Healthcare,Annual,Annual,0.985
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2693137,2736167,Registered Nurse RGN - Bank - Care Home,Hampshire,Barchester Healthcare,Barchester Healthcare,Annual,Annual,0.982
+LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2693137,2741444,Registered Nurse RGN - Bank - Care Home,Hampshire,Barchester Healthcare,Barchester Healthcare,Annual,Annual,0.984
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2693138,2693137,Registered Nurse RGN - Bank - Care Home,Hampshire,Barchester Healthcare,Barchester Healthcare,Annual,Annual,0.970
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2693138,2731066,Registered Nurse RGN - Bank - Care Home,Hampshire,Barchester Healthcare,Barchester Healthcare,Annual,Annual,0.971
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2693138,2736167,Registered Nurse RGN - Bank - Care Home,Hampshire,Barchester Healthcare,Barchester Healthcare,Annual,Annual,0.970
+LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2693138,2741444,Registered Nurse RGN - Bank - Care Home,Hampshire,Barchester Healthcare,Barchester Healthcare,Annual,Annual,0.968
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2731066,2736167,Registered Nurse RGN - Bank - Care Home,Hampshire,Barchester Healthcare,Barchester Healthcare,Annual,Annual,0.982
+LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2731066,2741444,Registered Nurse RGN - Bank - Care Home,Hampshire,Barchester Healthcare,Barchester Healthcare,Annual,Annual,0.983
+LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2736167,2741444,Registered Nurse RGN - Bank - Care Home,Hampshire,Barchester Healthcare,Barchester Healthcare,Annual,Annual,0.984
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2665415,2642183,Registered Nurse RGN - Bank - Care Home,Kent,Barchester Healthcare,Barchester Healthcare,Annual,Annual,0.986
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2700719,2642183,Registered Nurse RGN - Bank - Care Home,Kent,Barchester Healthcare,Barchester Healthcare,Annual,Annual,0.984
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2700719,2665415,Registered Nurse RGN - Bank - Care Home,Kent,Barchester Healthcare,Barchester Healthcare,Annual,Annual,0.983
@@ -4342,23 +4347,23 @@ LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar descript
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2686717,2651705,Registered Nurse RGN - Bank - Care Home,Lancashire,Barchester Healthcare,Barchester Healthcare,Annual,Annual,0.984
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2686717,2734981,Registered Nurse RGN - Bank - Care Home,Lancashire,Barchester Healthcare,Barchester Healthcare,Annual,Annual,0.986
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2642212,2731832,Registered Nurse RGN - Bank - Care Home,London,Barchester Healthcare,Barchester Healthcare,Annual,Annual,0.985
-LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2642194,2724300,Registered Nurse RGN - Bank - Care Home,Sussex,Barchester Healthcare,Barchester Healthcare,Annual,Annual,0.967
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2642194,2727712,Registered Nurse RGN - Bank - Care Home,Sussex,Barchester Healthcare,Barchester Healthcare,Annual,Annual,0.985
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2642194,2736083,Registered Nurse RGN - Bank - Care Home,Sussex,Barchester Healthcare,Barchester Healthcare,Annual,Annual,0.985
-LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2724300,2727712,Registered Nurse RGN - Bank - Care Home,Sussex,Barchester Healthcare,Barchester Healthcare,Annual,Annual,0.967
-LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2724300,2736083,Registered Nurse RGN - Bank - Care Home,Sussex,Barchester Healthcare,Barchester Healthcare,Annual,Annual,0.968
+LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2642194,2743689,Registered Nurse RGN - Bank - Care Home,Sussex,Barchester Healthcare,Barchester Healthcare,Annual,Annual,0.967
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2727712,2736083,Registered Nurse RGN - Bank - Care Home,Sussex,Barchester Healthcare,Barchester Healthcare,Annual,Annual,0.985
+LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2727712,2743689,Registered Nurse RGN - Bank - Care Home,Sussex,Barchester Healthcare,Barchester Healthcare,Annual,Annual,0.969
+LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2736083,2743689,Registered Nurse RGN - Bank - Care Home,Sussex,Barchester Healthcare,Barchester Healthcare,Annual,Annual,0.970
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2694435,2659795,Registered Nurse RGN - Bank - Care Home,Warwickshire,Barchester Healthcare,Barchester Healthcare,Annual,Annual,0.984
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2688176,2736204,Registered Nurse RGN - Bank - Care Home,Yorkshire,Barchester Healthcare,Barchester Healthcare,Annual,Annual,0.984
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2691650,2688176,Registered Nurse RGN - Bank - Care Home,Yorkshire,Barchester Healthcare,Barchester Healthcare,Annual,Annual,0.970
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2691650,2736204,Registered Nurse RGN - Bank - Care Home,Yorkshire,Barchester Healthcare,Barchester Healthcare,Annual,Annual,0.970
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2700705,2727013,Registered Nurse RGN - Care Home,Somerset,Barchester Healthcare,Barchester Healthcare,Annual,Annual,0.877
-LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2635523,2724296,Registered Nurse RGN - Care Home,Sussex,Barchester Healthcare,Barchester Healthcare,Annual,Annual,0.985
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2635523,2728202,Registered Nurse RGN - Care Home,Sussex,Barchester Healthcare,Barchester Healthcare,Annual,Annual,0.982
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2635523,2736114,Registered Nurse RGN - Care Home,Sussex,Barchester Healthcare,Barchester Healthcare,Annual,Annual,0.984
-LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2724296,2728202,Registered Nurse RGN - Care Home,Sussex,Barchester Healthcare,Barchester Healthcare,Annual,Annual,0.984
-LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2724296,2736114,Registered Nurse RGN - Care Home,Sussex,Barchester Healthcare,Barchester Healthcare,Annual,Annual,0.984
+LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2635523,2743685,Registered Nurse RGN - Care Home,Sussex,Barchester Healthcare,Barchester Healthcare,Annual,Annual,0.984
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2728202,2736114,Registered Nurse RGN - Care Home,Sussex,Barchester Healthcare,Barchester Healthcare,Annual,Annual,0.982
+LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2728202,2743685,Registered Nurse RGN - Care Home,Sussex,Barchester Healthcare,Barchester Healthcare,Annual,Annual,0.983
+LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2736114,2743685,Registered Nurse RGN - Care Home,Sussex,Barchester Healthcare,Barchester Healthcare,Annual,Annual,0.983
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2689975,2666190,Registered Nurse RGN - Care Home,Yorkshire,Barchester Healthcare,Barchester Healthcare,Annual,Annual,0.948
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2581310,2581311,Religious Studies Teacher,Berkshire,Reed,Reed,Annual,Annual,0.970
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2581310,2581314,Religious Studies Teacher,Berkshire,Reed,Reed,Annual,Annual,0.972
@@ -4370,7 +4375,7 @@ LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar descript
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2648192,2648450,Remote Paraplanner,Yorkshire,Recruit UK,Recruit UK,38000.00 | 45000.00 | Annual,38000.00 | 45000.00 | Annual,0.984
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2648450,2648431,Remote Paraplanner,Yorkshire,Recruit UK,Recruit UK,38000.00 | 45000.00 | Annual,38000.00 | 45000.00 | Annual,0.986
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2725786,2725855,Report Writer - Financial Planning,Aberdeenshire,JohnstonGreer,JohnstonGreer,34000.00 | 38000.00 | Annual,34000.00 | 38000.00 | Annual,0.982
-LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2718111,2733645,Residential Conveyancer,Cambridgeshire,G2 Legal Limited,G2 Legal Limited,Annual,Annual,0.983
+LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2733645,2740378,Residential Conveyancer,Cambridgeshire,G2 Legal Limited,G2 Legal Limited,Annual,Annual,0.985
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2725237,2729457,Residential Conveyancer,Nottinghamshire,G2 Legal Limited,G2 Legal Limited,Annual,Annual,0.983
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2726099,2726095,Residential Conveyancing Solicitor or Fee Earner,Yorkshire,Reed,Reed,Annual,Annual,0.979
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2628860,2628858,Residential Property Solicitor - Top 60 Firm,Cambridgeshire,Reed,Reed,Annual,Annual,0.988
@@ -4462,7 +4467,7 @@ LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar descript
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,23643_225948946,2734803,Sales Ledger Assistant,Essex,Harrods Aviation,Harrods Aviation,33500.00 | 33500.00 | Annual,33500.00 | 33500.00 | Annual,0.986
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2656014,2605140,Sales Negotiator,Essex,Bairstow Eves,Bairstow Eves,Annual,Annual,0.944
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2684620,2604972,Sales Negotiator,Kent,Alan de Maid,Alan de Maid,Annual,Annual,0.940
-LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2628040,2723482,Sales Negotiator,Yorkshire,William H Brown,William H Brown,Annual,Annual,0.988
+LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2628040,2743277,Sales Negotiator,Yorkshire,William H Brown,William H Brown,Annual,Annual,0.988
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,20279_65394-09e63feb7e221c154d97bf7664d9bb2c,20279_65394-384f4a71c57806e7b2bed2fcf0173b24,Sales Operator - Uncapped Commission,County Durham,EE,EE,Annual,Annual,0.990
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,20279_65394-09e63feb7e221c154d97bf7664d9bb2c,20279_65394-788094196fc3df47e157b4b788e7530e,Sales Operator - Uncapped Commission,County Durham,EE,EE,Annual,Annual,0.991
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,20279_65394-09e63feb7e221c154d97bf7664d9bb2c,20279_65394-9fcb545db1191a2515a3f9cb451d8b8b,Sales Operator - Uncapped Commission,County Durham,EE,EE,Annual,Annual,0.990
@@ -4742,7 +4747,6 @@ LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar descript
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,23643_225941308,2659904,Senior Transport Planner,Suffolk,Penguin Recruitment,Penguin Recruitment Ltd,35000.00 | 45000.00 | Annual,35000.00 | 45000.00 | Annual,0.987
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2695297,2729100,Service Operations Manager,Essex,Reed,Reed,60000.00 | 60000.00 | Annual,60000.00 | 60000.00 | Annual,0.994
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2702870,23643_225954583,Service Supervisor,Essex,Medstrom Ltd,Medstrom,Annual,Annual,0.994
-LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2715618,2715616,Sessional Supported Housing Support Worker,Sussex,YMCA Downslink Group,YMCA Downslink Group,Annual,Annual,0.880
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,23643_225934576,2644821,SHEQ Co-ordinator,Yorkshire,Bulkhaul,Bulkhaul,Annual,Annual,0.994
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,23643_225948021,2674600,Site Assistant/Caretaker,Lincolnshire,Tradewind Recruitment,Tradewind Recruitment,15.00 | 17.00 | Hourly,15.00 | 17.00 | Hourly,0.977
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2552666,2552665,SME Account Handler,Shropshire,NJR Recruitment,NJR Recruitment,32000.00 | 40000.00 | Annual,32000.00 | 40000.00 | Annual,0.993
@@ -4790,7 +4794,7 @@ LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar descript
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,SOCAnalystProgramme020054,SOCAnalystProgramme020031,SOC Analyst Programme,Yorkshire,Newto Training,Newto Training,Annual,Annual,0.990
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,SOCAnalystProgramme020054,SOCAnalystProgramme020037,SOC Analyst Programme,Yorkshire,Newto Training,Newto Training,Annual,Annual,0.990
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,SOCAnalystProgramme020054,SOCAnalystProgramme020048,SOC Analyst Programme,Yorkshire,Newto Training,Newto Training,Annual,Annual,0.988
-LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2717318,2717317,Social Media Assistant Trainee.,London,Netcom Online Learning,Netcom Online Learning,Annual,Annual,0.986
+LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2740023,2740022,Social Media Assistant Trainee.,London,Netcom Online Learning,Netcom Online Learning,Annual,Annual,0.985
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2600159,2600158,Sociology/Criminology Teacher,Kent,Reed,Reed,Annual,Annual,0.990
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2600157,2600156,Sociology/Criminology Teacher,Sussex,Reed,Reed,Annual,Annual,0.989
 LIKELY_DUPLICATE,same title/location/advertiser + salary + very similar description,2600160,2600156,Sociology/Criminology Teacher,Sussex,Reed,Reed,Annual,Annual,0.989
