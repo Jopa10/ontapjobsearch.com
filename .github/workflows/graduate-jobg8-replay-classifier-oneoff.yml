@@ -6,7 +6,6 @@ on:
 permissions:
   contents: read
   actions: read
-  id-token: write
 jobs:
   audit:
     if: github.ref == 'refs/heads/audit/whatjobs-xml-taxonomy-20261228'
@@ -23,21 +22,12 @@ jobs:
           run-id: 52248394942
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}/verified-master
-      - name: Configure existing archive access
-        continue-on-error: true
-        uses: aws-actions/configure-aws-credentials@v6
-        with:
-          role-to-assume: arn:aws:iam::179402568934:role/OntapJobG8ArchiveGitHubRole
-          aws-region: eu-west-2
-          retry-max-attempts: 2
-      - name: Restore archive or obtain current feed
+      - name: Read current feed
         env:
           JOBG8_FEED_URL: ${{ secrets.JOBG8_FEED_URL }}
         run: |
           set -euo pipefail
-          if ! aws s3api get-object --bucket ontap-jobg8-archive-179402568934-eu-west-2-an --key jobg8/raw/2026-12-28.zip "$RUNNER_TEMP/jobg8.zip" >/dev/null 2>&1; then
-            curl --fail --silent --show-error --location --connect-timeout 30 --max-time 180 "$JOBG8_FEED_URL" --output "$RUNNER_TEMP/jobg8.zip"
-          fi
+          curl --fail --silent --show-error --location --connect-timeout 30 --max-time 180 "$JOBG8_FEED_URL" --output "$RUNNER_TEMP/jobg8.zip"
           test -s "$RUNNER_TEMP/jobg8.zip"
       - run: python -m pip install pandas openpyxl
       - name: Screen titles and full descriptions against today's ledger
@@ -66,7 +56,8 @@ jobs:
           title_signal=re.compile(r"\b(?:graduate|graduates|grad|junior|trainee|apprentice(?:ship)?|entry[\s-]*level|early[\s-]*career|intern(?:ship)?)\b",re.I)
           desc_signal=re.compile(r"\b(?:graduate(?:s)?|grad scheme|degree[- ]educated|degree (?:in|level|qualified)|entry[\s-]*level|early[\s-]*career|newly qualified|no (?:prior |previous |relevant )?experience (?:is )?(?:necessary|required|needed)|without (?:prior |previous )?experience|first (?:career|role|job|step)|school leaver|university leaver|trainee|apprentice(?:ship)?)\b",re.I)
 
-          from scripts import finance_accounts_pipeline as fin, legal_assistant_pipeline as leg, marketing_pipeline as mkt
+
+          from scripts import finance_accounts_pipeline as fin, legal_assistant_pipeline as leg, marketing_pipeline as mkt, service_admin_pipeline_core as admin
           from scripts.shared_family_selection import family_candidate_decision
           from scripts.jobg8_family_discovery import load_geo_lookups, ontap_region, norm
           from scripts.customer_sales_production_refine import load_location_lookup, location_conflict
@@ -87,6 +78,8 @@ jobs:
                   else:
                       for child in children: flatten(child,path+[child.tag.rsplit("}",1)[-1]])
               for c in job: flatten(c,["Job",c.tag.rsplit("}",1)[-1]])
+              for col in admin.COL.values(): row.setdefault(col,"")
+              for col in ("/Job/SalaryMinimum","/Job/SalaryMaximum","/Job/SalaryPeriod","/Job/SalaryCurrency","/Job/SalaryAdditional","/Job/SalaryText"): row.setdefault(col,"")
               r=pd.Series(row)
               area=norm(row.get("/Job/Area",""))
               location=norm(row.get("/Job/Location",""))
