@@ -1229,8 +1229,9 @@ def extract_salary_from_description(raw_description: Any) -> str:
     # Recover annual salary headings without a period (including k shorthand).
     # Currency, plausible annual amounts and a salary-shaped line are required;
     # budgets, turnover, project values and small benefit amounts are not pay.
-    annual_amount = r"£\s*(?:\d{1,3}(?:,\d{3})+(?:\.\d{1,2})?|\d{5,6}(?:\.\d{1,2})?|\d{2,3}(?:\.\d{1,2})?k)(?![\w\d,.])"
+    annual_amount = r"£\s*(?:\d{1,3}(?:,\d{3})+(?:\.\d{1,2})?|\d{5,6}(?:\.\d{1,2})?|\d{2,3}(?:\.\d{1,2})?k)(?![\w\d]|[,.]\d)"
     annual_range = rf"{annual_amount}(?:\s*(?:-|–|—|to)\s*{annual_amount.replace('£', '£?')})?"
+    bound_pattern = r"\b(up\s+to|starting\s+(?:at|from)|from|at\s+least)\s*$"
     for line in cleaned.splitlines():
         if re.search(r"\b(?:budget|turnover|revenue|project\s+value|portfolio|sales\s+target|OTE|on.target.earnings)\b", line, re.IGNORECASE):
             continue
@@ -1241,17 +1242,31 @@ def extract_salary_from_description(raw_description: Any) -> str:
         suffix = line[found.end():].strip()
         salary_cue = re.search(r"\b(?:salary|pay|remuneration)\b", prefix, re.IGNORECASE)
         fte_cue = re.match(r"(?:FTE|pro[- ]?rata|full[- ]time equivalent)\b", suffix, re.IGNORECASE)
-        standalone = not prefix
+        bound = re.search(bound_pattern, prefix, re.IGNORECASE)
+        standalone = not prefix or (bound is not None and bound.start() == 0 and
+                                     bool(re.match(r"^(?:$|(?:per year|per annum|DOE|depending on experience|p\.?a\.?)(?:\b|$))", suffix, re.IGNORECASE)))
         if not (salary_cue or fte_cue or standalone):
             continue
         # Leave explicit monthly/daily/hourly phrases to the period-aware path.
         if re.match(r"(?:per\s+(?:hour|hr|day|week|month)|p/?h|hourly|daily|weekly|monthly)\b", suffix, re.IGNORECASE):
             continue
-        amounts = re.findall(r"([\d,]+(?:\.\d+)?)(k)?", found.group(), re.IGNORECASE)
+        # A salary heading sometimes loses its range delimiter during feed export.
+        # Only recover adjacent, explicitly GBP-denominated amounts when the
+        # heading labels salary and the second amount is followed by pay wording.
+        phrase_text = found.group()
+        adjacent = re.match(rf"\s+({annual_amount})(?=\s*(?:$|DOE\b|depending on experience\b|per year\b|per annum\b))", line[found.end():], re.IGNORECASE)
+        if salary_cue and adjacent and phrase_text.count("£") == 1 and not re.search(r"[-–—]|\bto\b", phrase_text):
+            phrase_text += adjacent.group(0)
+        amounts = re.findall(r"([\d,]+(?:\.\d+)?)(k)?", phrase_text, re.IGNORECASE)
         values = [float(n.replace(',', '')) * (1000 if k else 1) for n,k in amounts]
         if not all(10_000 <= n <= 1_000_000 for n in values):
             continue
+        if len(values) > 1 and values != sorted(values):
+            continue
         phrase = " - ".join(f"£{n:,.2f}".rstrip('0').rstrip('.') for n in values)
+        if len(values) == 1 and bound:
+            qualifier = "Up to" if bound.group(1).lower().startswith("up") else "From"
+            phrase = f"{qualifier} {phrase}"
         basis = f" ({fte_cue.group(0)})" if fte_cue else ""
         return f"{phrase} per year{basis}"
 
@@ -1295,6 +1310,9 @@ def extract_salary_from_description(raw_description: Any) -> str:
         return ""
 
     extracted = match.group(0).strip(" .;,:")
+    bound = re.search(bound_pattern, text[:match.start()], re.IGNORECASE)
+    if bound and not re.search(r"[-–—]|\bto\b|\b(?:plus|and|rising|increasing)\b", extracted, re.IGNORECASE):
+        extracted = ("Up to " if bound.group(1).lower().startswith("up") else "From ") + extracted
     extracted = re.sub(r"\s+", " ", extracted)
     extracted = re.sub(r"£\s+", "£", extracted)
     extracted = re.sub(r"((?:-|–|—|to)\s*)(\d[\d,.]*)", r"\1£\2", extracted)
@@ -1361,6 +1379,15 @@ def build_salary_details(row: pd.Series) -> tuple[str, str]:
     else:
         base = f"{'Up to ' if not mn and (explicit_period or row.get('/Job/SalaryIsCeiling')=='true') else ''}£{mn or mx}{period_text}"
 
+    # A matching advertised one-sided bound must not be relabelled as fixed
+    # pay simply because the supplier's numeric fields provide a single value.
+    if not (mn and mx and mn != mx) and not base.startswith("Up to "):
+        advertised = extract_salary_from_description(row.get(COL["description"]))
+        bound_match = re.fullmatch(r"(Up to|From) £([\d,]+(?:\.\d+)?) per (year|annum|hour|hr|day|week|month)", advertised, re.IGNORECASE)
+        if bound_match and re.fullmatch(r"[\d.]+", mn or mx):
+            advertised_period = {"annum": "year", "hr": "hour"}.get(bound_match.group(3).lower(), bound_match.group(3).lower())
+            if float(bound_match.group(2).replace(",", "")) == float(mn or mx) and period_text == f" per {advertised_period}":
+                base = f"{bound_match.group(1)} {base}"
     if additional:
         return fix_encoding(f"{base} ({additional})"), "structured"
     return fix_encoding(base), "structured"

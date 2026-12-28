@@ -191,3 +191,21 @@ test('unknown, estimated, ambiguous or conflicting visible salary is omitted; pe
     assert.equal(schema?.employmentType,undefined);
   }
 });
+
+test('salary description conflicts suppress only the salary markup', () => {
+  const fixed = { salary_text: '£35,000 per year', salary_min: '', salary_max: '', salary_period: 'Annual' };
+  for (const description of [
+    'Salary: up to £35,000 per annum.',
+    'Salary: from £35,000 per year.',
+    'Salary: £35,000 £40,000 depending on experience.',
+    'Salary: £32,000 per year.',
+  ]) {
+    const schema = buildJobPostingSchema(job({ ...fixed, description: description + '\n' + job().description }), 'https://example.com/jobs/job-1');
+    assert.ok(schema);
+    assert.equal(schema.baseSalary, undefined, description);
+  }
+  const range = buildJobPostingSchema(job({description: 'Salary: £25,000 - £28,000 DOE. Salary up to £28,000.\n' + job().description}), 'https://example.com/jobs/job-1');
+  assert.ok(range?.baseSalary);
+  const rounded = buildJobPostingSchema(job({...fixed, salary_text:'£23,529.57 per year', description: 'Salary: £23,529.57 per annum.\n' + job().description}), 'https://example.com/jobs/job-1');
+  assert.ok(rounded?.baseSalary);
+});
