@@ -8,54 +8,73 @@ permissions:
 jobs:
   read-firewall:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 8
     steps:
       - name: Install official Vercel CLI (isolated)
         run: |
           npm install --prefix "$RUNNER_TEMP/vercel-cli" --no-audit --no-fund vercel@69.4.0
-          "$RUNNER_TEMP/vercel-cli/node_modules/.bin/vercel" --version
-      - name: Match sampled WhatJobs traffic (aggregate only)
+      - name: Aggregate OpenAI SearchBot requests only
         env:
           VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
         shell: bash
         run: |
           set -euo pipefail
           python3 - <<'PY'
-          import os, subprocess, sys, json
+          import os, subprocess, json, sys
           from concurrent.futures import ThreadPoolExecutor
           token=os.environ.get("VERCEL_TOKEN","")
           if not token: sys.exit("Existing VERCEL_TOKEN unavailable")
           cli=os.path.join(os.environ["RUNNER_TEMP"],"vercel-cli","node_modules",".bin","vercel")
           base=[cli,"firewall","traffic","list","--scope","ontap1","--project","prj_sLI0SohbF03NrRFj6yZyuN8mOOZB","--token",token]
-          import hashlib, ipaddress, collections
-          sample=[["5eea00249d53deb520446b123283a26bf0b5d5b05ece51e77527a044dcefa0d4",10,"193103ddde7136f656e61d1bb8892b3f21190460adac256520eb442d32cfbaa7","21"],["6fed7a84e3ca1c30f4b2910cd3fabbef62506f4273c571301d41464ff55bc07b",11,"78d7d5de35e0c904718b0b8f59cf8a534cae0dfe824f62ab449780e885f17620","21"],["22c078c8ea4c4f94964dc24439fcd7c13e0c6c123c36484fb9e66a17e8e38b89",11,"5243783727e3cabab42272ee8f8d2019331db43e5eec1184862068ee0e889bb9","21"],["1a87f6836c1411b96f3ccd20ae53ad3165d6ada61cf0b40878682d13084622b9",11,"9af618f03eae3dc3db85a5c300c4acba73b24952d7f6b54103c1a0e9690d3705","21"],["df589f746bb6024d7cc5275b53f20564868bf47ec4064d18436648be83636f66",11,"feac8bd8bc68787b862bc610107cc1884da1b5c6f5c7d39efe172445f515250e","21"],["0630cffaf6005a7f2d24e5be51eff6e728878a8808f4b12ef6fa0614bd72cb06",10,"445c7985a0ef0212f7d17aba8b67456e3b5e591923c28e5546189cae4d6734d3","21"],["679c4f8db825fb5409ddd39052615026871208f6cfd3149a374a41f46c5594cd",13,"c2430be17aa68751379b7f177d09d4fe043c1550bdb3b18317622617054d9dbc","21"],["8312fe75f6185e0b4877df2e9715b5887c98b5fac67c45d5d2ccd22783542fef",37,"a96905d8cbf3c7f36a9468ef7a7a60c8d808a4518d386f5c362724b82a5faaf2","21"],["58e8d78a959a25ba8e0eaf537f67d2de9e472cac794272fae2778f31ea69c5c6",37,"973ac6c29efb0ae7786c504efcc38f7fd686192efc52333a478340973afb1db9","21"],["102efc707ed3625cf688c5ceb031db1056d5432880f1d5adb08949da21acd2a1",36,"4f6f52d85768971bbab15db0156d1fefd072d342ac058abc096f0da4726b9aea","22"],["91d3fda04eab4b4237fc5b2c4e5b34de920e4d9bd2219fbcd18ba77c09698975",11,"43b79f5db82b216116f9955fa2f74eaf89030773275a0034e354ea27396fc0fb","22"],["7f01eb733b51ade13d8e18c262792f5da4d836cdf8203b78fab95a6dfe58627e",11,"121fdeea4cef3a8ce1582f30e3152fd911348607a53ef5c943fe1fb6e6994b7a","22"],["d282b56e60333ac5b2e680dd516c719fc6aeae3ffc43efb0c6efd4dc90a30792",12,"a539ed6b78ffdee63192920b6fa5c21e2e93cf97137a4d63161ec4d229d4f847","22"]]
-          def call(args):
-              res=subprocess.run(base+args+["--limit","100","--json"],capture_output=True,text=True,timeout=40)
-              if res.returncode:return None
-              try:return json.loads(res.stdout or res.stderr)
-              except ValueError:return None
+          periods={"week":["2026-12-21","2026-12-28"],"prior":["2026-12-14","2026-12-21"],"baseline":["2026-11-30","2026-12-20"]}
+          regions=json.loads("{\"service-administrator-jobs\":[\"/west-yorkshire/service-administrator-jobs\",\"/south-yorkshire/service-administrator-jobs\",\"/north-yorkshire/service-administrator-jobs\",\"/north-east/service-administrator-jobs\",\"/london/service-administrator-jobs\",\"/london/central-service-administrator-jobs\",\"/london/north-service-administrator-jobs\",\"/london/east-service-administrator-jobs\",\"/london/south-service-administrator-jobs\",\"/london/west-service-administrator-jobs\",\"/hampshire/service-administrator-jobs\",\"/coventry-warwickshire/service-administrator-jobs\",\"/surrey/service-administrator-jobs\",\"/kent/service-administrator-jobs\",\"/sussex/service-administrator-jobs\",\"/job-search/east-yorkshire/service-administrator-jobs\",\"/job-search/northern-ireland-east/service-administrator-jobs\",\"/job-search/manchester-salford/service-administrator-jobs\",\"/job-search/oxfordshire/service-administrator-jobs\",\"/job-search/bristol-bath/service-administrator-jobs\",\"/job-search/essex/service-administrator-jobs\",\"/job-search/cambridgeshire/service-administrator-jobs\",\"/job-search/gloucestershire/service-administrator-jobs\",\"/job-search/dorset/service-administrator-jobs\",\"/job-search/devon/service-administrator-jobs\",\"/job-search/wiltshire/service-administrator-jobs\",\"/job-search/northamptonshire/service-administrator-jobs\",\"/job-search/berkshire/service-administrator-jobs\",\"/job-search/nottinghamshire/service-administrator-jobs\",\"/job-search/buckinghamshire/service-administrator-jobs\",\"/job-search/hertfordshire/service-administrator-jobs\",\"/job-search/staffordshire/service-administrator-jobs\",\"/job-search/norfolk/service-administrator-jobs\",\"/job-search/birmingham-solihull/service-administrator-jobs\",\"/job-search/greater-manchester-south/service-administrator-jobs\",\"/job-search/somerset/service-administrator-jobs\",\"/job-search/leicestershire/service-administrator-jobs\",\"/job-search/warrington-halton/service-administrator-jobs\",\"/job-search/cornwall/service-administrator-jobs\",\"/job-search/suffolk/service-administrator-jobs\",\"/job-search/derbyshire/service-administrator-jobs\",\"/job-search/cheshire-east/service-administrator-jobs\",\"/job-search/lincolnshire/service-administrator-jobs\",\"/job-search/merseyside-liverpool/service-administrator-jobs\",\"/job-search/shropshire/service-administrator-jobs\",\"/job-search/wigan-bolton/service-administrator-jobs\",\"/job-search/black-country/service-administrator-jobs\",\"/job-search/fife/service-administrator-jobs\",\"/job-search/cheshire-west/service-administrator-jobs\",\"/job-search/edinburgh-lothians/service-administrator-jobs\",\"/job-search/worcestershire/service-administrator-jobs\",\"/job-search/bedfordshire/service-administrator-jobs\",\"/job-search/cardiff-vale/service-administrator-jobs\",\"/job-search/north-scotland/service-administrator-jobs\",\"/job-search/tayside/service-administrator-jobs\",\"/job-search/south-wales-valleys/service-administrator-jobs\",\"/job-search/greater-manchester-north/service-administrator-jobs\",\"/job-search/herefordshire/service-administrator-jobs\",\"/job-search/lancashire-east/service-administrator-jobs\",\"/job-search/swansea-bay/service-administrator-jobs\",\"/job-search/cumbria-north/service-administrator-jobs\",\"/job-search/lancashire-central/service-administrator-jobs\",\"/job-search/north-wales-east/service-administrator-jobs\",\"/job-search/falkirk-stirling/service-administrator-jobs\",\"/job-search/gwent/service-administrator-jobs\",\"/job-search/st-helens-knowsley/service-administrator-jobs\",\"/job-search/merseyside-wirral/service-administrator-jobs\",\"/job-search/lanarkshire/service-administrator-jobs\",\"/job-search/blackpool-fylde/service-administrator-jobs\",\"/job-search/cumbria-south/service-administrator-jobs\",\"/job-search/ayrshire/service-administrator-jobs\"],\"finance-accounts-jobs\":[\"/job-search/london/finance-accounts-jobs\",\"/job-search/devon/finance-accounts-jobs\",\"/job-search/sussex/finance-accounts-jobs\",\"/job-search/west-yorkshire/finance-accounts-jobs\",\"/job-search/gloucestershire/finance-accounts-jobs\",\"/job-search/bristol-bath/finance-accounts-jobs\",\"/job-search/hampshire/finance-accounts-jobs\",\"/job-search/north-east/finance-accounts-jobs\",\"/job-search/birmingham-solihull/finance-accounts-jobs\",\"/job-search/greater-manchester-north/finance-accounts-jobs\",\"/job-search/north-yorkshire/finance-accounts-jobs\",\"/job-search/shropshire/finance-accounts-jobs\",\"/job-search/warrington-halton/finance-accounts-jobs\",\"/job-search/essex/finance-accounts-jobs\",\"/job-search/manchester-salford/finance-accounts-jobs\",\"/job-search/berkshire/finance-accounts-jobs\",\"/job-search/buckinghamshire/finance-accounts-jobs\",\"/job-search/cambridgeshire/finance-accounts-jobs\",\"/job-search/cheshire-east/finance-accounts-jobs\",\"/job-search/cheshire-west/finance-accounts-jobs\",\"/job-search/dorset/finance-accounts-jobs\",\"/job-search/hertfordshire/finance-accounts-jobs\",\"/job-search/kent/finance-accounts-jobs\",\"/job-search/leicestershire/finance-accounts-jobs\",\"/job-search/norfolk/finance-accounts-jobs\",\"/job-search/northamptonshire/finance-accounts-jobs\",\"/job-search/nottinghamshire/finance-accounts-jobs\",\"/job-search/oxfordshire/finance-accounts-jobs\",\"/job-search/suffolk/finance-accounts-jobs\",\"/job-search/surrey/finance-accounts-jobs\",\"/job-search/cardiff-vale/finance-accounts-jobs\",\"/job-search/coventry-warwickshire/finance-accounts-jobs\",\"/job-search/wiltshire/finance-accounts-jobs\",\"/job-search/south-yorkshire/finance-accounts-jobs\",\"/job-search/lincolnshire/finance-accounts-jobs\",\"/job-search/merseyside-liverpool/finance-accounts-jobs\",\"/job-search/somerset/finance-accounts-jobs\",\"/job-search/staffordshire/finance-accounts-jobs\",\"/job-search/east-yorkshire/finance-accounts-jobs\",\"/job-search/derbyshire/finance-accounts-jobs\",\"/job-search/black-country/finance-accounts-jobs\",\"/job-search/bedfordshire/finance-accounts-jobs\",\"/job-search/greater-manchester-south/finance-accounts-jobs\",\"/job-search/wigan-bolton/finance-accounts-jobs\",\"/job-search/glasgow/finance-accounts-jobs\"],\"paralegal-jobs\":[\"/job-search/london/paralegal-jobs\",\"/job-search/suffolk/paralegal-jobs\",\"/job-search/essex/paralegal-jobs\",\"/job-search/norfolk/paralegal-jobs\",\"/job-search/bristol-bath/paralegal-jobs\",\"/job-search/birmingham-solihull/paralegal-jobs\",\"/job-search/north-yorkshire/paralegal-jobs\",\"/job-search/west-yorkshire/paralegal-jobs\",\"/job-search/berkshire/paralegal-jobs\",\"/job-search/manchester-salford/paralegal-jobs\",\"/job-search/kent/paralegal-jobs\",\"/job-search/merseyside-liverpool/paralegal-jobs\",\"/job-search/surrey/paralegal-jobs\",\"/job-search/buckinghamshire/paralegal-jobs\",\"/job-search/hampshire/paralegal-jobs\",\"/job-search/oxfordshire/paralegal-jobs\",\"/job-search/hertfordshire/paralegal-jobs\",\"/job-search/nottinghamshire/paralegal-jobs\",\"/job-search/coventry-warwickshire/paralegal-jobs\",\"/job-search/glasgow/paralegal-jobs\",\"/job-search/lincolnshire/paralegal-jobs\",\"/job-search/sussex/paralegal-jobs\",\"/job-search/south-yorkshire/paralegal-jobs\",\"/job-search/cambridgeshire/paralegal-jobs\",\"/job-search/north-east/paralegal-jobs\",\"/job-search/edinburgh-lothians/paralegal-jobs\",\"/job-search/bedfordshire/paralegal-jobs\",\"/job-search/devon/paralegal-jobs\",\"/job-search/wiltshire/paralegal-jobs\"],\"marketing-jobs\":[\"/job-search/london/marketing-jobs\",\"/job-search/surrey/marketing-jobs\",\"/job-search/staffordshire/marketing-jobs\",\"/job-search/manchester-salford/marketing-jobs\",\"/job-search/birmingham-solihull/marketing-jobs\",\"/job-search/berkshire/marketing-jobs\",\"/job-search/buckinghamshire/marketing-jobs\",\"/job-search/bristol-bath/marketing-jobs\",\"/job-search/gloucestershire/marketing-jobs\",\"/job-search/hertfordshire/marketing-jobs\",\"/job-search/kent/marketing-jobs\",\"/job-search/oxfordshire/marketing-jobs\",\"/job-search/cambridgeshire/marketing-jobs\",\"/job-search/cheshire-west/marketing-jobs\",\"/job-search/essex/marketing-jobs\",\"/job-search/merseyside-liverpool/marketing-jobs\",\"/job-search/north-east/marketing-jobs\",\"/job-search/northern-ireland-east/marketing-jobs\",\"/job-search/north-yorkshire/marketing-jobs\",\"/job-search/norfolk/marketing-jobs\",\"/job-search/west-yorkshire/marketing-jobs\",\"/job-search/nottinghamshire/marketing-jobs\",\"/job-search/sussex/marketing-jobs\",\"/job-search/coventry-warwickshire/marketing-jobs\",\"/job-search/northamptonshire/marketing-jobs\",\"/job-search/glasgow/marketing-jobs\",\"/job-search/south-yorkshire/marketing-jobs\",\"/job-search/dorset/marketing-jobs\",\"/job-search/leicestershire/marketing-jobs\",\"/job-search/hampshire/marketing-jobs\",\"/job-search/shropshire/marketing-jobs\",\"/job-search/derbyshire/marketing-jobs\",\"/job-search/suffolk/marketing-jobs\"]}")
+          cities=["/manchester/finance-accounts-jobs","/birmingham/finance-accounts-jobs","/nottingham/finance-accounts-jobs","/manchester/marketing-jobs","/birmingham/marketing-jobs","/liverpool/marketing-jobs"]
+          def call(period,args):
+              start,end=periods[period]
+              try:
+                  res=subprocess.run(base+["--since",start+"T00:00:00Z","--until",end+"T00:00:00Z","--limit","100","--json"]+args,capture_output=True,text=True,timeout=65)
+                  if res.returncode:return None
+                  return json.loads(res.stdout or res.stderr)
+              except Exception:return None
           def rows(data,dim):
-              return next((x.get("rows",[]) for x in (data or {}).get("topLists",[]) if x.get("dimension")==dim),[])
-          def check(item):
-              jid,n,digest,day=item
-              args=["--path","/jobs/whatjobs-"+jid,"--since","2026-12-"+day+"T00:00:00Z","--until","2026-12-"+str(int(day)+1)+"T00:00:00Z"]
-              data=call(args+["--dimension","ip","--dimension","asn","--dimension","bot"])
-              if data is None:return {"status":"error"}
-              matches=[]
-              for row in rows(data,"ip"):
-                  ip=str(row.get("value",""))
-                  variants=[ip]
-                  try:variants.append(ipaddress.ip_address(ip).exploded)
-                  except ValueError:pass
-                  if any(hashlib.sha256(p[:n].encode()).hexdigest()==digest for p in variants):
-                      matches.append(ip)
-              if len(matches)!=1:return {"status":"no_match" if not matches else "ambiguous","visits":sum((data.get("stats") or {}).values())}
-              detail=call(args+["--ip",matches[0],"--dimension","asn","--dimension","bot","--dimension","user-agent"])
-              return {"status":"match","asn":[x.get("value") for x in rows(detail,"asn")],"bot":[x.get("value") for x in rows(detail,"bot")],"ua":[x.get("value") for x in rows(detail,"user-agent")]}
-          with ThreadPoolExecutor(max_workers=4) as pool:
-              results=list(pool.map(check,sample))
-          print("MATCH_SUMMARY",json.dumps(dict(collections.Counter(r["status"] for r in results))))
-          for field in ("asn","bot","ua"):
-              counts=collections.Counter(v for r in results for v in set(r.get(field,[])))
-              print("MATCH_AGGREGATE",field,json.dumps(dict(counts)))
+              return next((x.get("rows",[]) for x in (data or {}).get("topLists",[]) if x.get("dimension")==dim),None)
+          def exact(period,path):
+              data=call(period,["--path",path,"--dimension","bot"])
+              rr=rows(data,"bot")
+              if rr is None:return None
+              return sum(x.get("total",0) for x in rr if x.get("value")=="oai-searchbot")
+          def scoped(period,paths):
+              q="path:("+ " OR ".join(json.dumps(p) for p in paths)+")"
+              data=call(period,["--query",q,"--bot","oai-searchbot","--dimension","path"])
+              rr=rows(data,"path")
+              if rr is None:return None
+              stats=(data or {}).get("stats",{})
+              if not all(isinstance(v,(float,int)) for v in stats.values()):return None
+              total=sum(stats.values())
+              counts={x.get("value"):x.get("total",0) for x in rr}
+              if any(p not in paths for p in counts) or total!=sum(counts.values()):return None
+              return {"total":total,"counts":counts}
+          def sample_paths(paths):
+              return [next(p for p in paths if p in ["/"+r+"/"+p.split("/")[-1],"/job-search/"+r+"/"+p.split("/")[-1]]) for r in ("london","west-yorkshire","surrey","birmingham-solihull")]
+          def family(task):
+              period,key,paths=task
+              scope=scoped(period,paths)
+              chosen=sample_paths(paths)
+              # Validate the query against independently filtered exact paths.
+              sampled={p:exact(period,p) for p in chosen}
+              if scope is not None and all(v is not None and scope["counts"].get(p,0)==v for p,v in sampled.items()):
+                  return {"period":period,"family":key,"scope":"all current regional routes","routes":len(paths),"count":scope["total"],"sample":sampled}
+              return {"period":period,"family":key,"scope":"four matched region routes only","routes":4,"count":sum(sampled.values()) if all(v is not None for v in sampled.values()) else None,"sample":sampled}
+          def city(task):
+              period,path=task
+              return {"period":period,"path":path,"count":exact(period,path)}
+          def overall(period):
+              data=call(period,["--bot","oai-searchbot","--dimension","bot"])
+              rr=rows(data,"bot")
+              return {"period":period,"count":sum(x.get("total",0) for x in rr if x.get("value")=="oai-searchbot") if rr is not None else None}
+          with ThreadPoolExecutor(max_workers=8) as pool:
+              city_results=list(pool.map(city,[(p,c) for p in periods for c in cities]))
+              for row in city_results: print("CITY_RESULT",json.dumps(row),flush=True)
+              for row in pool.map(overall,periods): print("BOT_RESULT",json.dumps(row),flush=True)
+              for row in pool.map(family,[(p,k,paths) for p in periods for k,paths in regions.items()]): print("REGION_RESULT",json.dumps(row),flush=True)
           PY
