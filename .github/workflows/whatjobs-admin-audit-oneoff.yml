@@ -1,0 +1,128 @@
+name: WhatJobs Administrative eligibility audit
+on:
+  push:
+    branches: ['audit/whatjobs-xml-taxonomy-20261228']
+    paths: ['.github/workflows/whatjobs-admin-audit-oneoff.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    if: github.ref == 'refs/heads/audit/whatjobs-xml-taxonomy-20261228'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 4ab2e62941a7b9f9b804ccba0aac42fec510ef3e
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: |
+          python -m pip install pandas openpyxl
+          npm ci --ignore-scripts --no-audit --no-fund
+          npx --no-install tsx scripts/generate-search-index.ts
+      - uses: actions/download-artifact@v4
+        with:
+          name: ontap-prod-daily-input-52248394942
+          run-id: 52248394942
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/verified-master
+      - name: Reconstruct today's verified JobG8 master and capture diagnostic copy
+        run: |
+          python - <<'PY'
+          import json,os,hashlib,pathlib
+          t=pathlib.Path(os.environ["RUNNER_TEMP"]); b=t/"verified-master"
+          raw=(b/"selected-review-payloads.json").read_bytes()
+          p=json.loads(raw); s=json.loads((b/"daily-source.json").read_text())
+          assert hashlib.sha256(raw).hexdigest()==s["payloadPackageSha256"]
+          assert p["feedDate"]=="2026-12-28" and p["productionWorkflowRunId"]==52248394942
+          records=[r for r in p["records"] if r["decision"]=="SELECTED"]
+          scopes=[{"scope":r["scope"],"jobg8_ids":r["jobg8Ids"]} for r in json.loads((b/"daily-scopes.json").read_text())]
+          assert {r["public_id"] for r in records}=={i for x in scopes for i in x["jobg8_ids"]}
+          (t/"primary.json").write_text(json.dumps(dict(feedDate=p["feedDate"],records=records,scopes=scopes)))
+          print("VERIFIED_PRIMARY",len(records))
+          # Instrument local temporary copy only, to preserve the exact raw feed plus detailed admin decisions.
+          f=pathlib.Path("pipeline/whatjobs/select_trial.py"); src=f.read_text()
+          needle="        raw.seek(0)\n        with gzip.GzipFile(fileobj=raw) as stream:"
+          assert src.count(needle)==1
+          src=src.replace(needle,"        raw.seek(0)\n        import shutil\n        with open(os.path.join(os.environ['RUNNER_TEMP'],'whatjobs-frozen.xml.gz'),'wb') as captured: shutil.copyfileobj(raw,captured)\n        raw.seek(0)\n        with gzip.GzipFile(fileobj=raw) as stream:")
+          needle="    admin_report={r['job_id']:r for r in reports if r.get('job_id')}"
+          assert src.count(needle)==1
+          src=src.replace(needle,needle+"\n    with open(os.path.join(os.environ['RUNNER_TEMP'],'admin-report.json'),'w') as dest: json.dump(admin_report,dest,default=str)")
+          f.write_text(src)
+          
+          PY
+      - name: Replay current selection with real feed, no database write or deployment
+        working-directory: pipeline
+        env:
+          WHATJOBS_FEED_URL: ${{ secrets.WHATJOBS_FEED_URL }}
+        run: |
+          PYTHONPATH=. python whatjobs/select_trial.py --primary "$RUNNER_TEMP/primary.json" --website-root .. --output-dir "$RUNNER_TEMP/whatjobs" --limit 500 --rules-revision "$(git rev-parse HEAD)"
+      - name: Export encrypted Administrative rows only
+        run: |
+          python - <<'PY'
+          import json,os,pathlib,hashlib,csv,gzip,xml.etree.ElementTree as ET,re,html,collections,subprocess,secrets
+          from datetime import datetime,timezone
+          t=pathlib.Path(os.environ["RUNNER_TEMP"])
+          p=t/"whatjobs"/"decision-report-whatjobs.csv"
+          summary=json.loads((t/"whatjobs"/"decision-report-whatjobs-summary.json").read_text())
+          assert hashlib.sha256(p.read_bytes()).hexdigest()==summary["sha256"]
+          report=list(csv.DictReader(p.open(encoding="utf-8-sig",newline="")))
+          assert len(report)==summary["raw_count"] and collections.Counter(r["selection_outcome"] for r in report)==summary["outcome_counts"]
+          byrow={int(r["source_row"]):r for r in report}
+          assert len(byrow)==len(report)
+          ar=json.loads((t/"admin-report.json").read_text()); morning=list(csv.DictReader(open("pipeline/reports-daily/decision-report-whatjobs.csv",encoding="utf-8-sig",newline="")))
+          m={r["stable_id"]:r for r in morning}
+          def tag(s): return s.rsplit("}",1)[-1].lower()
+          def txt(n): return "".join(n.itertext()).strip() if n is not None else ""
+          def key(s): return re.sub(r"[^a-z0-9]+","",html.unescape(str(s)).casefold())
+          rows=[]; n=0
+          with gzip.open(t/"whatjobs-frozen.xml.gz","rb") as stream:
+              stack=[]
+              for event,node in ET.iterparse(stream,events=("start","end")):
+                  if event=="start": stack.append(node); continue
+                  direct={tag(c.tag):c for c in node}
+                  if tag(node.tag) in {"job","vacancy","listing","posting","advert","position","item"} and {"title","id"}<=direct.keys():
+                      n+=1; d=byrow[n]
+                      sid="whatjobs-"+hashlib.sha256(txt(direct.get("id")).encode()).hexdigest()
+                      assert d["stable_id"]==sid
+                      if txt(direct.get("category"))=="Administrative" and key(d["advertiser"]) not in {"placements24","glinc"}:
+                          rid="whatjobs:"+txt(direct.get("id"))
+                          extra=ar.get(rid,{})
+                          # retain audit evidence, not tracking links or commercial rates
+                          desc=html.unescape(txt(direct.get("description")))
+                          desc=re.sub(r"<[^>]*>"," ",desc);desc=re.sub(r"\s+"," ",desc).strip()
+                          desc=desc[:28000]
+                          previous=m.get(sid,{})
+                          d.update(supplier_category="Administrative",description=desc,source_timeposted=txt(direct.get("timeposted")),morning_outcome=previous.get("selection_outcome","Not in morning report"),morning_reason=previous.get("selection_reason",""))
+                          # selection detail from admin report; filter technical metadata and sensitive URL strings
+                          d["admin_detail"]={k:v for k,v in extra.items() if re.search(r"reason|decision|selection|salary|title|register|rule|keyword|qualif|language|exclude|review|geo",k,re.I) and not re.search(r"url|desc|raw_payload",k,re.I) and isinstance(v,(str,int,float,bool,type(None)))}
+                          rows.append(d)
+                      if len(stack)>1: stack[-2].remove(node)
+                      node.clear()
+                  stack.pop()
+          assert n==len(report)
+          result={"snapshot_raw_count":n,"snapshot_admin_other":len(rows),"summary":summary,"rows":rows}
+          out=t/"admin-audit.json.gz";out.write_bytes(gzip.compress(json.dumps(result,ensure_ascii=False,default=str).encode(),mtime=0))
+          pub=t/"audit-public.pem";pub.write_text("-----BEGIN PUBLIC KEY-----\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAx18zITqDTrRGqlTCIWXx\nxvsVJAGwtK58wbLSsDfhPq+pKS3rOWja5I8crHRsyi1YDxOI5mXpoQ0MwGwiF9m6\nSzC+qRG7mjwFCSHyxuT78FS103S6FoPQAGtfWeJbcBQpgUHiNnMEcgu81r4fBQ5v\nLkTKeN6OdmMu+ZueetJmbUYfyS4Ao/o4S+ctmmyuDdzgT7U/y9K5S57ATUcL6c68\nbS7fVva49Pr4G6e8AAaRKd8QVKvPnHYuMIhqpDDKuH2FxLulzk+816rBf+HXfB9J\ntkpOm/S3ALozUVmsQEonVw0luZsiBSogbLpB3J76kD60Ylmk2TjwapMuSHlr6FoH\nrwIDAQAB\n-----END PUBLIC KEY-----\n")
+          password=secrets.token_hex(32)
+          wrapped=subprocess.run(["openssl","pkeyutl","-encrypt","-pubin","-inkey",str(pub),"-pkeyopt","rsa_padding_mode:oaep","-pkeyopt","rsa_oaep_md:sha256"],input=password.encode(),stdout=subprocess.PIPE,check=True).stdout
+          (t/"audit-key.enc").write_bytes(wrapped)
+          env=os.environ.copy();env["AUDIT_PASSWORD"]=password
+          subprocess.run(["openssl","enc","-aes-256-cbc","-salt","-pbkdf2","-iter","100000","-in",str(out),"-out",str(t/"admin-audit.enc"),"-pass","env:AUDIT_PASSWORD"],env=env,check=True)
+          print("ADMIN_AUDIT_COMPLETE",len(rows),"rows, verified ledger")
+          
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: whatjobs-admin-eligibility-encrypted
+          path: |
+            ${{ runner.temp }}/admin-audit.enc
+            ${{ runner.temp }}/audit-key.enc
+          retention-days: 1
+          if-no-files-found: error
