@@ -365,6 +365,10 @@ jobs:
           set -euo pipefail
           mkdir -p "$RUNNER_TEMP/owner-dashboard"
           cp pipeline/reports-daily/daily-region-overview.md "$RUNNER_TEMP/owner-dashboard/report.md"
+          # Optional current-day supplier count; missing diagnostics never stop the email.
+          if ! cp pipeline/reports-daily/decision-report-whatjobs-summary.json "$RUNNER_TEMP/owner-dashboard/whatjobs-summary.json"; then
+            echo "::warning::WhatJobs feed-size summary unavailable"
+          fi
           cp pipeline/scripts/owner_publication_dashboard.py pipeline/scripts/send_owner_publication_dashboard.py pipeline/scripts/verify_overview_production.py "$RUNNER_TEMP/owner-dashboard/"
           cp scripts/owner-publication-counts.ts "$RUNNER_TEMP/owner-dashboard/"
           git checkout --detach "$VERIFIED_SHA"
@@ -395,7 +399,7 @@ jobs:
           npm exec --yes --package=tsx -- tsx scripts/generate-search-index.ts
           npm exec --yes --package=tsx -- tsx scripts/owner-publication-counts.ts "$RUNNER_TEMP/owner-dashboard/counts.json"
           target="$RUNNER_TEMP/owner-dashboard/Ontap-Daily-Publication-Overview-$REPORT_DATE.pdf"
-          python "$RUNNER_TEMP/owner-dashboard/owner_publication_dashboard.py" --report "$RUNNER_TEMP/owner-dashboard/report.md" --counts "$RUNNER_TEMP/owner-dashboard/counts.json" --date "$REPORT_DATE" --sha "$VERIFIED_SHA" --output "$target"
+          python "$RUNNER_TEMP/owner-dashboard/owner_publication_dashboard.py" --report "$RUNNER_TEMP/owner-dashboard/report.md" --whatjobs-summary "$RUNNER_TEMP/owner-dashboard/whatjobs-summary.json" --counts "$RUNNER_TEMP/owner-dashboard/counts.json" --date "$REPORT_DATE" --sha "$VERIFIED_SHA" --output "$target"
           python - "$target" <<'PY'
           from pypdf import PdfReader
           import sys
