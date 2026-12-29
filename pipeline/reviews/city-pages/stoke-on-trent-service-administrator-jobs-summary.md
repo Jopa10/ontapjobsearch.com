@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 2
-- automatic review: 27
+- automatic review: 22
 - automatic exclude: 0
 - effective include: 2
-- effective review: 27
+- effective review: 22
 - effective exclude: 0
 
 ## INCLUDE (2)
@@ -48,7 +48,7 @@ job_id: nhs-5805870
 reason: Exact approved Stoke-on-trent workplace.
 ---
 
-## REVIEW (27)
+## REVIEW (22)
 
 ---
 action: 
@@ -94,7 +94,7 @@ title: Accounts Assistant
 company: Blusource - Agency - Permanent
 location: Staffordshire
 source: JobG8
-job_id: jobg8-2725318
+job_id: jobg8-2744253
 reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
 ---
 
@@ -186,66 +186,6 @@ reason: No exact Stoke-on-trent workplace matched; local geographic review is re
 action: 
 decision: review
 automatic_decision: review
-title: Administrator
-company: Aspire People Limited - Agency - Permanent
-location: Staffordshire
-source: JobG8
-job_id: jobg8-2678398
-reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administrator
-company: Aspire People Limited - Agency - Permanent
-location: Staffordshire
-source: JobG8
-job_id: jobg8-2678400
-reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administrator
-company: Aspire People Limited - Agency - Permanent
-location: Staffordshire
-source: JobG8
-job_id: jobg8-2679056
-reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administrator
-company: Aspire People Limited - Agency - Permanent
-location: Staffordshire
-source: JobG8
-job_id: jobg8-2679288
-reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administrator
-company: Inclusion
-location: Cannock, WS11 1BE
-source: NHS Jobs
-job_id: nhs-5787163
-reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Digital Marketing Executive
 company: Coburg Banks Limited - Agency - Permanent
 location: Staffordshire
@@ -262,7 +202,7 @@ title: Finance Officer
 company: Trinity House Group - Agency - Permanent
 location: Staffordshire
 source: JobG8
-job_id: jobg8-2726972
+job_id: jobg8-2745769
 reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
 ---
 

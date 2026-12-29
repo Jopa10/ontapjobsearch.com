@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 9
-- automatic review: 25
+- automatic review: 21
 - automatic exclude: 0
 - effective include: 9
-- effective review: 25
+- effective review: 21
 - effective exclude: 0
 
 ## INCLUDE (9)
@@ -132,7 +132,7 @@ job_id: jobg8-23643_225958258
 reason: Exact approved Swindon workplace.
 ---
 
-## REVIEW (25)
+## REVIEW (21)
 
 ---
 action: 
@@ -162,23 +162,11 @@ reason: The stated location is broader or less specific than the approved Swindo
 action: 
 decision: review
 automatic_decision: review
-title: Accounts Assistant / Office Administrator
-company: Accountability Recruitment - Agency - Permanent
-location: Salisbury
-source: JobG8
-job_id: jobg8-2628986
-reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Accounts Senior
 company: Trial Balance Consulting - Agency - Permanent
 location: Wiltshire
 source: JobG8
-job_id: jobg8-2727178
+job_id: jobg8-2745988
 reason: The stated location is broader or less specific than the approved Swindon employment market and needs review.
 ---
 
@@ -228,18 +216,6 @@ location: Salisbury
 source: JobG8
 job_id: jobg8-2741468
 reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Assistant Management Accountant
-company: Ascend Learning Trust - Agency - Permanent
-location: Wiltshire
-source: JobG8
-job_id: jobg8-2696812
-reason: The stated location is broader or less specific than the approved Swindon employment market and needs review.
 ---
 
 ---
@@ -396,30 +372,6 @@ location: Bradford-on-Avon
 source: Teaching Vacancies
 job_id: teaching-vacancies-progress-coach-and-interventions-administrator
 reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Receptionist and Administrator
-company: Ascend Learning Trust - Agency - Permanent
-location: Wiltshire
-source: JobG8
-job_id: jobg8-2653049
-reason: The stated location is broader or less specific than the approved Swindon employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Team Coordinator
-company: Exponential-e - Agency - Permanent
-location: Wiltshire
-source: JobG8
-job_id: jobg8-2733385
-reason: The stated location is broader or less specific than the approved Swindon employment market and needs review.
 ---
 
 ---

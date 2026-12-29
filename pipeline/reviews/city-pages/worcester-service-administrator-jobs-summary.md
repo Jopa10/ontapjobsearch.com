@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 2
-- automatic review: 10
+- automatic review: 9
 - automatic exclude: 0
 - effective include: 2
-- effective review: 10
+- effective review: 9
 - effective exclude: 0
 
 ## INCLUDE (2)
@@ -48,7 +48,7 @@ job_id: jobg8-2729101
 reason: Exact approved Worcester workplace.
 ---
 
-## REVIEW (10)
+## REVIEW (9)
 
 ---
 action: 
@@ -107,18 +107,6 @@ company: AP Education - Agency - Permanent
 location: Worcestershire
 source: JobG8
 job_id: jobg8-23643_225938846
-reason: No exact Worcester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Logistics Coordinator
-company: AMCO - Agency - Permanent
-location: Redditch
-source: JobG8
-job_id: jobg8-2591734
 reason: No exact Worcester workplace matched; local geographic review is required.
 ---
 

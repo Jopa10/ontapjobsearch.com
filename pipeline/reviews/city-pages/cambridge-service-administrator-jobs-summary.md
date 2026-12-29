@@ -4,7 +4,7 @@
 - Live route: `/cambridge/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 43
+- Effective included jobs: 19
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 43
-- automatic review: 10
-- automatic exclude: 19
-- effective include: 43
-- effective review: 10
-- effective exclude: 19
+- automatic include: 19
+- automatic review: 8
+- automatic exclude: 16
+- effective include: 19
+- effective review: 8
+- effective exclude: 16
 
-## INCLUDE (43)
+## INCLUDE (19)
 
 ---
 action: 
@@ -92,7 +92,7 @@ title: Agricultural Property Paralegal
 company: eNL Legal Recruitment - Agency - Permanent
 location: Cambridgeshire
 source: JobG8
-job_id: jobg8-2727308
+job_id: jobg8-2746148
 reason: Approved conservative Cambridge launch catchment.
 ---
 
@@ -124,83 +124,11 @@ reason: Approved conservative Cambridge launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Conveyancing - Flexible Working - Fee Earner/Paralegal
-company: Reed - Agency - Permanent
-location: Cambridgeshire
-source: JobG8
-job_id: jobg8-2624991
-reason: Approved conservative Cambridge launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Conveyancing Assistant/Paralegal
-company: REED - Agency - Permanent
-location: Cambridgeshire
-source: JobG8
-job_id: jobg8-2625693
-reason: Approved conservative Cambridge launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Conveyancing Legal Assistant
-company: Reed - Agency - Permanent
-location: Cambridge
-source: JobG8
-job_id: jobg8-2630112
-reason: Approved conservative Cambridge launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Conveyancing Paralegal
 company: Law Staff Limited - Agency - Permanent
 location: Cambridgeshire
 source: JobG8
 job_id: jobg8-2634098
-reason: Approved conservative Cambridge launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Conveyancing Paralegal/Assistant
-company: Clear Legal & Financial Recruitment - Agency - Permanent
-location: Cambridgeshire
-source: JobG8
-job_id: jobg8-2501234
-reason: Approved conservative Cambridge launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Conveyancing Paralegal/Fee Earner Hybrid Working
-company: REED - Agency - Permanent
-location: Cambridgeshire
-source: JobG8
-job_id: jobg8-2629410
-reason: Approved conservative Cambridge launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Family Paralegal
-company: Reed - Agency - Permanent
-location: Cambridgeshire
-source: JobG8
-job_id: jobg8-2626169
 reason: Approved conservative Cambridge launch catchment.
 ---
 
@@ -220,47 +148,11 @@ reason: Approved conservative Cambridge launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: German Speaking Marketing Executive
-company: Euro London - Agency - Permanent
-location: Cambridgeshire
-source: JobG8
-job_id: jobg8-2631885
-reason: Approved conservative Cambridge launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Legal Administrator
 company: Reed - Agency - Permanent
 location: Cambridge
 source: JobG8
 job_id: jobg8-2699307
-reason: Approved conservative Cambridge launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Legal Secretary - Excellent Benefits & Environment
-company: Reed - Agency - Permanent
-location: Cambridgeshire
-source: JobG8
-job_id: jobg8-2630107
-reason: Approved conservative Cambridge launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Legal Secretary - Flexible Options
-company: Reed - Agency - Permanent
-location: Cambridgeshire
-source: JobG8
-job_id: jobg8-2625866
 reason: Approved conservative Cambridge launch catchment.
 ---
 
@@ -316,179 +208,11 @@ reason: Approved conservative Cambridge launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Paralegal/Fee Earner - Commercial Property
-company: Reed - Agency - Permanent
-location: Cambridgeshire
-source: JobG8
-job_id: jobg8-2625698
-reason: Approved conservative Cambridge launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Paralegal/Fee Earner - Commercial Property
-company: Reed - Agency - Permanent
-location: Cambridgeshire
-source: JobG8
-job_id: jobg8-2625699
-reason: Approved conservative Cambridge launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Paralegal/Fee Earner - Conveyancing
-company: Reed - Agency - Permanent
-location: Cambridgeshire
-source: JobG8
-job_id: jobg8-2630103
-reason: Approved conservative Cambridge launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Paralegal/Fee Earner - Conveyancing
-company: Reed - Agency - Permanent
-location: Cambridgeshire
-source: JobG8
-job_id: jobg8-2631410
-reason: Approved conservative Cambridge launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Paralegal/Fee Earner - Corporate & Commercial
-company: Reed - Agency - Permanent
-location: Cambridgeshire
-source: JobG8
-job_id: jobg8-2625694
-reason: Approved conservative Cambridge launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Paralegal/Fee Earner - Corporate & Commercial
-company: Reed - Agency - Permanent
-location: Cambridgeshire
-source: JobG8
-job_id: jobg8-2625695
-reason: Approved conservative Cambridge launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Paralegal/Fee Earner - Family
-company: Reed - Agency - Permanent
-location: Cambridgeshire
-source: JobG8
-job_id: jobg8-2625531
-reason: Approved conservative Cambridge launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Paralegal/Fee Earner - Family
-company: Reed - Agency - Permanent
-location: Cambridgeshire
-source: JobG8
-job_id: jobg8-2625532
-reason: Approved conservative Cambridge launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Paralegal/Fee Earner - Private Client
-company: Reed - Agency - Permanent
-location: Cambridgeshire
-source: JobG8
-job_id: jobg8-2625537
-reason: Approved conservative Cambridge launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Paralegal/Fee Earner - Private Client
-company: Reed - Agency - Permanent
-location: Cambridgeshire
-source: JobG8
-job_id: jobg8-2625538
-reason: Approved conservative Cambridge launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Paralegal/Fee Earner - Private Client
-company: Reed - Agency - Permanent
-location: Cambridgeshire
-source: JobG8
-job_id: jobg8-2625704
-reason: Approved conservative Cambridge launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Paralegal/Fee Earner - Private Client
-company: Reed - Agency - Permanent
-location: Cambridgeshire
-source: JobG8
-job_id: jobg8-2628965
-reason: Approved conservative Cambridge launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Payroll Administrator
-company: Pure Resourcing Solutions - Agency - Permanent
-location: Cambridge
-source: JobG8
-job_id: jobg8-2686475
-reason: Approved conservative Cambridge launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Payroll Assistant
 company: Pure Resourcing Solutions - Agency - Permanent
 location: Cambridge
 source: JobG8
 job_id: jobg8-2716994
-reason: Approved conservative Cambridge launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Private Client Paralegal
-company: Reed - Agency - Permanent
-location: Cambridgeshire
-source: JobG8
-job_id: jobg8-2625536
 reason: Approved conservative Cambridge launch catchment.
 ---
 
@@ -520,18 +244,6 @@ reason: Approved conservative Cambridge launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: School Administrator
-company: Tradewind Recruitment - Agency - Permanent
-location: Cambridge
-source: JobG8
-job_id: jobg8-2588523
-reason: Approved conservative Cambridge launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Sheltered Housing Coordinator
 company: BDS (Northern) Limited - Agency - Permanent
 location: Cambridge
@@ -540,7 +252,7 @@ job_id: jobg8-23643_225941549
 reason: Approved conservative Cambridge launch catchment.
 ---
 
-## REVIEW (10)
+## REVIEW (8)
 
 ---
 action: 
@@ -594,18 +306,6 @@ reason: No approved Cambridge catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Conveyancing Legal Assistant
-company: Reed - Agency - Permanent
-location: Ely
-source: JobG8
-job_id: jobg8-2630113
-reason: No approved Cambridge catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Finance Assistant
 company: Heap & Co - Agency - Permanent
 location: Ely
@@ -650,19 +350,7 @@ job_id: jobg8-23643_225847106
 reason: No approved Cambridge catchment rule matched; local review required.
 ---
 
----
-action: 
-decision: review
-automatic_decision: review
-title: Marketing Executive
-company: INTRAROW LIMITED
-location: st neots
-source: WhatJobs
-job_id: whatjobs-7886aa6bb7fb132026781396c5ed53070d535087b2bc933d71f5931d1200ccc3
-reason: No approved Cambridge catchment rule matched; local review required.
----
-
-## EXCLUDE (19)
+## EXCLUDE (16)
 
 ---
 action: 
@@ -788,30 +476,6 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Conveyancing Legal Assistant
-company: Reed - Agency - Permanent
-location: Huntingdon
-source: JobG8
-job_id: jobg8-2630108
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Conveyancing Legal Assistant
-company: Reed - Agency - Permanent
-location: Peterborough
-source: JobG8
-job_id: jobg8-2630109
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Credit Controller
 company: CWC Recruitment Ltd - Agency - Permanent
 location: Peterborough
@@ -841,18 +505,6 @@ company: Vero Hr - Agency - Permanent
 location: Peterborough
 source: JobG8
 job_id: jobg8-23643_225946836
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Legal Assistant Commercial Property
-company: Reed - Agency - Permanent
-location: Peterborough
-source: JobG8
-job_id: jobg8-2627884
 reason: Separate employment market.
 ---
 

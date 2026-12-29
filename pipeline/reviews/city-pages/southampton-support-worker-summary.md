@@ -17,10 +17,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 ## Counts
 - automatic include: 0
 - automatic review: 4
-- automatic exclude: 4
+- automatic exclude: 2
 - effective include: 0
 - effective review: 4
-- effective exclude: 4
+- effective exclude: 2
 
 ## INCLUDE (0)
 
@@ -74,31 +74,7 @@ job_id: jobg8-23643_225943120
 reason: No approved Southampton catchment rule matched; local review required.
 ---
 
-## EXCLUDE (4)
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: ASD Support Worker
-company: Academics - Agency - Permanent
-location: Aldershot
-source: JobG8
-job_id: jobg8-2608530
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Support Worker
-company: Red 5 People Ltd - Agency - Permanent
-location: Portsmouth
-source: JobG8
-job_id: jobg8-2655889
-reason: Separate employment market.
----
+## EXCLUDE (2)
 
 ---
 action: 

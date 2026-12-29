@@ -4,7 +4,7 @@
 - Live route: `/liverpool/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 23
+- Effective included jobs: 20
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,26 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 23
-- automatic review: 9
+- automatic include: 20
+- automatic review: 8
 - automatic exclude: 0
-- effective include: 23
-- effective review: 9
+- effective include: 20
+- effective review: 8
 - effective exclude: 0
 
-## INCLUDE (23)
+## INCLUDE (20)
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Actions Against the Police Solicitor / Litigation Paralegal
+company: mlr legal recruitment - Agency - Permanent
+location: Liverpool
+source: JobG8
+job_id: jobg8-2719564
+reason: Approved conservative Liverpool launch catchment.
+---
 
 ---
 action: 
@@ -32,7 +44,7 @@ title: Assistant Accountant
 company: Accountable Recruitment - Agency - Permanent
 location: Liverpool
 source: JobG8
-job_id: jobg8-2727159
+job_id: jobg8-2745974
 reason: Approved conservative Liverpool launch catchment.
 ---
 
@@ -80,7 +92,7 @@ title: Bookkeeper
 company: Reed - Agency - Permanent
 location: Liverpool
 source: JobG8
-job_id: jobg8-2727295
+job_id: jobg8-2746135
 reason: Approved conservative Liverpool launch catchment.
 ---
 
@@ -104,7 +116,7 @@ title: Credit Controller
 company: No1 Legal and Professional - Agency - Permanent
 location: Liverpool
 source: JobG8
-job_id: jobg8-2728733
+job_id: jobg8-2747268
 reason: Approved conservative Liverpool launch catchment.
 ---
 
@@ -124,35 +136,11 @@ reason: Approved conservative Liverpool launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Finance Tutor
-company: Reed - Agency - Permanent
-location: Liverpool
-source: JobG8
-job_id: jobg8-2640108
-reason: Approved conservative Liverpool launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Housing Disrepair Fee Earner / Paralegal
 company: Standard 8 - Agency - Permanent
 location: Liverpool
 source: JobG8
 job_id: jobg8-2658375
-reason: Approved conservative Liverpool launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Housing Disrepair Paralegal
-company: Time Recruitment - Agency - Permanent
-location: Liverpool
-source: JobG8
-job_id: jobg8-2625888
 reason: Approved conservative Liverpool launch catchment.
 ---
 
@@ -260,19 +248,7 @@ title: Reconciliations Administrator
 company: Adaptable Recruitment - Agency - Permanent
 location: Liverpool
 source: JobG8
-job_id: jobg8-2727705
-reason: Approved conservative Liverpool launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Sales Ledger
-company: Reed - Agency - Permanent
-location: Liverpool
-source: JobG8
-job_id: jobg8-2699032
+job_id: jobg8-2746413
 reason: Approved conservative Liverpool launch catchment.
 ---
 
@@ -288,19 +264,7 @@ job_id: jobg8-2696285
 reason: Approved conservative Liverpool launch catchment.
 ---
 
----
-action: 
-decision: include
-automatic_decision: include
-title: Technical Coordinator
-company: Riverside Group - Agency - Permanent
-location: Liverpool
-source: JobG8
-job_id: jobg8-2697992
-reason: Approved conservative Liverpool launch catchment.
----
-
-## REVIEW (9)
+## REVIEW (8)
 
 ---
 action: 
@@ -378,23 +342,11 @@ reason: Broad county location; review before Liverpool inclusion.
 action: 
 decision: review
 automatic_decision: review
-title: Purchase Ledger Clerk
-company: Michael Page Finance - Agency - Permanent
-location: Merseyside
-source: JobG8
-job_id: jobg8-2629001
-reason: Broad county location; review before Liverpool inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Purchase Ledger Liverpool Full-Time - Temporary
 company: Adaptable Recruitment - Agency - Permanent
 location: Merseyside
 source: JobG8
-job_id: jobg8-2728121
+job_id: jobg8-2746916
 reason: Broad county location; review before Liverpool inclusion.
 ---
 

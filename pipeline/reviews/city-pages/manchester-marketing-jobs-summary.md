@@ -17,10 +17,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 ## Counts
 - automatic include: 2
 - automatic review: 0
-- automatic exclude: 11
+- automatic exclude: 12
 - effective include: 2
 - effective review: 0
-- effective exclude: 11
+- effective exclude: 12
 
 ## INCLUDE (2)
 
@@ -50,7 +50,7 @@ reason: Exact approved Manchester workplace.
 
 ## REVIEW (0)
 
-## EXCLUDE (11)
+## EXCLUDE (12)
 
 ---
 action: 
@@ -164,11 +164,23 @@ reason: Only an exact stated city locality is approved; no wider catchment or si
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Social Media and Content Creator
+company: Express Solicitors - Agency - Permanent
+location: Lancashire
+source: JobG8
+job_id: jobg8-2744107
+reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Social Media Manager
 company: The Portfolio Group - Agency - Permanent
 location: Lancashire
 source: JobG8
-job_id: jobg8-2728172
+job_id: jobg8-2746961
 reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
 ---
 

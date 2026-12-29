@@ -4,7 +4,7 @@
 - Live route: `/eastbourne/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 7
+- Effective included jobs: 6
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 7
-- automatic review: 89
-- automatic exclude: 44
-- effective include: 7
-- effective review: 89
-- effective exclude: 44
+- automatic include: 6
+- automatic review: 84
+- automatic exclude: 42
+- effective include: 6
+- effective review: 84
+- effective exclude: 42
 
-## INCLUDE (7)
+## INCLUDE (6)
 
 ---
 action: 
@@ -33,18 +33,6 @@ company: Avon Search & Selection - Agency - Permanent
 location: Eastbourne
 source: JobG8
 job_id: jobg8-23643_225888119
-reason: Exact approved Eastbourne workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Activities Coordinator
-company: Avon Search & Selection Ltd - Agency - Permanent
-location: Eastbourne
-source: JobG8
-job_id: jobg8-2631074
 reason: Exact approved Eastbourne workplace.
 ---
 
@@ -108,7 +96,7 @@ job_id: teaching-vacancies-trust-receptionist-admin-assistant
 reason: Exact approved Eastbourne workplace.
 ---
 
-## REVIEW (89)
+## REVIEW (84)
 
 ---
 action: 
@@ -310,7 +298,7 @@ title: Assistant Accountant
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Sussex
 source: JobG8
-job_id: jobg8-2727732
+job_id: jobg8-2746440
 reason: The stated location is broader or less specific than the approved Eastbourne employment market and needs review.
 ---
 
@@ -443,18 +431,6 @@ company: G2 Legal Limited - Agency - Permanent
 location: Sussex
 source: JobG8
 job_id: jobg8-2647936
-reason: The stated location is broader or less specific than the approved Eastbourne employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Commercial Property Paralegal
-company: TN Recruits - Agency - Permanent
-location: Sussex
-source: JobG8
-job_id: jobg8-2629725
 reason: The stated location is broader or less specific than the approved Eastbourne employment market and needs review.
 ---
 
@@ -834,35 +810,11 @@ reason: The stated location is broader or less specific than the approved Eastbo
 action: 
 decision: review
 automatic_decision: review
-title: Payroll Administrator
-company: TN Recruits - Agency - Permanent
-location: Uckfield
-source: JobG8
-job_id: jobg8-2629726
-reason: No approved Eastbourne employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Photography Admin Assistant
 company: Recruitment South East - Agency - Permanent
 location: Sussex
 source: JobG8
 job_id: jobg8-23643_225928229
-reason: The stated location is broader or less specific than the approved Eastbourne employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Planner
-company: The Clancy Group - Agency - Permanent
-location: Sussex
-source: JobG8
-job_id: jobg8-2679160
 reason: The stated location is broader or less specific than the approved Eastbourne employment market and needs review.
 ---
 
@@ -990,18 +942,6 @@ reason: The stated location is broader or less specific than the approved Eastbo
 action: 
 decision: review
 automatic_decision: review
-title: School Administrator
-company: Polaris - Agency - Permanent
-location: Battle
-source: JobG8
-job_id: jobg8-2703455
-reason: No approved Eastbourne employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Senior Conveyancing Paralegal
 company: Recruitment Solutions - Agency - Permanent
 location: Sussex
@@ -1043,18 +983,6 @@ company: Group 1 Automotive - Company - Permanent
 location: Sussex
 source: JobG8
 job_id: jobg8-2722261
-reason: The stated location is broader or less specific than the approved Eastbourne employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Stock Control Administrator
-company: Reed - Agency - Permanent
-location: Sussex
-source: JobG8
-job_id: jobg8-2593586
 reason: The stated location is broader or less specific than the approved Eastbourne employment market and needs review.
 ---
 
@@ -1178,7 +1106,7 @@ job_id: jobg8-2695444
 reason: The stated location is broader or less specific than the approved Eastbourne employment market and needs review.
 ---
 
-## EXCLUDE (44)
+## EXCLUDE (42)
 
 ---
 action: 
@@ -1200,7 +1128,7 @@ title: Accounts Assistant
 company: Alexander Lloyd - Agency - Permanent
 location: Crawley
 source: JobG8
-job_id: jobg8-2726184
+job_id: jobg8-2745033
 reason: The stated workplace belongs outside the approved Eastbourne employment market.
 ---
 
@@ -1496,18 +1424,6 @@ reason: The stated workplace belongs outside the approved Eastbourne employment 
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Digital Product Owner
-company: Brighton & Hove Albion Football Club - Company - Permanent
-location: Lancing
-source: JobG8
-job_id: jobg8-2507857
-reason: The stated workplace belongs outside the approved Eastbourne employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Events Coordinator & Administrative Assistant (Part-Time)
 company: The Best Connection - Agency - Contract
 location: Brighton
@@ -1544,11 +1460,11 @@ reason: The stated workplace belongs outside the approved Eastbourne employment 
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Internal Sales Advisor Telecommunications
-company: TELECOM ACQUISITIONS LTD - Agency - Permanent
-location: Horsham
+title: Internal Sales Executive
+company: Get-Recruited (UK) Ltd - Agency - Permanent
+location: Crawley
 source: JobG8
-job_id: jobg8-2709880
+job_id: jobg8-23643_225964910
 reason: The stated workplace belongs outside the approved Eastbourne employment market.
 ---
 
@@ -1693,17 +1609,5 @@ company: Michael Page - Agency - Permanent
 location: Hove
 source: JobG8
 job_id: jobg8-23643_225931220
-reason: The stated workplace belongs outside the approved Eastbourne employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Ticketing Systems Coordinator
-company: Brighton & Hove Albion Football Club - Company - Permanent
-location: Brighton
-source: JobG8
-job_id: jobg8-2712396
 reason: The stated workplace belongs outside the approved Eastbourne employment market.
 ---

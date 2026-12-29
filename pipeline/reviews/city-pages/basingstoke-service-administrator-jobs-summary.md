@@ -4,7 +4,7 @@
 - Live route: `/basingstoke/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 6
+- Effective included jobs: 4
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 6
-- automatic review: 80
+- automatic include: 4
+- automatic review: 78
 - automatic exclude: 0
-- effective include: 6
-- effective review: 80
+- effective include: 4
+- effective review: 78
 - effective exclude: 0
 
-## INCLUDE (6)
+## INCLUDE (4)
 
 ---
 action: 
@@ -52,30 +52,6 @@ reason: Exact approved Basingstoke workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Marketing Executive - Brand Services and Demand Generation
-company: 100% IT Recruitment Ltd - Agency - Permanent
-location: Basingstoke
-source: JobG8
-job_id: jobg8-2592474
-reason: Exact approved Basingstoke workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Marketing Executive - Vendor & Demand Generation
-company: 100% IT Recruitment Ltd - Agency - Permanent
-location: Basingstoke
-source: JobG8
-job_id: jobg8-2631571
-reason: Exact approved Basingstoke workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Payroll Administrator
 company: Portfolio Payroll - Agency - Permanent
 location: Basingstoke
@@ -92,11 +68,11 @@ title: Payroll Administrator
 company: Sheridan Maine - Agency - Permanent
 location: Basingstoke
 source: JobG8
-job_id: jobg8-2726663
+job_id: jobg8-2746879
 reason: Exact approved Basingstoke workplace.
 ---
 
-## REVIEW (80)
+## REVIEW (78)
 
 ---
 action: 
@@ -354,23 +330,11 @@ reason: No exact Basingstoke workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
-title: Careers Coordinator / Community Engagement Coordinator
-company: AWD online - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2659748
-reason: No exact Basingstoke workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Complex Injury Paralegal
 company: Keoghs LLP - Agency - Permanent
 location: Southampton
 source: JobG8
-job_id: jobg8-2731690
+job_id: jobg8-2747683
 reason: No exact Basingstoke workplace matched; local geographic review is required.
 ---
 
@@ -426,11 +390,35 @@ reason: No exact Basingstoke workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
+title: Customer Service Representative
+company: Everywhen, part of the Ardonagh Group - Agency - Permanent
+location: Southampton
+source: JobG8
+job_id: jobg8-2747769
+reason: No exact Basingstoke workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Digital Marketing Executive
 company: Hartley Resourcing - Agency - Permanent
 location: Hampshire
 source: JobG8
-job_id: jobg8-2726783
+job_id: jobg8-2745601
+reason: No exact Basingstoke workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Entry Level Accounts with AAT study Support
+company: Source4 Personnel Solutions - Agency - Permanent
+location: Farnborough
+source: JobG8
+job_id: jobg8-2661770
 reason: No exact Basingstoke workplace matched; local geographic review is required.
 ---
 
@@ -514,7 +502,7 @@ title: HR And Payroll Administrator
 company: Cluett Reeve Ltd - Agency - Permanent
 location: Hampshire
 source: JobG8
-job_id: jobg8-2725901
+job_id: jobg8-2744681
 reason: No exact Basingstoke workplace matched; local geographic review is required.
 ---
 
@@ -563,18 +551,6 @@ company: Amour Recruitment - Agency - Permanent
 location: Waterlooville
 source: JobG8
 job_id: jobg8-2703788
-reason: No exact Basingstoke workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Logistics Co-Ordinator
-company: HR GO Recruitment - Agency - Permanent
-location: Southampton
-source: JobG8
-job_id: jobg8-2587110
 reason: No exact Basingstoke workplace matched; local geographic review is required.
 ---
 
@@ -634,7 +610,7 @@ title: Part Time Payroll Officer
 company: Cluett Reeve Ltd - Agency - Permanent
 location: Hampshire
 source: JobG8
-job_id: jobg8-2725807
+job_id: jobg8-2744619
 reason: No exact Basingstoke workplace matched; local geographic review is required.
 ---
 
@@ -790,18 +766,6 @@ title: Purchase Ledger Assistant
 company: CMA Recruitment Group - Agency - Permanent
 location: Hampshire
 source: JobG8
-job_id: jobg8-2626187
-reason: No exact Basingstoke workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Purchase Ledger Assistant
-company: CMA Recruitment Group - Agency - Permanent
-location: Hampshire
-source: JobG8
 job_id: jobg8-2653248
 reason: No exact Basingstoke workplace matched; local geographic review is required.
 ---
@@ -851,18 +815,6 @@ company: Robert May's School
 location: Hook
 source: Teaching Vacancies
 job_id: teaching-vacancies-receptionist-robert-may-s-school
-reason: No exact Basingstoke workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: School Admin Assistant
-company: Prospero Teaching - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2668340
 reason: No exact Basingstoke workplace matched; local geographic review is required.
 ---
 

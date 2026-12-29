@@ -16,11 +16,11 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 3
-- automatic review: 54
-- automatic exclude: 29
+- automatic review: 51
+- automatic exclude: 28
 - effective include: 3
-- effective review: 54
-- effective exclude: 29
+- effective review: 51
+- effective exclude: 28
 
 ## INCLUDE (3)
 
@@ -60,7 +60,7 @@ job_id: jobg8-2711668
 reason: Exact approved Fareham workplace.
 ---
 
-## REVIEW (54)
+## REVIEW (51)
 
 ---
 action: 
@@ -186,18 +186,6 @@ reason: The stated location is broader or less specific than the approved Fareha
 action: 
 decision: review
 automatic_decision: review
-title: Careers Coordinator / Community Engagement Coordinator
-company: AWD online - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2659748
-reason: The stated location is broader or less specific than the approved Fareham employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Contract Administrator
 company: Veolia - Agency - Permanent
 location: Hampshire
@@ -238,7 +226,7 @@ title: Digital Marketing Executive
 company: Hartley Resourcing - Agency - Permanent
 location: Hampshire
 source: JobG8
-job_id: jobg8-2726783
+job_id: jobg8-2745601
 reason: The stated location is broader or less specific than the approved Fareham employment market and needs review.
 ---
 
@@ -322,7 +310,7 @@ title: HR And Payroll Administrator
 company: Cluett Reeve Ltd - Agency - Permanent
 location: Hampshire
 source: JobG8
-job_id: jobg8-2725901
+job_id: jobg8-2744681
 reason: The stated location is broader or less specific than the approved Fareham employment market and needs review.
 ---
 
@@ -406,7 +394,7 @@ title: Part Time Payroll Officer
 company: Cluett Reeve Ltd - Agency - Permanent
 location: Hampshire
 source: JobG8
-job_id: jobg8-2725807
+job_id: jobg8-2744619
 reason: The stated location is broader or less specific than the approved Fareham employment market and needs review.
 ---
 
@@ -514,18 +502,6 @@ title: Purchase Ledger Assistant
 company: CMA Recruitment Group - Agency - Permanent
 location: Hampshire
 source: JobG8
-job_id: jobg8-2626187
-reason: The stated location is broader or less specific than the approved Fareham employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Purchase Ledger Assistant
-company: CMA Recruitment Group - Agency - Permanent
-location: Hampshire
-source: JobG8
 job_id: jobg8-2653248
 reason: The stated location is broader or less specific than the approved Fareham employment market and needs review.
 ---
@@ -552,18 +528,6 @@ location: Hook
 source: Teaching Vacancies
 job_id: teaching-vacancies-receptionist-robert-may-s-school
 reason: No approved Fareham employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: School Admin Assistant
-company: Prospero Teaching - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2668340
-reason: The stated location is broader or less specific than the approved Fareham employment market and needs review.
 ---
 
 ---
@@ -710,7 +674,7 @@ job_id: jobg8-2729680
 reason: The stated location is broader or less specific than the approved Fareham employment market and needs review.
 ---
 
-## EXCLUDE (29)
+## EXCLUDE (28)
 
 ---
 action: 
@@ -840,7 +804,7 @@ title: Complex Injury Paralegal
 company: Keoghs LLP - Agency - Permanent
 location: Southampton
 source: JobG8
-job_id: jobg8-2731690
+job_id: jobg8-2747683
 reason: The stated workplace belongs outside the approved Fareham employment market.
 ---
 
@@ -853,6 +817,30 @@ company: Michael Page Finance - Agency - Permanent
 location: Southampton
 source: JobG8
 job_id: jobg8-2732693
+reason: The stated workplace belongs outside the approved Fareham employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Customer Service Representative
+company: Everywhen, part of the Ardonagh Group - Agency - Permanent
+location: Southampton
+source: JobG8
+job_id: jobg8-2747769
+reason: The stated workplace belongs outside the approved Fareham employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Entry Level Accounts with AAT study Support
+company: Source4 Personnel Solutions - Agency - Permanent
+location: Farnborough
+source: JobG8
+job_id: jobg8-2661770
 reason: The stated workplace belongs outside the approved Fareham employment market.
 ---
 
@@ -884,47 +872,11 @@ reason: The stated workplace belongs outside the approved Fareham employment mar
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Logistics Co-Ordinator
-company: HR GO Recruitment - Agency - Permanent
-location: Southampton
-source: JobG8
-job_id: jobg8-2587110
-reason: The stated workplace belongs outside the approved Fareham employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Marketing Executive
 company: Reality HR - Agency - Permanent
 location: Basingstoke
 source: JobG8
 job_id: jobg8-2644404
-reason: The stated workplace belongs outside the approved Fareham employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Marketing Executive - Brand Services and Demand Generation
-company: 100% IT Recruitment Ltd - Agency - Permanent
-location: Basingstoke
-source: JobG8
-job_id: jobg8-2592474
-reason: The stated workplace belongs outside the approved Fareham employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Marketing Executive - Vendor & Demand Generation
-company: 100% IT Recruitment Ltd - Agency - Permanent
-location: Basingstoke
-source: JobG8
-job_id: jobg8-2631571
 reason: The stated workplace belongs outside the approved Fareham employment market.
 ---
 
@@ -960,7 +912,7 @@ title: Payroll Administrator
 company: Sheridan Maine - Agency - Permanent
 location: Basingstoke
 source: JobG8
-job_id: jobg8-2726663
+job_id: jobg8-2746879
 reason: The stated workplace belongs outside the approved Fareham employment market.
 ---
 

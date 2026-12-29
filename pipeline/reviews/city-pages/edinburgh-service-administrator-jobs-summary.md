@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 10
-- automatic review: 4
+- automatic review: 3
 - automatic exclude: 0
 - effective include: 10
-- effective review: 4
+- effective review: 3
 - effective exclude: 0
 
 ## INCLUDE (10)
@@ -144,7 +144,7 @@ job_id: jobg8-2655454
 reason: Approved conservative Edinburgh launch catchment.
 ---
 
-## REVIEW (4)
+## REVIEW (3)
 
 ---
 action: 
@@ -154,7 +154,7 @@ title: Accounts Assistant
 company: Reed - Agency - Permanent
 location: Livingston
 source: JobG8
-job_id: jobg8-2726976
+job_id: jobg8-2745838
 reason: No approved Edinburgh catchment rule matched; local review required.
 ---
 
@@ -179,18 +179,6 @@ company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Dalkeith
 source: JobG8
 job_id: jobg8-2645450
-reason: No approved Edinburgh catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Streetworks Coordinator
-company: The Clancy Group - Agency - Permanent
-location: Livingston
-source: JobG8
-job_id: jobg8-2599577
 reason: No approved Edinburgh catchment rule matched; local review required.
 ---
 

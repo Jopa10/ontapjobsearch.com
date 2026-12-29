@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 6
-- automatic review: 17
+- automatic review: 15
 - automatic exclude: 0
 - effective include: 6
-- effective review: 17
+- effective review: 15
 - effective exclude: 0
 
 ## INCLUDE (6)
@@ -96,7 +96,7 @@ job_id: jobg8-2731149
 reason: Exact approved Altrincham workplace.
 ---
 
-## REVIEW (17)
+## REVIEW (15)
 
 ---
 action: 
@@ -174,18 +174,6 @@ reason: No exact Altrincham workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Financial Services Administrator
-company: Blakemore Recruitment - Agency - Permanent
-location: Stockport
-source: JobG8
-job_id: jobg8-2630488
-reason: No exact Altrincham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: HR Coordinator
 company: Aspire Recruitment - Agency - Permanent
 location: Stockport
@@ -215,18 +203,6 @@ company: Stockport NHS Foundation Trust
 location: Stockport, SK2 7JE
 source: NHS Jobs
 job_id: nhs-5799766
-reason: No exact Altrincham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Operations Administrator
-company: Reed - Agency - Permanent
-location: Trafford
-source: JobG8
-job_id: jobg8-2608285
 reason: No exact Altrincham workplace matched; local geographic review is required.
 ---
 

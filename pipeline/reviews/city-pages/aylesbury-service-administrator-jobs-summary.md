@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 5
-- automatic review: 68
+- automatic review: 62
 - automatic exclude: 0
 - effective include: 5
-- effective review: 68
+- effective review: 62
 - effective exclude: 0
 
 ## INCLUDE (5)
@@ -56,7 +56,7 @@ title: Office Coordinator
 company: The King&;s Head - Agency - Permanent
 location: Aylesbury
 source: JobG8
-job_id: jobg8-2725334
+job_id: jobg8-2744285
 reason: Exact approved Aylesbury workplace.
 ---
 
@@ -68,7 +68,7 @@ title: Part time Finance Assistant
 company: Chiltern Recruitment Ltd - Agency - Permanent
 location: Aylesbury
 source: JobG8
-job_id: jobg8-2726504
+job_id: jobg8-2745252
 reason: Exact approved Aylesbury workplace.
 ---
 
@@ -84,7 +84,7 @@ job_id: jobg8-2640918
 reason: Exact approved Aylesbury workplace.
 ---
 
-## REVIEW (68)
+## REVIEW (62)
 
 ---
 action: 
@@ -130,7 +130,7 @@ title: Accounts Assistant
 company: Watsham Consulting - Agency - Permanent
 location: Buckinghamshire
 source: JobG8
-job_id: jobg8-2727523
+job_id: jobg8-2746330
 reason: No exact Aylesbury workplace matched; local geographic review is required.
 ---
 
@@ -191,18 +191,6 @@ company: Michael Page Finance - Agency - Permanent
 location: Buckinghamshire
 source: JobG8
 job_id: jobg8-2633728
-reason: No exact Aylesbury workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: AI and Digital Automation Coordinator (Graduate)
-company: Fairhive Homes - Agency - Permanent
-location: Buckinghamshire
-source: JobG8
-job_id: jobg8-2702592
 reason: No exact Aylesbury workplace matched; local geographic review is required.
 ---
 
@@ -323,18 +311,6 @@ company: Thompson & Terry - Agency - Permanent
 location: Beaconsfield
 source: JobG8
 job_id: jobg8-2717164
-reason: No exact Aylesbury workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Corporate Credit Controller
-company: Gleeson Recruitment Group - Agency - Permanent
-location: Buckinghamshire
-source: JobG8
-job_id: jobg8-2502415
 reason: No exact Aylesbury workplace matched; local geographic review is required.
 ---
 
@@ -690,18 +666,6 @@ reason: No exact Aylesbury workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
-title: Mortgage Administrator
-company: Tate & Harriss - Property Recruitment - Agency - Permanent
-location: Buckinghamshire
-source: JobG8
-job_id: jobg8-2699138
-reason: No exact Aylesbury workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Optometrist Coordinator
 company: Vision Express - Company - Permanent
 location: Buckinghamshire
@@ -743,18 +707,6 @@ company: Reed - Agency - Permanent
 location: Buckinghamshire
 source: JobG8
 job_id: jobg8-2640636
-reason: No exact Aylesbury workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Payroll Assistant
-company: Reed - Agency - Permanent
-location: Milton Keynes
-source: JobG8
-job_id: jobg8-2699115
 reason: No exact Aylesbury workplace matched; local geographic review is required.
 ---
 
@@ -827,30 +779,6 @@ company: Chiltern Recruitment Ltd - Agency - Permanent
 location: Buckinghamshire
 source: JobG8
 job_id: jobg8-2704285
-reason: No exact Aylesbury workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: School Finance Officer
-company: Tradewind Recruitment - Agency - Permanent
-location: Milton Keynes
-source: JobG8
-job_id: jobg8-2580853
-reason: No exact Aylesbury workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Senior Content Executive
-company: The Perfume Shop - Agency - Permanent
-location: Buckinghamshire
-source: JobG8
-job_id: jobg8-2728890
 reason: No exact Aylesbury workplace matched; local geographic review is required.
 ---
 

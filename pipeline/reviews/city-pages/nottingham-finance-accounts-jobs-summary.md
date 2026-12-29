@@ -17,10 +17,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 ## Counts
 - automatic include: 5
 - automatic review: 0
-- automatic exclude: 11
+- automatic exclude: 10
 - effective include: 5
 - effective review: 0
-- effective exclude: 11
+- effective exclude: 10
 
 ## INCLUDE (5)
 
@@ -86,7 +86,7 @@ reason: Exact approved Nottingham workplace.
 
 ## REVIEW (0)
 
-## EXCLUDE (11)
+## EXCLUDE (10)
 
 ---
 action: 
@@ -97,18 +97,6 @@ company: HARKAYE CORE TALENT LIMITED - Agency - Permanent
 location: Mansfield
 source: JobG8
 job_id: jobg8-2718666
-reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Accounts Assistant
-company: Michael Page Finance - Agency - Permanent
-location: Nottinghamshire
-source: JobG8
-job_id: jobg8-2625753
 reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
 ---
 

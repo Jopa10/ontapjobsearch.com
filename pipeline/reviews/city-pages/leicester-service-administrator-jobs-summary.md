@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 9
-- automatic review: 33
+- automatic review: 32
 - automatic exclude: 0
 - effective include: 9
-- effective review: 33
+- effective review: 32
 - effective exclude: 0
 
 ## INCLUDE (9)
@@ -132,7 +132,7 @@ job_id: jobg8-23643_225939253
 reason: Exact approved Leicester workplace.
 ---
 
-## REVIEW (33)
+## REVIEW (32)
 
 ---
 action: 
@@ -271,6 +271,18 @@ action:
 decision: review
 automatic_decision: review
 title: Finance Assistant
+company: Macildowie Recruitment and Retention - Agency - Permanent
+location: Loughborough
+source: JobG8
+job_id: jobg8-2744729
+reason: No exact Leicester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Finance Assistant
 company: Reed - Agency - Permanent
 location: Leicestershire
 source: JobG8
@@ -322,19 +334,7 @@ title: Marketing Officer
 company: De Montfort University Leicester - Agency - Permanent
 location: Leicestershire
 source: JobG8
-job_id: jobg8-2728363
-reason: No exact Leicester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: New Homes Plot Sales Administrator
-company: Office Angels - Agency - Permanent
-location: Loughborough
-source: JobG8
-job_id: jobg8-2728967
+job_id: jobg8-2747188
 reason: No exact Leicester workplace matched; local geographic review is required.
 ---
 
@@ -418,7 +418,7 @@ title: Purchase Ledger Clerk
 company: BTG Recruitment - Agency - Permanent
 location: Leicestershire
 source: JobG8
-job_id: jobg8-2661650
+job_id: jobg8-2743850
 reason: No exact Leicester workplace matched; local geographic review is required.
 ---
 
@@ -454,7 +454,7 @@ title: Sales Ledger Clerk
 company: SF Partners - Agency - Permanent
 location: Loughborough
 source: JobG8
-job_id: jobg8-2726911
+job_id: jobg8-2745725
 reason: No exact Leicester workplace matched; local geographic review is required.
 ---
 
@@ -515,18 +515,6 @@ company: Qualify Nation Recruitment - Agency - Permanent
 location: Leicestershire
 source: JobG8
 job_id: jobg8-2733526
-reason: No exact Leicester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Warehouse Admin
-company: Rapier - Agency - Permanent
-location: Coalville
-source: JobG8
-job_id: jobg8-2641557
 reason: No exact Leicester workplace matched; local geographic review is required.
 ---
 

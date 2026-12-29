@@ -4,7 +4,7 @@
 - Live route: `/newcastle/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 10
+- Effective included jobs: 8
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 10
-- automatic review: 39
-- automatic exclude: 55
-- effective include: 10
-- effective review: 39
-- effective exclude: 55
+- automatic include: 8
+- automatic review: 36
+- automatic exclude: 54
+- effective include: 8
+- effective review: 36
+- effective exclude: 54
 
-## INCLUDE (10)
+## INCLUDE (8)
 
 ---
 action: 
@@ -76,30 +76,6 @@ reason: Approved Newcastle catchment.
 action: 
 decision: include
 automatic_decision: include
-title: HR Administration Assistant
-company: Reed - Agency - Permanent
-location: Newcastle
-source: JobG8
-job_id: jobg8-2618103
-reason: Approved Newcastle catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Medical Receptionist
-company: Bridge and Monkseaton Medical Practice
-location: Whitley Bay, NE25 9PH, Newcastle Upon Tyne, NE27 0HJ
-source: NHS Jobs
-job_id: nhs-5803707
-reason: Approved Newcastle catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Outbound Sales Representative - Remote
 company: Pertemps SSDC DDT - Agency - Permanent
 location: Newcastle Upon Tyne
@@ -144,7 +120,7 @@ job_id: teaching-vacancies-safeguarding-support-administrator
 reason: Approved Newcastle catchment.
 ---
 
-## REVIEW (39)
+## REVIEW (36)
 
 ---
 action: 
@@ -226,7 +202,7 @@ title: Accounts Payable Assistant
 company: Norton Rose Fulbright LLP - Agency - Permanent
 location: Tyne And Wear
 source: JobG8
-job_id: jobg8-2727768
+job_id: jobg8-2746474
 reason: Broad location; review before city inclusion.
 ---
 
@@ -286,7 +262,7 @@ title: Direct Marketing Executive
 company: Executive Compass - Agency - Permanent
 location: Tyne And Wear
 source: JobG8
-job_id: jobg8-2726952
+job_id: jobg8-2745749
 reason: Broad location; review before city inclusion.
 ---
 
@@ -414,18 +390,6 @@ reason: No approved Newcastle catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Marketing Manager
-company: Reed - Agency - Permanent
-location: Tyne And Wear
-source: JobG8
-job_id: jobg8-2677723
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Medical Receptionist
 company: Queens Road Surgery
 location: Consett, DH8 0BW
@@ -546,18 +510,6 @@ reason: No approved Newcastle catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: PR & Communications Specialist
-company: BMC Recruitment Group - Agency - Permanent
-location: Tyne And Wear
-source: JobG8
-job_id: jobg8-2616694
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Purchase Ledger/Accounts Assistant -Hebburn -Temporary Ongoing
 company: Office Angels - Agency - Permanent
 location: Hebburn
@@ -575,18 +527,6 @@ company: CDM Recruitment - Agency - Permanent
 location: Tyne And Wear
 source: JobG8
 job_id: jobg8-23643_225396751
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: School Administrator
-company: Hays Specialist Recruitment Limited - Agency - Permanent
-location: Tyne And Wear
-source: JobG8
-job_id: jobg8-2699966
 reason: Broad location; review before city inclusion.
 ---
 
@@ -614,7 +554,7 @@ job_id: jobg8-2733529
 reason: Broad location; review before city inclusion.
 ---
 
-## EXCLUDE (55)
+## EXCLUDE (54)
 
 ---
 action: 
@@ -1069,18 +1009,6 @@ company: Reed - Agency - Permanent
 location: Durham
 source: JobG8
 job_id: jobg8-2643845
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Marketing Executive
-company: Kevin Edward Consultancy - Agency - Permanent
-location: County Durham
-source: JobG8
-job_id: jobg8-2630345
 reason: Separate employment market.
 ---
 

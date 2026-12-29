@@ -4,7 +4,7 @@
 - Live route: `/warrington/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 12
+- Effective included jobs: 9
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 12
+- automatic include: 9
 - automatic review: 4
-- automatic exclude: 2
-- effective include: 12
+- automatic exclude: 1
+- effective include: 9
 - effective review: 4
-- effective exclude: 2
+- effective exclude: 1
 
-## INCLUDE (12)
+## INCLUDE (9)
 
 ---
 action: 
@@ -40,23 +40,11 @@ reason: Approved conservative Warrington launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Accounts Payable Assistant
-company: Reed - Agency - Permanent
-location: Warrington
-source: JobG8
-job_id: jobg8-2699135
-reason: Approved conservative Warrington launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Assistant Management Accountant
 company: Robert Walters - Agency - Permanent
 location: Warrington
 source: JobG8
-job_id: jobg8-2725803
+job_id: jobg8-2744615
 reason: Approved conservative Warrington launch catchment.
 ---
 
@@ -93,30 +81,6 @@ company: Adele Carr Recruitment Limited - Agency - Permanent
 location: Warrington
 source: JobG8
 job_id: jobg8-2664248
-reason: Approved conservative Warrington launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Logistics Coordinator
-company: Adecco - Agency - Permanent
-location: Warrington
-source: JobG8
-job_id: jobg8-2667866
-reason: Approved conservative Warrington launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Logistics Coordinator
-company: Reed - Agency - Permanent
-location: Warrington
-source: JobG8
-job_id: jobg8-2681808
 reason: Approved conservative Warrington launch catchment.
 ---
 
@@ -218,7 +182,7 @@ job_id: jobg8-2663202
 reason: No approved Warrington catchment rule matched; local review required.
 ---
 
-## EXCLUDE (2)
+## EXCLUDE (1)
 
 ---
 action: 
@@ -228,18 +192,6 @@ title: Finance Assistant
 company: Hamilton Jones Consulting - Agency - Permanent
 location: Runcorn
 source: JobG8
-job_id: jobg8-2727100
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Operations Support Administrator
-company: Reed - Agency - Permanent
-location: Runcorn
-source: JobG8
-job_id: jobg8-2644557
+job_id: jobg8-2745903
 reason: Separate employment market.
 ---

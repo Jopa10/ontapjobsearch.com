@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 7
-- automatic review: 21
+- automatic review: 17
 - automatic exclude: 0
 - effective include: 7
-- effective review: 21
+- effective review: 17
 - effective exclude: 0
 
 ## INCLUDE (7)
@@ -108,7 +108,7 @@ job_id: jobg8-2677511
 reason: Exact approved Bedford workplace.
 ---
 
-## REVIEW (21)
+## REVIEW (17)
 
 ---
 action: 
@@ -162,18 +162,6 @@ reason: No exact Bedford workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Bookkeeper - Accountancy Practice
-company: Abacus Consulting - Agency - Permanent
-location: Bedfordshire
-source: JobG8
-job_id: jobg8-2554432
-reason: No exact Bedford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Business Support Assistant
 company: Queensbury Academy
 location: Dunstable
@@ -191,30 +179,6 @@ company: GEMINI RECRUITMENT SERVICES LTD - Agency - Permanent
 location: Bedfordshire
 source: JobG8
 job_id: jobg8-2722840
-reason: No exact Bedford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Conveyancing Legal Assistant
-company: Reed - Agency - Permanent
-location: Bedfordshire
-source: JobG8
-job_id: jobg8-2630111
-reason: No exact Bedford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Credit Control
-company: Reed - Agency - Permanent
-location: Luton
-source: JobG8
-job_id: jobg8-2699218
 reason: No exact Bedford workplace matched; local geographic review is required.
 ---
 
@@ -275,18 +239,6 @@ company: Chiltern Learning Trust
 location: Luton
 source: Teaching Vacancies
 job_id: teaching-vacancies-hr-administrator-6ae8e310-15f8-40d3-90e9-c3a15231c4df
-reason: No exact Bedford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Paralegal/Fee Earner - Private Client
-company: Reed - Agency - Permanent
-location: Bedfordshire
-source: JobG8
-job_id: jobg8-2625702
 reason: No exact Bedford workplace matched; local geographic review is required.
 ---
 

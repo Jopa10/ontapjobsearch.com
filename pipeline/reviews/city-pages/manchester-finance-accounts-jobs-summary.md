@@ -17,10 +17,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 ## Counts
 - automatic include: 6
 - automatic review: 0
-- automatic exclude: 31
+- automatic exclude: 30
 - effective include: 6
 - effective review: 0
-- effective exclude: 31
+- effective exclude: 30
 
 ## INCLUDE (6)
 
@@ -98,7 +98,7 @@ reason: Exact approved Manchester workplace.
 
 ## REVIEW (0)
 
-## EXCLUDE (31)
+## EXCLUDE (30)
 
 ---
 action: 
@@ -168,7 +168,7 @@ title: Assistant Accountant / Bookkeeper
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Lancashire
 source: JobG8
-job_id: jobg8-2726440
+job_id: jobg8-2745090
 reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
 ---
 
@@ -373,18 +373,6 @@ company: Crystal Ball Ltd - Agency - Permanent
 location: Lancashire
 source: JobG8
 job_id: jobg8-2699886
-reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Finance Officer
-company: Complete Classroom Services - Agency - Permanent
-location: Lancashire
-source: JobG8
-job_id: jobg8-2672301
 reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
 ---
 

@@ -4,7 +4,7 @@
 - Live route: `/stockport/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 10
+- Effective included jobs: 9
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 10
-- automatic review: 13
+- automatic include: 9
+- automatic review: 12
 - automatic exclude: 0
-- effective include: 10
-- effective review: 13
+- effective include: 9
+- effective review: 12
 - effective exclude: 0
 
-## INCLUDE (10)
+## INCLUDE (9)
 
 ---
 action: 
@@ -69,18 +69,6 @@ company: Alliance Personnel - Agency - Temporary
 location: Stockport
 source: JobG8
 job_id: jobg8-23643_225944220
-reason: Exact approved Stockport workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Financial Services Administrator
-company: Blakemore Recruitment - Agency - Permanent
-location: Stockport
-source: JobG8
-job_id: jobg8-2630488
 reason: Exact approved Stockport workplace.
 ---
 
@@ -144,7 +132,7 @@ job_id: jobg8-2697871
 reason: Exact approved Stockport workplace.
 ---
 
-## REVIEW (13)
+## REVIEW (12)
 
 ---
 action: 
@@ -227,18 +215,6 @@ company: Tameside and Glossop Integrated Care NHS Foundation Trust
 location: Ashton-Under-Lyne, OL6 9RW
 source: NHS Jobs
 job_id: nhs-5810971
-reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Operations Administrator
-company: Reed - Agency - Permanent
-location: Trafford
-source: JobG8
-job_id: jobg8-2608285
 reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
 ---
 

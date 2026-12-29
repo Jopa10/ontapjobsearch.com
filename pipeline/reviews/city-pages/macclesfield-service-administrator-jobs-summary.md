@@ -154,7 +154,7 @@ title: Credit Controller
 company: Adaptable Recruitment - Agency - Permanent
 location: Knutsford
 source: JobG8
-job_id: jobg8-2727893
+job_id: jobg8-2746608
 reason: No exact Macclesfield workplace matched; local geographic review is required.
 ---
 

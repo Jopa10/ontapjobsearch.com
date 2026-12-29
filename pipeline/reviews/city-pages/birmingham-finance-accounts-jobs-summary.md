@@ -4,7 +4,7 @@
 - Live route: `/birmingham/finance-accounts-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 30
+- Effective included jobs: 28
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 30
+- automatic include: 28
 - automatic review: 0
 - automatic exclude: 13
-- effective include: 30
+- effective include: 28
 - effective review: 0
 - effective exclude: 13
 
-## INCLUDE (30)
+## INCLUDE (28)
 
 ---
 action: 
@@ -44,7 +44,7 @@ title: Accounts Assistant
 company: EA FIRST LTD - Agency - Permanent
 location: Birmingham
 source: JobG8
-job_id: jobg8-2726434
+job_id: jobg8-2745084
 reason: Exact approved Birmingham workplace.
 ---
 
@@ -128,7 +128,7 @@ title: Accounts Payable Assistant
 company: Mitchell Adam - Agency - Permanent
 location: Birmingham
 source: JobG8
-job_id: jobg8-2725705
+job_id: jobg8-2744522
 reason: Exact approved Birmingham workplace.
 ---
 
@@ -148,11 +148,11 @@ reason: Exact approved Birmingham workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Accounts Payable/Accounts Receivable- Interim
-company: Gleeson Recruitment Group - Agency - Permanent
+title: Accounts Receivable
+company: Mitchell Adam - Agency - Permanent
 location: Birmingham
 source: JobG8
-job_id: jobg8-2625897
+job_id: jobg8-2743853
 reason: Exact approved Birmingham workplace.
 ---
 
@@ -201,18 +201,6 @@ company: Michael Page Finance - Agency - Permanent
 location: Birmingham
 source: JobG8
 job_id: jobg8-2736826
-reason: Exact approved Birmingham workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Assistant Management Accountant
-company: Mitchell Adam - Agency - Permanent
-location: Birmingham
-source: JobG8
-job_id: jobg8-2630874
 reason: Exact approved Birmingham workplace.
 ---
 
@@ -272,7 +260,7 @@ title: Credit Controller
 company: James Andrew Recruitment Solutions (JAR Solutions) - Agency - Permanent
 location: Birmingham
 source: JobG8
-job_id: jobg8-2726471
+job_id: jobg8-2745234
 reason: Exact approved Birmingham workplace.
 ---
 
@@ -285,18 +273,6 @@ company: Mitchell Adam - Agency - Permanent
 location: Birmingham
 source: JobG8
 job_id: jobg8-2643614
-reason: Exact approved Birmingham workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Credit Controller - Immediate Start
-company: Mitchell Adam - Agency - Permanent
-location: Birmingham
-source: JobG8
-job_id: jobg8-2625310
 reason: Exact approved Birmingham workplace.
 ---
 
@@ -504,7 +480,7 @@ title: Part Qualified Accountant
 company: Gleeson Recruitment Group - Agency - Permanent
 location: West Midlands
 source: JobG8
-job_id: jobg8-2724537
+job_id: jobg8-2743932
 reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
 ---
 
@@ -528,7 +504,7 @@ title: Purchase Ledger
 company: Mitchell Adam - Agency - Permanent
 location: Solihull
 source: JobG8
-job_id: jobg8-2724461
+job_id: jobg8-2743868
 reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
 ---
 

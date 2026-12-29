@@ -4,7 +4,7 @@
 - Live route: `/birmingham/marketing-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 7
+- Effective included jobs: 6
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 7
+- automatic include: 6
 - automatic review: 0
 - automatic exclude: 2
-- effective include: 7
+- effective include: 6
 - effective review: 0
 - effective exclude: 2
 
-## INCLUDE (7)
+## INCLUDE (6)
 
 ---
 action: 
@@ -52,23 +52,11 @@ reason: Exact approved Birmingham workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Internal Communications & Employee Engagement Lead
-company: HCRG Care Group - Agency - Permanent
-location: Birmingham
-source: JobG8
-job_id: jobg8-2686576
-reason: Exact approved Birmingham workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Marketing Executive
 company: PYVITAL LTD - Agency - Permanent
 location: Birmingham
 source: JobG8
-job_id: jobg8-2727148
+job_id: jobg8-2745963
 reason: Exact approved Birmingham workplace.
 ---
 
@@ -132,6 +120,6 @@ title: Marketing Assistant
 company: Morgan Parkes Recruitment Limited - Agency - Permanent
 location: Solihull
 source: JobG8
-job_id: jobg8-2726023
+job_id: jobg8-2744757
 reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
 ---

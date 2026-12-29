@@ -4,7 +4,7 @@
 - Live route: `/sheffield/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 26
+- Effective included jobs: 23
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 26
+- automatic include: 23
 - automatic review: 17
-- automatic exclude: 23
-- effective include: 26
+- automatic exclude: 17
+- effective include: 23
 - effective review: 17
-- effective exclude: 23
+- effective exclude: 17
 
-## INCLUDE (26)
+## INCLUDE (23)
 
 ---
 action: 
@@ -56,7 +56,7 @@ title: Accounts Coordinator Interim
 company: Michael Page Finance - Agency - Permanent
 location: Sheffield
 source: JobG8
-job_id: jobg8-2726451
+job_id: jobg8-2745101
 reason: Approved Sheffield catchment.
 ---
 
@@ -136,18 +136,6 @@ reason: Approved Sheffield catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Clerical Officer
-company: Sheffield Teaching Hospitals NHS Foundation Trust
-location: Sheffield, S10 2JF
-source: NHS Jobs
-job_id: nhs-5792760
-reason: Approved Sheffield catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Clerical Officer/Receptionist
 company: Sheffield Teaching Hospitals NHS Foundation Trust
 location: Sheffield, S5 7AT
@@ -176,7 +164,7 @@ title: Credit Controller
 company: B. Braun Medical Limited - Agency - Permanent
 location: Sheffield
 source: JobG8
-job_id: jobg8-2725442
+job_id: jobg8-2744326
 reason: Approved Sheffield catchment.
 ---
 
@@ -201,18 +189,6 @@ company: Back TO Work - Agency - Permanent
 location: Sheffield
 source: JobG8
 job_id: jobg8-23643_225944912
-reason: Approved Sheffield catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: GP Receptionist
-company: Sloan Medical Centre
-location: Sheffield, S8 0YH, Sheffield, S141AB
-source: NHS Jobs
-job_id: nhs-5762062
 reason: Approved Sheffield catchment.
 ---
 
@@ -260,7 +236,7 @@ title: Payroll Specialist
 company: CRA Consulting - Agency - Permanent
 location: Sheffield
 source: JobG8
-job_id: jobg8-2725815
+job_id: jobg8-2744627
 reason: Approved Sheffield catchment.
 ---
 
@@ -305,18 +281,6 @@ action:
 decision: include
 automatic_decision: include
 title: Receptionist
-company: Hays Specialist Recruitment Limited - Agency - Permanent
-location: Sheffield
-source: JobG8
-job_id: jobg8-2659150
-reason: Approved Sheffield catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Receptionist
 company: Westfield School
 location: Sheffield
 source: Teaching Vacancies
@@ -346,7 +310,7 @@ title: Accounts Receivable Interim
 company: Michael Page Finance - Agency - Permanent
 location: Yorkshire
 source: JobG8
-job_id: jobg8-2726459
+job_id: jobg8-2745109
 reason: No approved Sheffield catchment rule matched; local review required.
 ---
 
@@ -466,7 +430,7 @@ title: Marketing Executive
 company: PHS Group Limited - Company - Permanent
 location: Yorkshire
 source: JobG8
-job_id: jobg8-2727753
+job_id: jobg8-2746526
 reason: No approved Sheffield catchment rule matched; local review required.
 ---
 
@@ -542,7 +506,7 @@ job_id: jobg8-2733533
 reason: No approved Sheffield catchment rule matched; local review required.
 ---
 
-## EXCLUDE (23)
+## EXCLUDE (17)
 
 ---
 action: 
@@ -576,7 +540,7 @@ title: Accounts Payable Clerk
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Rotherham
 source: JobG8
-job_id: jobg8-2728057
+job_id: jobg8-2746848
 reason: Separate employment market.
 ---
 
@@ -644,42 +608,6 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Digital Administration Assistant
-company: Back 2 Work
-location: barnsley
-source: WhatJobs
-job_id: whatjobs-917277b20b415c371aee8b7d3ee4c04a1d9e03b6ebe5f23cc53dbbb9bc8c7a47
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Education Administration
-company: Reed - Agency - Permanent
-location: Rotherham
-source: JobG8
-job_id: jobg8-2660170
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: EHCP Coordinator / Officer
-company: Reed - Agency - Permanent
-location: Rotherham
-source: JobG8
-job_id: jobg8-2668379
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: GP Practice Receptionist
 company: York Road Surgery
 location: Rotherham, S65 1PW
@@ -705,18 +633,6 @@ action:
 decision: exclude
 automatic_decision: exclude
 title: Logistics Coordinator
-company: Elevation Recruitment Group - Agency - Permanent
-location: Doncaster
-source: JobG8
-job_id: jobg8-2617369
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Logistics Coordinator
 company: Questech Recruitment Ltd - Agency - Contract
 location: Doncaster
 source: JobG8
@@ -733,18 +649,6 @@ company: Elevation Recruitment Group - Agency - Permanent
 location: Rotherham
 source: JobG8
 job_id: jobg8-2713740
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Part Time Receptionist
-company: TeacherActive - Agency - Permanent
-location: Rotherham
-source: JobG8
-job_id: jobg8-2697753
 reason: Separate employment market.
 ---
 
@@ -805,17 +709,5 @@ company: Michael Page - Agency - Permanent
 location: Doncaster
 source: JobG8
 job_id: jobg8-23643_225923336
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Supply Chain & Logistics Coordinator
-company: Michael Page Procurement & Supply Chain - Agency - Permanent
-location: Doncaster
-source: JobG8
-job_id: jobg8-2608202
 reason: Separate employment market.
 ---

@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 9
-- automatic review: 17
+- automatic review: 20
 - automatic exclude: 0
 - effective include: 9
-- effective review: 17
+- effective review: 20
 - effective exclude: 0
 
 ## INCLUDE (9)
@@ -80,7 +80,7 @@ title: Client Payroll Specialist (Part time)
 company: Carter Jonas - Agency - Permanent
 location: Shrewsbury
 source: JobG8
-job_id: jobg8-2727378
+job_id: jobg8-2746196
 reason: Exact approved Shrewsbury workplace.
 ---
 
@@ -92,7 +92,7 @@ title: Credit Controller
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Shrewsbury
 source: JobG8
-job_id: jobg8-2728094
+job_id: jobg8-2746889
 reason: Exact approved Shrewsbury workplace.
 ---
 
@@ -132,7 +132,7 @@ job_id: jobg8-2730517
 reason: Exact approved Shrewsbury workplace.
 ---
 
-## REVIEW (17)
+## REVIEW (20)
 
 ---
 action: 
@@ -234,6 +234,18 @@ reason: No exact Shrewsbury workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
+title: BMW Accounts Assistant
+company: Sytner Group - Agency - Permanent
+location: Shropshire
+source: JobG8
+job_id: jobg8-2743701
+reason: No exact Shrewsbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Brand Manager
 company: Muller UK & Ireland - Company - Permanent
 location: Shropshire
@@ -251,6 +263,30 @@ company: Barchester Healthcare
 location: Church Stretton, SY6 7AA
 source: NHS Jobs
 job_id: nhs-5765913
+reason: No exact Shrewsbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Digital Marketing Specialist
+company: Kensa Creative - Agency - Permanent
+location: Telford
+source: JobG8
+job_id: jobg8-2744106
+reason: No exact Shrewsbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Marketing Project Manager
+company: Kensa Creative - Agency - Permanent
+location: Telford
+source: JobG8
+job_id: jobg8-2744101
 reason: No exact Shrewsbury workplace matched; local geographic review is required.
 ---
 

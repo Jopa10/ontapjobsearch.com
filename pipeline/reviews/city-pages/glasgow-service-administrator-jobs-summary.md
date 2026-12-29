@@ -4,7 +4,7 @@
 - Live route: `/glasgow/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 21
+- Effective included jobs: 15
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 21
+- automatic include: 15
 - automatic review: 5
 - automatic exclude: 0
-- effective include: 21
+- effective include: 15
 - effective review: 5
 - effective exclude: 0
 
-## INCLUDE (21)
+## INCLUDE (15)
 
 ---
 action: 
@@ -76,18 +76,6 @@ reason: Approved conservative Glasgow launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Administrator
-company: The FCA
-location: glasgow
-source: WhatJobs
-job_id: whatjobs-eca8c53ac03a42ff547662acc91136829806a901808448dd950c7110a966e81b
-reason: Approved conservative Glasgow launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Bookkeeper
 company: Creideas - Agency - Permanent
 location: Glasgow
@@ -124,18 +112,6 @@ reason: Approved conservative Glasgow launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Call Centre Agent - Outbound Sales
-company: Optical Express - Company - Permanent
-location: Glasgow
-source: JobG8
-job_id: jobg8-2628299
-reason: Approved conservative Glasgow launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Commercial Administrator - Immediate Start
 company: Search Consultancy Ltd - Agency - Contract
 location: Glasgow
@@ -153,30 +129,6 @@ company: ICONIC RESOURCING LTD - Agency - Permanent
 location: Glasgow
 source: JobG8
 job_id: jobg8-2718090
-reason: Approved conservative Glasgow launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Document Controller
-company: Reed - Agency - Permanent
-location: Glasgow
-source: JobG8
-job_id: jobg8-2720541
-reason: Approved conservative Glasgow launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Finance Officer
-company: Hays Specialist Recruitment Limited - Agency - Permanent
-location: Glasgow
-source: JobG8
-job_id: jobg8-2625727
 reason: Approved conservative Glasgow launch catchment.
 ---
 
@@ -220,18 +172,6 @@ reason: Approved conservative Glasgow launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Office Coordinator
-company: Reed - Agency - Permanent
-location: Glasgow
-source: JobG8
-job_id: jobg8-2720536
-reason: Approved conservative Glasgow launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Purchase Ledger Clerk (Temp)
 company: Michael Page - Agency - Temporary
 location: Glasgow
@@ -261,18 +201,6 @@ company: Reed - Agency - Permanent
 location: Glasgow
 source: JobG8
 job_id: jobg8-2695989
-reason: Approved conservative Glasgow launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Site Administrator
-company: Reed - Agency - Permanent
-location: Glasgow
-source: JobG8
-job_id: jobg8-2720535
 reason: Approved conservative Glasgow launch catchment.
 ---
 
@@ -310,7 +238,7 @@ title: Purchase Ledger Clerk (Temp)
 company: Michael Page Business Support - Agency - Permanent
 location: Lanarkshire
 source: JobG8
-job_id: jobg8-2725894
+job_id: jobg8-2744674
 reason: No approved Glasgow catchment rule matched; local review required.
 ---
 

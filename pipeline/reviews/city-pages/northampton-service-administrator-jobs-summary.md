@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 10
-- automatic review: 32
+- automatic review: 31
 - automatic exclude: 0
 - effective include: 10
-- effective review: 32
+- effective review: 31
 - effective exclude: 0
 
 ## INCLUDE (10)
@@ -144,7 +144,7 @@ job_id: teaching-vacancies-send-administrator-moulton-primary-school-northampton
 reason: Exact approved Northampton workplace.
 ---
 
-## REVIEW (32)
+## REVIEW (31)
 
 ---
 action: 
@@ -258,18 +258,6 @@ reason: No exact Northampton workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
-title: Conveyancing Legal Assistant
-company: Reed - Agency - Permanent
-location: Northamptonshire
-source: JobG8
-job_id: jobg8-2630110
-reason: No exact Northampton workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Credit Controller
 company: Warner Recruitment Limited - Agency - Permanent
 location: Northamptonshire
@@ -322,7 +310,7 @@ title: Finance Assistant
 company: Virtuoso Recruitment Limited - Agency - Permanent
 location: Northamptonshire
 source: JobG8
-job_id: jobg8-2724316
+job_id: jobg8-2743737
 reason: No exact Northampton workplace matched; local geographic review is required.
 ---
 

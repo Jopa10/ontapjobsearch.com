@@ -4,7 +4,7 @@
 - Live route: `/cardiff/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 14
+- Effective included jobs: 11
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 14
+- automatic include: 11
 - automatic review: 0
 - automatic exclude: 0
-- effective include: 14
+- effective include: 11
 - effective review: 0
 - effective exclude: 0
 
-## INCLUDE (14)
+## INCLUDE (11)
 
 ---
 action: 
@@ -57,18 +57,6 @@ company: Rubicon Recruitment - Agency - Permanent
 location: Cardiff
 source: JobG8
 job_id: jobg8-23643_225943384
-reason: Approved conservative Cardiff launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Credit Controller
-company: Morwell Talent Solutions
-location: cardiff / caerdydd
-source: WhatJobs
-job_id: whatjobs-90287c5ae5143a0a5ee685e6940a0459f93ec079621a491d76d6339fb1b1efc3
 reason: Approved conservative Cardiff launch catchment.
 ---
 
@@ -165,30 +153,6 @@ company: Perfect Placement Uk Ltd - Agency - Permanent
 location: Cardiff
 source: JobG8
 job_id: jobg8-2730581
-reason: Approved conservative Cardiff launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Technical Support Administrator/Technical Project Coordinator
-company: Proman UK - Agency - Permanent
-location: Cardiff
-source: JobG8
-job_id: jobg8-2701078
-reason: Approved conservative Cardiff launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Vehicle Logistics Planner
-company: Reed - Agency - Permanent
-location: Cardiff
-source: JobG8
-job_id: jobg8-2706505
 reason: Approved conservative Cardiff launch catchment.
 ---
 

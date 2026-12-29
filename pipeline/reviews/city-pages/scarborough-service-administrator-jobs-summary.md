@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 1
-- automatic review: 57
+- automatic review: 52
 - automatic exclude: 0
 - effective include: 1
-- effective review: 57
+- effective review: 52
 - effective exclude: 0
 
 ## INCLUDE (1)
@@ -36,7 +36,7 @@ job_id: teaching-vacancies-receptionist-administrator-2d0474b6-4764-4be7-b69a-c5
 reason: Exact approved Scarborough workplace.
 ---
 
-## REVIEW (57)
+## REVIEW (52)
 
 ---
 action: 
@@ -47,18 +47,6 @@ company: Edwards & Pearce - Doncaster - Agency - Permanent
 location: York
 source: JobG8
 job_id: jobg8-2702142
-reason: No exact Scarborough workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant
-company: Edwards & Pearce Limited
-location: york
-source: WhatJobs
-job_id: whatjobs-c2ac71085c512b66abb36bb2f0f1cb13d02a05371af8aa0d4721b6f29cb81ca5
 reason: No exact Scarborough workplace matched; local geographic review is required.
 ---
 
@@ -130,7 +118,7 @@ title: Bookkeeper
 company: IMPRESSION RECRUITMENT LIMITED - Agency - Permanent
 location: Harrogate
 source: JobG8
-job_id: jobg8-2726658
+job_id: jobg8-2745220
 reason: No exact Scarborough workplace matched; local geographic review is required.
 ---
 
@@ -274,7 +262,7 @@ title: Corporate & Commercial Paralegal
 company: qed legal - Agency - Permanent
 location: Yorkshire
 source: JobG8
-job_id: jobg8-2726035
+job_id: jobg8-2744770
 reason: No exact Scarborough workplace matched; local geographic review is required.
 ---
 
@@ -310,7 +298,7 @@ title: Delegate Engagement Manager
 company: Job Box Recruitment Limited - Agency - Permanent
 location: Surrey
 source: JobG8
-job_id: jobg8-2725319
+job_id: jobg8-2744254
 reason: No exact Scarborough workplace matched; local geographic review is required.
 ---
 
@@ -342,35 +330,11 @@ reason: No exact Scarborough workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
-title: EHCP Coordinator / Officer
-company: Reed - Agency - Permanent
-location: York
-source: JobG8
-job_id: jobg8-2668380
-reason: No exact Scarborough workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Employment Law Paralegal
 company: qed legal - Agency - Permanent
 location: Harrogate
 source: JobG8
 job_id: jobg8-2740407
-reason: No exact Scarborough workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Finance Accounts Assistant
-company: SI RECRUITMENT LIMITED
-location: harrogate
-source: WhatJobs
-job_id: whatjobs-4aeef4cd5510858b94c253b3a2e63a30380bddc95a6c00ef0f4ae8477f522eac
 reason: No exact Scarborough workplace matched; local geographic review is required.
 ---
 
@@ -474,18 +438,6 @@ reason: No exact Scarborough workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
-title: Marketing Executive
-company: Inicio Funding Solutions Ltd_2026-10-19-08:21:16.112
-location: harrogate
-source: WhatJobs
-job_id: whatjobs-759c268d5e8448f8fa3414fe8b918041b564a6cad507035eb0888dd71568e5c2
-reason: No exact Scarborough workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Marketing Manager
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Yorkshire
@@ -538,7 +490,7 @@ title: Payroll Assistant
 company: Headstar - Agency - Permanent
 location: Harrogate
 source: JobG8
-job_id: jobg8-2728179
+job_id: jobg8-2746968
 reason: No exact Scarborough workplace matched; local geographic review is required.
 ---
 
@@ -611,18 +563,6 @@ company: Tadcaster Grammar School
 location: Tadcaster
 source: Teaching Vacancies
 job_id: teaching-vacancies-safeguarding-vulnerable-learner-administrator
-reason: No exact Scarborough workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: School Admin Officer
-company: Tradewind Recruitment - Agency - Permanent
-location: Richmond
-source: JobG8
-job_id: jobg8-2503419
 reason: No exact Scarborough workplace matched; local geographic review is required.
 ---
 
@@ -706,7 +646,7 @@ title: Temporary Digital Marketing Executive/ Marketing Coordinator
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Knaresborough
 source: JobG8
-job_id: jobg8-2726005
+job_id: jobg8-2744739
 reason: No exact Scarborough workplace matched; local geographic review is required.
 ---
 
@@ -718,7 +658,7 @@ title: Temporary Part Time Bookkeeper
 company: PRATAP PARTNERSHIP LTD - Agency - Permanent
 location: Malton
 source: JobG8
-job_id: jobg8-2727923
+job_id: jobg8-2746638
 reason: No exact Scarborough workplace matched; local geographic review is required.
 ---
 

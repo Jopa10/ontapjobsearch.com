@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 10
-- automatic review: 58
+- automatic review: 55
 - automatic exclude: 0
 - effective include: 10
-- effective review: 58
+- effective review: 55
 - effective exclude: 0
 
 ## INCLUDE (10)
@@ -144,7 +144,7 @@ job_id: jobg8-23643_225941230
 reason: Exact approved Gloucester workplace.
 ---
 
-## REVIEW (58)
+## REVIEW (55)
 
 ---
 action: 
@@ -322,7 +322,7 @@ title: Assistant Accountant
 company: Ashley Rees Associates - Agency - Permanent
 location: Stroud
 source: JobG8
-job_id: jobg8-2728106
+job_id: jobg8-2746901
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 
@@ -534,42 +534,6 @@ reason: No exact Gloucester workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Finance Administrator
-company: i2i Recruitment Consultancy - Agency - Permanent
-location: Gloucestershire
-source: JobG8
-job_id: jobg8-2625170
-reason: No exact Gloucester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Fleet Administrator
-company: Anderson Recruitment Ltd - Agency - Permanent
-location: Stroud
-source: JobG8
-job_id: jobg8-2667389
-reason: No exact Gloucester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: HR and Payroll Assistant Vacancy - Central Team
-company: SEVERN FEDERATION ACADEMY TRUST - Agency - Permanent
-location: Lydney
-source: JobG8
-job_id: jobg8-2580217
-reason: No exact Gloucester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Insurance Administrator
 company: i2i Recruitment Consultancy - Agency - Permanent
 location: Gloucestershire
@@ -587,18 +551,6 @@ company: Travail Employment Group - Agency - Permanent
 location: Gloucestershire
 source: JobG8
 job_id: jobg8-23643_225911810
-reason: No exact Gloucester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Logistics Administrator
-company: Autograph Recruitment Ltd - Agency - Permanent
-location: Coleford
-source: JobG8
-job_id: jobg8-2618701
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 
@@ -658,7 +610,7 @@ title: Operational Administrator
 company: Robert Half - Agency - Permanent
 location: Gloucestershire
 source: JobG8
-job_id: jobg8-2726647
+job_id: jobg8-2745209
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 
@@ -786,18 +738,6 @@ reason: No exact Gloucester workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: School Administrator - Temporary - Cirencester
-company: Hays Specialist Recruitment Limited - Agency - Permanent
-location: Gloucestershire
-source: JobG8
-job_id: jobg8-2616294
-reason: No exact Gloucester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Senior Communications Executive
 company: Usay Compare - Agency - Permanent
 location: Gloucestershire
@@ -815,6 +755,30 @@ company: Ashley Rees Associates - Agency - Permanent
 location: Cheltenham
 source: JobG8
 job_id: jobg8-23643_225890284
+reason: No exact Gloucester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Service Advisor
+company: Richard Abson Group - Agency - Permanent
+location: Cheltenham
+source: JobG8
+job_id: jobg8-2744264
+reason: No exact Gloucester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Treasury Assistant
+company: Crowe UK - Agency - Permanent
+location: Cheltenham
+source: JobG8
+job_id: jobg8-2720131
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 

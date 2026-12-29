@@ -4,7 +4,7 @@
 - Live route: `/rotherham/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 8
+- Effective included jobs: 5
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 8
-- automatic review: 58
+- automatic include: 5
+- automatic review: 52
 - automatic exclude: 0
-- effective include: 8
-- effective review: 58
+- effective include: 5
+- effective review: 52
 - effective exclude: 0
 
-## INCLUDE (8)
+## INCLUDE (5)
 
 ---
 action: 
@@ -32,31 +32,7 @@ title: Accounts Payable Clerk
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Rotherham
 source: JobG8
-job_id: jobg8-2728057
-reason: Exact approved Rotherham workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Education Administration
-company: Reed - Agency - Permanent
-location: Rotherham
-source: JobG8
-job_id: jobg8-2660170
-reason: Exact approved Rotherham workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: EHCP Coordinator / Officer
-company: Reed - Agency - Permanent
-location: Rotherham
-source: JobG8
-job_id: jobg8-2668379
+job_id: jobg8-2746848
 reason: Exact approved Rotherham workplace.
 ---
 
@@ -88,18 +64,6 @@ reason: Exact approved Rotherham workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Part Time Receptionist
-company: TeacherActive - Agency - Permanent
-location: Rotherham
-source: JobG8
-job_id: jobg8-2697753
-reason: Exact approved Rotherham workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Receptionist & Admin Assistant
 company: Willow Tree Academy
 location: Rotherham
@@ -120,7 +84,7 @@ job_id: nhs-5800108
 reason: Exact approved Rotherham workplace.
 ---
 
-## REVIEW (58)
+## REVIEW (52)
 
 ---
 action: 
@@ -178,7 +142,7 @@ title: Accounts Coordinator Interim
 company: Michael Page Finance - Agency - Permanent
 location: Sheffield
 source: JobG8
-job_id: jobg8-2726451
+job_id: jobg8-2745101
 reason: No exact Rotherham workplace matched; local geographic review is required.
 ---
 
@@ -190,7 +154,7 @@ title: Accounts Receivable Interim
 company: Michael Page Finance - Agency - Permanent
 location: Yorkshire
 source: JobG8
-job_id: jobg8-2726459
+job_id: jobg8-2745109
 reason: No exact Rotherham workplace matched; local geographic review is required.
 ---
 
@@ -330,18 +294,6 @@ reason: No exact Rotherham workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
-title: Clerical Officer
-company: Sheffield Teaching Hospitals NHS Foundation Trust
-location: Sheffield, S10 2JF
-source: NHS Jobs
-job_id: nhs-5792760
-reason: No exact Rotherham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Clerical Officer/Receptionist
 company: Sheffield Teaching Hospitals NHS Foundation Trust
 location: Sheffield, S5 7AT
@@ -406,7 +358,7 @@ title: Credit Controller
 company: B. Braun Medical Limited - Agency - Permanent
 location: Sheffield
 source: JobG8
-job_id: jobg8-2725442
+job_id: jobg8-2744326
 reason: No exact Rotherham workplace matched; local geographic review is required.
 ---
 
@@ -431,18 +383,6 @@ company: CRA Consulting - Agency - Permanent
 location: Sheffield
 source: JobG8
 job_id: jobg8-2638993
-reason: No exact Rotherham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Digital Administration Assistant
-company: Back 2 Work
-location: barnsley
-source: WhatJobs
-job_id: whatjobs-917277b20b415c371aee8b7d3ee4c04a1d9e03b6ebe5f23cc53dbbb9bc8c7a47
 reason: No exact Rotherham workplace matched; local geographic review is required.
 ---
 
@@ -498,18 +438,6 @@ reason: No exact Rotherham workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
-title: GP Receptionist
-company: Sloan Medical Centre
-location: Sheffield, S8 0YH, Sheffield, S141AB
-source: NHS Jobs
-job_id: nhs-5762062
-reason: No exact Rotherham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: HR Administrator
 company: Barnsley Healthcare Federation
 location: Barnsley, S71 5PN
@@ -547,18 +475,6 @@ action:
 decision: review
 automatic_decision: review
 title: Logistics Coordinator
-company: Elevation Recruitment Group - Agency - Permanent
-location: Doncaster
-source: JobG8
-job_id: jobg8-2617369
-reason: No exact Rotherham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Logistics Coordinator
 company: Questech Recruitment Ltd - Agency - Contract
 location: Doncaster
 source: JobG8
@@ -574,7 +490,7 @@ title: Marketing Executive
 company: PHS Group Limited - Company - Permanent
 location: Yorkshire
 source: JobG8
-job_id: jobg8-2727753
+job_id: jobg8-2746526
 reason: No exact Rotherham workplace matched; local geographic review is required.
 ---
 
@@ -694,7 +610,7 @@ title: Payroll Specialist
 company: CRA Consulting - Agency - Permanent
 location: Sheffield
 source: JobG8
-job_id: jobg8-2725815
+job_id: jobg8-2744627
 reason: No exact Rotherham workplace matched; local geographic review is required.
 ---
 
@@ -751,18 +667,6 @@ action:
 decision: review
 automatic_decision: review
 title: Receptionist
-company: Hays Specialist Recruitment Limited - Agency - Permanent
-location: Sheffield
-source: JobG8
-job_id: jobg8-2659150
-reason: No exact Rotherham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Receptionist
 company: Westfield School
 location: Sheffield
 source: Teaching Vacancies
@@ -791,18 +695,6 @@ company: Michael Page - Agency - Permanent
 location: Doncaster
 source: JobG8
 job_id: jobg8-23643_225923336
-reason: No exact Rotherham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Supply Chain & Logistics Coordinator
-company: Michael Page Procurement & Supply Chain - Agency - Permanent
-location: Doncaster
-source: JobG8
-job_id: jobg8-2608202
 reason: No exact Rotherham workplace matched; local geographic review is required.
 ---
 

@@ -4,7 +4,7 @@
 - Live route: `/bristol/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 82
+- Effective included jobs: 79
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 82
+- automatic include: 79
 - automatic review: 20
-- automatic exclude: 8
-- effective include: 82
+- automatic exclude: 7
+- effective include: 79
 - effective review: 20
-- effective exclude: 8
+- effective exclude: 7
 
-## INCLUDE (82)
+## INCLUDE (79)
 
 ---
 action: 
@@ -153,6 +153,18 @@ company: Sirona care & health CIC
 location: Bristol, BS16 1EQ
 source: NHS Jobs
 job_id: nhs-5797679
+reason: Approved conservative Bristol launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Administrator
+company: Travail Employment Group - Agency - Permanent
+location: Bristol
+source: JobG8
+job_id: jobg8-23643_225964987
 reason: Approved conservative Bristol launch catchment.
 ---
 
@@ -369,6 +381,18 @@ company: Hamilton Woods - Agency - Temporary
 location: Bristol
 source: JobG8
 job_id: jobg8-23643_225929194
+reason: Approved conservative Bristol launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Customer Services Administrator
+company: Travail Employment Group - Agency - Permanent
+location: Bristol
+source: JobG8
+job_id: jobg8-23643_225964983
 reason: Approved conservative Bristol launch catchment.
 ---
 
@@ -664,30 +688,6 @@ reason: Approved conservative Bristol launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Part-Time School Receptionist
-company: Office Angels - Agency - Permanent
-location: Bristol
-source: JobG8
-job_id: jobg8-2660172
-reason: Approved conservative Bristol launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Patent Paralegal
-company: Sacco Mann
-location: bristol
-source: WhatJobs
-job_id: whatjobs-a4adb2f5220485fcd71a4b3d3d8ca917ad2f35e33c1fde2b75539c19ac00cc5d
-reason: Approved conservative Bristol launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Payroll Administrator
 company: Ashley Rees Associates - Agency - Permanent
 location: Bristol
@@ -821,18 +821,6 @@ action:
 decision: include
 automatic_decision: include
 title: Receptionist
-company: Office Angels - Agency - Permanent
-location: Bristol
-source: JobG8
-job_id: jobg8-2647928
-reason: Approved conservative Bristol launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Receptionist
 company: Office Angels - Agency - Temporary
 location: Bristol
 source: JobG8
@@ -892,18 +880,6 @@ reason: Approved conservative Bristol launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Scheduler - Temporary
-company: Reed - Agency - Permanent
-location: Bristol
-source: JobG8
-job_id: jobg8-2698605
-reason: Approved conservative Bristol launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: School Administrator (School Office Level 2)
 company: St Bonaventure's Catholic Primary School
 location: Bristol
@@ -921,18 +897,6 @@ company: Travail Employment Group - Agency - Permanent
 location: Bristol
 source: JobG8
 job_id: jobg8-23643_225925505
-reason: Approved conservative Bristol launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Stores & Logistics Coordinator
-company: Seismic Recruitment - Agency - Permanent
-location: Bristol
-source: JobG8
-job_id: jobg8-2616292
 reason: Approved conservative Bristol launch catchment.
 ---
 
@@ -1250,7 +1214,7 @@ job_id: jobg8-2733519
 reason: No approved Bristol catchment rule matched; local review required.
 ---
 
-## EXCLUDE (8)
+## EXCLUDE (7)
 
 ---
 action: 
@@ -1333,17 +1297,5 @@ company: Reed - Agency - Permanent
 location: Bath
 source: JobG8
 job_id: jobg8-2737615
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Purchase Ledger Supervisor
-company: Hays Specialist Recruitment Limited - Agency - Permanent
-location: Bath
-source: JobG8
-job_id: jobg8-2681680
 reason: Separate employment market.
 ---

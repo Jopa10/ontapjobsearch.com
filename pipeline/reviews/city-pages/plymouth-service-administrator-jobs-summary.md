@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 5
-- automatic review: 46
+- automatic review: 45
 - automatic exclude: 0
 - effective include: 5
-- effective review: 46
+- effective review: 45
 - effective exclude: 0
 
 ## INCLUDE (5)
@@ -84,7 +84,7 @@ job_id: nhs-5809948
 reason: Exact approved Plymouth workplace.
 ---
 
-## REVIEW (46)
+## REVIEW (45)
 
 ---
 action: 
@@ -394,7 +394,7 @@ title: Finance Assistant
 company: Adecco - Agency - Permanent
 location: Exeter
 source: JobG8
-job_id: jobg8-2726628
+job_id: jobg8-2745190
 reason: No exact Plymouth workplace matched; local geographic review is required.
 ---
 
@@ -443,18 +443,6 @@ company: AMR - Specialist Property Recruiters - Agency - Permanent
 location: Devon
 source: JobG8
 job_id: jobg8-2691476
-reason: No exact Plymouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Ocean Freight Coordinator
-company: Randstad Construction & Property - Agency - Permanent
-location: Devon
-source: JobG8
-job_id: jobg8-2725973
 reason: No exact Plymouth workplace matched; local geographic review is required.
 ---
 

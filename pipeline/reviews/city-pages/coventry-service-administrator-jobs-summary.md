@@ -17,10 +17,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 ## Counts
 - automatic include: 9
 - automatic review: 3
-- automatic exclude: 53
+- automatic exclude: 46
 - effective include: 9
 - effective review: 3
-- effective exclude: 53
+- effective exclude: 46
 
 ## INCLUDE (9)
 
@@ -170,7 +170,7 @@ job_id: nhs-5787999
 reason: No approved Coventry catchment rule matched; local review required.
 ---
 
-## EXCLUDE (53)
+## EXCLUDE (46)
 
 ---
 action: 
@@ -249,18 +249,6 @@ action:
 decision: exclude
 automatic_decision: exclude
 title: Accounts Assistant
-company: Reed - Agency - Permanent
-location: Warwickshire
-source: JobG8
-job_id: jobg8-2699186
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Accounts Assistant
 company: SF Partners - Agency - Permanent
 location: Nuneaton
 source: JobG8
@@ -300,7 +288,7 @@ title: Accounts Payable
 company: Gleeson Recruitment Group - Agency - Permanent
 location: Warwickshire
 source: JobG8
-job_id: jobg8-2728147
+job_id: jobg8-2746936
 reason: Separate employment market.
 ---
 
@@ -361,18 +349,6 @@ company: Plum Personnel - Agency - Contract
 location: Warwickshire
 source: JobG8
 job_id: jobg8-23643_225031670
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Administrator
-company: The Supply Register Ltd - Agency - Permanent
-location: Stratford-Upon-Avon
-source: JobG8
-job_id: jobg8-2621515
 reason: Separate employment market.
 ---
 
@@ -500,42 +476,6 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Finance administrator
-company: Michael Page Finance - Agency - Permanent
-location: Warwickshire
-source: JobG8
-job_id: jobg8-2625333
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: General Administrator
-company: Peter Knight Recruitment Ltd - Agency - Permanent
-location: Warwickshire
-source: JobG8
-job_id: jobg8-2726242
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Internal Communications & Employee Engagement Lead
-company: HCRG Care Group - Agency - Permanent
-location: Warwickshire
-source: JobG8
-job_id: jobg8-2686578
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Inventory & Supply Chain Coordinator
 company: Asset Appointments - Agency - Permanent
 location: Warwickshire
@@ -656,18 +596,6 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Purchase Ledger Coordinator
-company: Rise Technical Recruitment Limited - Agency - Permanent
-location: Warwickshire
-source: JobG8
-job_id: jobg8-2626388
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Purchase Ledger Executive
 company: Mitchell Adam - Agency - Permanent
 location: Rugby
@@ -697,18 +625,6 @@ company: Live Recruitment - Agency - Permanent
 location: Warwick
 source: JobG8
 job_id: jobg8-2729603
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: School Receptionist
-company: Aspire People Limited - Agency - Permanent
-location: Warwickshire
-source: JobG8
-job_id: jobg8-2551857
 reason: Separate employment market.
 ---
 
@@ -768,7 +684,7 @@ title: Service Advisor - Mercedes-Benz Stratford Upon-Avon
 company: Group 1 Automotive - Company - Permanent
 location: Warwickshire
 source: JobG8
-job_id: jobg8-2727109
+job_id: jobg8-2745912
 reason: Separate employment market.
 ---
 

@@ -4,7 +4,7 @@
 - Live route: `/milton-keynes/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 14
+- Effective included jobs: 12
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 14
-- automatic review: 59
+- automatic include: 12
+- automatic review: 55
 - automatic exclude: 0
-- effective include: 14
-- effective review: 59
+- effective include: 12
+- effective review: 55
 - effective exclude: 0
 
-## INCLUDE (14)
+## INCLUDE (12)
 
 ---
 action: 
@@ -136,18 +136,6 @@ reason: Exact approved Milton Keynes workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Payroll Assistant
-company: Reed - Agency - Permanent
-location: Milton Keynes
-source: JobG8
-job_id: jobg8-2699115
-reason: Exact approved Milton Keynes workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Purchase Ledger Assistant
 company: Macildowie Recruitment and Retention - Agency - Permanent
 location: Milton Keynes
@@ -172,18 +160,6 @@ reason: Exact approved Milton Keynes workplace.
 action: 
 decision: include
 automatic_decision: include
-title: School Finance Officer
-company: Tradewind Recruitment - Agency - Permanent
-location: Milton Keynes
-source: JobG8
-job_id: jobg8-2580853
-reason: Exact approved Milton Keynes workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Senior Credit Controller
 company: Robert Walters - Agency - Permanent
 location: Milton Keynes
@@ -192,7 +168,7 @@ job_id: jobg8-2652334
 reason: Exact approved Milton Keynes workplace.
 ---
 
-## REVIEW (59)
+## REVIEW (55)
 
 ---
 action: 
@@ -202,7 +178,7 @@ title: Accounts Assistant
 company: Watsham Consulting - Agency - Permanent
 location: Buckinghamshire
 source: JobG8
-job_id: jobg8-2727523
+job_id: jobg8-2746330
 reason: No exact Milton Keynes workplace matched; local geographic review is required.
 ---
 
@@ -275,18 +251,6 @@ company: Oxford Health NHS Trust
 location: Aylesbury, HP20 1EG
 source: NHS Jobs
 job_id: nhs-5798270
-reason: No exact Milton Keynes workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: AI and Digital Automation Coordinator (Graduate)
-company: Fairhive Homes - Agency - Permanent
-location: Buckinghamshire
-source: JobG8
-job_id: jobg8-2702592
 reason: No exact Milton Keynes workplace matched; local geographic review is required.
 ---
 
@@ -383,18 +347,6 @@ company: Thompson & Terry - Agency - Permanent
 location: Beaconsfield
 source: JobG8
 job_id: jobg8-2717164
-reason: No exact Milton Keynes workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Corporate Credit Controller
-company: Gleeson Recruitment Group - Agency - Permanent
-location: Buckinghamshire
-source: JobG8
-job_id: jobg8-2502415
 reason: No exact Milton Keynes workplace matched; local geographic review is required.
 ---
 
@@ -714,23 +666,11 @@ reason: No exact Milton Keynes workplace matched; local geographic review is req
 action: 
 decision: review
 automatic_decision: review
-title: Mortgage Administrator
-company: Tate & Harriss - Property Recruitment - Agency - Permanent
-location: Buckinghamshire
-source: JobG8
-job_id: jobg8-2699138
-reason: No exact Milton Keynes workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Office Coordinator
 company: The King&;s Head - Agency - Permanent
 location: Aylesbury
 source: JobG8
-job_id: jobg8-2725334
+job_id: jobg8-2744285
 reason: No exact Milton Keynes workplace matched; local geographic review is required.
 ---
 
@@ -754,7 +694,7 @@ title: Part time Finance Assistant
 company: Chiltern Recruitment Ltd - Agency - Permanent
 location: Aylesbury
 source: JobG8
-job_id: jobg8-2726504
+job_id: jobg8-2745252
 reason: No exact Milton Keynes workplace matched; local geographic review is required.
 ---
 
@@ -851,18 +791,6 @@ company: Chiltern Recruitment Ltd - Agency - Permanent
 location: Buckinghamshire
 source: JobG8
 job_id: jobg8-2704285
-reason: No exact Milton Keynes workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Senior Content Executive
-company: The Perfume Shop - Agency - Permanent
-location: Buckinghamshire
-source: JobG8
-job_id: jobg8-2728890
 reason: No exact Milton Keynes workplace matched; local geographic review is required.
 ---
 

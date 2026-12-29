@@ -16,15 +16,15 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 0
-- automatic review: 104
+- automatic review: 98
 - automatic exclude: 0
 - effective include: 0
-- effective review: 104
+- effective review: 98
 - effective exclude: 0
 
 ## INCLUDE (0)
 
-## REVIEW (104)
+## REVIEW (98)
 
 ---
 action: 
@@ -130,7 +130,7 @@ title: Accounts Payable Assistant
 company: Norton Rose Fulbright LLP - Agency - Permanent
 location: Tyne And Wear
 source: JobG8
-job_id: jobg8-2727768
+job_id: jobg8-2746474
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 
@@ -622,7 +622,7 @@ title: Direct Marketing Executive
 company: Executive Compass - Agency - Permanent
 location: Tyne And Wear
 source: JobG8
-job_id: jobg8-2726952
+job_id: jobg8-2745749
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 
@@ -762,35 +762,11 @@ reason: No exact Sunderland workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: HR Administration Assistant
-company: Reed - Agency - Permanent
-location: Newcastle
-source: JobG8
-job_id: jobg8-2618103
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Management Accountant/ Graduate Management Accountant
 company: Nigel Wright Group - Agency - Permanent
 location: Tyne And Wear
 source: JobG8
 job_id: jobg8-2740923
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Marketing Executive
-company: Kevin Edward Consultancy - Agency - Permanent
-location: County Durham
-source: JobG8
-job_id: jobg8-2630345
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 
@@ -834,35 +810,11 @@ reason: No exact Sunderland workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Marketing Manager
-company: Reed - Agency - Permanent
-location: Tyne And Wear
-source: JobG8
-job_id: jobg8-2677723
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Medical Receptionist
 company: Blackhall and Peterlee Practice
 location: Hartlepool, TS27 4LQ, Peterlee, SR8 5PU
 source: NHS Jobs
 job_id: nhs-5812742
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Medical Receptionist
-company: Bridge and Monkseaton Medical Practice
-location: Whitley Bay, NE25 9PH, Newcastle Upon Tyne, NE27 0HJ
-source: NHS Jobs
-job_id: nhs-5803707
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 
@@ -1098,18 +1050,6 @@ reason: No exact Sunderland workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: PR & Communications Specialist
-company: BMC Recruitment Group - Agency - Permanent
-location: Tyne And Wear
-source: JobG8
-job_id: jobg8-2616694
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Purchase Ledger Assistant
 company: Si Recruitment - Agency - Permanent
 location: County Durham
@@ -1211,18 +1151,6 @@ company: Caedmon Community Primary School
 location: Gateshead
 source: Teaching Vacancies
 job_id: teaching-vacancies-safeguarding-support-administrator
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: School Administrator
-company: Hays Specialist Recruitment Limited - Agency - Permanent
-location: Tyne And Wear
-source: JobG8
-job_id: jobg8-2699966
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 

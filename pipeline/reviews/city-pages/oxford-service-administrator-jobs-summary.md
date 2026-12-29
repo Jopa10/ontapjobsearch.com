@@ -4,7 +4,7 @@
 - Live route: `/oxford/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 9
+- Effective included jobs: 7
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 9
-- automatic review: 18
-- automatic exclude: 27
-- effective include: 9
-- effective review: 18
-- effective exclude: 27
+- automatic include: 7
+- automatic review: 16
+- automatic exclude: 24
+- effective include: 7
+- effective review: 16
+- effective exclude: 24
 
-## INCLUDE (9)
+## INCLUDE (7)
 
 ---
 action: 
@@ -33,18 +33,6 @@ company: In2 Consult - Agency - Permanent
 location: Oxford
 source: JobG8
 job_id: jobg8-2743086
-reason: Approved conservative Oxford launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Assistant Patient Pathway Administrator
-company: Oxford University Hospitals NHS Foundation Trust
-location: Oxford, OX3 9DU
-source: NHS Jobs
-job_id: nhs-5786627
 reason: Approved conservative Oxford launch catchment.
 ---
 
@@ -114,25 +102,13 @@ decision: include
 automatic_decision: include
 title: Senior Administrator
 company: Oxford Health NHS Trust
-location: Oxford, OX3 7JH
-source: NHS Jobs
-job_id: nhs-5795654
-reason: Approved conservative Oxford launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Senior Administrator
-company: Oxford Health NHS Trust
 location: Oxford, OX2 8TA
 source: NHS Jobs
 job_id: nhs-5796563
 reason: Approved conservative Oxford launch catchment.
 ---
 
-## REVIEW (18)
+## REVIEW (16)
 
 ---
 action: 
@@ -154,7 +130,7 @@ title: Accounts Receivable Officer
 company: Robert Half - Agency - Permanent
 location: Thame
 source: JobG8
-job_id: jobg8-2727770
+job_id: jobg8-2746475
 reason: No approved Oxford catchment rule matched; local review required.
 ---
 
@@ -258,18 +234,6 @@ reason: No approved Oxford catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Payroll & HR Administrator
-company: Morson Edge Professional Services
-location: enstone
-source: WhatJobs
-job_id: whatjobs-e215534c4aa81fba8b933e6d911fcff1585b4ae1649ec485cb1395ebf42c2837
-reason: No approved Oxford catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: QHSF Administrator
 company: Reading Industrial Pertemps - Agency - Permanent
 location: Wallingford
@@ -338,19 +302,7 @@ job_id: nhs-5811682
 reason: No approved Oxford catchment rule matched; local review required.
 ---
 
----
-action: 
-decision: review
-automatic_decision: review
-title: Warehouse Admin
-company: PLANET RECRUITMENT SERVICES LTD - Agency - Permanent
-location: Bicester
-source: JobG8
-job_id: jobg8-2696042
-reason: No approved Oxford catchment rule matched; local review required.
----
-
-## EXCLUDE (27)
+## EXCLUDE (24)
 
 ---
 action: 
@@ -397,18 +349,6 @@ company: TPF Recruitment - Agency - Permanent
 location: Oxfordshire
 source: JobG8
 job_id: jobg8-2737656
-reason: Broad county location; not Oxford-city evidence.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Accounts Senior
-company: RD Financial Recruitment - Agency - Permanent
-location: Oxfordshire
-source: JobG8
-job_id: jobg8-2626180
 reason: Broad county location; not Oxford-city evidence.
 ---
 
@@ -596,18 +536,6 @@ reason: Broad county location; not Oxford-city evidence.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Procurement Assistant
-company: Trinity Resource Solutions - Agency - Permanent
-location: Oxfordshire
-source: JobG8
-job_id: jobg8-2523249
-reason: Broad county location; not Oxford-city evidence.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Programme Finance Officer (Remote)
 company: Robertson Bell - Agency - Permanent
 location: Oxfordshire
@@ -637,18 +565,6 @@ company: Reed - Agency - Permanent
 location: Oxfordshire
 source: JobG8
 job_id: jobg8-2721928
-reason: Broad county location; not Oxford-city evidence.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Purchase Ledger Clerk
-company: Page Group - Agency - Permanent
-location: Oxfordshire
-source: JobG8
-job_id: jobg8-2624727
 reason: Broad county location; not Oxford-city evidence.
 ---
 

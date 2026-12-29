@@ -4,7 +4,7 @@
 - Live route: `/poole/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 16
+- Effective included jobs: 14
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 16
-- automatic review: 33
+- automatic include: 14
+- automatic review: 30
 - automatic exclude: 0
-- effective include: 16
-- effective review: 33
+- effective include: 14
+- effective review: 30
 - effective exclude: 0
 
-## INCLUDE (16)
+## INCLUDE (14)
 
 ---
 action: 
@@ -33,18 +33,6 @@ company: Office Angels - Agency - Permanent
 location: Poole
 source: JobG8
 job_id: jobg8-2694210
-reason: Exact approved Poole workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Accounts Assistant
-company: Hays Specialist Recruitment Limited - Agency - Permanent
-location: Poole
-source: JobG8
-job_id: jobg8-2592091
 reason: Exact approved Poole workplace.
 ---
 
@@ -104,7 +92,7 @@ title: Credit Controller
 company: NET Recruit - Agency - Permanent
 location: Poole
 source: JobG8
-job_id: jobg8-2726470
+job_id: jobg8-2745147
 reason: Exact approved Poole workplace.
 ---
 
@@ -204,19 +192,7 @@ job_id: jobg8-23643_225925987
 reason: Exact approved Poole workplace.
 ---
 
----
-action: 
-decision: include
-automatic_decision: include
-title: Sales Project Coordinator
-company: Streamline Search Ltd - Agency - Permanent
-location: Poole
-source: JobG8
-job_id: jobg8-2613214
-reason: Exact approved Poole workplace.
----
-
-## REVIEW (33)
+## REVIEW (30)
 
 ---
 action: 
@@ -318,18 +294,6 @@ reason: No exact Poole workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Business Operations Coordinator
-company: Dovetail Recruitment Ltd - Agency - Permanent
-location: Christchurch
-source: JobG8
-job_id: jobg8-2594019
-reason: No exact Poole workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: CAMHS Team Administrator
 company: Dorset HealthCare University NHS Foundation Trust
 location: Bournemouth, BH1 4LB
@@ -406,7 +370,7 @@ title: Finance Assistant
 company: Adecco - Agency - Permanent
 location: Dorset
 source: JobG8
-job_id: jobg8-2726463
+job_id: jobg8-2745113
 reason: No exact Poole workplace matched; local geographic review is required.
 ---
 
@@ -443,18 +407,6 @@ company: Reed - Agency - Permanent
 location: Ferndown
 source: JobG8
 job_id: jobg8-2675007
-reason: No exact Poole workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Operations Administrator - Building and Maintenance
-company: Two Six Recruitment Limited - Agency - Permanent
-location: Bournemouth
-source: JobG8
-job_id: jobg8-2562545
 reason: No exact Poole workplace matched; local geographic review is required.
 ---
 
@@ -587,18 +539,6 @@ company: NES Group Ltd - Agency - Permanent
 location: Christchurch
 source: JobG8
 job_id: jobg8-23643_225921676
-reason: No exact Poole workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Team Administrator
-company: Dorset HealthCare University NHS Foundation Trust
-location: Wareham, BH20 4QQ
-source: NHS Jobs
-job_id: nhs-5782026
 reason: No exact Poole workplace matched; local geographic review is required.
 ---
 
