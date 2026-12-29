@@ -17,8 +17,8 @@ Edit only the `action:` line in each unresolved block:
 - EDITABLE NOW (no remembered action): **832**
 - REMEMBERED / RESOLVED: **0**
 - DEFERRED - REGION NOT LIVE: **25**
-- SELECTED: **312**
-- POSS: **72**
+- SELECTED: **316**
+- POSS: **68**
 - HARD PASS / EXCLUDED: **448**
 
 ## BEDFORDSHIRE — SELECTED
@@ -1789,6 +1789,17 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/sen-support-officer-s
 
 ---
 action:
+SELECTED | London | Loughton, East of England, IG10 1HR | £9,338.44 Annually (Actual) | Admin Assistant
+employer: Staples Road Primary School
+closing_date: 2027-01-01T23:59:00+00:00
+reason: Clear admin/service title: admin assistant
+factual_fingerprint: de90e85f5cb746f680441df5ebb359e8e93fc9eab4b5f8cbac16dd27dc31688e
+source_job_id: admin-assistant-staples-road-primary-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-staples-road-primary-school
+---
+
+---
+action:
 SELECTED | London | Bromley, BR2 8HE | £28,362 to £31,780 FTE (£23,730 to £26,718 actual) | Admin Assistant / Receptionist
 employer: London South East Academies Trust
 closing_date: 2027-05-01T23:59:00+01:00
@@ -2064,6 +2075,17 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/research-school-schoo
 
 ---
 action:
+SELECTED | London | Enfield, London, EN2 8GH | £28,286.00 - £29,961.00 Annually (Actual) NJC 8-12 | Sixth Form Administrator
+employer: Wren Academy Enfield
+closing_date: 2027-01-04T09:00:00+00:00
+reason: Clear admin/service title: administrator
+factual_fingerprint: 753e49c04b124b108281a7b0f42de3be5d3080c85ff9c5bb92a873ad88fd8e7d
+source_job_id: sixth-form-administrator-wren-academy-enfield-enfield
+source_url: https://teaching-vacancies.service.gov.uk/jobs/sixth-form-administrator-wren-academy-enfield-enfield
+---
+
+---
+action:
 SELECTED | London | Bushey, East of England, WD23 2TY | £23,994.00 Annually (Actual) | Sixth Form Attendance and Administrator
 employer: Queens' School
 closing_date: 2027-01-08T12:00:00+00:00
@@ -2084,17 +2106,6 @@ reason: Part-time finance requires actual earnings/hours and qualification check
 factual_fingerprint: 3dbcb42715e5581d7f2ff22e2fe9d3dd657fe4ec2348656214466e48aaf201ed
 source_job_id: accountant-part-time
 source_url: https://teaching-vacancies.service.gov.uk/jobs/accountant-part-time
----
-
----
-action:
-POSS | London | Loughton, East of England, IG10 1HR | £9,338.44 Annually (Actual) | Admin Assistant
-employer: Staples Road Primary School
-closing_date: 2027-01-01T23:59:00+00:00
-reason: Possible JobG8 duplicate requires review
-factual_fingerprint: de90e85f5cb746f680441df5ebb359e8e93fc9eab4b5f8cbac16dd27dc31688e
-source_job_id: admin-assistant-staples-road-primary-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-staples-road-primary-school
 ---
 
 ---
@@ -2178,9 +2189,9 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-officer-langl
 action:
 POSS | London | London, London, NW6 6HJ | £15,738 - £17,652 Actual per year | Finance Officer (Maternity Cover)
 employer: Ark Franklin Primary Academy
-closing_date: 2027-12-28T17:00:09+00:00
+closing_date: 2027-12-29T15:00:09+00:00
 reason: Part-time finance requires actual earnings/hours and qualification checks
-factual_fingerprint: 8c47b55e5844cc5c1cd310f69f1635785660bc3d2567ea18d0cea83a10eea98c
+factual_fingerprint: f9bf43d451965ed318d67d78f074e3fde0b41f9aee677fa52faee1bd59366262
 source_job_id: finance-officer-maternity-cover-ark-franklin-primary-academy
 source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-officer-maternity-cover-ark-franklin-primary-academy
 ---
@@ -2216,17 +2227,6 @@ reason: Administrative duties evidenced in description
 factual_fingerprint: 99689d66903474f60f08f556c71c2d2b6974065f2bf6f4e9cec9eae9baeacd7d
 source_job_id: send-administrative-support-assistant-1-day-per-week-7-5-hours
 source_url: https://teaching-vacancies.service.gov.uk/jobs/send-administrative-support-assistant-1-day-per-week-7-5-hours
----
-
----
-action:
-POSS | London | Enfield, London, EN2 8GH | £28,286.00 - £29,961.00 Annually (Actual) NJC 8-12 | Sixth Form Administrator
-employer: Wren Academy Enfield
-closing_date: 2027-01-04T09:00:00+00:00
-reason: Possible JobG8 duplicate requires review
-factual_fingerprint: 753e49c04b124b108281a7b0f42de3be5d3080c85ff9c5bb92a873ad88fd8e7d
-source_job_id: sixth-form-administrator-wren-academy-enfield-enfield
-source_url: https://teaching-vacancies.service.gov.uk/jobs/sixth-form-administrator-wren-academy-enfield-enfield
 ---
 
 ---
@@ -3761,6 +3761,17 @@ source_job_id: progress-coach-and-interventions-administrator
 source_url: https://teaching-vacancies.service.gov.uk/jobs/progress-coach-and-interventions-administrator
 ---
 
+---
+action:
+SELECTED | Wiltshire | Swindon, South West, SN4 7HG | £26,016.00 - £26,847.00 Annually (FTE) Actual Salary: £21,923-£22,623 (DOE) pro rata | Receptionist and Administrator
+employer: Royal Wootton Bassett Academy
+closing_date: 2027-01-03T23:59:00+00:00
+reason: Owner-approved reception/finance role within salary limit
+factual_fingerprint: 5600e71be8de8efcc5b0f5f81f32a2f692e8867ae56a2139e91f4c749ce65b5a
+source_job_id: receptionist-and-administrator-royal-wootton-bassett-academy
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-and-administrator-royal-wootton-bassett-academy
+---
+
 ## WILTSHIRE — POSSIBLES
 
 ---
@@ -3783,17 +3794,6 @@ reason: Borderline school administration title: operations officer
 factual_fingerprint: e26366bc77c9747d6472f6a9ec1a0586c0791d470f072edb4b5b942f0d015d08
 source_job_id: hr-operations-officer-7424ff98-38c4-4e1b-bc83-ac4e218ec756
 source_url: https://teaching-vacancies.service.gov.uk/jobs/hr-operations-officer-7424ff98-38c4-4e1b-bc83-ac4e218ec756
----
-
----
-action:
-POSS | Wiltshire | Swindon, South West, SN4 7HG | £26,016.00 - £26,847.00 Annually (FTE) Actual Salary: £21,923-£22,623 (DOE) pro rata | Receptionist and Administrator
-employer: Royal Wootton Bassett Academy
-closing_date: 2027-01-03T23:59:00+00:00
-reason: Possible JobG8 duplicate requires review
-factual_fingerprint: 5600e71be8de8efcc5b0f5f81f32a2f692e8867ae56a2139e91f4c749ce65b5a
-source_job_id: receptionist-and-administrator-royal-wootton-bassett-academy
-source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-and-administrator-royal-wootton-bassett-academy
 ---
 
 ## WORCESTERSHIRE — SELECTED
@@ -4016,6 +4016,17 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/pa-hr-and-exams-offic
 
 ---
 action:
+SELECTED | Yorkshire - South | Sheffield, Yorkshire and the Humber, S20 1HQ | £26,427.00 - £26,847.00 Annually (FTE) Grade 3 SCP 5 to 6 (Actual salary £22,729 - £23,091) | Receptionist
+employer: Westfield School
+closing_date: 2027-01-03T23:59:00+00:00
+reason: Owner-approved reception/finance role within salary limit
+factual_fingerprint: 71c272ea3b9142fea9983041a449f99663dbc7288abfcc113e5220eb84657c8a
+source_job_id: receptionist-westfield-school-sheffield
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-westfield-school-sheffield
+---
+
+---
+action:
 SELECTED | Yorkshire - South | Rotherham, S65 2JW | £22,971.00 - £23,336.00 Annually (Actual) Temporary with a view to permanent following successful probation period | Receptionist & Admin Assistant
 employer: Willow Tree Academy
 closing_date: 2027-01-15T12:00:00+00:00
@@ -4080,17 +4091,6 @@ reason: Possible JobG8 duplicate requires review
 factual_fingerprint: e561e6aeca3a942e938aba34bff95c541e5278f35424bfd5df97351d5e1d437d
 source_job_id: office-administrator-birley-primary-academy
 source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrator-birley-primary-academy
----
-
----
-action:
-POSS | Yorkshire - South | Sheffield, Yorkshire and the Humber, S20 1HQ | £26,427.00 - £26,847.00 Annually (FTE) Grade 3 SCP 5 to 6 (Actual salary £22,729 - £23,091) | Receptionist
-employer: Westfield School
-closing_date: 2027-01-03T23:59:00+00:00
-reason: Possible JobG8 duplicate requires review
-factual_fingerprint: 71c272ea3b9142fea9983041a449f99663dbc7288abfcc113e5220eb84657c8a
-source_job_id: receptionist-westfield-school-sheffield
-source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-westfield-school-sheffield
 ---
 
 ---

@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Devon
 
-review_date: 2026-12-28
+review_date: 2026-12-29
 review_fingerprint: ad056c099c8ee7534281ec002eae1e15a5aa5b19c2fdb1a9dffa24fb49f099c5
-routing_manifest_sha256: c8464fe23a85ad4b5b391cc9c47daf5e4c6fbde3b0317f490ecd0fbe5595c14c
+routing_manifest_sha256: ef8ff8172daaf6638f1a919f44b78f63e81f8c530cca62cc55676169deb4dc4d
 ontap_region: Devon
 slice_category: admin_service
 slice_status: LIVE

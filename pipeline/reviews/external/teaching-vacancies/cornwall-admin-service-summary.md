@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Cornwall
 
-review_date: 2026-12-28
+review_date: 2026-12-29
 review_fingerprint: 49e2022eec03318fac8e657838fa0b4b47a1b933592fd1aa499567d003b671d6
-routing_manifest_sha256: c8464fe23a85ad4b5b391cc9c47daf5e4c6fbde3b0317f490ecd0fbe5595c14c
+routing_manifest_sha256: ef8ff8172daaf6638f1a919f44b78f63e81f8c530cca62cc55676169deb4dc4d
 ontap_region: Cornwall
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 19
+- Records: 18
 - Selected: 8
 - POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 10
+- Hard pass: 9
 
 ## SELECTED
 
@@ -164,7 +164,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/assistant-governance-
 
 ## HARD_PASS
 
-- [Administration Manager](https://teaching-vacancies.service.gov.uk/jobs/administration-manager-king-charles-church-of-england-primary-school) — Excluded senior/management title.
 - [Admissions and Student Information Co-ordinator](https://teaching-vacancies.service.gov.uk/jobs/admissions-and-student-information-co-ordinator-a067a25b-285e-4f70-8ad4-c1097d0b138b) — Insufficient admin/service evidence.
 - [Cover lead](https://teaching-vacancies.service.gov.uk/jobs/cover-lead-88be7642-b453-41ab-8314-63e75f41b432) — Excluded senior/management title.
 - [Finance and Admin Assistant](https://teaching-vacancies.service.gov.uk/jobs/finance-and-admin-assistant-richard-lander-school) — No usable numeric salary.

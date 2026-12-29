@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Surrey
 
-review_date: 2026-12-28
+review_date: 2026-12-29
 review_fingerprint: 739026eeef09b9ccdff9057c8ac98a25af8024c7661502a9c77ce99a1a2eb128
-routing_manifest_sha256: c8464fe23a85ad4b5b391cc9c47daf5e4c6fbde3b0317f490ecd0fbe5595c14c
+routing_manifest_sha256: ef8ff8172daaf6638f1a919f44b78f63e81f8c530cca62cc55676169deb4dc4d
 ontap_region: Surrey
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 27
+- Records: 28
 - Selected: 11
 - POSS awaiting decision: 4
 - Excluded: 0
-- Hard pass: 12
+- Hard pass: 13
 
 ## SELECTED
 
@@ -256,6 +256,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/send-adminstrator-sun
 
 - [Annual Review Lead](https://teaching-vacancies.service.gov.uk/jobs/annual-review-lead-limpsfield-grange-school) — Excluded senior/management title.
 - [Clerk to the Local Advisory Boards / Governing Bodies](https://teaching-vacancies.service.gov.uk/jobs/clerk-to-the-local-advisory-boards-governing-bodies) — No usable numeric salary.
+- [Director of Finance & Resources](https://teaching-vacancies.service.gov.uk/jobs/director-of-finance-resources-hinchley-wood-school) — Excluded executive/specialist finance title.
 - [Head of People (Human Resources)](https://teaching-vacancies.service.gov.uk/jobs/head-of-people-human-resources) — Excluded senior/management title.
 - [HR Project Lead](https://teaching-vacancies.service.gov.uk/jobs/hr-project-lead-inclusive-education-trust) — Excluded senior/management title.
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-thamesmead-school) — Excluded senior/management title.

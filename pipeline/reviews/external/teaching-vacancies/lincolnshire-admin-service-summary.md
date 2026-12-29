@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Lincolnshire
 
-review_date: 2026-12-28
+review_date: 2026-12-29
 review_fingerprint: 59ef99a26b93345d36822173eacae8f10331d5f4ef8ab793a00a5e28748b3f28
-routing_manifest_sha256: c8464fe23a85ad4b5b391cc9c47daf5e4c6fbde3b0317f490ecd0fbe5595c14c
+routing_manifest_sha256: ef8ff8172daaf6638f1a919f44b78f63e81f8c530cca62cc55676169deb4dc4d
 ontap_region: Lincolnshire
 slice_category: admin_service
 slice_status: LIVE

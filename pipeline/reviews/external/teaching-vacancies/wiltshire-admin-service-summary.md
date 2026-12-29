@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Wiltshire
 
-review_date: 2026-12-28
-review_fingerprint: db5899a6916d07632b125c99d83ee3e41f039e2ac69e3bb7306b7c0f2fe623ef
-routing_manifest_sha256: c8464fe23a85ad4b5b391cc9c47daf5e4c6fbde3b0317f490ecd0fbe5595c14c
+review_date: 2026-12-29
+review_fingerprint: e21543257bf7edf2214196a254a70a8e032274ebd8efe9ee28b89b79ceaf93cd
+routing_manifest_sha256: ef8ff8172daaf6638f1a919f44b78f63e81f8c530cca62cc55676169deb4dc4d
 ontap_region: Wiltshire
 slice_category: admin_service
 slice_status: LIVE
@@ -14,8 +14,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 ## Counts
 
 - Records: 17
-- Selected: 6
-- POSS awaiting decision: 3
+- Selected: 7
+- POSS awaiting decision: 2
 - Excluded: 0
 - Hard pass: 8
 
@@ -111,6 +111,21 @@ source_job_id: progress-coach-and-interventions-administrator
 source_url: https://teaching-vacancies.service.gov.uk/jobs/progress-coach-and-interventions-administrator
 ---
 
+---
+action: 
+SELECTED | Wiltshire | Swindon, South West, SN4 7HG | £26,016.00 - £26,847.00 Annually (FTE) Actual Salary: £21,923-£22,623 (DOE) pro rata | Receptionist and Administrator
+employer: Royal Wootton Bassett Academy
+closing_date: 2027-01-03T23:59:00+00:00
+reason: Owner-approved reception/finance role within salary limit
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 5600e71be8de8efcc5b0f5f81f32a2f692e8867ae56a2139e91f4c749ce65b5a
+source: Teaching Vacancies
+source_job_id: receptionist-and-administrator-royal-wootton-bassett-academy
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-and-administrator-royal-wootton-bassett-academy
+---
+
 ## POSS — choose SELECT or EXCLUDE
 
 ---
@@ -143,21 +158,6 @@ source_job_id: hr-operations-officer-7424ff98-38c4-4e1b-bc83-ac4e218ec756
 source_url: https://teaching-vacancies.service.gov.uk/jobs/hr-operations-officer-7424ff98-38c4-4e1b-bc83-ac4e218ec756
 ---
 
----
-action: 
-POSS | Wiltshire | Swindon, South West, SN4 7HG | £26,016.00 - £26,847.00 Annually (FTE) Actual Salary: £21,923-£22,623 (DOE) pro rata | Receptionist and Administrator
-employer: Royal Wootton Bassett Academy
-closing_date: 2027-01-03T23:59:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 5600e71be8de8efcc5b0f5f81f32a2f692e8867ae56a2139e91f4c749ce65b5a
-source: Teaching Vacancies
-source_job_id: receptionist-and-administrator-royal-wootton-bassett-academy
-source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-and-administrator-royal-wootton-bassett-academy
----
-
 ## EXCLUDED BY REVIEW
 
 - None.
@@ -165,7 +165,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-and-admi
 ## HARD_PASS
 
 - [Admin Officer](https://teaching-vacancies.service.gov.uk/jobs/admin-officer-2c92a9ed-8748-4391-a9dd-3c01c3134615) — Insufficient admin/service evidence.
-- [Assistant Management Accountant](https://teaching-vacancies.service.gov.uk/jobs/assistant-management-accountant-ascend-learning-trust) — Confirmed JobG8 duplicate.
+- [Assistant Management Accountant](https://teaching-vacancies.service.gov.uk/jobs/assistant-management-accountant-ascend-learning-trust) — Insufficient admin/service evidence.
 - [Head of Financial Planning & Analysis](https://teaching-vacancies.service.gov.uk/jobs/head-of-financial-planning-analysis) — Excluded senior/management title.
 - [HR Officer](https://teaching-vacancies.service.gov.uk/jobs/hr-officer-963ea3f8-dc48-4b46-9860-85dac1e38c39) — Insufficient admin/service evidence.
 - [Operations Assistant / Administration Officer](https://teaching-vacancies.service.gov.uk/jobs/operations-assistant-administration-officer) — Insufficient admin/service evidence.
