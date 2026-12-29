@@ -137,18 +137,53 @@ export async function writeWhatJobs(c,pkg,allowedScopes,{production=false,expect
    await c.query("UPDATE ontap_shadow.feed_runs SET feed_key=$1,diagnostics=diagnostics||jsonb_build_object('supersededBy',$2::text) WHERE id=$3",['whatjobs-superseded:'+pkg.date+':'+prior.id,runId,prior.id]);
   }
   await c.query("INSERT INTO ontap_shadow.feed_runs(id,supplier_id,feed_key,feed_date,source_checksum,status,received_count,published_count,rules_revision,diagnostics) VALUES($1,$2,$3,$4,$5,'staged',$6,0,$7,$8)",[runId,supplier,key,pkg.date,checksum,pkg.receivedCount,pkg.rulesRevision,JSON.stringify({selectedCount:records.length,recordsHash:contentHash(records),duplicateCount:duplicateDecisions.length,duplicateHash:contentHash(duplicateDecisions),previewOnly:!production,...(recovery?{recoveryRunId:recovery,supersedesRunId:prior?.id??null}:{})})]);
-  for(const r of records){
-   const d=r.display,jid=stableId('job:whatjobs:'+r.providerId),aid=stableId('advert:whatjobs:'+r.providerId),hash=contentHash(d);
-   const existing=(await c.query('SELECT a.id,a.job_id,j.public_id FROM ontap_shadow.supplier_adverts a JOIN ontap_shadow.jobs j ON j.id=a.job_id WHERE a.supplier_id=$1 AND a.supplier_job_id=$2',[supplier,r.providerId])).rows[0];
-   if(existing){assert.equal(existing.id,aid);assert.equal(existing.job_id,jid);assert.equal(existing.public_id,r.publicId);}
-   await c.query("INSERT INTO ontap_shadow.jobs(id,public_id,title,employer,location,region,role_family,first_seen,last_seen,publication_status) VALUES($1,$2,$3,$4,$5,$6,$7,$8,$8,'withheld') ON CONFLICT(id) DO UPDATE SET title=excluded.title,employer=excluded.employer,location=excluded.location,region=excluded.region,role_family=excluded.role_family,last_seen=excluded.last_seen WHERE jobs.public_id=excluded.public_id",[jid,r.publicId,d.title,d.company,d.location,d.region??null,d.category??null,pkg.date]);
-   await c.query("INSERT INTO ontap_shadow.supplier_adverts(id,supplier_id,supplier_job_id,job_id,title,advertiser_name,location,apply_url,raw_payload,content_hash,first_seen,last_seen,availability) VALUES($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11,$11,'seen') ON CONFLICT(supplier_id,supplier_job_id) DO UPDATE SET title=excluded.title,advertiser_name=excluded.advertiser_name,location=excluded.location,apply_url=excluded.apply_url,raw_payload=excluded.raw_payload,content_hash=excluded.content_hash,last_seen=excluded.last_seen,inactive_since=NULL,availability='seen' WHERE supplier_adverts.job_id=excluded.job_id",[aid,supplier,r.providerId,jid,d.title,d.company,d.location,d.apply_url,JSON.stringify(d),hash,pkg.date]);
-   await c.query('UPDATE ontap_shadow.jobs SET preferred_advert_id=$1 WHERE id=$2 AND (preferred_advert_id IS NULL OR preferred_advert_id=$1)',[aid,jid]);
-   await c.query('INSERT INTO ontap_shadow.advert_appearances(advert_id,seen_on,supplier_id,feed_run_id,source_row_position,payload_sha256) VALUES($1,$2,$3,$4,$5,$6) ON CONFLICT(advert_id,seen_on) DO UPDATE SET feed_run_id=EXCLUDED.feed_run_id,source_row_position=EXCLUDED.source_row_position,payload_sha256=EXCLUDED.payload_sha256',[aid,pkg.date,supplier,runId,r.position,hash]);
-   await c.query("INSERT INTO ontap_shadow.selection_decisions(id,advert_id,feed_run_id,scope,decision,reason,rules_revision,evidence) VALUES($1,$2,$3,'whatjobs_selected','include','Selected by governed WhatJobs trial policy',$4,$5)",[stableId('whatjobs-selection:'+runId+':'+aid),aid,runId,pkg.rulesRevision,JSON.stringify({scopes:r.scopes})]);
+  // Use bounded, parameterised batches under the existing single transaction
+  // and advisory locks. The original identity checks, conflict predicates,
+  // per-row hashes and decisions remain binding. No receipt is accepted until
+  // the exact existing readback verifies every row.
+  for(let i=0;i<records.length;i+=250){
+   const batch=records.slice(i,i+250).map(r=>{
+    const d=r.display,jid=stableId('job:whatjobs:'+r.providerId),aid=stableId('advert:whatjobs:'+r.providerId);
+    return {jid,aid,provider_id:r.providerId,public_id:r.publicId,title:d.title,company:d.company,location:d.location,region:d.region??null,category:d.category??null,apply_url:d.apply_url,display:d,hash:contentHash(d),source_position:r.position,decision_id:stableId('whatjobs-selection:'+runId+':'+aid),evidence:{scopes:r.scopes}};
+   });
+   const json=JSON.stringify(batch);
+   const expected=new Map(batch.map(r=>[r.provider_id,r]));
+   const existing=(await c.query(
+    'SELECT a.supplier_job_id AS provider_id,a.id,a.job_id,j.public_id FROM jsonb_to_recordset($1::jsonb) AS r(provider_id text) JOIN ontap_shadow.supplier_adverts a ON a.supplier_id=$2 AND a.supplier_job_id=r.provider_id JOIN ontap_shadow.jobs j ON j.id=a.job_id',
+    [json,supplier])).rows;
+   for(const old of existing){const r=expected.get(old.provider_id);assert.ok(r);assert.equal(old.id,r.aid);assert.equal(old.job_id,r.jid);assert.equal(old.public_id,r.public_id);}
+   const jobs=await c.query(
+    "INSERT INTO ontap_shadow.jobs(id,public_id,title,employer,location,region,role_family,first_seen,last_seen,publication_status) "+
+    "SELECT r.jid,r.public_id,r.title,r.company,r.location,r.region,r.category,$2::date,$2::date,'withheld' FROM jsonb_to_recordset($1::jsonb) AS r(jid uuid,public_id text,title text,company text,location text,region text,category text) "+
+    "ON CONFLICT(id) DO UPDATE SET title=excluded.title,employer=excluded.employer,location=excluded.location,region=excluded.region,role_family=excluded.role_family,last_seen=excluded.last_seen WHERE jobs.public_id=excluded.public_id",
+    [json,pkg.date]);
+   assert.equal(jobs.rowCount,batch.length,'WhatJobs job identity conflict');
+   const adverts=await c.query(
+    "INSERT INTO ontap_shadow.supplier_adverts(id,supplier_id,supplier_job_id,job_id,title,advertiser_name,location,apply_url,raw_payload,content_hash,first_seen,last_seen,availability) "+
+    "SELECT r.aid,$2::bigint,r.provider_id,r.jid,r.title,r.company,r.location,r.apply_url,r.display,r.hash,$3::date,$3::date,'seen' FROM jsonb_to_recordset($1::jsonb) AS r(aid uuid,provider_id text,jid uuid,title text,company text,location text,apply_url text,display jsonb,hash text) "+
+    "ON CONFLICT(supplier_id,supplier_job_id) DO UPDATE SET title=excluded.title,advertiser_name=excluded.advertiser_name,location=excluded.location,apply_url=excluded.apply_url,raw_payload=excluded.raw_payload,content_hash=excluded.content_hash,last_seen=excluded.last_seen,inactive_since=NULL,availability='seen' WHERE supplier_adverts.job_id=excluded.job_id",
+    [json,supplier,pkg.date]);
+   assert.equal(adverts.rowCount,batch.length,'WhatJobs advert identity conflict');
+   await c.query('UPDATE ontap_shadow.jobs j SET preferred_advert_id=r.aid FROM jsonb_to_recordset($1::jsonb) AS r(jid uuid,aid uuid) WHERE j.id=r.jid AND (j.preferred_advert_id IS NULL OR j.preferred_advert_id=r.aid)',[json]);
+   const appearances=await c.query(
+    'INSERT INTO ontap_shadow.advert_appearances(advert_id,seen_on,supplier_id,feed_run_id,source_row_position,payload_sha256) '+
+    'SELECT r.aid,$2::date,$3::bigint,$4::uuid,r.source_position,r.hash FROM jsonb_to_recordset($1::jsonb) AS r(aid uuid,source_position integer,hash text) '+
+    'ON CONFLICT(advert_id,seen_on) DO UPDATE SET feed_run_id=EXCLUDED.feed_run_id,source_row_position=EXCLUDED.source_row_position,payload_sha256=EXCLUDED.payload_sha256',
+    [json,pkg.date,supplier,runId]);
+   assert.equal(appearances.rowCount,batch.length,'WhatJobs appearance count mismatch');
+   const decisions=await c.query(
+    "INSERT INTO ontap_shadow.selection_decisions(id,advert_id,feed_run_id,scope,decision,reason,rules_revision,evidence) "+
+    "SELECT r.decision_id,r.aid,$2::uuid,'whatjobs_selected','include','Selected by governed WhatJobs trial policy',$3::text,r.evidence FROM jsonb_to_recordset($1::jsonb) AS r(decision_id uuid,aid uuid,evidence jsonb)",
+    [json,runId,pkg.rulesRevision]);
+   assert.equal(decisions.rowCount,batch.length,'WhatJobs selection decision count mismatch');
   }
-  for(const d of duplicateDecisions){
-   await c.query('INSERT INTO ontap_shadow.whatjobs_duplicate_decisions(feed_run_id,provider_id,candidate_id,matched_id,matched_source,match_type,decision,reason,similarity_score) VALUES($1,$2,$3,$4,$5,$6,$7,$8,$9)',[runId,d.providerId,d.candidateId,d.matchedId,d.matchedSource,d.matchType,d.decision,d.reason,d.similarityScore]);
+  for(let i=0;i<duplicateDecisions.length;i+=1000){
+   const batch=duplicateDecisions.slice(i,i+1000).map(d=>({provider_id:d.providerId,candidate_id:d.candidateId,matched_id:d.matchedId,matched_source:d.matchedSource,match_type:d.matchType,decision:d.decision,reason:d.reason,similarity_score:d.similarityScore}));
+   const result=await c.query(
+    'INSERT INTO ontap_shadow.whatjobs_duplicate_decisions(feed_run_id,provider_id,candidate_id,matched_id,matched_source,match_type,decision,reason,similarity_score) '+
+    'SELECT $2::uuid,r.provider_id,r.candidate_id,r.matched_id,r.matched_source,r.match_type,r.decision,r.reason,r.similarity_score FROM jsonb_to_recordset($1::jsonb) AS r(provider_id text,candidate_id text,matched_id text,matched_source text,match_type text,decision text,reason text,similarity_score double precision)',
+    [JSON.stringify(batch),runId]);
+   assert.equal(result.rowCount,batch.length,'WhatJobs duplicate decision count mismatch');
   }
   await c.query("UPDATE ontap_shadow.feed_runs SET status='accepted',completed_at=now() WHERE id=$1",[runId]);
   const result=await readWhatJobs(c,pkg.date);equal(result.records,records);equal(result.duplicateDecisions,duplicateDecisions);
