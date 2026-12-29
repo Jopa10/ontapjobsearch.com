@@ -12,6 +12,9 @@ const sort=v=>[...v].sort();
 const day=v=>typeof v==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(v)&&new Date(v+'T00:00:00Z').toISOString().slice(0,10)===v;
 const canon=v=>Array.isArray(v)?v.map(canon):v&&typeof v==='object'?Object.fromEntries(Object.keys(v).sort().map(k=>[k,canon(v[k])])):v;
 const equal=(a,b)=>assert.deepEqual(canon(a),canon(b));
+export function commercialAdvertiserExcluded(name){
+ return ['placements24','glinc','whatjobsdirect'].includes(name.toLowerCase().replace(/[^a-z0-9]+/g,''));
+}
 function validate(pkg, allowedScopes){
  assert.ok(day(pkg.date)&&typeof pkg.rulesRevision==='string'&&pkg.rulesRevision);
  assert.equal(pkg.sourceHealthy,true);
@@ -27,7 +30,7 @@ function validate(pkg, allowedScopes){
   assert.ok(r.scopes.length>0&&new Set(r.scopes).size===r.scopes.length&&r.scopes.every(s=>allowedScopes.has(s)));
   assert.equal(r.display.source,source);assert.equal(r.display.job_id,r.publicId);
   for(const k of ['title','company','location','description','apply_url'])assert.ok(typeof r.display[k]==='string'&&r.display[k].trim());
-  assert.ok(!['placements24','glinc'].includes(r.display.company.toLowerCase().replace(/[^a-z0-9]+/g,'')), 'Commercially excluded advertiser');
+  assert.ok(!commercialAdvertiserExcluded(r.display.company), 'Commercially excluded advertiser');
   const u=new URL(r.display.apply_url);assert.ok(['https:','http:'].includes(u.protocol)&&!u.username&&!u.password);
   if(r.display.posted_date){
    assert.ok(day(r.display.posted_date));
