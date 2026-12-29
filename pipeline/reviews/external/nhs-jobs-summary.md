@@ -2,15 +2,39 @@
 
 review_date: 2026-12-29
 
-- Open Administrative & Clerical rows reviewed: 2060
+- Open Administrative & Clerical rows reviewed: 2062
 - Auto/remembered selected: 312
 - Selected HC Tier A: 156
 - Selected HC Tier B: 156
-- POSS awaiting decision: 1643
+- POSS awaiting decision: 1645
 - Excluded: 0
 - HARD_PASS: 105
 
 Edit only each `action:` line for POSS rows. Unchanged decisions are restored by the shared decision ledger.
+
+---
+action:
+POSS | NHS Jobs | Wiltshire | Salisbury, SP2 8BJ | £25272.00 | Support Booking Coordinator - Central Booking
+source_job_id: 5812946
+title: Support Booking Coordinator - Central Booking
+employer: Salisbury NHS Foundation Trust
+region: Wiltshire
+reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
+source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9269-26-00044
+factual_fingerprint: 2aaeaf1766a5e2b250acc2793aa84045ff2dcc0fe9ad39f368f17b692df96602
+---
+
+---
+action:
+POSS | NHS Jobs | Wiltshire | Salisbury, SP2 8BJ | £25760.00 to £27476.00 | Booking Coordinator
+source_job_id: 5812944
+title: Booking Coordinator
+employer: Salisbury NHS Foundation Trust
+region: Wiltshire
+reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
+source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9269-26-00043
+factual_fingerprint: b4d64bda971500b812f96ffa613334330bfe3cf0360bc88197655bd5db9d1aba
+---
 
 ---
 action:
