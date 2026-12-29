@@ -23,6 +23,9 @@ def normalize(s):
 # Same category keys, plus optional per-excerpt annotations. No new vacancy
 # categories and no change to the version-1 fields arrays.
 CRITERIA_STATUSES = {"required", "preferred", "not_essential", "conditional_or_conflict", "unspecified"}
+# A separate bullet introducing an alternative route is not an unconditional
+# requirement, even when that route has its own minimum or mandatory criteria.
+ALTERNATIVE_ROUTE = re.compile(r"^\s*(?:[•●▪*–—-]\s*)?(?:or\b|alternatively\b)", re.I)
 
 def public_evidence(description, extractor, include_criteria_status=False):
     if not isinstance(description, str) or not description or len(description)>60000:
@@ -52,7 +55,8 @@ def public_evidence(description, extractor, include_criteria_status=False):
                     from vacancy_metadata_pilot import criterion_status
                     # Only tag status from the excerpt itself, never an
                     # unshown heading or the absence of a word.
-                    status = criterion_status(quote, field)
+                    status = ("conditional_or_conflict" if ALTERNATIVE_ROUTE.match(quote)
+                              else criterion_status(quote, field))
                     statuses.setdefault(field, []).append(status if status in CRITERIA_STATUSES else "unspecified")
                 if len(excerpts) == 3:
                     break
