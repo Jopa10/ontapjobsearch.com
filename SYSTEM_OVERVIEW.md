@@ -1,11 +1,13 @@
 # Ontap System Overview
 
-**Last updated:** 28 December 2026
+**Last updated:** 29 December 2026
 **Status:** Production/site baseline reconciled on 31 October 2026; activation register updated through 14 December 2026; Neon Preview verification updated through 21 November 2026. Production publishing uses a verified Neon snapshot, with the GitHub files available as a fallback. External service settings and current live deployment require separate verification. The 21 December owner-approved commercial indexing trial replaces the dedicated part-time priority (effective on next verified deployment after merge). Daily Job Listing URL performance is collected automatically for the weekly Google report.
 
 This is the short owner view of how Ontap is organised. It mirrors the five canonical system buckets in `SYSTEM_MAP.md`.
 
 ## Recent canonical changes
+
+**29 December 2026 — UK public advert evidence correction:** where an advert explicitly describes an alternative entry route, its experience or qualification minimum is no longer labelled as an unconditional requirement in the machine-readable evidence. Existing evidence categories, vacancy selection, Apply links and normal publication are unchanged.
 
 **28 December 2026 — Daily overview feed sizes:** each commercial supplier's published vacancy figure has a smaller raw feed size alongside it. Missing or stale UK feed totals show `n/a`. US uses the verified snapshot count. No changes to selection, publication or email delivery.
 
