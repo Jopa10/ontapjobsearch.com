@@ -47,6 +47,27 @@ class PublicEvidenceTests(unittest.TestCase):
         self.assertEqual(fields["work_arrangement"], [
             "Hybrid working available.", "Fully remote opportunity.", "Part-time opportunity."])
 
+    def test_graduate_alternative_entry_route(self):
+        degree = "- An expected or obtained 1st or 2:1 degree"
+        alternative = "- Or a minimum 12 months of relevant experience with a Top 50 accountancy practice and an AAT Level 3 qualification"
+        desc = degree + "\n" + alternative
+        result = payload(public_evidence(desc, evidence, True))
+        self.assertEqual(result["fields"]["qualification"], [degree, alternative])
+        self.assertEqual(result["fields"]["experience"], [alternative])
+        self.assertEqual(result["criteria_status"], {
+            "qualification": ["conditional_or_conflict", "conditional_or_conflict"],
+            "experience": ["conditional_or_conflict"]})
+
+    def test_alternative_markers_not_general_or(self):
+        for quote in ("Or at least 2 years of relevant experience.",
+                      "• Alternatively, a minimum of 2 years of finance experience."):
+            result = payload(public_evidence(quote, evidence, True))
+            self.assertEqual(result["criteria_status"]["experience"], ["conditional_or_conflict"])
+        for quote in ("A minimum of 2 or 3 years of relevant experience is required.",
+                      "At least 2 years of finance experience required."):
+            result = payload(public_evidence(quote, evidence, True))
+            self.assertEqual(result["criteria_status"]["experience"], ["required"])
+
     def test_never_relabel_or_invent(self):
         def extractor(_):
             return {"qualification": [{"evidence":"Invented", "status":"required"}],
