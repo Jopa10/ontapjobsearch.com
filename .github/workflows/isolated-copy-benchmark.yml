@@ -2,10 +2,14 @@ name: Isolated UK COPY benchmark
 on:
   push:
     branches: ['benchmark/uk-copy-20261229']
+  pull_request:
+    branches: ['main']
+    paths: ['database/shadow/harness/bench-copy.mjs']
 permissions:
   contents: read
 jobs:
   benchmark:
+    if: github.head_ref == 'benchmark/uk-copy-20261229' || github.ref == 'refs/heads/benchmark/uk-copy-20261229'
     runs-on: ubuntu-latest
     timeout-minutes: 12
     services:
