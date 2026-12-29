@@ -535,6 +535,8 @@ def main():
                 label='PL24 – not selected'; reason='Commercial advertiser exclusion; first gate: '+final
             elif re.sub(r'[^a-z0-9]+','',html.unescape(row['advertiser']).casefold())=='glinc':
                 label='GL – not selected'; reason='Commercial advertiser exclusion; first gate: '+final
+            elif re.sub(r'[^a-z0-9]+','',html.unescape(row['advertiser']).casefold())=='whatjobsdirect':
+                label='WhatJobs Direct – not selected'; reason='Commercial advertiser exclusion; first gate: '+final
             elif final=='repeated_provider_id_missing':
                 label='Not selected – missing provider ID'; reason=final
             elif final.startswith(('dedupe:','repeated_provider_id_')) or final in ('incumbent_canonical_alias','repeated_provider_id'):
