@@ -340,56 +340,6 @@
     "posted_date_basis": ""
   },
   {
-    "job_id": "2630111",
-    "title": "Conveyancing Legal Assistant",
-    "company": "Reed - Agency - Permanent",
-    "location": "Bedfordshire",
-    "region": "Bedfordshire",
-    "country": "UK",
-    "category": "Admin/Service – Office Support",
-    "employment_type": "Permanent",
-    "salary_min": "",
-    "salary_max": "",
-    "salary_text": "",
-    "posted_date": "",
-    "description": "Are you looking to increase your Conveyancing experience? Are you a Law Graduate looking to gain experience?\n\nI am excited to be working with a modern forward-thinking firm, that have built and maintained a strong, respected reputation throughout Cambridgeshire.\n\nThey are looking for a bight and personable Legal Assistant to join their Conveyancing team to support the Solicitors and Fee Earners with tasks such as -\n- Administrative duties\n- File management\n- Document preparation and amending\n- Sales, Purchases & Transfers of Equity\n\nAt least 6 months experience in conveyancing either as a Secretry, Legal Assistant or Conveyancer.\n\nIf you are interested in this role then please apply now with your most up to date CV.",
-    "apply_url": "https://www.jobg8.com/Traffic.aspx?43PI6mYDPX2HtW0u3z2LWDy3MqHH%2bUkxq",
-    "source": "JobG8",
-    "working_arrangement": "onsite_or_not_stated",
-    "working_arrangement_text": "",
-    "working_arrangement_evidence": "",
-    "advertiser_name": "Reed",
-    "advertiser_type": "Agency",
-    "work_pattern": "Not Specified",
-    "salary_period": "Annual",
-    "posted_date_basis": ""
-  },
-  {
-    "job_id": "2554432",
-    "title": "Bookkeeper - Accountancy Practice",
-    "company": "Abacus Consulting - Agency - Permanent",
-    "location": "Bedfordshire",
-    "region": "Bedfordshire",
-    "country": "UK",
-    "category": "Admin/Service – Office Support",
-    "employment_type": "Permanent",
-    "salary_min": "",
-    "salary_max": "",
-    "salary_text": "",
-    "posted_date": "",
-    "description": "Bookkeeper - well established accountancy practice, Luton - £28,200-£38,200+ study support & Further Benefits\n\nAbacus Consulting are delighted to be partnering a well-established accountancy practice in their search for a Bookkeeper for their Luton office.\n\nWorking in a dynamic and fast paced environment, your duties as the Bookkeeper will include:-\n- Preparation of management and year end accounts\n- VAT returns\n- Invoicing\n- All round bookkeeping support to clients\n- Managing client relationships\n- Query resolution\n- Working on cloud-based accounting packages\n\nThe successful candidate will have at least 2 years UK accountancy practice experience, preferably studying for AAT, ACCA or ACA but happy to consider QBE candidates\n\nThis is a permanent vacancy with hybrid/flexible working arrangements, study support and ongoing personal/professional development as you would expect in a progressive accountancy firm.\n\nHigh-quality office space, plenty of onsite parking spaces. Easily accessible on public transport.\n\nAbacus Consulting are acting as an Employment Agency in connection with this recruitment.",
-    "apply_url": "https://www.jobg8.com/Traffic.aspx?eW9k8KgTdhOtTiDMgoUzeTp8jruYXMCFj",
-    "source": "JobG8",
-    "working_arrangement": "hybrid",
-    "working_arrangement_text": "Hybrid working",
-    "working_arrangement_evidence": "Working in a dynamic and fast paced environment, your duties as the Bookkeeper will include:- - Preparation of management and year end accounts - VAT returns - Invoicing - All round bookkeeping support to clients - Managing client relationships - Query resolution - Working on cloud-based accounting packages The successful candidate will have at least 2 years UK accountancy practice experience, preferably studying for AAT, ACCA or ACA but happy to consider QBE candidates This is a permanent vacancy with hybrid/flexible working arrangements, study support and ongoing personal/professional development as you would expect in a progressive accountancy firm.",
-    "advertiser_name": "Abacus Consulting",
-    "advertiser_type": "Agency",
-    "work_pattern": "Not Specified",
-    "salary_period": "Annual",
-    "posted_date_basis": ""
-  },
-  {
     "job_id": "2741300",
     "title": "Payroll Administrator",
     "company": "Oasis Business Personnel Ltd - Agency - Permanent",
@@ -455,7 +405,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A4183-26-00000",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A4183-26-00000",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5781333",
@@ -473,7 +427,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0472-26-00001",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0472-26-00001",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5784333",
@@ -491,6 +449,10 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/M0038-26-00065",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/M0038-26-00065",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   }
 ]

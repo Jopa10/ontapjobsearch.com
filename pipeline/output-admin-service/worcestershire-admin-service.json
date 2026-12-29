@@ -181,31 +181,6 @@
     "posted_date_basis": ""
   },
   {
-    "job_id": "2591734",
-    "title": "Logistics Coordinator",
-    "company": "AMCO - Agency - Permanent",
-    "location": "Worcestershire",
-    "region": "Worcestershire",
-    "country": "UK",
-    "category": "Admin/Service – Office Support",
-    "employment_type": "Permanent",
-    "salary_min": "33990",
-    "salary_max": "33990",
-    "salary_text": "£33990 per year",
-    "posted_date": "",
-    "description": "Logistics Coordinator\n\nLocation: Redditch, Office based\n\nSalary: £33,990 per annum\n\nVacancy Type: Permanent, Sunday - Wednesday 18:00pm - 06:00am\n\nAbout AMCO\n\nAMCO is a £60m-turnover, Redditch-based global logistics specialist operating across four sites and providing supply chain solutions worldwide by road, sea, air and rail. We work across a wide range of industries, including electronics, food and industrial, with specialist expertise in automotive parts logistics and close working relationships with luxury vehicle manufacturers.\n\nThe Role\n\nAn exciting opportunity has arisen for a Logistics Coordinator to join AMCO in Redditch. This is a varied and fast-paced role, responsible for delivering excellent customer service while overseeing the end-to-end order management and transport planning process. Working closely with customers, transport suppliers and internal departments, the successful candidate will play a key role in coordinating shipments, managing bookings, maintaining accurate documentation and ensuring the efficient and cost-effective movement of goods.\n\nCustomer Service & Order Management\n- Managing customer enquiries and orders via telephone and email.\n- Processing and loading orders onto the internal system.\n- Responding to customer enquiries and providing accurate quotations.\n- Keeping customers updated on the progress of their shipments.\n- Offering customers multiple transport solutions to meet their requirements.\n\n2 Transport Planning & Bookings\n- Booking and tracking shipments.\n- Quoting for EU and UK transport.\n- Sourcing suitable transport suppliers and communicating with them to arrange shipments.\n- Reviewing routes and suppliers to ensure transport is planned cost-effectively and profitability is maximised.\n- Providing airfreight solutions where required.\n- Managing urgent situations, including production line stoppages.\n\nCommunication & Teamwork\n- Liaising closely with Operations, Accounts and Warehouse teams.\n- Ensuring clear communication with the warehouse regarding incoming returns and outgoing loads.\n- Providing the warehouse with the information they need to plan their workload effectively.\n- Escalating issues relating to customers, AMCO requirements or system issues where necessary.\n\n4 Administration & Documentation\n- Closing out job files by obtaining PODs and any other required documentation, including purchase orders and SPTR references.\n- Scanning and uploading documents onto the internal system.\n- Ensuring all paperwork is accurately filed and processed in a timely manner.\n- Checking that jobs are completed correctly on the system before invoicing.\n- Maintaining accurate system data and ensuring its integrity.\n\nPerformance & Organisation\n- Managing priorities to meet deadlines and achieve desired results.\n- Managing and monitoring KPIs.\n- Ensuring all administrative and support tasks are completed accurately and on time.\n- Identifying opportunities to improve efficiency and maximise profitability.\n\nWhy Us?\n- We believe in taking great care of our team. When you join us at our AMCO Park head office in Redditch, you will enjoy:\n- Time to Unwind: 25 days holiday (FTE) (plus bank holidays), with an option to purchase up to 5 additional days.\n- Health & Wellbeing: Comprehensive healthcare cash plans (covering dental, optical, and physio), digital access to GP appointments, and life insurance\n- The Culture: A flat management structure where your voice is heard quickly, plus a packed social calendar of events!\n\nNO AGENCIES PLEASE\n\nTo Apply\n\nIf you feel you are a suitable candidate and would like to work for AMCO, please click apply to be redirected to our website to complete your application.",
-    "apply_url": "https://www.jobg8.com/Traffic.aspx?BLJDB6rXdtNq%2fWKKdyzz0B1EkJgrF%2fiRk",
-    "source": "JobG8",
-    "working_arrangement": "onsite_or_not_stated",
-    "working_arrangement_text": "",
-    "working_arrangement_evidence": "",
-    "advertiser_name": "AMCO",
-    "advertiser_type": "Agency",
-    "work_pattern": "Not Specified",
-    "salary_period": "Annual",
-    "posted_date_basis": ""
-  },
-  {
     "job_id": "2741639",
     "title": "Marketing Coordinator",
     "company": "Reed - Agency - Permanent",
@@ -246,7 +221,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9798-26-00081",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9798-26-00081",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5806492",
@@ -264,6 +243,10 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0132-26-00320",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0132-26-00320",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   }
 ]
