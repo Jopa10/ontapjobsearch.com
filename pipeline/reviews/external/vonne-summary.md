@@ -1,6 +1,6 @@
 # VONNE ETL proof-of-concept review
 
-review_date: 2026-12-28
+review_date: 2026-12-29
 review_fingerprint: aa4f5d1f7780898ca83055f3431caa6952a174977ab51c05fde3b79f82d8fe84
 
 This implementation is review-only. It has no approved-JSON or publishing mode.
@@ -10,9 +10,9 @@ Edit only the `action:` line in editable blocks:
 - `action: exclude` rejects a POSS vacancy or removes an HC vacancy.
 - Actions are remembered while the same vacancy review facts remain unchanged; this review still does not publish anything.
 
-Run generated: 2026-12-28T17:07:37+00:00
+Run generated: 2026-12-29T15:20:30+00:00
 Listing input: https://www.vonne.org.uk/vonne-jobs
-JobG8 comparison rows: 582
+JobG8 comparison rows: 465
 Approved NEJobs comparison rows: 0
 
 ## Funnel
