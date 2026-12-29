@@ -74,7 +74,7 @@ def test_candidate_funded_training_is_not_a_vacancy():
 
 def test_trial_commercial_exclusions():
     from whatjobs.trial_policy import trial_advertiser_excluded
-    for name in ('Placements24','Placements 24','PLACEMENTS-24','GL Inc','GL, Inc.'):
+    for name in ('Placements24','Placements 24','PLACEMENTS-24','GL Inc','GL, Inc.','WhatJobs Direct','WHATJOBS-DIRECT','WhatJobsDirect',' WhatJobs  Direct '):
         assert trial_advertiser_excluded(name),name
-    for name in ('GL Recruitment','Other advertiser','Example Ltd'):
+    for name in ('GL Recruitment','Other advertiser','Example Ltd','WhatJobs','WhatJobs Direct Recruitment'):
         assert not trial_advertiser_excluded(name),name
