@@ -26,6 +26,22 @@ CRITERIA_STATUSES = {"required", "preferred", "not_essential", "conditional_or_c
 # A separate bullet introducing an alternative route is not an unconditional
 # requirement, even when that route has its own minimum or mandatory criteria.
 ALTERNATIVE_ROUTE = re.compile(r"^\s*(?:[•●▪*–—-]\s*)?(?:or\b|alternatively\b)", re.I)
+# A generic equal-opportunities policy may contain the words "experience
+# required" without specifying any candidate experience for the vacancy.
+EQUAL_OPPORTUNITY_POLICY = re.compile(
+    r"\b(?:equal opportunit(?:y|ies)|(?:recruitment|employment|hiring|selection) decisions)\b", re.I)
+GENERIC_POLICY_EXPERIENCE = re.compile(
+    r"\bbased (?:solely |only |exclusively )?on (?:the )?"
+    r"(?:skills and experience|qualifications and experience|experience and (?:skills|qualifications))"
+    r"(?: (?:required|needed)(?: for (?:our professional services|(?:this|the) (?:role|position|job)))?)?"
+    r"(?=\s*[-–—,;:.]?\s*(?:regardless of\b|irrespective of\b|without regard to\b|$))", re.I)
+
+def generic_policy_experience(quote):
+    if not EQUAL_OPPORTUNITY_POLICY.search(quote):
+        return False
+    remainder, removed = GENERIC_POLICY_EXPERIENCE.subn("", quote)
+    # Preserve mixed excerpts if they also contain another experience mention.
+    return bool(removed and not re.search(r"\bexperienc(?:e|ed)\b", remainder, re.I))
 
 def public_evidence(description, extractor, include_criteria_status=False):
     if not isinstance(description, str) or not description or len(description)>60000:
@@ -49,6 +65,8 @@ def public_evidence(description, extractor, include_criteria_status=False):
                 quote = normalize(item.get("evidence", ""))
                 if (not 5 <= len(quote) <= 450 or quote not in normalized or
                         PRIVATE.search(quote) or quote in excerpts):
+                    continue
+                if field == "experience" and generic_policy_experience(quote):
                     continue
                 excerpts.append(quote)
                 if field in ("qualification", "experience") and include_criteria_status:
