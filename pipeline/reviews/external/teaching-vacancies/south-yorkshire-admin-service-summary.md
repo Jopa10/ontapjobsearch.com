@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Yorkshire - South
 
-review_date: 2026-12-29
-review_fingerprint: ee5522e835deeb6e1240950d71a0c40029c4f45cad6d8b86007a5a9929e0a143
-routing_manifest_sha256: ef8ff8172daaf6638f1a919f44b78f63e81f8c530cca62cc55676169deb4dc4d
+review_date: 2026-12-30
+review_fingerprint: cb7675a454a5d44a9999c8ac254c692151c9928d93f2f320287778d03176881f
+routing_manifest_sha256: cf3ca99a97fb95b04c5833ad16092191d048fb4a9f7f0a9d5288371433849d82
 ontap_region: Yorkshire - South
 slice_category: admin_service
 slice_status: LIVE
@@ -14,8 +14,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 ## Counts
 
 - Records: 40
-- Selected: 12
-- POSS awaiting decision: 4
+- Selected: 13
+- POSS awaiting decision: 3
 - Excluded: 0
 - Hard pass: 24
 
@@ -109,6 +109,21 @@ factual_fingerprint: 85b6332ce1b58a19de0f64a314bd654a9e5b87910d88d305933147abdc0
 source: Teaching Vacancies
 source_job_id: hr-people-administrator-fixed-term
 source_url: https://teaching-vacancies.service.gov.uk/jobs/hr-people-administrator-fixed-term
+---
+
+---
+action: 
+SELECTED | Yorkshire - South | Sheffield, Yorkshire and the Humber, S12 3AB | £12,998.02 | Office Administrator
+employer: Birley Primary Academy
+closing_date: 2027-01-05T09:00:00+00:00
+reason: Clear admin/service title: administrator, office administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: e561e6aeca3a942e938aba34bff95c541e5278f35424bfd5df97351d5e1d437d
+source: Teaching Vacancies
+source_job_id: office-administrator-birley-primary-academy
+source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrator-birley-primary-academy
 ---
 
 ---
@@ -216,21 +231,6 @@ factual_fingerprint: 19908a91c936862abb90991f12716e7b4bcc19b3d1688c9c69d5e592a87
 source: Teaching Vacancies
 source_job_id: admin-officer-meynell-nursery-primary-school-sheffield-south-yorkshire
 source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-officer-meynell-nursery-primary-school-sheffield-south-yorkshire
----
-
----
-action: 
-POSS | Yorkshire - South | Sheffield, Yorkshire and the Humber, S12 3AB | £12,998.02 | Office Administrator
-employer: Birley Primary Academy
-closing_date: 2027-01-05T09:00:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: e561e6aeca3a942e938aba34bff95c541e5278f35424bfd5df97351d5e1d437d
-source: Teaching Vacancies
-source_job_id: office-administrator-birley-primary-academy
-source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrator-birley-primary-academy
 ---
 
 ---

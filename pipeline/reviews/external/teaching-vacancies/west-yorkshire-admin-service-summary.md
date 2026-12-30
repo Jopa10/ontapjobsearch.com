@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Yorkshire - West
 
-review_date: 2026-12-29
+review_date: 2026-12-30
 review_fingerprint: ae5688ce65a877a1e7c721b85cdefaace2bbe0504e06898e42af3f54afcf3d16
-routing_manifest_sha256: ef8ff8172daaf6638f1a919f44b78f63e81f8c530cca62cc55676169deb4dc4d
+routing_manifest_sha256: cf3ca99a97fb95b04c5833ad16092191d048fb4a9f7f0a9d5288371433849d82
 ontap_region: Yorkshire - West
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 67
+- Records: 68
 - Selected: 29
 - POSS awaiting decision: 5
 - Excluded: 0
-- Hard pass: 33
+- Hard pass: 34
 
 ## SELECTED
 
@@ -570,6 +570,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/sen-support-officer-s
 - [Senior Finance Officer](https://teaching-vacancies.service.gov.uk/jobs/senior-finance-officer-castleford-academy-trust) — Excluded senior/management title.
 - [Senior Finance Officer](https://teaching-vacancies.service.gov.uk/jobs/senior-finance-officer-leodis-academies-trust-wakefield-not-recorded) — Excluded senior/management title.
 - [Teaching Assistant – Welfare and Personal](https://teaching-vacancies.service.gov.uk/jobs/teaching-assistant-welfare-and-personal) — Out-of-scope occupation: teaching assistant.
+- [Trust Health & Safety Lead](https://teaching-vacancies.service.gov.uk/jobs/trust-health-safety-lead) — Excluded senior/management title.
 - [Trust Payroll and Pensions Manager](https://teaching-vacancies.service.gov.uk/jobs/trust-payroll-and-pensions-manager) — Excluded senior/management title.
 - [Work Placement Coordinator](https://teaching-vacancies.service.gov.uk/jobs/work-placement-coordinator-34d63b26-f730-44ad-a1b3-58a9db34be76) — Insufficient admin/service evidence.
 

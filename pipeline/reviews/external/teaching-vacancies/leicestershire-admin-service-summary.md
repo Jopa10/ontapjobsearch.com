@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Leicestershire
 
-review_date: 2026-12-29
-review_fingerprint: 343dd2598c2c0bd2074155bc4f3e04674ed559cba29d3bfcb5dfa7a1a2537c26
-routing_manifest_sha256: ef8ff8172daaf6638f1a919f44b78f63e81f8c530cca62cc55676169deb4dc4d
+review_date: 2026-12-30
+review_fingerprint: d44b92128b01866998e21d276a205ae2d28d69e685ae533d3f4c98068c93b856
+routing_manifest_sha256: cf3ca99a97fb95b04c5833ad16092191d048fb4a9f7f0a9d5288371433849d82
 ontap_region: Leicestershire
 slice_category: admin_service
 slice_status: LIVE
@@ -14,8 +14,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 ## Counts
 
 - Records: 14
-- Selected: 7
-- POSS awaiting decision: 3
+- Selected: 8
+- POSS awaiting decision: 2
 - Excluded: 0
 - Hard pass: 4
 
@@ -79,6 +79,21 @@ factual_fingerprint: 054e2f88ce6301037014f9adf1ffd86a6aac2ec2d899d10e80e2dec2049
 source: Teaching Vacancies
 source_job_id: careers-co-ordinator-administrator
 source_url: https://teaching-vacancies.service.gov.uk/jobs/careers-co-ordinator-administrator
+---
+
+---
+action: 
+SELECTED | Leicestershire | Leicester, LE9 9JL | £27,715 - £29,075 FTE | HR Administrator
+employer: Life Multi Academy Trust
+closing_date: 2027-01-06T09:00:59+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 715ce2b3fe8bc8befd41faecddc940ddf99094e6017c61e8f45aab74a6e0cfe5
+source: Teaching Vacancies
+source_job_id: hr-administrator-life-multi-academy-trust-leicester-not-recorded
+source_url: https://teaching-vacancies.service.gov.uk/jobs/hr-administrator-life-multi-academy-trust-leicester-not-recorded
 ---
 
 ---
@@ -156,21 +171,6 @@ factual_fingerprint: 57fa06a06e35afaf1f3665a24b32be44e6bed4ceaaf34ac143bb38cbee5
 source: Teaching Vacancies
 source_job_id: finance-assistant-wqe-and-regent-college-group
 source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-wqe-and-regent-college-group
----
-
----
-action: 
-POSS | Leicestershire | Leicester, LE9 9JL | £27,715 - £29,075 FTE | HR Administrator
-employer: Life Multi Academy Trust
-closing_date: 2027-01-06T09:00:59+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 715ce2b3fe8bc8befd41faecddc940ddf99094e6017c61e8f45aab74a6e0cfe5
-source: Teaching Vacancies
-source_job_id: hr-administrator-life-multi-academy-trust-leicester-not-recorded
-source_url: https://teaching-vacancies.service.gov.uk/jobs/hr-administrator-life-multi-academy-trust-leicester-not-recorded
 ---
 
 ## EXCLUDED BY REVIEW

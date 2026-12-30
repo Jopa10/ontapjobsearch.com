@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Kent
 
-review_date: 2026-12-29
+review_date: 2026-12-30
 review_fingerprint: d37388bbb7c829ee5e2f0535f9166474d842ba66a3ffd3d20bdead3d66f6d9ff
-routing_manifest_sha256: ef8ff8172daaf6638f1a919f44b78f63e81f8c530cca62cc55676169deb4dc4d
+routing_manifest_sha256: cf3ca99a97fb95b04c5833ad16092191d048fb4a9f7f0a9d5288371433849d82
 ontap_region: Kent
 slice_category: admin_service
 slice_status: LIVE

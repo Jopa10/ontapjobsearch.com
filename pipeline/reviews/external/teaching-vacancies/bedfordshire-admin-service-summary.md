@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Bedfordshire
 
-review_date: 2026-12-29
-review_fingerprint: fd0b467017045db591fb2d56f94a4a0e70a7964b723300ca92aa9e92b4577ae3
-routing_manifest_sha256: ef8ff8172daaf6638f1a919f44b78f63e81f8c530cca62cc55676169deb4dc4d
+review_date: 2026-12-30
+review_fingerprint: 7e1e4d5bf5e22b490c9498f77d3f54ce6cc103c69cf701c0413d37d7537463b2
+routing_manifest_sha256: cf3ca99a97fb95b04c5833ad16092191d048fb4a9f7f0a9d5288371433849d82
 ontap_region: Bedfordshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,9 +13,9 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 17
+- Records: 16
 - Selected: 5
-- POSS awaiting decision: 1
+- POSS awaiting decision: 0
 - Excluded: 0
 - Hard pass: 11
 
@@ -98,20 +98,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrator-
 
 ## POSS — choose SELECT or EXCLUDE
 
----
-action: 
-POSS | Bedfordshire | Bedford, East of England, MK42 6BH | £31,015.00 - £33,672.00 Annually (Actual) | School Operations Officer
-employer: Lakeview School
-closing_date: 2026-12-30T09:00:00+00:00
-reason: Borderline school administration title: operations officer
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: cae8231ea34d723cb6799ff016ff97e9c7aae486c7da332958708813ecddb72c
-source: Teaching Vacancies
-source_job_id: school-operations-officer-lakeview-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/school-operations-officer-lakeview-school
----
+- None.
 
 ## EXCLUDED BY REVIEW
 

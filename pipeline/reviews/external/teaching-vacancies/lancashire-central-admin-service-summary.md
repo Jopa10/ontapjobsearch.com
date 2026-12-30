@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Lancashire - Central
 
-review_date: 2026-12-29
+review_date: 2026-12-30
 review_fingerprint: c61d434f850158a7f3f5bb2d754d803de092e5fb7ffab1753709c77374033dd6
-routing_manifest_sha256: ef8ff8172daaf6638f1a919f44b78f63e81f8c530cca62cc55676169deb4dc4d
+routing_manifest_sha256: cf3ca99a97fb95b04c5833ad16092191d048fb4a9f7f0a9d5288371433849d82
 ontap_region: Lancashire - Central
 slice_category: admin_service
 slice_status: LIVE

@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Surrey
 
-review_date: 2026-12-29
-review_fingerprint: 739026eeef09b9ccdff9057c8ac98a25af8024c7661502a9c77ce99a1a2eb128
-routing_manifest_sha256: ef8ff8172daaf6638f1a919f44b78f63e81f8c530cca62cc55676169deb4dc4d
+review_date: 2026-12-30
+review_fingerprint: 857e7e869a5068dbbf2aa178bc14c0bf2698c245fbe3e555820d176039161703
+routing_manifest_sha256: cf3ca99a97fb95b04c5833ad16092191d048fb4a9f7f0a9d5288371433849d82
 ontap_region: Surrey
 slice_category: admin_service
 slice_status: LIVE
@@ -14,8 +14,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 ## Counts
 
 - Records: 28
-- Selected: 11
-- POSS awaiting decision: 4
+- Selected: 12
+- POSS awaiting decision: 3
 - Excluded: 0
 - Hard pass: 13
 
@@ -143,6 +143,21 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/quality-administrator
 
 ---
 action: 
+SELECTED | Surrey | Godalming, South East, GU8 4DX | Grade S3, scale point 20.1 – 23; FTE £29,583.00 - £31,491.00; Actual: £25,331.89 - £26,965.71; Dependent on qualifications and experience | Receptionist
+employer: St Dominic's School
+closing_date: 2027-01-10T23:59:00+00:00
+reason: Owner-approved reception/finance role within salary limit
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 2d2d277d53e59b1e98d7fc4335f993ad5efa75f534d6e986dd52dbd3adc1fa4e
+source: Teaching Vacancies
+source_job_id: receptionist-st-dominic-s-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-st-dominic-s-school
+---
+
+---
+action: 
 SELECTED | Surrey | Shepperton, South East, TW17 9EE | £21,510.00 - £23,043.00 Annually (Actual) | Safeguarding and Inclusion Administrator
 employer: Thamesmead School
 closing_date: 2027-01-11T09:00:00+00:00
@@ -216,21 +231,6 @@ factual_fingerprint: 956a87598c0d5967edda132a409bc8fdceb063667fc73b7426bb3c00c2d
 source: Teaching Vacancies
 source_job_id: clerk-to-the-local-advisory-board-heathside-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/clerk-to-the-local-advisory-board-heathside-school
----
-
----
-action: 
-POSS | Surrey | Godalming, South East, GU8 4DX | Grade S3, scale point 20.1 – 23; FTE £29,583.00 - £31,491.00; Actual: £25,331.89 - £26,965.71; Dependent on qualifications and experience | Receptionist
-employer: St Dominic's School
-closing_date: 2027-01-10T23:59:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 2d2d277d53e59b1e98d7fc4335f993ad5efa75f534d6e986dd52dbd3adc1fa4e
-source: Teaching Vacancies
-source_job_id: receptionist-st-dominic-s-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-st-dominic-s-school
 ---
 
 ---

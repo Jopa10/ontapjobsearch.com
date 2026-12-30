@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Nottinghamshire
 
-review_date: 2026-12-29
-review_fingerprint: ab24b7130fde3965420faf9a9eec91be110e5ab3229a6db20083c4a7205eda9d
-routing_manifest_sha256: ef8ff8172daaf6638f1a919f44b78f63e81f8c530cca62cc55676169deb4dc4d
+review_date: 2026-12-30
+review_fingerprint: 64d88a304ec406ff878b27fff8f92b63e6a63eda4a8b34866598d9cba6c2a1af
+routing_manifest_sha256: cf3ca99a97fb95b04c5833ad16092191d048fb4a9f7f0a9d5288371433849d82
 ontap_region: Nottinghamshire
 slice_category: admin_service
 slice_status: LIVE
@@ -14,8 +14,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 ## Counts
 
 - Records: 23
-- Selected: 9
-- POSS awaiting decision: 2
+- Selected: 11
+- POSS awaiting decision: 0
 - Excluded: 0
 - Hard pass: 12
 
@@ -49,6 +49,36 @@ factual_fingerprint: c7b22d9488e436e9c1f7d6e3250d2c84f5f9b4131c27858cf27de8b9156
 source: Teaching Vacancies
 source_job_id: administrative-assistant-the-elizabethan-academy
 source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-the-elizabethan-academy
+---
+
+---
+action: 
+SELECTED | Nottinghamshire | Nottingham, East Midlands, NG17 8HP | £22,279.00 - £23,356.00 Annually (Actual) Grade 2: £22,279 - £23,356 pro rata per annum (£26,016 - £27,274 FTE) | Administrator
+employer: Ashfield Comprehensive School
+closing_date: 2027-01-03T16:00:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 7fd8b55ee50ef2537681a24b25038d05af5491a43ecd575a5b5ac501c4050f56
+source: Teaching Vacancies
+source_job_id: administrator-ashfield-comprehensive-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-ashfield-comprehensive-school
+---
+
+---
+action: 
+SELECTED | Nottinghamshire | Mansfield, East Midlands, NG19 8DF | £25,614.00 - £26,016.00 Annually (FTE) GAT 3, 37 hours per week, Monday - Friday, Term Time only (salary pro-rata) | Administrator
+employer: The Bramble Academy
+closing_date: 2027-01-10T23:59:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 7c2c6495e1c244e0fb32fa84e7ff740b2ecca0cd098dd2a8d6db224e9afebec2
+source: Teaching Vacancies
+source_job_id: administrator-the-bramble-academy-mansfield-nottinghamshire
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-the-bramble-academy-mansfield-nottinghamshire
 ---
 
 ---
@@ -158,35 +188,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/send-administrator-as
 
 ## POSS — choose SELECT or EXCLUDE
 
----
-action: 
-POSS | Nottinghamshire | Nottingham, East Midlands, NG17 8HP | £22,279.00 - £23,356.00 Annually (Actual) Grade 2: £22,279 - £23,356 pro rata per annum (£26,016 - £27,274 FTE) | Administrator
-employer: Ashfield Comprehensive School
-closing_date: 2027-01-03T16:00:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 7fd8b55ee50ef2537681a24b25038d05af5491a43ecd575a5b5ac501c4050f56
-source: Teaching Vacancies
-source_job_id: administrator-ashfield-comprehensive-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-ashfield-comprehensive-school
----
-
----
-action: 
-POSS | Nottinghamshire | Mansfield, East Midlands, NG19 8DF | £25,614.00 - £26,016.00 Annually (FTE) GAT 3, 37 hours per week, Monday - Friday, Term Time only (salary pro-rata) | Administrator
-employer: The Bramble Academy
-closing_date: 2027-01-10T23:59:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 7c2c6495e1c244e0fb32fa84e7ff740b2ecca0cd098dd2a8d6db224e9afebec2
-source: Teaching Vacancies
-source_job_id: administrator-the-bramble-academy-mansfield-nottinghamshire
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-the-bramble-academy-mansfield-nottinghamshire
----
+- None.
 
 ## EXCLUDED BY REVIEW
 
