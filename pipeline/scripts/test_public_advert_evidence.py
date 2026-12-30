@@ -50,13 +50,33 @@ class PublicEvidenceTests(unittest.TestCase):
     def test_graduate_alternative_entry_route(self):
         degree = "- An expected or obtained 1st or 2:1 degree"
         alternative = "- Or a minimum 12 months of relevant experience with a Top 50 accountancy practice and an AAT Level 3 qualification"
-        desc = degree + "\n" + alternative
+        policy = ("We maintain an Equal Opportunities Policy, ensuring that recruitment and employment decisions are "
+                  "based solely on the skills and experience required for our professional services - regardless of "
+                  "ethnicity, race, sexual orientation, disability, or any other protected characteristic.")
+        desc = degree + "\n" + alternative + "\n" + policy
         result = payload(public_evidence(desc, evidence, True))
         self.assertEqual(result["fields"]["qualification"], [degree, alternative])
         self.assertEqual(result["fields"]["experience"], [alternative])
         self.assertEqual(result["criteria_status"], {
             "qualification": ["conditional_or_conflict", "conditional_or_conflict"],
             "experience": ["conditional_or_conflict"]})
+
+    def test_generic_policy_does_not_consume_experience_slots(self):
+        policy = ("All hiring decisions are based only on qualifications and experience required, "
+                  "irrespective of age or disability.")
+        requirements = ["Previous payroll experience is desirable.", "A minimum of 2 years of finance experience is required.",
+                        "Experience with Sage is preferred."]
+        result = payload(public_evidence("\n".join([policy] + requirements), evidence, True))
+        self.assertEqual(result["fields"]["experience"], requirements)
+        self.assertEqual(result["criteria_status"]["experience"], ["preferred", "required", "preferred"])
+
+    def test_policy_marker_does_not_remove_genuine_requirements(self):
+        for quote in ("As an equal opportunities employer, we require previous payroll experience.",
+                      "Equal opportunities recruitment: hiring decisions are based on skills and experience required, "
+                      "regardless of age; at least 2 years of finance experience required.",
+                      "Previous experience supporting equal opportunities policies is desirable."):
+            result = payload(public_evidence(quote, evidence, True))
+            self.assertEqual(result["fields"]["experience"], [quote])
 
     def test_alternative_markers_not_general_or(self):
         for quote in ("Or at least 2 years of relevant experience.",
