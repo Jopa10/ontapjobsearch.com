@@ -4,7 +4,7 @@
 - Live route: `/york/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 11
+- Effective included jobs: 9
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 11
-- automatic review: 16
-- automatic exclude: 26
-- effective include: 11
-- effective review: 16
-- effective exclude: 26
+- automatic include: 9
+- automatic review: 14
+- automatic exclude: 24
+- effective include: 9
+- effective review: 14
+- effective exclude: 24
 
-## INCLUDE (11)
+## INCLUDE (9)
 
 ---
 action: 
@@ -88,18 +88,6 @@ reason: Approved York catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Education Delivery Coordinator, Alternative Provision North Yorkshire (new Yorkshire office opening early 2027)
-company: AP Education - Agency - Permanent
-location: York
-source: JobG8
-job_id: jobg8-23643_225938829
-reason: Approved York catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Financial Services Administrator
 company: Capital Outsourcing Group Ltd - Agency - Permanent
 location: York
@@ -116,7 +104,7 @@ title: Payroll Administrator
 company: Butler Rose - Agency - Permanent
 location: York
 source: JobG8
-job_id: jobg8-2730566
+job_id: jobg8-2749966
 reason: Approved York catchment.
 ---
 
@@ -144,19 +132,7 @@ job_id: jobg8-2695200
 reason: Approved York catchment.
 ---
 
----
-action: 
-decision: include
-automatic_decision: include
-title: Security / Receptionist
-company: Sodexo - Company - Permanent
-location: York
-source: JobG8
-job_id: jobg8-23643_225940821
-reason: Approved York catchment.
----
-
-## REVIEW (16)
+## REVIEW (14)
 
 ---
 action: 
@@ -178,7 +154,7 @@ title: Bookkeeper
 company: PRATAP PARTNERSHIP LTD - Agency - Permanent
 location: Malton
 source: JobG8
-job_id: jobg8-2730036
+job_id: jobg8-2749254
 reason: No approved York catchment rule matched; local review required.
 ---
 
@@ -258,18 +234,6 @@ reason: No approved York catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Office Administrator
-company: Complii - Agency - Permanent
-location: Knaresborough
-source: JobG8
-job_id: jobg8-23643_225947347
-reason: No approved York catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Pastoral Administrator
 company: Malton School
 location: Malton
@@ -286,7 +250,7 @@ title: Purchase Ledger CLerk
 company: JHE & Partners - Agency - Permanent
 location: Skipton
 source: JobG8
-job_id: jobg8-2731456
+job_id: jobg8-2751185
 reason: No approved York catchment rule matched; local review required.
 ---
 
@@ -319,18 +283,6 @@ action:
 decision: review
 automatic_decision: review
 title: Temporary Digital Marketing Executive/ Marketing Coordinator
-company: Hays Business Support - Agency - Temporary
-location: Knaresborough
-source: JobG8
-job_id: jobg8-23643_225940985
-reason: No approved York catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Temporary Digital Marketing Executive/ Marketing Coordinator
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Knaresborough
 source: JobG8
@@ -350,19 +302,7 @@ job_id: jobg8-2746638
 reason: No approved York catchment rule matched; local review required.
 ---
 
-## EXCLUDE (26)
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Accounts Assistant
-company: Travail Employment Group - Agency - Permanent
-location: Harrogate
-source: JobG8
-job_id: jobg8-23643_225941763
-reason: Separate employment market.
----
+## EXCLUDE (24)
 
 ---
 action: 
@@ -397,18 +337,6 @@ company: IMPRESSION RECRUITMENT LIMITED - Agency - Permanent
 location: Harrogate
 source: JobG8
 job_id: jobg8-2745220
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Bookkeeper
-company: TSA Surveying Ltd - Agency - Permanent
-location: Harrogate
-source: JobG8
-job_id: jobg8-23643_225942997
 reason: Separate employment market.
 ---
 
@@ -600,7 +528,7 @@ title: Payroll Officer
 company: Reed - Agency - Permanent
 location: Yorkshire
 source: JobG8
-job_id: jobg8-2730675
+job_id: jobg8-2750174
 reason: Broad regional label; not York-city evidence.
 ---
 

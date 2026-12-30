@@ -4,7 +4,7 @@
 - Live route: `/shrewsbury/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 9
+- Effective included jobs: 8
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 9
-- automatic review: 20
+- automatic include: 8
+- automatic review: 17
 - automatic exclude: 0
-- effective include: 9
-- effective review: 20
+- effective include: 8
+- effective review: 17
 - effective exclude: 0
 
-## INCLUDE (9)
+## INCLUDE (8)
 
 ---
 action: 
@@ -57,18 +57,6 @@ company: Midlands Partnership NHS Foundation Trust
 location: Shrewsbury, SY1 4RQ
 source: NHS Jobs
 job_id: nhs-5809052
-reason: Exact approved Shrewsbury workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Client Payroll Specialist (Part time)
-company: Carter Jonas - Agency - Permanent
-location: Shrewsbury
-source: JobG8
-job_id: jobg8-23643_225942538
 reason: Exact approved Shrewsbury workplace.
 ---
 
@@ -132,7 +120,7 @@ job_id: jobg8-2730517
 reason: Exact approved Shrewsbury workplace.
 ---
 
-## REVIEW (20)
+## REVIEW (17)
 
 ---
 action: 
@@ -191,30 +179,6 @@ company: Addington Ball Recruitment Ltd - Agency - Permanent
 location: Shropshire
 source: JobG8
 job_id: jobg8-2695248
-reason: No exact Shrewsbury workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administrator - Part Time
-company: Proactive Personnel Ltd - Agency - Permanent
-location: Shropshire
-source: JobG8
-job_id: jobg8-23643_225947991
-reason: No exact Shrewsbury workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Assistant Accountant
-company: Gleeson Recruitment Group - Agency - Permanent
-location: Shropshire
-source: JobG8
-job_id: jobg8-2635211
 reason: No exact Shrewsbury workplace matched; local geographic review is required.
 ---
 
@@ -299,18 +263,6 @@ company: Shropshire Community Health NHS Trust
 location: Ludlow, SY8 1QX
 source: NHS Jobs
 job_id: nhs-5794751
-reason: No exact Shrewsbury workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Operations Support Co-ordinator
-company: Road to Logistics - Agency - Permanent
-location: Shropshire
-source: JobG8
-job_id: jobg8-23643_225951569
 reason: No exact Shrewsbury workplace matched; local geographic review is required.
 ---
 

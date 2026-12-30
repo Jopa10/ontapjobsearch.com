@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 2
-- automatic review: 15
+- automatic review: 13
 - automatic exclude: 0
 - effective include: 2
-- effective review: 15
+- effective review: 13
 - effective exclude: 0
 
 ## INCLUDE (2)
@@ -48,7 +48,7 @@ job_id: teaching-vacancies-vi-support-administrator
 reason: Exact approved Macclesfield workplace.
 ---
 
-## REVIEW (15)
+## REVIEW (13)
 
 ---
 action: 
@@ -142,7 +142,7 @@ title: Credit Controller
 company: Accountable Recruitment - Agency - Permanent
 location: Knutsford
 source: JobG8
-job_id: jobg8-2729908
+job_id: jobg8-2749086
 reason: No exact Macclesfield workplace matched; local geographic review is required.
 ---
 
@@ -155,30 +155,6 @@ company: Adaptable Recruitment - Agency - Permanent
 location: Knutsford
 source: JobG8
 job_id: jobg8-2746608
-reason: No exact Macclesfield workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: HR & Training Administrator
-company: Forrest Recruitment - Agency - Contract
-location: Crewe
-source: JobG8
-job_id: jobg8-23643_225946335
-reason: No exact Macclesfield workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Hr Administrator
-company: 365 Recruit - Agency - Permanent
-location: Wilmslow
-source: JobG8
-job_id: jobg8-23643_225945135
 reason: No exact Macclesfield workplace matched; local geographic review is required.
 ---
 
@@ -214,7 +190,7 @@ title: Purchase Ledger Clerk
 company: Adaptable Recruitment - Agency - Permanent
 location: Knutsford
 source: JobG8
-job_id: jobg8-2730443
+job_id: jobg8-2749765
 reason: No exact Macclesfield workplace matched; local geographic review is required.
 ---
 

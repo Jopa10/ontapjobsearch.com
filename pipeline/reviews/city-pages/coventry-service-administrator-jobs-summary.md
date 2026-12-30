@@ -4,7 +4,7 @@
 - Live route: `/coventry/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 9
+- Effective included jobs: 7
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 9
+- automatic include: 7
 - automatic review: 3
-- automatic exclude: 46
-- effective include: 9
+- automatic exclude: 33
+- effective include: 7
 - effective review: 3
-- effective exclude: 46
+- effective exclude: 33
 
-## INCLUDE (9)
+## INCLUDE (7)
 
 ---
 action: 
@@ -57,30 +57,6 @@ company: St John Fisher Catholic Primary School
 location: Coventry
 source: Teaching Vacancies
 job_id: teaching-vacancies-administration-assistant-st-john-fisher-catholic-primary-school
-reason: Approved Coventry catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: BMW Corporate Administrator
-company: Sytner - Company - Permanent
-location: Coventry
-source: JobG8
-job_id: jobg8-23643_225950611
-reason: Approved Coventry catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Hire Desk Co-Ordinator
-company: Clements - Agency - Permanent
-location: Coventry
-source: JobG8
-job_id: jobg8-23643_225945823
 reason: Approved Coventry catchment.
 ---
 
@@ -170,7 +146,7 @@ job_id: nhs-5787999
 reason: No approved Coventry catchment rule matched; local review required.
 ---
 
-## EXCLUDE (46)
+## EXCLUDE (33)
 
 ---
 action: 
@@ -276,18 +252,6 @@ title: Accounts Payable
 company: Gleeson Recruitment Group - Agency - Permanent
 location: Warwickshire
 source: JobG8
-job_id: jobg8-23643_225943437
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Accounts Payable
-company: Gleeson Recruitment Group - Agency - Permanent
-location: Warwickshire
-source: JobG8
 job_id: jobg8-2746936
 reason: Separate employment market.
 ---
@@ -344,35 +308,11 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Administrator
-company: Plum Personnel - Agency - Contract
-location: Warwickshire
-source: JobG8
-job_id: jobg8-23643_225031670
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Assistant Finance Manager
 company: Blusource - Agency - Permanent
 location: Nuneaton
 source: JobG8
 job_id: jobg8-2716917
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Bookkeeper and Payroll Assistant
-company: Workforce Staffing Ltd - Agency - Permanent
-location: Warwick
-source: JobG8
-job_id: jobg8-23643_225943787
 reason: Separate employment market.
 ---
 
@@ -396,7 +336,7 @@ title: Conveyancing Paralegal
 company: SJC Partners - Agency - Permanent
 location: Nuneaton
 source: JobG8
-job_id: jobg8-2730552
+job_id: jobg8-2749952
 reason: Separate employment market.
 ---
 
@@ -409,30 +349,6 @@ company: Michael Page Finance - Agency - Permanent
 location: Warwickshire
 source: JobG8
 job_id: jobg8-2737911
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Credit Controller
-company: Transaction Recruitment - Agency - Temporary
-location: Warwickshire
-source: JobG8
-job_id: jobg8-23643_225949634
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Customer Relationship Co-ordinator
-company: Davies Turner - Agency - Permanent
-location: Warwickshire
-source: JobG8
-job_id: jobg8-23643_225924658
 reason: Separate employment market.
 ---
 
@@ -469,18 +385,6 @@ company: George Eliot Hospital NHS Trust
 location: Nuneaton, CV10 7DJ
 source: NHS Jobs
 job_id: nhs-5811609
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Inventory & Supply Chain Coordinator
-company: Asset Appointments - Agency - Permanent
-location: Warwickshire
-source: JobG8
-job_id: jobg8-23643_225931369
 reason: Separate employment market.
 ---
 
@@ -561,18 +465,6 @@ action:
 decision: exclude
 automatic_decision: exclude
 title: Payroll Officer
-company: RECfinancial - Agency - Permanent
-location: Warwickshire
-source: JobG8
-job_id: jobg8-23643_225948428
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Payroll Officer
 company: ROSE & YOUNG RECRUITMENT LTD - Agency - Permanent
 location: Warwickshire
 source: JobG8
@@ -608,23 +500,11 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Recruitment Resourcer
-company: Gleeson Recruitment Group - Agency - Permanent
-location: Warwickshire
-source: JobG8
-job_id: jobg8-23643_225942891
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Sales Account Manager
 company: Live Recruitment - Agency - Permanent
 location: Warwick
 source: JobG8
-job_id: jobg8-2729603
+job_id: jobg8-2748637
 reason: Separate employment market.
 ---
 
@@ -656,70 +536,10 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Senior Administrator
-company: Provit Recruitment - Agency - Temporary
-location: Warwickshire
-source: JobG8
-job_id: jobg8-23643_225946856
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Service Advisor - Mercedes-Benz Stratford Upon-Avon
-company: Group 1 Automotive - Company - Permanent
-location: Warwickshire
-source: JobG8
-job_id: jobg8-23643_225942205
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Service Advisor - Mercedes-Benz Stratford Upon-Avon
-company: Group 1 Automotive - Company - Permanent
-location: Warwickshire
-source: JobG8
-job_id: jobg8-2745912
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Supply Chain Coordinator
-company: Asset Appointments - Agency - Permanent
-location: Warwickshire
-source: JobG8
-job_id: jobg8-23643_225925455
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Talent Acquisition Specialist
-company: Gleeson Recruitment Group - Agency - Permanent
-location: Warwickshire
-source: JobG8
-job_id: jobg8-23643_225942864
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
 company: Qualify Nation Recruitment - Agency - Permanent
 location: Warwickshire
 source: JobG8
-job_id: jobg8-2733521
+job_id: jobg8-2747894
 reason: Separate employment market.
 ---

@@ -4,8 +4,8 @@
 - Live route: `/birmingham/marketing-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 6
-- Threshold currently met: yes
+- Effective included jobs: 5
+- Threshold currently met: no
 
 ## How to review
 Edit only the `action:` line inside a job block.
@@ -15,26 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 6
+- automatic include: 5
 - automatic review: 0
 - automatic exclude: 2
-- effective include: 6
+- effective include: 5
 - effective review: 0
 - effective exclude: 2
 
-## INCLUDE (6)
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Events & Marketing Assistant
-company: Katie Bard (Angela Mortimer Plc) - Agency - Permanent
-location: Birmingham
-source: JobG8
-job_id: jobg8-2634168
-reason: Exact approved Birmingham workplace.
----
+## INCLUDE (5)
 
 ---
 action: 
@@ -92,7 +80,7 @@ title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
 company: Qualify Nation Recruitment - Agency - Permanent
 location: Birmingham
 source: JobG8
-job_id: jobg8-2733517
+job_id: jobg8-2747890
 reason: Exact approved Birmingham workplace.
 ---
 

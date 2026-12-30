@@ -4,7 +4,7 @@
 - Live route: `/lincoln/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 17
+- Effective included jobs: 11
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 17
+- automatic include: 11
 - automatic review: 13
 - automatic exclude: 0
-- effective include: 17
+- effective include: 11
 - effective review: 13
 - effective exclude: 0
 
-## INCLUDE (17)
+## INCLUDE (11)
 
 ---
 action: 
@@ -88,23 +88,11 @@ reason: The stated workplace matches the approved Lincoln employment-market patt
 action: 
 decision: include
 automatic_decision: include
-title: Credit Controller
-company: Hays Specialist Recruitment Limited - Agency - Permanent
-location: Lincolnshire
-source: JobG8
-job_id: jobg8-2637311
-reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Finance & Projects Coordinator
 company: Chase and Holland Recruitment Ltd - Agency - Permanent
 location: Lincolnshire
 source: JobG8
-job_id: jobg8-2729115
+job_id: jobg8-2748104
 reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
 ---
 
@@ -128,43 +116,7 @@ title: Ledger Assistant Accountant
 company: SF Partners - Agency - Permanent
 location: Lincolnshire
 source: JobG8
-job_id: jobg8-2732050
-reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Legal Assistant
-company: G2 Legal Limited - Agency - Permanent
-location: Lincolnshire
-source: JobG8
-job_id: jobg8-2634095
-reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Marketing and Events Administrator
-company: Appoint Consulting ltd - Agency - Permanent
-location: Lincolnshire
-source: JobG8
-job_id: jobg8-2633667
-reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Office Administrator
-company: Tender Healthcare Consulting Ltd - Agency - Permanent
-location: Lincolnshire
-source: JobG8
-job_id: jobg8-23643_225946701
+job_id: jobg8-2751817
 reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
 ---
 
@@ -177,18 +129,6 @@ company: The genuine dining company - Agency - Permanent
 location: Lincolnshire
 source: JobG8
 job_id: jobg8-2703043
-reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Office Administrator / Stock Clerk
-company: Barker Ross - Agency - Contract
-location: Lincolnshire
-source: JobG8
-job_id: jobg8-23643_225943134
 reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
 ---
 
@@ -213,18 +153,6 @@ company: Reed - Agency - Permanent
 location: Lincolnshire
 source: JobG8
 job_id: jobg8-2740850
-reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Supply Chain Coordinator
-company: MorePeople - Agency - Permanent
-location: Lincolnshire
-source: JobG8
-job_id: jobg8-23643_225951272
 reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
 ---
 
@@ -342,11 +270,11 @@ reason: No approved Lincoln employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
-title: Primary School Receptionist/ Administrator
-company: Academics - Agency - Contract
-location: Waltham
-source: JobG8
-job_id: jobg8-23643_225946980
+title: Recruitment & HR Administrator
+company: St George's Academy
+location: Sleaford
+source: Teaching Vacancies
+job_id: teaching-vacancies-recruitment-hr-administrator
 reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -354,11 +282,11 @@ reason: No approved Lincoln employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
-title: Recruitment & HR Administrator
-company: St George's Academy
-location: Sleaford
-source: Teaching Vacancies
-job_id: teaching-vacancies-recruitment-hr-administrator
+title: Senior Administration Assistant - Apprenticeship Opportunity
+company: Rotherham Doncaster and South Humber NHSFT
+location: Scunthorpe, DN15 6NU
+source: NHS Jobs
+job_id: nhs-5814880
 reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
 ---
 

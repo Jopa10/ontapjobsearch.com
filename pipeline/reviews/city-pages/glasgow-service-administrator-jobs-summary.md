@@ -4,7 +4,7 @@
 - Live route: `/glasgow/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 15
+- Effective included jobs: 8
 - Threshold currently met: yes
 
 ## How to review
@@ -15,26 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 15
+- automatic include: 8
 - automatic review: 5
 - automatic exclude: 0
-- effective include: 15
+- effective include: 8
 - effective review: 5
 - effective exclude: 0
 
-## INCLUDE (15)
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Accounts Assistant
-company: Anderson Knight - Agency - Permanent
-location: Glasgow
-source: JobG8
-job_id: jobg8-23643_225759314
-reason: Approved conservative Glasgow launch catchment.
----
+## INCLUDE (8)
 
 ---
 action: 
@@ -68,7 +56,7 @@ title: Accounts Payable Administrator
 company: Reed - Agency - Permanent
 location: Glasgow
 source: JobG8
-job_id: jobg8-2729663
+job_id: jobg8-2748694
 reason: Approved conservative Glasgow launch catchment.
 ---
 
@@ -100,30 +88,6 @@ reason: Approved conservative Glasgow launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Bookkeeper
-company: Search Consultancy Ltd - Agency - Permanent
-location: Glasgow
-source: JobG8
-job_id: jobg8-23643_225941185
-reason: Approved conservative Glasgow launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Commercial Administrator - Immediate Start
-company: Search Consultancy Ltd - Agency - Contract
-location: Glasgow
-source: JobG8
-job_id: jobg8-23643_225946269
-reason: Approved conservative Glasgow launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Credit Controller
 company: ICONIC RESOURCING LTD - Agency - Permanent
 location: Glasgow
@@ -141,54 +105,6 @@ company: Three Bridges Recruitment LTD - Agency - Permanent
 location: Glasgow
 source: JobG8
 job_id: jobg8-2715033
-reason: Approved conservative Glasgow launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: HR Coordinator - Immediate Start
-company: Search Consultancy Ltd - Agency - Contract
-location: Glasgow
-source: JobG8
-job_id: jobg8-23643_225944598
-reason: Approved conservative Glasgow launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Logistics Co-ordinator
-company: Dunwall - Agency - Permanent
-location: Glasgow
-source: JobG8
-job_id: jobg8-23643_225927250
-reason: Approved conservative Glasgow launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Purchase Ledger Clerk (Temp)
-company: Michael Page - Agency - Temporary
-location: Glasgow
-source: JobG8
-job_id: jobg8-23643_225942005
-reason: Approved conservative Glasgow launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Recruitment Administrator
-company: Apex Resources Ltd - Agency - Contract
-location: Glasgow
-source: JobG8
-job_id: jobg8-23643_209884493
 reason: Approved conservative Glasgow launch catchment.
 ---
 
@@ -262,7 +178,7 @@ title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
 company: Qualify Nation Recruitment - Agency - Permanent
 location: Lanarkshire
 source: JobG8
-job_id: jobg8-2733523
+job_id: jobg8-2747896
 reason: No approved Glasgow catchment rule matched; local review required.
 ---
 

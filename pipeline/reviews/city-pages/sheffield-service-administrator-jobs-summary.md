@@ -4,7 +4,7 @@
 - Live route: `/sheffield/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 23
+- Effective included jobs: 20
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 23
-- automatic review: 17
-- automatic exclude: 17
-- effective include: 23
-- effective review: 17
-- effective exclude: 17
+- automatic include: 20
+- automatic review: 10
+- automatic exclude: 10
+- effective include: 20
+- effective review: 10
+- effective exclude: 10
 
-## INCLUDE (23)
+## INCLUDE (20)
 
 ---
 action: 
@@ -76,35 +76,11 @@ reason: Approved Sheffield catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Aftermarket Administrator
-company: Connected Search Group - Agency - Permanent
-location: Sheffield
-source: JobG8
-job_id: jobg8-23643_225945429
-reason: Approved Sheffield catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Assistant Accountant
 company: Sharp Consultancy - Agency - Permanent
 location: Sheffield
 source: JobG8
-job_id: jobg8-2730501
-reason: Approved Sheffield catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: BMW Purchase Ledger Clerk
-company: Sytner - Company - Permanent
-location: Sheffield
-source: JobG8
-job_id: jobg8-23643_225950241
+job_id: jobg8-2749823
 reason: Approved Sheffield catchment.
 ---
 
@@ -116,7 +92,7 @@ title: Bookkeeper
 company: Reed - Agency - Permanent
 location: Sheffield
 source: JobG8
-job_id: jobg8-2729842
+job_id: jobg8-2748986
 reason: Approved Sheffield catchment.
 ---
 
@@ -136,11 +112,11 @@ reason: Approved Sheffield catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Clerical Officer/Receptionist
+title: Clerical Officer
 company: Sheffield Teaching Hospitals NHS Foundation Trust
-location: Sheffield, S5 7AT
+location: Sheffield, S10 2JF
 source: NHS Jobs
-job_id: nhs-5807085
+job_id: nhs-5813082
 reason: Approved Sheffield catchment.
 ---
 
@@ -148,11 +124,11 @@ reason: Approved Sheffield catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Conveyancing Paralegal/ Legal Assistant
-company: Sue Ross Recruitment Ltd - Agency - Permanent
-location: Sheffield
-source: JobG8
-job_id: jobg8-23643_224831378
+title: Clerical Officer/Receptionist
+company: Sheffield Teaching Hospitals NHS Foundation Trust
+location: Sheffield, S5 7AT
+source: NHS Jobs
+job_id: nhs-5807085
 reason: Approved Sheffield catchment.
 ---
 
@@ -177,30 +153,6 @@ company: CRA Consulting - Agency - Permanent
 location: Sheffield
 source: JobG8
 job_id: jobg8-2638993
-reason: Approved Sheffield catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: E-Commerce Marketing Assistant
-company: Back TO Work - Agency - Permanent
-location: Sheffield
-source: JobG8
-job_id: jobg8-23643_225944912
-reason: Approved Sheffield catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Marketing Executive
-company: Sue Ross Recruitment Ltd - Agency - Permanent
-location: Sheffield
-source: JobG8
-job_id: jobg8-23643_225941768
 reason: Approved Sheffield catchment.
 ---
 
@@ -281,6 +233,18 @@ action:
 decision: include
 automatic_decision: include
 title: Receptionist
+company: Sheffield Health Partnership University NHS Foundation Trust
+location: Sheffield, S11 9BJ
+source: NHS Jobs
+job_id: nhs-5788706
+reason: Approved Sheffield catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Receptionist
 company: Westfield School
 location: Sheffield
 source: Teaching Vacancies
@@ -300,7 +264,7 @@ job_id: teaching-vacancies-receptionist-administrator-679cebdf-3983-4e98-9e3a-07
 reason: Approved Sheffield catchment.
 ---
 
-## REVIEW (17)
+## REVIEW (10)
 
 ---
 action: 
@@ -354,71 +318,11 @@ reason: No approved Sheffield catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Customer Service Advisor
-company: IMH Recruitment - Agency - Permanent
-location: Wath-upon-dearne
-source: JobG8
-job_id: jobg8-23643_225950250
-reason: No approved Sheffield catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: E-Commerce Marketing Assistant
-company: Back TO Work - Agency - Permanent
-location: Yorkshire
-source: JobG8
-job_id: jobg8-23643_225944913
-reason: No approved Sheffield catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Employment Paralegal
-company: CRA Consulting - Agency - Permanent
-location: Yorkshire
-source: JobG8
-job_id: jobg8-2633596
-reason: No approved Sheffield catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Family paralegal
 company: CRA Consulting - Agency - Permanent
 location: Yorkshire
 source: JobG8
 job_id: jobg8-2699710
-reason: No approved Sheffield catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: HR and Recruitment Administrator
-company: Ariya Neurocare - Agency - Permanent
-location: Brinsworth
-source: JobG8
-job_id: jobg8-23643_225937837
-reason: No approved Sheffield catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Interim Operations Coordinator
-company: Slice Solutions - Agency - Permanent
-location: Brinsworth
-source: JobG8
-job_id: jobg8-23643_225941384
 reason: No approved Sheffield catchment rule matched; local review required.
 ---
 
@@ -443,30 +347,6 @@ company: Reed - Agency - Permanent
 location: Yorkshire
 source: JobG8
 job_id: jobg8-2725097
-reason: No approved Sheffield catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Medical Receptionist
-company: Mexborough Health Centre
-location: Mexborough, S64 0BY
-source: NHS Jobs
-job_id: nhs-5810928
-reason: No approved Sheffield catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Office Administrator
-company: Elix Sourcing Solutions - Agency - Permanent
-location: Brinsworth
-source: JobG8
-job_id: jobg8-23643_225942771
 reason: No approved Sheffield catchment rule matched; local review required.
 ---
 
@@ -502,35 +382,11 @@ title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
 company: Qualify Nation Recruitment - Agency - Permanent
 location: Yorkshire
 source: JobG8
-job_id: jobg8-2733533
+job_id: jobg8-2747906
 reason: No approved Sheffield catchment rule matched; local review required.
 ---
 
-## EXCLUDE (17)
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Accounts Assistant
-company: Elevation Recruitment Group - Agency - Permanent
-location: Barnsley
-source: JobG8
-job_id: jobg8-2636863
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Accounts Assistant
-company: Reed - Agency - Permanent
-location: Barnsley
-source: JobG8
-job_id: jobg8-2699545
-reason: Separate employment market.
----
+## EXCLUDE (10)
 
 ---
 action: 
@@ -584,59 +440,11 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Care Navigator/Receptionist
-company: The Edlington Practice
-location: Doncaster, DN12 1BW
-source: NHS Jobs
-job_id: nhs-5807489
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Commercial Property Paralegal
 company: CRA Consulting - Agency - Permanent
 location: Doncaster
 source: JobG8
 job_id: jobg8-2638988
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: GP Practice Receptionist
-company: York Road Surgery
-location: Rotherham, S65 1PW
-source: NHS Jobs
-job_id: nhs-5752538
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: HR Administrator
-company: Barnsley Healthcare Federation
-location: Barnsley, S71 5PN
-source: NHS Jobs
-job_id: nhs-5803278
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Logistics Coordinator
-company: Questech Recruitment Ltd - Agency - Contract
-location: Doncaster
-source: JobG8
-job_id: jobg8-23643_225813718
 reason: Separate employment market.
 ---
 
@@ -697,17 +505,5 @@ company: The Rotherham NHS Foundation Trust
 location: Rotherham, S60 2ud
 source: NHS Jobs
 job_id: nhs-5800108
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Supply Chain & Logistics Coordinator
-company: Michael Page - Agency - Permanent
-location: Doncaster
-source: JobG8
-job_id: jobg8-23643_225923336
 reason: Separate employment market.
 ---

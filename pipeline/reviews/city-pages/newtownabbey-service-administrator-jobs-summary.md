@@ -16,15 +16,15 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 0
-- automatic review: 12
+- automatic review: 6
 - automatic exclude: 0
 - effective include: 0
-- effective review: 12
+- effective review: 6
 - effective exclude: 0
 
 ## INCLUDE (0)
 
-## REVIEW (12)
+## REVIEW (6)
 
 ---
 action: 
@@ -54,83 +54,11 @@ reason: No exact Newtownabbey workplace matched; local geographic review is requ
 action: 
 decision: review
 automatic_decision: review
-title: Administrator
-company: McLaughlin & Harvey - Agency - Permanent
-location: Belfast
-source: JobG8
-job_id: jobg8-23643_225943233
-reason: No exact Newtownabbey workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administrator
-company: Rise Technical Recruitment - Agency - Permanent
-location: Antrim
-source: JobG8
-job_id: jobg8-23643_225941970
-reason: No exact Newtownabbey workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Business Support Administrator
-company: Hatched Recruitment Group - Agency - Contract
-location: Belfast
-source: JobG8
-job_id: jobg8-23643_225942122
-reason: No exact Newtownabbey workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Client Onboarding Officer
 company: Fieldfisher - Agency - Permanent
 location: Belfast
 source: JobG8
 job_id: jobg8-2681690
-reason: No exact Newtownabbey workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Contracts Administrator
-company: Jobsworth Recruitment Solutions LTD - Agency - Permanent
-location: Belfast
-source: JobG8
-job_id: jobg8-23643_225945144
-reason: No exact Newtownabbey workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Customer Service Advisor
-company: Pontoon - Agency - Temporary
-location: Belfast
-source: JobG8
-job_id: jobg8-23643_225947221
-reason: No exact Newtownabbey workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Office Assistant - Part time
-company: Affinity People - Agency - Permanent
-location: Belfast
-source: JobG8
-job_id: jobg8-23643_225948587
 reason: No exact Newtownabbey workplace matched; local geographic review is required.
 ---
 
@@ -166,7 +94,7 @@ title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
 company: Qualify Nation Recruitment - Agency - Permanent
 location: Belfast
 source: JobG8
-job_id: jobg8-2733516
+job_id: jobg8-2747889
 reason: No exact Newtownabbey workplace matched; local geographic review is required.
 ---
 

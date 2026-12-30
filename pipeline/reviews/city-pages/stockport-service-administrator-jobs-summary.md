@@ -4,8 +4,8 @@
 - Live route: `/stockport/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 9
-- Threshold currently met: yes
+- Effective included jobs: 3
+- Threshold currently met: no
 
 ## How to review
 Edit only the `action:` line inside a job block.
@@ -15,26 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 9
-- automatic review: 12
+- automatic include: 3
+- automatic review: 9
 - automatic exclude: 0
-- effective include: 9
-- effective review: 12
+- effective include: 3
+- effective review: 9
 - effective exclude: 0
 
-## INCLUDE (9)
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Accounts Assistant
-company: RG Consultancy Ltd - Agency - Permanent
-location: Stockport
-source: JobG8
-job_id: jobg8-2636561
-reason: Exact approved Stockport workplace.
----
+## INCLUDE (3)
 
 ---
 action: 
@@ -56,43 +44,7 @@ title: Credit Controller
 company: Accountable Recruitment - Agency - Permanent
 location: Stockport
 source: JobG8
-job_id: jobg8-2729620
-reason: Exact approved Stockport workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Data Entry/Admin
-company: Alliance Personnel - Agency - Temporary
-location: Stockport
-source: JobG8
-job_id: jobg8-23643_225944220
-reason: Exact approved Stockport workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: HR Coordinator
-company: Aspire Recruitment - Agency - Permanent
-location: Stockport
-source: JobG8
-job_id: jobg8-23643_225946286
-reason: Exact approved Stockport workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Occupational Health Administrator
-company: Stockport NHS Foundation Trust
-location: Stockport, SK2 7JE
-source: NHS Jobs
-job_id: nhs-5799766
+job_id: jobg8-2748653
 reason: Exact approved Stockport workplace.
 ---
 
@@ -108,31 +60,7 @@ job_id: jobg8-2685105
 reason: Exact approved Stockport workplace.
 ---
 
----
-action: 
-decision: include
-automatic_decision: include
-title: Sales Administrator
-company: Baseline Recruit Ltd - Agency - Permanent
-location: Stockport
-source: JobG8
-job_id: jobg8-23643_225950027
-reason: Exact approved Stockport workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Service Advisor - Volkswagen Stockport
-company: Group 1 Automotive - Company - Permanent
-location: Stockport
-source: JobG8
-job_id: jobg8-2697871
-reason: Exact approved Stockport workplace.
----
-
-## REVIEW (12)
+## REVIEW (9)
 
 ---
 action: 
@@ -222,47 +150,11 @@ reason: No approved Stockport employment-market rule matched the stated location
 action: 
 decision: review
 automatic_decision: review
-title: Part Time Accounts/Purchase Ledger Assistant
-company: Hays Accounts and Finance - Agency - Permanent
-location: Altrincham
-source: JobG8
-job_id: jobg8-23643_225946138
-reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Part Time Accounts/Purchase Ledger Assistant.
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Altrincham
 source: JobG8
-job_id: jobg8-2731149
-reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Planner
-company: Liberty Gas Group - Company - Permanent
-location: Trafford Park
-source: JobG8
-job_id: jobg8-23643_225943747
-reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Sales Administrator
-company: Forrest Recruitment - Agency - Permanent
-location: Urmston
-source: JobG8
-job_id: jobg8-23643_225928989
+job_id: jobg8-2750816
 reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
 ---
 

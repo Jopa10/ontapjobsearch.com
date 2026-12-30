@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 2
-- automatic review: 9
+- automatic review: 5
 - automatic exclude: 0
 - effective include: 2
-- effective review: 9
+- effective review: 5
 - effective exclude: 0
 
 ## INCLUDE (2)
@@ -44,11 +44,11 @@ title: Credit Controller
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Worcester
 source: JobG8
-job_id: jobg8-2729101
+job_id: jobg8-2748071
 reason: Exact approved Worcester workplace.
 ---
 
-## REVIEW (9)
+## REVIEW (5)
 
 ---
 action: 
@@ -66,47 +66,11 @@ reason: No exact Worcester workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
-title: B2b Sales Executive
-company: SourceCo Recruitment - Agency - Permanent
-location: Bromsgrove
-source: JobG8
-job_id: jobg8-23643_225945445
-reason: No exact Worcester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: BMW Service Advisor
 company: Sytner Group - Agency - Permanent
 location: Worcestershire
 source: JobG8
 job_id: jobg8-2648751
-reason: No exact Worcester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Contact Centre Team Leader
-company: Workforce Staffing Ltd - Agency - Permanent
-location: Worcestershire
-source: JobG8
-job_id: jobg8-23643_225949817
-reason: No exact Worcester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Education Delivery Coordinator, Alternative Provision West Midlands (new office opening mid-2027)
-company: AP Education - Agency - Permanent
-location: Worcestershire
-source: JobG8
-job_id: jobg8-23643_225938846
 reason: No exact Worcester workplace matched; local geographic review is required.
 ---
 
@@ -131,18 +95,6 @@ company: South Bromsgrove High
 location: Bromsgrove
 source: Teaching Vacancies
 job_id: teaching-vacancies-part-time-student-receptionist-main-receptionist-south-bromsgrove-high
-reason: No exact Worcester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Receptionist
-company: Elysium Healthcare
-location: Redditch, B975PD
-source: NHS Jobs
-job_id: nhs-5806492
 reason: No exact Worcester workplace matched; local geographic review is required.
 ---
 

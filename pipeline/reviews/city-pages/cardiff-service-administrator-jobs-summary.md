@@ -4,7 +4,7 @@
 - Live route: `/cardiff/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 11
+- Effective included jobs: 8
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 11
+- automatic include: 8
 - automatic review: 0
 - automatic exclude: 0
-- effective include: 11
+- effective include: 8
 - effective review: 0
 - effective exclude: 0
 
-## INCLUDE (11)
+## INCLUDE (8)
 
 ---
 action: 
@@ -52,18 +52,6 @@ reason: Approved conservative Cardiff launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: CAD Administrator
-company: Rubicon Recruitment - Agency - Permanent
-location: Cardiff
-source: JobG8
-job_id: jobg8-23643_225943384
-reason: Approved conservative Cardiff launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Credit Controller
 company: Môrwell Talent Solutions - Agency - Permanent
 location: Cardiff
@@ -77,46 +65,10 @@ action:
 decision: include
 automatic_decision: include
 title: Credit Controller
-company: Môrwell Talent Solutions Ltd - Agency - Permanent
-location: Cardiff
-source: JobG8
-job_id: jobg8-23643_225950520
-reason: Approved conservative Cardiff launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Credit Controller
 company: Reed - Agency - Permanent
 location: Cardiff
 source: JobG8
-job_id: jobg8-2730674
-reason: Approved conservative Cardiff launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Office Administrator
-company: Ernest Gordon Recruitment Limited - Agency - Permanent
-location: Cardiff
-source: JobG8
-job_id: jobg8-23643_225947467
-reason: Approved conservative Cardiff launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Office Administrator
-company: Identify Solutions - Agency - Permanent
-location: Cardiff
-source: JobG8
-job_id: jobg8-23643_225947331
+job_id: jobg8-2750172
 reason: Approved conservative Cardiff launch catchment.
 ---
 
@@ -129,6 +81,18 @@ company: Pertemps Cardiff - Agency - Permanent
 location: Cardiff
 source: JobG8
 job_id: jobg8-2740764
+reason: Approved conservative Cardiff launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Receptionist
+company: Four Elms Medical centre
+location: Cardiff, CF24 2HB, Cardiff, CF24 0SZ
+source: NHS Jobs
+job_id: nhs-5813912
 reason: Approved conservative Cardiff launch catchment.
 ---
 
@@ -152,7 +116,7 @@ title: Service Advisor
 company: Perfect Placement Uk Ltd - Agency - Permanent
 location: Cardiff
 source: JobG8
-job_id: jobg8-2730581
+job_id: jobg8-2749980
 reason: Approved conservative Cardiff launch catchment.
 ---
 

@@ -4,7 +4,7 @@
 - Live route: `/warrington/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 9
+- Effective included jobs: 8
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 9
-- automatic review: 4
+- automatic include: 8
+- automatic review: 5
 - automatic exclude: 1
-- effective include: 9
-- effective review: 4
+- effective include: 8
+- effective review: 5
 - effective exclude: 1
 
-## INCLUDE (9)
+## INCLUDE (8)
 
 ---
 action: 
@@ -45,18 +45,6 @@ company: Robert Walters - Agency - Permanent
 location: Warrington
 source: JobG8
 job_id: jobg8-2744615
-reason: Approved conservative Warrington launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Construction Site Administrator
-company: Caval Limited - Agency - Temporary
-location: Warrington
-source: JobG8
-job_id: jobg8-23643_225942827
 reason: Approved conservative Warrington launch catchment.
 ---
 
@@ -92,7 +80,19 @@ title: Payroll Administrator
 company: Adele Carr Recruitment Limited - Agency - Permanent
 location: Warrington
 source: JobG8
-job_id: jobg8-2731142
+job_id: jobg8-2750810
+reason: Approved conservative Warrington launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Pharmacy Administrator
+company: North Cheshire and Mersey NHS Foundation Trust (WHH)
+location: Warrington, WA5 1QG
+source: NHS Jobs
+job_id: nhs-5813562
 reason: Approved conservative Warrington launch catchment.
 ---
 
@@ -120,19 +120,19 @@ job_id: teaching-vacancies-receptionist-penketh-high-school
 reason: Approved conservative Warrington launch catchment.
 ---
 
+## REVIEW (5)
+
 ---
 action: 
-decision: include
-automatic_decision: include
-title: Recruitment Administrator
-company: Flannery Plant - Agency - Permanent
-location: Warrington
+decision: review
+automatic_decision: review
+title: Breakdown & Recovery Co-ordinator
+company: Hough Green - Agency - Permanent
+location: Widnes
 source: JobG8
-job_id: jobg8-23643_225947549
-reason: Approved conservative Warrington launch catchment.
+job_id: jobg8-2749839
+reason: No approved Warrington catchment rule matched; local review required.
 ---
-
-## REVIEW (4)
 
 ---
 action: 

@@ -4,7 +4,7 @@
 - Live route: `/altrincham/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 6
+- Effective included jobs: 5
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 6
-- automatic review: 15
+- automatic include: 5
+- automatic review: 7
 - automatic exclude: 0
-- effective include: 6
-- effective review: 15
+- effective include: 5
+- effective review: 7
 - effective exclude: 0
 
-## INCLUDE (6)
+## INCLUDE (5)
 
 ---
 action: 
@@ -76,27 +76,15 @@ reason: Exact approved Altrincham workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Part Time Accounts/Purchase Ledger Assistant
-company: Hays Accounts and Finance - Agency - Permanent
-location: Altrincham
-source: JobG8
-job_id: jobg8-23643_225946138
-reason: Exact approved Altrincham workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Part Time Accounts/Purchase Ledger Assistant.
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Altrincham
 source: JobG8
-job_id: jobg8-2731149
+job_id: jobg8-2750816
 reason: Exact approved Altrincham workplace.
 ---
 
-## REVIEW (15)
+## REVIEW (7)
 
 ---
 action: 
@@ -107,18 +95,6 @@ company: Adele Carr Recruitment Limited - Agency - Permanent
 location: Trafford
 source: JobG8
 job_id: jobg8-2684404
-reason: No exact Altrincham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant
-company: RG Consultancy Ltd - Agency - Permanent
-location: Stockport
-source: JobG8
-job_id: jobg8-2636561
 reason: No exact Altrincham workplace matched; local geographic review is required.
 ---
 
@@ -154,31 +130,7 @@ title: Credit Controller
 company: Accountable Recruitment - Agency - Permanent
 location: Stockport
 source: JobG8
-job_id: jobg8-2729620
-reason: No exact Altrincham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Data Entry/Admin
-company: Alliance Personnel - Agency - Temporary
-location: Stockport
-source: JobG8
-job_id: jobg8-23643_225944220
-reason: No exact Altrincham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: HR Coordinator
-company: Aspire Recruitment - Agency - Permanent
-location: Stockport
-source: JobG8
-job_id: jobg8-23643_225946286
+job_id: jobg8-2748653
 reason: No exact Altrincham workplace matched; local geographic review is required.
 ---
 
@@ -198,71 +150,11 @@ reason: No exact Altrincham workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Occupational Health Administrator
-company: Stockport NHS Foundation Trust
-location: Stockport, SK2 7JE
-source: NHS Jobs
-job_id: nhs-5799766
-reason: No exact Altrincham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Part-time Payroll Administrator
 company: Portfolio Payroll - Agency - Permanent
 location: Stockport
 source: JobG8
 job_id: jobg8-2685105
-reason: No exact Altrincham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Planner
-company: Liberty Gas Group - Company - Permanent
-location: Trafford Park
-source: JobG8
-job_id: jobg8-23643_225943747
-reason: No exact Altrincham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Sales Administrator
-company: Baseline Recruit Ltd - Agency - Permanent
-location: Stockport
-source: JobG8
-job_id: jobg8-23643_225950027
-reason: No exact Altrincham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Sales Administrator
-company: Forrest Recruitment - Agency - Permanent
-location: Urmston
-source: JobG8
-job_id: jobg8-23643_225928989
-reason: No exact Altrincham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Service Advisor - Volkswagen Stockport
-company: Group 1 Automotive - Company - Permanent
-location: Stockport
-source: JobG8
-job_id: jobg8-2697871
 reason: No exact Altrincham workplace matched; local geographic review is required.
 ---
 

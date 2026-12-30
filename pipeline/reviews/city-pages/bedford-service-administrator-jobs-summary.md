@@ -4,7 +4,7 @@
 - Live route: `/bedford/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 7
+- Effective included jobs: 8
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 7
-- automatic review: 17
+- automatic include: 8
+- automatic review: 14
 - automatic exclude: 0
-- effective include: 7
-- effective review: 17
+- effective include: 8
+- effective review: 14
 - effective exclude: 0
 
-## INCLUDE (7)
+## INCLUDE (8)
 
 ---
 action: 
@@ -76,6 +76,18 @@ reason: Exact approved Bedford workplace.
 action: 
 decision: include
 automatic_decision: include
+title: Customer Service Advisor
+company: 1st Choice Rec - Agency - Permanent
+location: Bedford
+source: JobG8
+job_id: jobg8-2748937
+reason: Exact approved Bedford workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: School Administrator
 company: Thurleigh Primary School
 location: Bedford
@@ -108,7 +120,7 @@ job_id: jobg8-2677511
 reason: Exact approved Bedford workplace.
 ---
 
-## REVIEW (17)
+## REVIEW (14)
 
 ---
 action: 
@@ -179,30 +191,6 @@ company: GEMINI RECRUITMENT SERVICES LTD - Agency - Permanent
 location: Bedfordshire
 source: JobG8
 job_id: jobg8-2722840
-reason: No exact Bedford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Credit Controller, immediate start
-company: Think Accountancy and Finance - Agency - Permanent
-location: Bedfordshire
-source: JobG8
-job_id: jobg8-2634416
-reason: No exact Bedford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Document Controller
-company: MPL Site Service (Heathrow) Limited - Agency - Permanent
-location: Bedfordshire
-source: JobG8
-job_id: jobg8-23643_225854968
 reason: No exact Bedford workplace matched; local geographic review is required.
 ---
 
@@ -299,18 +287,6 @@ company: Dallow Primary School
 location: Luton
 source: Teaching Vacancies
 job_id: teaching-vacancies-receptionist-and-admin-assistant-702c717a-c78d-4af7-9169-cb9d2fb4265b
-reason: No exact Bedford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: School Receptionist
-company: Supply Desk - Agency - Contract
-location: Bedfordshire
-source: JobG8
-job_id: jobg8-23643_225945857
 reason: No exact Bedford workplace matched; local geographic review is required.
 ---
 

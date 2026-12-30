@@ -4,8 +4,8 @@
 - Live route: `/manchester/finance-accounts-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 6
-- Threshold currently met: yes
+- Effective included jobs: 4
+- Threshold currently met: no
 
 ## How to review
 Edit only the `action:` line inside a job block.
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 6
+- automatic include: 4
 - automatic review: 0
-- automatic exclude: 30
-- effective include: 6
+- automatic exclude: 29
+- effective include: 4
 - effective review: 0
-- effective exclude: 30
+- effective exclude: 29
 
-## INCLUDE (6)
+## INCLUDE (4)
 
 ---
 action: 
@@ -72,33 +72,9 @@ job_id: jobg8-2719951
 reason: Exact approved Manchester workplace.
 ---
 
----
-action: 
-decision: include
-automatic_decision: include
-title: Part-Time Payroll Administrator
-company: Eclectic Recruitment - Agency - Permanent
-location: Manchester
-source: JobG8
-job_id: jobg8-23643_225950904
-reason: Exact approved Manchester workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Payroll Coordinator
-company: Portfolio Payroll Limited - Agency - Permanent
-location: Manchester
-source: JobG8
-job_id: jobg8-23643_225938238
-reason: Exact approved Manchester workplace.
----
-
 ## REVIEW (0)
 
-## EXCLUDE (30)
+## EXCLUDE (29)
 
 ---
 action: 
@@ -192,7 +168,7 @@ title: Assistant Management Accountant
 company: Nigel Wright Group - Agency - Permanent
 location: Lancashire
 source: JobG8
-job_id: jobg8-2731218
+job_id: jobg8-2750910
 reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
 ---
 
@@ -312,7 +288,7 @@ title: Credit Controller
 company: The Portfolio Group - Agency - Permanent
 location: Lancashire
 source: JobG8
-job_id: jobg8-2731496
+job_id: jobg8-2751225
 reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
 ---
 
@@ -385,18 +361,6 @@ company: Randstad Delivery (GBS) - Agency - Permanent
 location: Lancashire
 source: JobG8
 job_id: jobg8-2694706
-reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Part-Qualified Management Accountant
-company: Platinum Recruitment Group - Agency - Permanent
-location: Lancashire
-source: JobG8
-job_id: jobg8-2632762
 reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
 ---
 

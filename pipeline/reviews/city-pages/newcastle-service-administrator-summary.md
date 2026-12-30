@@ -4,7 +4,7 @@
 - Live route: `/newcastle/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 8
+- Effective included jobs: 7
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 8
-- automatic review: 36
-- automatic exclude: 54
-- effective include: 8
-- effective review: 36
-- effective exclude: 54
+- automatic include: 7
+- automatic review: 27
+- automatic exclude: 52
+- effective include: 7
+- effective review: 27
+- effective exclude: 52
 
-## INCLUDE (8)
+## INCLUDE (7)
 
 ---
 action: 
@@ -64,23 +64,11 @@ reason: Approved Newcastle catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Finance & Operations Assistant
-company: Halcion Express Ltd - Agency - Permanent
-location: Newcastle
-source: JobG8
-job_id: jobg8-2699336
-reason: Approved Newcastle catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Outbound Sales Representative - Remote
-company: Pertemps SSDC DDT - Agency - Permanent
-location: Newcastle Upon Tyne
-source: JobG8
-job_id: jobg8-23643_225944250
+title: Medical Receptionist
+company: Bridge and Monkseaton Medical Practice
+location: Whitley Bay, NE25 9PH, Newcastle Upon Tyne, NE27 0HJ
+source: NHS Jobs
+job_id: nhs-5803707
 reason: Approved Newcastle catchment.
 ---
 
@@ -120,7 +108,7 @@ job_id: teaching-vacancies-safeguarding-support-administrator
 reason: Approved Newcastle catchment.
 ---
 
-## REVIEW (36)
+## REVIEW (27)
 
 ---
 action: 
@@ -130,7 +118,7 @@ title: Accounts & Office Administrator Permanent based in Newburn
 company: Office Angels - Agency - Permanent
 location: Tyne And Wear
 source: JobG8
-job_id: jobg8-2729738
+job_id: jobg8-2748856
 reason: Broad location; review before city inclusion.
 ---
 
@@ -154,7 +142,7 @@ title: Accounts Payable Assistant
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Tyne And Wear
 source: JobG8
-job_id: jobg8-2732086
+job_id: jobg8-2751853
 reason: Broad location; review before city inclusion.
 ---
 
@@ -176,10 +164,10 @@ decision: review
 automatic_decision: review
 title: Accounts Payable Assistant
 company: Nigel Wright Group - Agency - Permanent
-location: Tyne And Wear
+location: Northumberland
 source: JobG8
-job_id: jobg8-2732453
-reason: Broad location; review before city inclusion.
+job_id: jobg8-2734158
+reason: No approved Newcastle catchment rule matched; local review required.
 ---
 
 ---
@@ -188,10 +176,10 @@ decision: review
 automatic_decision: review
 title: Accounts Payable Assistant
 company: Nigel Wright Group - Agency - Permanent
-location: Northumberland
+location: Tyne And Wear
 source: JobG8
-job_id: jobg8-2734158
-reason: No approved Newcastle catchment rule matched; local review required.
+job_id: jobg8-2752244
+reason: Broad location; review before city inclusion.
 ---
 
 ---
@@ -222,42 +210,6 @@ reason: No approved Newcastle catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Administrator
-company: Barker Ross - Agency - Temporary
-location: Tyne And Wear
-source: JobG8
-job_id: jobg8-23643_225942763
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Career Paralegal - Non Fee-earning - Newcastle
-company: qed legal - Agency - Permanent
-location: Tyne And Wear
-source: JobG8
-job_id: jobg8-2699519
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Direct Marketing Executive
-company: Executive Compass - Agency - Permanent
-location: Tyne And Wear
-source: JobG8
-job_id: jobg8-23643_225941995
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Direct Marketing Executive
 company: Executive Compass - Agency - Permanent
 location: Tyne And Wear
@@ -282,18 +234,6 @@ reason: Broad location; review before city inclusion.
 action: 
 decision: review
 automatic_decision: review
-title: Family Legal Secretary
-company: Adkins & Cheurfi Recruitment - Agency - Permanent
-location: Tyne And Wear
-source: JobG8
-job_id: jobg8-23643_225945870
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Finance Administrator
 company: Robert Walters - Agency - Permanent
 location: Tyne And Wear
@@ -310,7 +250,7 @@ title: Finance Assistant
 company: Nigel Wright Group - Agency - Permanent
 location: Tyne And Wear
 source: JobG8
-job_id: jobg8-2732261
+job_id: jobg8-2752025
 reason: Broad location; review before city inclusion.
 ---
 
@@ -370,7 +310,7 @@ title: Marketing Executive
 company: Reed - Agency - Permanent
 location: Yorkshire
 source: JobG8
-job_id: jobg8-2732906
+job_id: jobg8-2752782
 reason: No approved Newcastle catchment rule matched; local review required.
 ---
 
@@ -402,42 +342,6 @@ reason: No approved Newcastle catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Medical Receptionist
-company: Staff Partners Business - Agency - Temporary
-location: Tyne And Wear
-source: JobG8
-job_id: jobg8-23643_225938557
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Mercedes-Benz Accounts Assistant
-company: Sytner Group - Agency - Permanent
-location: Tyne And Wear
-source: JobG8
-job_id: jobg8-2692921
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Outbound Sales Representative - Remote
-company: Pertemps SSDC DDT - Agency - Permanent
-location: Thornaby
-source: JobG8
-job_id: jobg8-23643_225944215
-reason: No approved Newcastle catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: paralegal
 company: Kingsgate Recruitment Ltd - Agency - Permanent
 location: Tyne And Wear
@@ -455,18 +359,6 @@ company: Nigel Wright Group - Agency - Permanent
 location: Tyne And Wear
 source: JobG8
 job_id: jobg8-2689353
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Part-Time Administrator
-company: KES Solutions UK - Agency - Temporary
-location: Tyne And Wear
-source: JobG8
-job_id: jobg8-23643_225941231
 reason: Broad location; review before city inclusion.
 ---
 
@@ -514,20 +406,8 @@ title: Purchase Ledger/Accounts Assistant -Hebburn -Temporary Ongoing
 company: Office Angels - Agency - Permanent
 location: Hebburn
 source: JobG8
-job_id: jobg8-2731497
+job_id: jobg8-2751226
 reason: No approved Newcastle catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Recruitment Resourcer
-company: CDM Recruitment - Agency - Permanent
-location: Tyne And Wear
-source: JobG8
-job_id: jobg8-23643_225396751
-reason: Broad location; review before city inclusion.
 ---
 
 ---
@@ -550,11 +430,11 @@ title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
 company: Qualify Nation Recruitment - Agency - Permanent
 location: Tyne And Wear
 source: JobG8
-job_id: jobg8-2733529
+job_id: jobg8-2747902
 reason: Broad location; review before city inclusion.
 ---
 
-## EXCLUDE (54)
+## EXCLUDE (52)
 
 ---
 action: 
@@ -588,7 +468,7 @@ title: Accounts Payable Assistant
 company: Reed - Agency - Permanent
 location: County Durham
 source: JobG8
-job_id: jobg8-2730094
+job_id: jobg8-2749311
 reason: Separate employment market.
 ---
 
@@ -1112,6 +992,30 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Personal Assistant
+company: North East & North Cumbria ICB
+location: Sunderland, SR5 3XB
+source: NHS Jobs
+job_id: nhs-5797116
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Personal Assistant
+company: North East & North Cumbria ICB
+location: Sunderland, SR5 3XB
+source: NHS Jobs
+job_id: nhs-5797190
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Purchase Ledger Assistant
 company: Si Recruitment - Agency - Permanent
 location: County Durham
@@ -1129,54 +1033,6 @@ company: Elix Sourcing Solutions Limited - Agency - Permanent
 location: County Durham
 source: JobG8
 job_id: jobg8-2740364
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Receptionist
-company: County Durham & Darlington NHS Foundation Trust
-location: CHESTER LE STREET, DH3 3AT
-source: NHS Jobs
-job_id: nhs-5795354
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Receptionist
-company: County Durham & Darlington NHS Foundation Trust
-location: BISHOP AUCKLAND, DL14 6AD
-source: NHS Jobs
-job_id: nhs-5795381
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Receptionist
-company: County Durham & Darlington NHS Foundation Trust
-location: DURHAM, DH1 5TW
-source: NHS Jobs
-job_id: nhs-5795392
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Receptionist
-company: County Durham & Darlington NHS Foundation Trust
-location: DURHAM, DH1 5TW
-source: NHS Jobs
-job_id: nhs-5795423
 reason: Separate employment market.
 ---
 

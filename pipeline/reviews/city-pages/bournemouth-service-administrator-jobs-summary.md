@@ -4,7 +4,7 @@
 - Live route: `/bournemouth/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 8
+- Effective included jobs: 4
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 8
-- automatic review: 36
+- automatic include: 4
+- automatic review: 29
 - automatic exclude: 0
-- effective include: 8
-- effective review: 36
+- effective include: 4
+- effective review: 29
 - effective exclude: 0
 
-## INCLUDE (8)
+## INCLUDE (4)
 
 ---
 action: 
@@ -52,54 +52,6 @@ reason: Exact approved Bournemouth workplace.
 action: 
 decision: include
 automatic_decision: include
-title: CAMHS Team Administrator
-company: Dorset HealthCare University NHS Foundation Trust
-location: Bournemouth, BH1 4LB
-source: NHS Jobs
-job_id: nhs-5793544
-reason: Exact approved Bournemouth workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Customer Account Manager
-company: Rise Technical Recruitment - Agency - Permanent
-location: Bournemouth
-source: JobG8
-job_id: jobg8-23643_225948562
-reason: Exact approved Bournemouth workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Customer Service Advisor
-company: Tate - Agency - Permanent
-location: Bournemouth
-source: JobG8
-job_id: jobg8-23643_225953256
-reason: Exact approved Bournemouth workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Customer Service Executive
-company: Team Jobs - Commercial - Agency - Permanent
-location: Bournemouth
-source: JobG8
-job_id: jobg8-23643_225942833
-reason: Exact approved Bournemouth workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Receptionist
 company: Southbourne Surgery
 location: Bournemouth, BH6 5BF
@@ -120,7 +72,7 @@ job_id: nhs-5793731
 reason: Exact approved Bournemouth workplace.
 ---
 
-## REVIEW (36)
+## REVIEW (29)
 
 ---
 action: 
@@ -163,22 +115,10 @@ action:
 decision: review
 automatic_decision: review
 title: Accounts Assistant - 12 month FTC
-company: CMA Recruitment Group - Agency - Contract
-location: Poole
-source: JobG8
-job_id: jobg8-23643_225946517
-reason: No exact Bournemouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant - 12 month FTC
 company: CMA Recruitment Group - Agency - Permanent
 location: Poole
 source: JobG8
-job_id: jobg8-2731507
+job_id: jobg8-2751251
 reason: No exact Bournemouth workplace matched; local geographic review is required.
 ---
 
@@ -270,18 +210,6 @@ reason: No exact Bournemouth workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
-title: Customer Services Support
-company: Rubicon Recruitment - Agency - Permanent
-location: Poole
-source: JobG8
-job_id: jobg8-23643_225947148
-reason: No exact Bournemouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Digital Marketing Specialist
 company: Jobshop UK Limited - Agency - Permanent
 location: Dorset
@@ -342,6 +270,18 @@ reason: No exact Bournemouth workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
+title: HR Administrator
+company: Shore Medical PCN
+location: Poole, BH12 4AY
+source: NHS Jobs
+job_id: nhs-5813684
+reason: No exact Bournemouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Junior Accountant - Payroll & Finance - REMOTE - up to &;42,000
 company: Bond Williams - Agency - Permanent
 location: Dorset
@@ -383,30 +323,6 @@ company: Longspee Academy
 location: Poole
 source: Teaching Vacancies
 job_id: teaching-vacancies-office-administrator-longspee-academy-poole-dorset
-reason: No exact Bournemouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: P0328 - Stores & Logistics Coordinator (Portland)
-company: Trinity Resource Solutions - Agency - Permanent
-location: Dorset
-source: JobG8
-job_id: jobg8-2637525
-reason: No exact Bournemouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Patient Administrator
-company: University Hospitals Dorset NHS Foundation Trust
-location: Poole, BH12 5AG
-source: NHS Jobs
-job_id: nhs-5799644
 reason: No exact Bournemouth workplace matched; local geographic review is required.
 ---
 
@@ -466,19 +382,7 @@ title: Payroll Officer
 company: Sheridan Maine - Agency - Permanent
 location: Weymouth
 source: JobG8
-job_id: jobg8-2731105
-reason: No exact Bournemouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Purchase Ledger Clerk
-company: CMA Recruitment Group - Agency - Permanent
-location: Dorset
-source: JobG8
-job_id: jobg8-2636898
+job_id: jobg8-2750763
 reason: No exact Bournemouth workplace matched; local geographic review is required.
 ---
 
@@ -491,18 +395,6 @@ company: Reed - Agency - Permanent
 location: Dorset
 source: JobG8
 job_id: jobg8-2674974
-reason: No exact Bournemouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Sales Project Coordinator
-company: Streamline Search - Agency - Permanent
-location: Poole
-source: JobG8
-job_id: jobg8-23643_225925987
 reason: No exact Bournemouth workplace matched; local geographic review is required.
 ---
 
@@ -527,30 +419,6 @@ company: Reed - Agency - Permanent
 location: Dorset
 source: JobG8
 job_id: jobg8-2674975
-reason: No exact Bournemouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Service Administrator
-company: Airedale Group - Agency - Permanent
-location: Dorset
-source: JobG8
-job_id: jobg8-23643_225940172
-reason: No exact Bournemouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Supply Chain Planning & Delivery Coordinator
-company: NES Group Ltd - Agency - Permanent
-location: Christchurch
-source: JobG8
-job_id: jobg8-23643_225921676
 reason: No exact Bournemouth workplace matched; local geographic review is required.
 ---
 

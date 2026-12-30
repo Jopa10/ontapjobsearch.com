@@ -1,7 +1,5 @@
 decision,job_id,title,company,location,source,automatic_decision,effective_decision,reason,matched_rule,city_key
+include,jobg8-2751629,Female Support Worker,Cygnet - Agency - Permanent,Southampton,JobG8,include,include,Approved Southampton catchment.,southampton,southampton-support-worker
+include,jobg8-2750414,Support Worker (Days),Cygnet - Agency - Permanent,Southampton,JobG8,include,include,Approved Southampton catchment.,southampton,southampton-support-worker
 review,jobg8-2658228,Care Assistant,Caring Homes Group - Agency - Permanent,Waterlooville,JobG8,review,review,No approved Southampton catchment rule matched; local review required.,fallback,southampton-support-worker
 review,jobg8-2736664,Healthcare Assistant,Avon Search & Selection Ltd - Agency - Permanent,Waterlooville,JobG8,review,review,No approved Southampton catchment rule matched; local review required.,fallback,southampton-support-worker
-review,jobg8-23643_225948161,Healthcare Assistant,Connect2Hampshire - Agency - Temporary,Alton,JobG8,review,review,Broad location; review before city inclusion.,context:hampshire,southampton-support-worker
-review,jobg8-23643_225943120,Support Worker,Nurseplus UK Ltd - Agency - Temporary,Alton,JobG8,review,review,No approved Southampton catchment rule matched; local review required.,fallback,southampton-support-worker
-exclude,jobg8-23643_225943648,Support Worker - Full Time,Enham Trust - Agency - Permanent,Andover,JobG8,exclude,exclude,Separate employment market.,andover,southampton-support-worker
-exclude,jobg8-23643_225943668,Support Worker - Part Time Hours,Enham Trust - Agency - Permanent,Andover,JobG8,exclude,exclude,Separate employment market.,andover,southampton-support-worker

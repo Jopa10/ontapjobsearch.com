@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 1
-- automatic review: 63
+- automatic review: 53
 - automatic exclude: 0
 - effective include: 1
-- effective review: 63
+- effective review: 53
 - effective exclude: 0
 
 ## INCLUDE (1)
@@ -36,7 +36,7 @@ job_id: jobg8-2712528
 reason: Exact approved Watford workplace.
 ---
 
-## REVIEW (63)
+## REVIEW (53)
 
 ---
 action: 
@@ -96,18 +96,6 @@ location: Hertfordshire
 source: JobG8
 job_id: jobg8-2740874
 reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant
-company: Tate - Agency - Permanent
-location: Tring
-source: JobG8
-job_id: jobg8-23643_225949022
-reason: No approved Watford employment-market rule matched the stated location; local geographic review is required.
 ---
 
 ---
@@ -198,18 +186,6 @@ reason: No approved Watford employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
-title: Administrative Assistant
-company: Avery Healthcare Group Ltd.
-location: Chorleywood, WD3 5TQ
-source: NHS Jobs
-job_id: nhs-5807562
-reason: No approved Watford employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Administrator
 company: Kings Langley Surgery
 location: Kings Langley, WD4 8ET
@@ -226,7 +202,7 @@ title: Assistant Accountant
 company: Reed - Agency - Permanent
 location: Hertfordshire
 source: JobG8
-job_id: jobg8-2729883
+job_id: jobg8-2749027
 reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
 ---
 
@@ -240,18 +216,6 @@ location: Hertfordshire
 source: JobG8
 job_id: jobg8-2541805
 reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Bookkeeper
-company: Tate - Agency - Permanent
-location: Stevenage
-source: JobG8
-job_id: jobg8-23643_225949199
-reason: No approved Watford employment-market rule matched the stated location; local geographic review is required.
 ---
 
 ---
@@ -334,7 +298,7 @@ title: Credit Controller
 company: Alban Recruitment Solutions - Agency - Permanent
 location: Hertfordshire
 source: JobG8
-job_id: jobg8-2730777
+job_id: jobg8-2750306
 reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
 ---
 
@@ -360,30 +324,6 @@ location: Hertfordshire
 source: JobG8
 job_id: jobg8-2699715
 reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Customer Service Administrator
-company: Tate - Agency - Temporary
-location: Hertfordshire
-source: JobG8
-job_id: jobg8-23643_225949852
-reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Document Controller / Induction Coordinator
-company: Carmichael UK - Agency - Permanent
-location: Rickmansworth
-source: JobG8
-job_id: jobg8-23643_225943473
-reason: No approved Watford employment-market rule matched the stated location; local geographic review is required.
 ---
 
 ---
@@ -418,7 +358,7 @@ title: Family Legal Secretary
 company: Reed - Agency - Permanent
 location: Hertfordshire
 source: JobG8
-job_id: jobg8-2731544
+job_id: jobg8-2751288
 reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
 ---
 
@@ -466,7 +406,7 @@ title: Financial Administrator - Offices Near St Albans, Hertfordshire - &;25,00
 company: Financial Divisions - Agency - Permanent
 location: Harpenden
 source: JobG8
-job_id: jobg8-2731703
+job_id: jobg8-2751429
 reason: No approved Watford employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -478,19 +418,7 @@ title: Financial Services Administrator - Harpenden, Hertfordshire - &;25,000 - 
 company: Financial Divisions - Agency - Permanent
 location: Harpenden
 source: JobG8
-job_id: jobg8-2731889
-reason: No approved Watford employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Internal Sales Coordinator
-company: Hales Group - Agency - Permanent
-location: Hitchin
-source: JobG8
-job_id: jobg8-23643_225950759
+job_id: jobg8-2751618
 reason: No approved Watford employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -538,7 +466,7 @@ title: Legal Secretary
 company: Reed - Agency - Permanent
 location: Hertfordshire
 source: JobG8
-job_id: jobg8-2731702
+job_id: jobg8-2751428
 reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
 ---
 
@@ -550,7 +478,7 @@ title: Legal Secretary Litigation
 company: Reed - Agency - Permanent
 location: Hertford
 source: JobG8
-job_id: jobg8-2731490
+job_id: jobg8-2751219
 reason: No approved Watford employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -562,20 +490,8 @@ title: Litigation Paralegal
 company: Reed - Agency - Permanent
 location: Hertfordshire
 source: JobG8
-job_id: jobg8-2731898
+job_id: jobg8-2751628
 reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Marketing Executive
-company: Office Angels - Agency - Permanent
-location: Tring
-source: JobG8
-job_id: jobg8-2636872
-reason: No approved Watford employment-market rule matched the stated location; local geographic review is required.
 ---
 
 ---
@@ -594,23 +510,11 @@ reason: The stated location is broader or less specific than the approved Watfor
 action: 
 decision: review
 automatic_decision: review
-title: Medical Receptionist
-company: Knebworth & Marymead Medical Practice
-location: Knebworth, SG3 6ER, STEVENAGE, SG2 8AZ
-source: NHS Jobs
-job_id: nhs-5747905
-reason: No approved Watford employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Paralegal
 company: Reed - Agency - Permanent
 location: Hertfordshire
 source: JobG8
-job_id: jobg8-2731730
+job_id: jobg8-2751455
 reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
 ---
 
@@ -646,7 +550,7 @@ title: Personal Injury Paralegal
 company: Reed - Agency - Permanent
 location: Hertfordshire
 source: JobG8
-job_id: jobg8-2731883
+job_id: jobg8-2751612
 reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
 ---
 
@@ -670,7 +574,7 @@ title: Purchase Ledger
 company: Reed - Agency - Permanent
 location: Hertfordshire
 source: JobG8
-job_id: jobg8-2729742
+job_id: jobg8-2748860
 reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
 ---
 
@@ -768,30 +672,6 @@ location: Bishop'S Stortford
 source: JobG8
 job_id: jobg8-2735778
 reason: No approved Watford employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Senior Office Administrator
-company: Berry Recruitment - Agency - Permanent
-location: Hemel Hempstead
-source: JobG8
-job_id: jobg8-23643_225941935
-reason: No approved Watford employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Service Advisor
-company: Pembrook Resourcing - Agency - Permanent
-location: Hertfordshire
-source: JobG8
-job_id: jobg8-2634381
-reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
 ---
 
 ## EXCLUDE (0)

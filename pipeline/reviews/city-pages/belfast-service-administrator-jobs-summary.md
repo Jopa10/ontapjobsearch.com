@@ -4,8 +4,8 @@
 - Live route: `/belfast/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 9
-- Threshold currently met: yes
+- Effective included jobs: 4
+- Threshold currently met: no
 
 ## How to review
 Edit only the `action:` line inside a job block.
@@ -15,38 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 9
-- automatic review: 3
+- automatic include: 4
+- automatic review: 2
 - automatic exclude: 0
-- effective include: 9
-- effective review: 3
+- effective include: 4
+- effective review: 2
 - effective exclude: 0
 
-## INCLUDE (9)
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Administrator
-company: McLaughlin & Harvey - Agency - Permanent
-location: Belfast
-source: JobG8
-job_id: jobg8-23643_225943233
-reason: Approved conservative Belfast launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Business Support Administrator
-company: Hatched Recruitment Group - Agency - Contract
-location: Belfast
-source: JobG8
-job_id: jobg8-23643_225942122
-reason: Approved conservative Belfast launch catchment.
----
+## INCLUDE (4)
 
 ---
 action: 
@@ -57,42 +33,6 @@ company: Fieldfisher - Agency - Permanent
 location: Belfast
 source: JobG8
 job_id: jobg8-2681690
-reason: Approved conservative Belfast launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Contracts Administrator
-company: Jobsworth Recruitment Solutions LTD - Agency - Permanent
-location: Belfast
-source: JobG8
-job_id: jobg8-23643_225945144
-reason: Approved conservative Belfast launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Customer Service Advisor
-company: Pontoon - Agency - Temporary
-location: Belfast
-source: JobG8
-job_id: jobg8-23643_225947221
-reason: Approved conservative Belfast launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Office Assistant - Part time
-company: Affinity People - Agency - Permanent
-location: Belfast
-source: JobG8
-job_id: jobg8-23643_225948587
 reason: Approved conservative Belfast launch catchment.
 ---
 
@@ -128,11 +68,11 @@ title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
 company: Qualify Nation Recruitment - Agency - Permanent
 location: Belfast
 source: JobG8
-job_id: jobg8-2733516
+job_id: jobg8-2747889
 reason: Approved conservative Belfast launch catchment.
 ---
 
-## REVIEW (3)
+## REVIEW (2)
 
 ---
 action: 
@@ -155,18 +95,6 @@ company: Reed - Agency - Permanent
 location: Newtownards
 source: JobG8
 job_id: jobg8-2654969
-reason: No approved Belfast catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administrator
-company: Rise Technical Recruitment - Agency - Permanent
-location: Antrim
-source: JobG8
-job_id: jobg8-23643_225941970
 reason: No approved Belfast catchment rule matched; local review required.
 ---
 

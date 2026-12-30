@@ -4,7 +4,7 @@
 - Live route: `/liverpool/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 20
+- Effective included jobs: 17
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 20
+- automatic include: 17
 - automatic review: 8
 - automatic exclude: 0
-- effective include: 20
+- effective include: 17
 - effective review: 8
 - effective exclude: 0
 
-## INCLUDE (20)
+## INCLUDE (17)
 
 ---
 action: 
@@ -80,7 +80,7 @@ title: Billing Assistant
 company: Michael Page Finance - Agency - Permanent
 location: Liverpool
 source: JobG8
-job_id: jobg8-2730188
+job_id: jobg8-2749456
 reason: Approved conservative Liverpool launch catchment.
 ---
 
@@ -93,18 +93,6 @@ company: Reed - Agency - Permanent
 location: Liverpool
 source: JobG8
 job_id: jobg8-2746135
-reason: Approved conservative Liverpool launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Complaints Officer (Financial Services)
-company: Search Consultancy Ltd - Agency - Permanent
-location: Liverpool
-source: JobG8
-job_id: jobg8-23643_225937958
 reason: Approved conservative Liverpool launch catchment.
 ---
 
@@ -128,7 +116,7 @@ title: Credit Controller
 company: RG Consultancy Ltd - Agency - Permanent
 location: Liverpool
 source: JobG8
-job_id: jobg8-2732399
+job_id: jobg8-2752192
 reason: Approved conservative Liverpool launch catchment.
 ---
 
@@ -160,18 +148,6 @@ reason: Approved conservative Liverpool launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Legal Secretary / Administrator
-company: Hays Business Support - Agency - Permanent
-location: Liverpool
-source: JobG8
-job_id: jobg8-23643_225941531
-reason: Approved conservative Liverpool launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: OIC Legal Assistant
 company: Bond Turner - Agency - Permanent
 location: Liverpool
@@ -189,18 +165,6 @@ company: Michael Page Finance - Agency - Permanent
 location: Liverpool
 source: JobG8
 job_id: jobg8-2742992
-reason: Approved conservative Liverpool launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Payroll Advisor
-company: Adaptable Recruitment - Agency - Permanent
-location: Liverpool
-source: JobG8
-job_id: jobg8-2635692
 reason: Approved conservative Liverpool launch catchment.
 ---
 
@@ -358,7 +322,7 @@ title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
 company: Qualify Nation Recruitment - Agency - Permanent
 location: Merseyside
 source: JobG8
-job_id: jobg8-2733527
+job_id: jobg8-2747900
 reason: Broad county location; review before Liverpool inclusion.
 ---
 

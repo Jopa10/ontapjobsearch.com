@@ -41,10 +41,10 @@ action:
 decision: include
 automatic_decision: include
 title: Accounts Payable Clerk
-company: SF Partners - Agency - Temporary
+company: SF Partners - Agency - Permanent
 location: Nottingham
 source: JobG8
-job_id: jobg8-23643_225946999
+job_id: jobg8-2751830
 reason: Exact approved Nottingham workplace.
 ---
 
@@ -68,7 +68,7 @@ title: Interim Accounts Assistant
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Nottingham
 source: JobG8
-job_id: jobg8-2731539
+job_id: jobg8-2751283
 reason: Exact approved Nottingham workplace.
 ---
 
@@ -80,7 +80,7 @@ title: Legal Aid Billing Coordinator
 company: Reed - Agency - Permanent
 location: Nottingham
 source: JobG8
-job_id: jobg8-2729580
+job_id: jobg8-2748579
 reason: Exact approved Nottingham workplace.
 ---
 
@@ -144,7 +144,7 @@ title: Finance Assistant
 company: Michael Page Finance - Agency - Permanent
 location: Nottinghamshire
 source: JobG8
-job_id: jobg8-2731802
+job_id: jobg8-2751532
 reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
 ---
 

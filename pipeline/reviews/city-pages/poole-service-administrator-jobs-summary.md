@@ -4,7 +4,7 @@
 - Live route: `/poole/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 14
+- Effective included jobs: 11
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 14
-- automatic review: 30
+- automatic include: 11
+- automatic review: 22
 - automatic exclude: 0
-- effective include: 14
-- effective review: 30
+- effective include: 11
+- effective review: 22
 - effective exclude: 0
 
-## INCLUDE (14)
+## INCLUDE (11)
 
 ---
 action: 
@@ -53,22 +53,10 @@ action:
 decision: include
 automatic_decision: include
 title: Accounts Assistant - 12 month FTC
-company: CMA Recruitment Group - Agency - Contract
-location: Poole
-source: JobG8
-job_id: jobg8-23643_225946517
-reason: Exact approved Poole workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Accounts Assistant - 12 month FTC
 company: CMA Recruitment Group - Agency - Permanent
 location: Poole
 source: JobG8
-job_id: jobg8-2731507
+job_id: jobg8-2751251
 reason: Exact approved Poole workplace.
 ---
 
@@ -100,11 +88,11 @@ reason: Exact approved Poole workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Customer Services Support
-company: Rubicon Recruitment - Agency - Permanent
+title: Finance Officer
+company: Poole High School
 location: Poole
-source: JobG8
-job_id: jobg8-23643_225947148
+source: Teaching Vacancies
+job_id: teaching-vacancies-finance-officer-poole-high-school-poole-dorset
 reason: Exact approved Poole workplace.
 ---
 
@@ -112,11 +100,11 @@ reason: Exact approved Poole workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Finance Officer
-company: Poole High School
-location: Poole
-source: Teaching Vacancies
-job_id: teaching-vacancies-finance-officer-poole-high-school-poole-dorset
+title: HR Administrator
+company: Shore Medical PCN
+location: Poole, BH12 4AY
+source: NHS Jobs
+job_id: nhs-5813684
 reason: Exact approved Poole workplace.
 ---
 
@@ -148,18 +136,6 @@ reason: Exact approved Poole workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Patient Administrator
-company: University Hospitals Dorset NHS Foundation Trust
-location: Poole, BH12 5AG
-source: NHS Jobs
-job_id: nhs-5799644
-reason: Exact approved Poole workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Patient Safety Administrator
 company: Dorset HealthCare University NHS Foundation Trust
 location: Poole, BH17 0RL
@@ -180,19 +156,7 @@ job_id: jobg8-2739425
 reason: Exact approved Poole workplace.
 ---
 
----
-action: 
-decision: include
-automatic_decision: include
-title: Sales Project Coordinator
-company: Streamline Search - Agency - Permanent
-location: Poole
-source: JobG8
-job_id: jobg8-23643_225925987
-reason: Exact approved Poole workplace.
----
-
-## REVIEW (30)
+## REVIEW (22)
 
 ---
 action: 
@@ -294,54 +258,6 @@ reason: No exact Poole workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: CAMHS Team Administrator
-company: Dorset HealthCare University NHS Foundation Trust
-location: Bournemouth, BH1 4LB
-source: NHS Jobs
-job_id: nhs-5793544
-reason: No exact Poole workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Customer Account Manager
-company: Rise Technical Recruitment - Agency - Permanent
-location: Bournemouth
-source: JobG8
-job_id: jobg8-23643_225948562
-reason: No exact Poole workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Customer Service Advisor
-company: Tate - Agency - Permanent
-location: Bournemouth
-source: JobG8
-job_id: jobg8-23643_225953256
-reason: No exact Poole workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Customer Service Executive
-company: Team Jobs - Commercial - Agency - Permanent
-location: Bournemouth
-source: JobG8
-job_id: jobg8-23643_225942833
-reason: No exact Poole workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Digital Marketing Specialist
 company: Jobshop UK Limited - Agency - Permanent
 location: Dorset
@@ -414,18 +330,6 @@ reason: No exact Poole workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: P0328 - Stores & Logistics Coordinator (Portland)
-company: Trinity Resource Solutions - Agency - Permanent
-location: Dorset
-source: JobG8
-job_id: jobg8-2637525
-reason: No exact Poole workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Payroll Administrator - Hybrid
 company: Sheridan Maine - Agency - Permanent
 location: Dorset
@@ -454,19 +358,7 @@ title: Payroll Officer
 company: Sheridan Maine - Agency - Permanent
 location: Weymouth
 source: JobG8
-job_id: jobg8-2731105
-reason: No exact Poole workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Purchase Ledger Clerk
-company: CMA Recruitment Group - Agency - Permanent
-location: Dorset
-source: JobG8
-job_id: jobg8-2636898
+job_id: jobg8-2750763
 reason: No exact Poole workplace matched; local geographic review is required.
 ---
 
@@ -515,30 +407,6 @@ company: Reed - Agency - Permanent
 location: Dorset
 source: JobG8
 job_id: jobg8-2674975
-reason: No exact Poole workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Service Administrator
-company: Airedale Group - Agency - Permanent
-location: Dorset
-source: JobG8
-job_id: jobg8-23643_225940172
-reason: No exact Poole workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Supply Chain Planning & Delivery Coordinator
-company: NES Group Ltd - Agency - Permanent
-location: Christchurch
-source: JobG8
-job_id: jobg8-23643_225921676
 reason: No exact Poole workplace matched; local geographic review is required.
 ---
 

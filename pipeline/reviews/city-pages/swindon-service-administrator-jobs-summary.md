@@ -4,7 +4,7 @@
 - Live route: `/swindon/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 9
+- Effective included jobs: 7
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 9
+- automatic include: 7
 - automatic review: 21
 - automatic exclude: 0
-- effective include: 9
+- effective include: 7
 - effective review: 21
 - effective exclude: 0
 
-## INCLUDE (9)
+## INCLUDE (7)
 
 ---
 action: 
@@ -56,7 +56,7 @@ title: Accounts Receivable Assistant
 company: Robert Half - Agency - Permanent
 location: Swindon
 source: JobG8
-job_id: jobg8-2732011
+job_id: jobg8-2751745
 reason: Exact approved Swindon workplace.
 ---
 
@@ -88,18 +88,6 @@ reason: Exact approved Swindon workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Public Health Nursing Business Support Administrator
-company: Connect2Swindon - Agency - Temporary
-location: Swindon
-source: JobG8
-job_id: jobg8-23643_225940920
-reason: Exact approved Swindon workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Receptionist
 company: New Court Surgery
 location: Swindon, SN4 7AX
@@ -117,18 +105,6 @@ company: Royal Wootton Bassett Academy
 location: Swindon
 source: Teaching Vacancies
 job_id: teaching-vacancies-receptionist-and-administrator-royal-wootton-bassett-academy
-reason: Exact approved Swindon workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Train Planner
-company: Ford & Stanley Select - Agency - Permanent
-location: Swindon
-source: JobG8
-job_id: jobg8-23643_225958258
 reason: Exact approved Swindon workplace.
 ---
 
@@ -246,18 +222,6 @@ reason: No approved Swindon employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
-title: Customer Support Advisor
-company: Aster Group - Agency - Permanent
-location: Devizes
-source: JobG8
-job_id: jobg8-23643_225949656
-reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Interim Payroll & Accounts Assistant
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Westbury
@@ -274,7 +238,7 @@ title: Legal Administrator
 company: Walsh Employment - Agency - Permanent
 location: Marlborough
 source: JobG8
-job_id: jobg8-2733002
+job_id: jobg8-2752892
 reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -372,6 +336,18 @@ location: Bradford-on-Avon
 source: Teaching Vacancies
 job_id: teaching-vacancies-progress-coach-and-interventions-administrator
 reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Technical Administrator / Analyst
+company: Burgh Recruitment Ltd - Agency - Permanent
+location: Wiltshire
+source: JobG8
+job_id: jobg8-2748777
+reason: The stated location is broader or less specific than the approved Swindon employment market and needs review.
 ---
 
 ---

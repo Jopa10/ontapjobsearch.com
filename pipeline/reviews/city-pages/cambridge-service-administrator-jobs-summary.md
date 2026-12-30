@@ -4,7 +4,7 @@
 - Live route: `/cambridge/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 19
+- Effective included jobs: 17
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 19
-- automatic review: 8
-- automatic exclude: 16
-- effective include: 19
-- effective review: 8
-- effective exclude: 16
+- automatic include: 17
+- automatic review: 6
+- automatic exclude: 13
+- effective include: 17
+- effective review: 6
+- effective exclude: 13
 
-## INCLUDE (19)
+## INCLUDE (17)
 
 ---
 action: 
@@ -124,35 +124,11 @@ reason: Approved conservative Cambridge launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Conveyancing Paralegal
-company: Law Staff Limited - Agency - Permanent
-location: Cambridgeshire
-source: JobG8
-job_id: jobg8-2634098
-reason: Approved conservative Cambridge launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Finance Assistant
 company: Heap & Co - Agency - Permanent
 location: Cambridge
 source: JobG8
 job_id: jobg8-2743088
-reason: Approved conservative Cambridge launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Legal Administrator
-company: Reed - Agency - Permanent
-location: Cambridge
-source: JobG8
-job_id: jobg8-2699307
 reason: Approved conservative Cambridge launch catchment.
 ---
 
@@ -244,15 +220,15 @@ reason: Approved conservative Cambridge launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Sheltered Housing Coordinator
-company: BDS (Northern) Limited - Agency - Permanent
-location: Cambridge
+title: Senior Marketing Executive (12 month FTC)
+company: Brand Recruitment - Agency - Permanent
+location: Cambridgeshire
 source: JobG8
-job_id: jobg8-23643_225941549
+job_id: jobg8-2752794
 reason: Approved conservative Cambridge launch catchment.
 ---
 
-## REVIEW (8)
+## REVIEW (6)
 
 ---
 action: 
@@ -318,18 +294,6 @@ reason: No approved Cambridge catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Finance Assistant
-company: Pure Resourcing Solutions - Agency - Permanent
-location: Ely
-source: JobG8
-job_id: jobg8-2690965
-reason: No approved Cambridge catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Financial Services Administrator
 company: EA FIRST LTD - Agency - Permanent
 location: Ely
@@ -338,19 +302,7 @@ job_id: jobg8-2718269
 reason: No approved Cambridge catchment rule matched; local review required.
 ---
 
----
-action: 
-decision: review
-automatic_decision: review
-title: Marketing Assistant
-company: Infinity Recruitment Consultancy Limited - Agency - Permanent
-location: St. Ives
-source: JobG8
-job_id: jobg8-23643_225847106
-reason: No approved Cambridge catchment rule matched; local review required.
----
-
-## EXCLUDE (16)
+## EXCLUDE (13)
 
 ---
 action: 
@@ -416,18 +368,6 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Administrator
-company: Cambridgeshire and Peterborough NHS Foundation Trust
-location: Peterborough, PE1 1HJ
-source: NHS Jobs
-job_id: nhs-5791467
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Assistant Accountant
 company: Blusource - Agency - Permanent
 location: Huntingdon
@@ -481,30 +421,6 @@ company: CWC Recruitment Ltd - Agency - Permanent
 location: Peterborough
 source: JobG8
 job_id: jobg8-2743133
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Credit Controller
-company: Infinity Recruitment Consultancy Ltd - Agency - Permanent
-location: Peterborough
-source: JobG8
-job_id: jobg8-2635372
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Financial Planning Administrator
-company: Vero Hr - Agency - Permanent
-location: Peterborough
-source: JobG8
-job_id: jobg8-23643_225946836
 reason: Separate employment market.
 ---
 

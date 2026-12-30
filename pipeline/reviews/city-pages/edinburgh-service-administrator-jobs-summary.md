@@ -4,7 +4,7 @@
 - Live route: `/edinburgh/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 10
+- Effective included jobs: 7
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 10
+- automatic include: 7
 - automatic review: 3
 - automatic exclude: 0
-- effective include: 10
+- effective include: 7
 - effective review: 3
 - effective exclude: 0
 
-## INCLUDE (10)
+## INCLUDE (7)
 
 ---
 action: 
@@ -52,47 +52,11 @@ reason: Approved conservative Edinburgh launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Customer Service Advisor
-company: Pontoon - Agency - Temporary
-location: Edinburgh
-source: JobG8
-job_id: jobg8-23643_225949139
-reason: Approved conservative Edinburgh launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Financial Services Administrator
-company: IDEX Consulting Ltd - Agency - Permanent
-location: Edinburgh
-source: JobG8
-job_id: jobg8-2635541
-reason: Approved conservative Edinburgh launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Junior Planner (Trainee)
 company: IDEX Consulting Ltd - Agency - Permanent
 location: Edinburgh
 source: JobG8
 job_id: jobg8-2710230
-reason: Approved conservative Edinburgh launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Lab assistant/ Administrator
-company: Stem Recruitment - Agency - Temporary
-location: Edinburgh
-source: JobG8
-job_id: jobg8-23643_225939931
 reason: Approved conservative Edinburgh launch catchment.
 ---
 

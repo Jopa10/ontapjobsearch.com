@@ -16,15 +16,15 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 0
-- automatic review: 41
+- automatic review: 32
 - automatic exclude: 0
 - effective include: 0
-- effective review: 41
+- effective review: 32
 - effective exclude: 0
 
 ## INCLUDE (0)
 
-## REVIEW (41)
+## REVIEW (32)
 
 ---
 action: 
@@ -66,18 +66,6 @@ reason: No exact Wigston workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Accounts Payable Assistant
-company: Macildowie Recruitment and Retention - Agency - Permanent
-location: Coalville
-source: JobG8
-job_id: jobg8-2636280
-reason: No exact Wigston workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Administration Assistant (part-time)
 company: Iveshead School
 location: Loughborough
@@ -95,18 +83,6 @@ company: Glenfield Primary School
 location: Leicester
 source: Teaching Vacancies
 job_id: teaching-vacancies-administrative-assistant-glenfield-primary-school
-reason: No exact Wigston workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administrator
-company: JT Recruit - Agency - Permanent
-location: Leicestershire
-source: JobG8
-job_id: jobg8-23643_225941802
 reason: No exact Wigston workplace matched; local geographic review is required.
 ---
 
@@ -166,19 +142,7 @@ title: Cash Allocation/Accounts Receivable
 company: Gleeson Recruitment Group - Agency - Permanent
 location: Leicestershire
 source: JobG8
-job_id: jobg8-2731353
-reason: No exact Wigston workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Cash Allocation/Accounts Receivable
-company: Gleeson Recruitment Group - Agency - Temporary
-location: Leicestershire
-source: JobG8
-job_id: jobg8-23643_225946262
+job_id: jobg8-2751065
 reason: No exact Wigston workplace matched; local geographic review is required.
 ---
 
@@ -190,7 +154,7 @@ title: Content Officer (Social)
 company: De Montfort University Leicester - Agency - Permanent
 location: Leicestershire
 source: JobG8
-job_id: jobg8-2729453
+job_id: jobg8-2748415
 reason: No exact Wigston workplace matched; local geographic review is required.
 ---
 
@@ -199,22 +163,10 @@ action:
 decision: review
 automatic_decision: review
 title: Credit Control - interim
-company: Gleeson Recruitment Group - Agency - Temporary
-location: Leicestershire
-source: JobG8
-job_id: jobg8-23643_225944317
-reason: No exact Wigston workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Credit Controller
 company: Gleeson Recruitment Group - Agency - Permanent
 location: Leicestershire
 source: JobG8
-job_id: jobg8-2634991
+job_id: jobg8-2748125
 reason: No exact Wigston workplace matched; local geographic review is required.
 ---
 
@@ -258,30 +210,6 @@ reason: No exact Wigston workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Finance Assistant - Credit Control
-company: Pontoon - Agency - Temporary
-location: Leicestershire
-source: JobG8
-job_id: jobg8-23643_225945107
-reason: No exact Wigston workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: French and German speaking Inside Sales Executive
-company: French Selection - Agency - Permanent
-location: Leicester
-source: JobG8
-job_id: jobg8-23643_225941393
-reason: No exact Wigston workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Graduate Marketing Executive
 company: Step - Agency - Permanent
 location: Leicester
@@ -306,18 +234,6 @@ reason: No exact Wigston workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Logistics Administrator
-company: Elix Sourcing Solutions - Agency - Temporary
-location: Leicestershire
-source: JobG8
-job_id: jobg8-23643_225943853
-reason: No exact Wigston workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Marketing Officer
 company: De Montfort University Leicester - Agency - Permanent
 location: Leicestershire
@@ -330,23 +246,11 @@ reason: No exact Wigston workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Office Administrator
-company: JT Recruit - Agency - Permanent
-location: Leicestershire
+title: New Homes Plot Sales Administrator
+company: Office Angels - Agency - Permanent
+location: Loughborough
 source: JobG8
-job_id: jobg8-23643_224540405
-reason: No exact Wigston workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Office Administrator
-company: Siamo Recruitment a division of Siamo Group - Agency - Permanent
-location: Leicestershire
-source: JobG8
-job_id: jobg8-23643_225950517
+job_id: jobg8-2747808
 reason: No exact Wigston workplace matched; local geographic review is required.
 ---
 
@@ -418,7 +322,7 @@ title: Purchase Ledger Clerk
 company: SF Partners - Agency - Permanent
 location: Leicester
 source: JobG8
-job_id: jobg8-23643_225939253
+job_id: jobg8-2743082
 reason: No exact Wigston workplace matched; local geographic review is required.
 ---
 
@@ -431,6 +335,18 @@ company: DHU Healthcare
 location: Market Harborough, LE16 7BN
 source: NHS Jobs
 job_id: nhs-5800285
+reason: No exact Wigston workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Receptionist/Administrator
+company: Central Surgery Oadby
+location: Leicester, LE25AA
+source: NHS Jobs
+job_id: nhs-5813716
 reason: No exact Wigston workplace matched; local geographic review is required.
 ---
 
@@ -462,35 +378,11 @@ reason: No exact Wigston workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Sales Ledger Clerk
-company: SF Partners - Agency - Temporary
-location: Loughborough
-source: JobG8
-job_id: jobg8-23643_225941965
-reason: No exact Wigston workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: SEN Learning Support Assistant and SEN Admin Assistant
 company: Market Harborough Church of England Academy
 location: Market Harborough
 source: Teaching Vacancies
 job_id: teaching-vacancies-sen-learning-support-assistant-and-sen-admin-assistant
-reason: No exact Wigston workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Service Advisor
-company: The Solution Auto - Agency - Permanent
-location: Leicestershire
-source: JobG8
-job_id: jobg8-2636570
 reason: No exact Wigston workplace matched; local geographic review is required.
 ---
 
@@ -514,7 +406,7 @@ title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
 company: Qualify Nation Recruitment - Agency - Permanent
 location: Leicestershire
 source: JobG8
-job_id: jobg8-2733526
+job_id: jobg8-2747899
 reason: No exact Wigston workplace matched; local geographic review is required.
 ---
 

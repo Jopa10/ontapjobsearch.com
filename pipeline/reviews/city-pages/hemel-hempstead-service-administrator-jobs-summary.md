@@ -4,7 +4,7 @@
 - Live route: `/hemel-hempstead/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 7
+- Effective included jobs: 6
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 7
-- automatic review: 57
+- automatic include: 6
+- automatic review: 48
 - automatic exclude: 0
-- effective include: 7
-- effective review: 57
+- effective include: 6
+- effective review: 48
 - effective exclude: 0
 
-## INCLUDE (7)
+## INCLUDE (6)
 
 ---
 action: 
@@ -96,19 +96,7 @@ job_id: jobg8-2685860
 reason: Exact approved Hemel Hempstead workplace.
 ---
 
----
-action: 
-decision: include
-automatic_decision: include
-title: Senior Office Administrator
-company: Berry Recruitment - Agency - Permanent
-location: Hemel Hempstead
-source: JobG8
-job_id: jobg8-23643_225941935
-reason: Exact approved Hemel Hempstead workplace.
----
-
-## REVIEW (57)
+## REVIEW (48)
 
 ---
 action: 
@@ -163,18 +151,6 @@ action:
 decision: review
 automatic_decision: review
 title: Accounts Assistant
-company: Tate - Agency - Permanent
-location: Tring
-source: JobG8
-job_id: jobg8-23643_225949022
-reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant
 company: Tate Hitchin - Agency - Permanent
 location: Tring
 source: JobG8
@@ -210,18 +186,6 @@ reason: No exact Hemel Hempstead workplace matched; local geographic review is r
 action: 
 decision: review
 automatic_decision: review
-title: Administrative Assistant
-company: Avery Healthcare Group Ltd.
-location: Chorleywood, WD3 5TQ
-source: NHS Jobs
-job_id: nhs-5807562
-reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Administrator
 company: Kings Langley Surgery
 location: Kings Langley, WD4 8ET
@@ -238,7 +202,7 @@ title: Assistant Accountant
 company: Reed - Agency - Permanent
 location: Hertfordshire
 source: JobG8
-job_id: jobg8-2729883
+job_id: jobg8-2749027
 reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
 ---
 
@@ -251,18 +215,6 @@ company: SelectStaff Recruitment - Agency - Permanent
 location: Hertfordshire
 source: JobG8
 job_id: jobg8-2541805
-reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Bookkeeper
-company: Tate - Agency - Permanent
-location: Stevenage
-source: JobG8
-job_id: jobg8-23643_225949199
 reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
 ---
 
@@ -346,7 +298,7 @@ title: Credit Controller
 company: Alban Recruitment Solutions - Agency - Permanent
 location: Hertfordshire
 source: JobG8
-job_id: jobg8-2730777
+job_id: jobg8-2750306
 reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
 ---
 
@@ -371,30 +323,6 @@ company: SRM RECRUITMENT LIMITED - Agency - Permanent
 location: Hertfordshire
 source: JobG8
 job_id: jobg8-2699715
-reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Customer Service Administrator
-company: Tate - Agency - Temporary
-location: Hertfordshire
-source: JobG8
-job_id: jobg8-23643_225949852
-reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Document Controller / Induction Coordinator
-company: Carmichael UK - Agency - Permanent
-location: Rickmansworth
-source: JobG8
-job_id: jobg8-23643_225943473
 reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
 ---
 
@@ -430,7 +358,7 @@ title: Family Legal Secretary
 company: Reed - Agency - Permanent
 location: Hertfordshire
 source: JobG8
-job_id: jobg8-2731544
+job_id: jobg8-2751288
 reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
 ---
 
@@ -478,7 +406,7 @@ title: Financial Administrator - Offices Near St Albans, Hertfordshire - &;25,00
 company: Financial Divisions - Agency - Permanent
 location: Harpenden
 source: JobG8
-job_id: jobg8-2731703
+job_id: jobg8-2751429
 reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
 ---
 
@@ -490,19 +418,7 @@ title: Financial Services Administrator - Harpenden, Hertfordshire - &;25,000 - 
 company: Financial Divisions - Agency - Permanent
 location: Harpenden
 source: JobG8
-job_id: jobg8-2731889
-reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Internal Sales Coordinator
-company: Hales Group - Agency - Permanent
-location: Hitchin
-source: JobG8
-job_id: jobg8-23643_225950759
+job_id: jobg8-2751618
 reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
 ---
 
@@ -550,7 +466,7 @@ title: Legal Secretary
 company: Reed - Agency - Permanent
 location: Hertfordshire
 source: JobG8
-job_id: jobg8-2731702
+job_id: jobg8-2751428
 reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
 ---
 
@@ -562,7 +478,7 @@ title: Legal Secretary Litigation
 company: Reed - Agency - Permanent
 location: Hertford
 source: JobG8
-job_id: jobg8-2731490
+job_id: jobg8-2751219
 reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
 ---
 
@@ -574,19 +490,7 @@ title: Litigation Paralegal
 company: Reed - Agency - Permanent
 location: Hertfordshire
 source: JobG8
-job_id: jobg8-2731898
-reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Marketing Executive
-company: Office Angels - Agency - Permanent
-location: Tring
-source: JobG8
-job_id: jobg8-2636872
+job_id: jobg8-2751628
 reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
 ---
 
@@ -606,23 +510,11 @@ reason: No exact Hemel Hempstead workplace matched; local geographic review is r
 action: 
 decision: review
 automatic_decision: review
-title: Medical Receptionist
-company: Knebworth & Marymead Medical Practice
-location: Knebworth, SG3 6ER, STEVENAGE, SG2 8AZ
-source: NHS Jobs
-job_id: nhs-5747905
-reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Paralegal
 company: Reed - Agency - Permanent
 location: Hertfordshire
 source: JobG8
-job_id: jobg8-2731730
+job_id: jobg8-2751455
 reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
 ---
 
@@ -658,7 +550,7 @@ title: Personal Injury Paralegal
 company: Reed - Agency - Permanent
 location: Hertfordshire
 source: JobG8
-job_id: jobg8-2731883
+job_id: jobg8-2751612
 reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
 ---
 
@@ -694,7 +586,7 @@ title: Purchase Ledger
 company: Reed - Agency - Permanent
 location: Hertfordshire
 source: JobG8
-job_id: jobg8-2729742
+job_id: jobg8-2748860
 reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
 ---
 
@@ -779,18 +671,6 @@ company: RecruitAbility Ltd - Agency - Permanent
 location: Bishop'S Stortford
 source: JobG8
 job_id: jobg8-2735778
-reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Service Advisor
-company: Pembrook Resourcing - Agency - Permanent
-location: Hertfordshire
-source: JobG8
-job_id: jobg8-2634381
 reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
 ---
 

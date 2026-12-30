@@ -4,7 +4,7 @@
 - Live route: `/walsall/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 2
+- Effective included jobs: 1
 - Threshold currently met: no
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 2
-- automatic review: 33
+- automatic include: 1
+- automatic review: 24
 - automatic exclude: 0
-- effective include: 2
-- effective review: 33
+- effective include: 1
+- effective review: 24
 - effective exclude: 0
 
-## INCLUDE (2)
+## INCLUDE (1)
 
 ---
 action: 
@@ -36,19 +36,7 @@ job_id: teaching-vacancies-academy-administrator-edgar-stammers-primary-academy
 reason: Exact approved Walsall workplace.
 ---
 
----
-action: 
-decision: include
-automatic_decision: include
-title: Administrator
-company: Aspire People - Agency - Temporary
-location: Walsall
-source: JobG8
-job_id: jobg8-23643_225949872
-reason: Exact approved Walsall workplace.
----
-
-## REVIEW (33)
+## REVIEW (24)
 
 ---
 action: 
@@ -66,47 +54,11 @@ reason: No approved Walsall employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
-title: Accounts Payable Clerk
-company: Arnett UK - Agency - Contract
-location: Staffordshire
-source: JobG8
-job_id: jobg8-23643_225947920
-reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Payable Clerk
-company: Michael Page Finance - Agency - Permanent
-location: Wolverhampton
-source: JobG8
-job_id: jobg8-2634846
-reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Accounts Payable Clerk - temp
 company: Gleeson Recruitment Group - Agency - Permanent
 location: West Midlands
 source: JobG8
 job_id: jobg8-2746790
-reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Payable Clerk - temp
-company: Gleeson Recruitment Group - Agency - Temporary
-location: West Midlands
-source: JobG8
-job_id: jobg8-23643_225943198
 reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -151,18 +103,6 @@ action:
 decision: review
 automatic_decision: review
 title: Administrator
-company: Aspire People - Agency - Temporary
-location: Wolverhampton
-source: JobG8
-job_id: jobg8-23643_225949964
-reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administrator
 company: Mitchell Adam - Agency - Permanent
 location: Dudley
 source: JobG8
@@ -175,22 +115,10 @@ action:
 decision: review
 automatic_decision: review
 title: Assistant Accountant
-company: Hays Specialist Recruitment Limited - Agency - Permanent
-location: Wednesbury
-source: JobG8
-job_id: jobg8-2635191
-reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Assistant Accountant
 company: Robert Half - Agency - Permanent
 location: Oldbury
 source: JobG8
-job_id: jobg8-2729587
+job_id: jobg8-2748586
 reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -202,7 +130,7 @@ title: Assistant Management Accountant
 company: SF Partners - Agency - Permanent
 location: Wolverhampton
 source: JobG8
-job_id: jobg8-23643_225938463
+job_id: jobg8-2742322
 reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -223,34 +151,10 @@ action:
 decision: review
 automatic_decision: review
 title: BMW Service Advisor
-company: Sytner - Company - Permanent
-location: Wolverhampton
-source: JobG8
-job_id: jobg8-23643_225949521
-reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: BMW Service Advisor
 company: Sytner Group - Agency - Permanent
 location: Wolverhampton
 source: JobG8
 job_id: jobg8-2735665
-reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Bookkeeper
-company: Transaction Recruitment - Agency - Permanent
-location: Dudley
-source: JobG8
-job_id: jobg8-23643_225950147
 reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -263,18 +167,6 @@ company: Morson Edge - Agency - Permanent
 location: Wolverhampton
 source: JobG8
 job_id: jobg8-2685378
-reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Customer Service Advisor
-company: Acorn Insurance Ltd - Agency - Permanent
-location: Halesowen
-source: JobG8
-job_id: jobg8-23643_225950164
 reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -310,7 +202,7 @@ title: Finance Assistant Accounts Payable
 company: SF Partners - Agency - Permanent
 location: Wolverhampton
 source: JobG8
-job_id: jobg8-2730285
+job_id: jobg8-2749549
 reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -334,7 +226,7 @@ title: Interim Finance Officer
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: West Midlands
 source: JobG8
-job_id: jobg8-2729085
+job_id: jobg8-2748055
 reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -347,18 +239,6 @@ company: Wolverhampton Girls' High School
 location: Wolverhampton
 source: Teaching Vacancies
 job_id: teaching-vacancies-pastoral-admin-assistant-wolverhampton-girls-high-school-wolverhampton-west-midlands
-reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Practice Receptionist
-company: Whitmore Reans Health Centre
-location: Wolverhampton, WV6 0QL
-source: NHS Jobs
-job_id: nhs-5812745
 reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -414,18 +294,6 @@ reason: No approved Walsall employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
-title: Senior Receptionist
-company: Bean Medical Practice
-location: West Bromwich, B71 3AS
-source: NHS Jobs
-job_id: nhs-5807780
-reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Team Administrator
 company: Black Country Healthcare NHS Foundation Trust
 location: Dudley, DY1 1RN
@@ -443,6 +311,18 @@ company: Black Country Healthcare NHS Foundation Trust
 location: Oldbury, B69 1EJ
 source: NHS Jobs
 job_id: nhs-5806172
+reason: The stated location is broader or less specific than the approved Walsall employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Team Administrator
+company: Black Country Healthcare NHS Foundation Trust
+location: Bloxwich, Walsall, WS3 3AZ
+source: NHS Jobs
+job_id: nhs-5814642
 reason: The stated location is broader or less specific than the approved Walsall employment market and needs review.
 ---
 

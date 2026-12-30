@@ -36,6 +36,6 @@ title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
 company: Qualify Nation Recruitment - Agency - Permanent
 location: Merseyside
 source: JobG8
-job_id: jobg8-2733527
+job_id: jobg8-2747900
 reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
 ---
