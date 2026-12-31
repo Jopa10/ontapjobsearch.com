@@ -4,7 +4,7 @@
 - Live route: `/newcastle/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 7
+- Effective included jobs: 8
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,26 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 7
+- automatic include: 8
 - automatic review: 27
 - automatic exclude: 52
-- effective include: 7
+- effective include: 8
 - effective review: 27
 - effective exclude: 52
 
-## INCLUDE (7)
+## INCLUDE (8)
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Administrative Assistant Level 3 (Attendance)
+company: Gosforth Academy
+location: Newcastle-upon-Tyne
+source: Teaching Vacancies
+job_id: teaching-vacancies-administrative-assistant-level-3-attendance
+reason: Approved Newcastle catchment.
+---
 
 ---
 action: 
@@ -198,11 +210,11 @@ reason: Broad location; review before city inclusion.
 action: 
 decision: review
 automatic_decision: review
-title: Admin Assistant - Care Home
-company: Barchester Healthcare
-location: Peterlee, SR8 5UP
+title: Administrator (Part Time)
+company: Practice Plus Group - Health in Justice
+location: Consett, DH8 6QY
 source: NHS Jobs
-job_id: nhs-5801214
+job_id: nhs-5816520
 reason: No approved Newcastle catchment rule matched; local review required.
 ---
 

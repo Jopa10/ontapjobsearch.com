@@ -4,7 +4,7 @@
 - Live route: `/bedford/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 8
+- Effective included jobs: 9
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 8
-- automatic review: 14
+- automatic include: 9
+- automatic review: 13
 - automatic exclude: 0
-- effective include: 8
-- effective review: 14
+- effective include: 9
+- effective review: 13
 - effective exclude: 0
 
-## INCLUDE (8)
+## INCLUDE (9)
 
 ---
 action: 
@@ -33,6 +33,18 @@ company: Lakeview School
 location: Bedford
 source: Teaching Vacancies
 job_id: teaching-vacancies-admissions-and-attendance-officer-lakeview-school
+reason: Exact approved Bedford workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Attendance Officer
+company: Redborne Upper School and Community College
+location: Bedford
+source: Teaching Vacancies
+job_id: teaching-vacancies-attendance-officer-ae602d79-1093-45da-8d04-c8c96416a611
 reason: Exact approved Bedford workplace.
 ---
 
@@ -120,7 +132,7 @@ job_id: jobg8-2677511
 reason: Exact approved Bedford workplace.
 ---
 
-## REVIEW (14)
+## REVIEW (13)
 
 ---
 action: 
@@ -222,18 +234,6 @@ reason: No exact Bedford workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: HR Administrator
-company: Chiltern Learning Trust
-location: Luton
-source: Teaching Vacancies
-job_id: teaching-vacancies-hr-administrator-6ae8e310-15f8-40d3-90e9-c3a15231c4df
-reason: No exact Bedford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Payroll Administrator
 company: Oasis Business Personnel Ltd - Agency - Permanent
 location: Bedfordshire
@@ -270,11 +270,11 @@ reason: No exact Bedford workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Receptionist / Care Navigator
-company: Primary Care Careers
-location: Ampthill, MK45 2TG
-source: NHS Jobs
-job_id: nhs-5784333
+title: Receptionist and Admin Assistant
+company: Dallow Primary School
+location: Luton
+source: Teaching Vacancies
+job_id: teaching-vacancies-receptionist-and-admin-assistant-702c717a-c78d-4af7-9169-cb9d2fb4265b
 reason: No exact Bedford workplace matched; local geographic review is required.
 ---
 
@@ -282,11 +282,11 @@ reason: No exact Bedford workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Receptionist and Admin Assistant
-company: Dallow Primary School
-location: Luton
-source: Teaching Vacancies
-job_id: teaching-vacancies-receptionist-and-admin-assistant-702c717a-c78d-4af7-9169-cb9d2fb4265b
+title: Receptionist/admin
+company: Neville Road Surgery
+location: Luton, LU3 2JG
+source: NHS Jobs
+job_id: nhs-5817539
 reason: No exact Bedford workplace matched; local geographic review is required.
 ---
 

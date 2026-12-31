@@ -4,7 +4,7 @@
 - Live route: `/altrincham/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 5
+- Effective included jobs: 6
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 5
+- automatic include: 6
 - automatic review: 7
 - automatic exclude: 0
-- effective include: 5
+- effective include: 6
 - effective review: 7
 - effective exclude: 0
 
-## INCLUDE (5)
+## INCLUDE (6)
 
 ---
 action: 
@@ -76,6 +76,18 @@ reason: Exact approved Altrincham workplace.
 action: 
 decision: include
 automatic_decision: include
+title: Medical Receptionist
+company: Shay Lane Medical Centre
+location: Altrincham, WA15 8NZ
+source: NHS Jobs
+job_id: nhs-5817200
+reason: Exact approved Altrincham workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Part Time Accounts/Purchase Ledger Assistant.
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Altrincham
@@ -114,11 +126,11 @@ reason: No exact Altrincham workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Admin Data & Finance Officer
-company: St Philip's Catholic Primary School, a Voluntary Academy
+title: Credit Controller
+company: Accountable Recruitment - Agency - Permanent
 location: Stockport
-source: Teaching Vacancies
-job_id: teaching-vacancies-admin-data-finance-officer
+source: JobG8
+job_id: jobg8-2748653
 reason: No exact Altrincham workplace matched; local geographic review is required.
 ---
 
@@ -126,11 +138,11 @@ reason: No exact Altrincham workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Credit Controller
-company: Accountable Recruitment - Agency - Permanent
-location: Stockport
-source: JobG8
-job_id: jobg8-2748653
+title: HR Administrator
+company: The Laurus Trust
+location: Cheadle
+source: Teaching Vacancies
+job_id: teaching-vacancies-hr-administrator-the-laurus-trust-cheadle-not-recorded
 reason: No exact Altrincham workplace matched; local geographic review is required.
 ---
 

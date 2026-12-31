@@ -4,7 +4,7 @@
 - Live route: `/oxford/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 4
+- Effective included jobs: 5
 - Threshold currently met: no
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 4
-- automatic review: 15
+- automatic include: 5
+- automatic review: 17
 - automatic exclude: 19
-- effective include: 4
-- effective review: 15
+- effective include: 5
+- effective review: 17
 - effective exclude: 19
 
-## INCLUDE (4)
+## INCLUDE (5)
 
 ---
 action: 
@@ -72,7 +72,19 @@ job_id: teaching-vacancies-receptionist-administrator-the-oxford-academy
 reason: Approved conservative Oxford launch catchment.
 ---
 
-## REVIEW (15)
+---
+action: 
+decision: include
+automatic_decision: include
+title: Senior Administrator
+company: Oxford Health NHS Trust
+location: Oxford, OX2 8TA
+source: NHS Jobs
+job_id: nhs-5796563
+reason: Approved conservative Oxford launch catchment.
+---
+
+## REVIEW (17)
 
 ---
 action: 
@@ -186,6 +198,18 @@ reason: No approved Oxford catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
+title: Office Administrator
+company: Our Lady of Lourdes Catholic Primary School, Witney
+location: Witney
+source: Teaching Vacancies
+job_id: teaching-vacancies-office-administrator-fbbfa4a9-0038-4a4a-a262-6457e0e04bc6
+reason: No approved Oxford catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Part-time Receptionist
 company: Bartholomew School
 location: Witney
@@ -203,6 +227,18 @@ company: Reading Industrial Pertemps - Agency - Permanent
 location: Wallingford
 source: JobG8
 job_id: jobg8-2659791
+reason: No approved Oxford catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Receptionist
+company: St Johns CofE Academy
+location: Wantage
+source: Teaching Vacancies
+job_id: teaching-vacancies-receptionist-st-johns-cofe-academy
 reason: No approved Oxford catchment rule matched; local review required.
 ---
 

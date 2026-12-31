@@ -4,7 +4,7 @@
 - Live route: `/walsall/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 1
+- Effective included jobs: 3
 - Threshold currently met: no
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 1
+- automatic include: 3
 - automatic review: 24
 - automatic exclude: 0
-- effective include: 1
+- effective include: 3
 - effective review: 24
 - effective exclude: 0
 
-## INCLUDE (1)
+## INCLUDE (3)
 
 ---
 action: 
@@ -33,6 +33,30 @@ company: Edgar Stammers Primary Academy
 location: Walsall
 source: Teaching Vacancies
 job_id: teaching-vacancies-academy-administrator-edgar-stammers-primary-academy
+reason: Exact approved Walsall workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Attendance Officer
+company: Barr Beacon School
+location: Walsall
+source: Teaching Vacancies
+job_id: teaching-vacancies-attendance-officer-barr-beacon-school-walsall-west-midlands
+reason: Exact approved Walsall workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Receptionist
+company: Cheslyn Hay Academy
+location: Walsall
+source: Teaching Vacancies
+job_id: teaching-vacancies-receptionist-cheslyn-hay-academy
 reason: Exact approved Walsall workplace.
 ---
 

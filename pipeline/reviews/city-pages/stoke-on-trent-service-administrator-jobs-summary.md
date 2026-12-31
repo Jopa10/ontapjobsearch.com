@@ -4,7 +4,7 @@
 - Live route: `/stoke-on-trent/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 2
+- Effective included jobs: 1
 - Threshold currently met: no
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 2
-- automatic review: 14
+- automatic include: 1
+- automatic review: 15
 - automatic exclude: 0
-- effective include: 2
-- effective review: 14
+- effective include: 1
+- effective review: 15
 - effective exclude: 0
 
-## INCLUDE (2)
+## INCLUDE (1)
 
 ---
 action: 
@@ -36,19 +36,7 @@ job_id: teaching-vacancies-administrative-assistant-first-aider-painsley-catholi
 reason: Exact approved Stoke-on-trent workplace.
 ---
 
----
-action: 
-decision: include
-automatic_decision: include
-title: Receptionist / Administrator
-company: Adderley Green Medical Services Ltd
-location: Stoke-on-trent, ST3 1EQ, Stoke-on-trent, ST3 6AB
-source: NHS Jobs
-job_id: nhs-5805870
-reason: Exact approved Stoke-on-trent workplace.
----
-
-## REVIEW (14)
+## REVIEW (15)
 
 ---
 action: 
@@ -119,6 +107,18 @@ company: Gleeson Recruitment Group - Agency - Permanent
 location: Staffordshire
 source: JobG8
 job_id: jobg8-2749521
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administration Assistant
+company: Langton Medical Group
+location: Lichfield, WS13 7FA, Lichfield, WS14 9LR, Burntwood, WS7 2EY
+source: NHS Jobs
+job_id: nhs-5818514
 reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
 ---
 

@@ -4,7 +4,7 @@
 - Live route: `/bristol/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 38
+- Effective included jobs: 40
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 38
+- automatic include: 40
 - automatic review: 16
 - automatic exclude: 7
-- effective include: 38
+- effective include: 40
 - effective review: 16
 - effective exclude: 7
 
-## INCLUDE (38)
+## INCLUDE (40)
 
 ---
 action: 
@@ -448,11 +448,35 @@ reason: Approved conservative Bristol launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: School Administrator
+company: St Nicholas of Tolentine Catholic Primary School
+location: Bristol
+source: Teaching Vacancies
+job_id: teaching-vacancies-school-administrator-st-nicholas-of-tolentine-catholic-primary-school-bristol
+reason: Approved conservative Bristol launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: School Administrator (School Office Level 2)
 company: St Bonaventure's Catholic Primary School
 location: Bristol
 source: Teaching Vacancies
 job_id: teaching-vacancies-school-administrator-school-office-level-2-st-bonaventure-s-catholic-primary-school
+reason: Approved conservative Bristol launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: SEND Administrator
+company: Chipping Sodbury School
+location: Bristol
+source: Teaching Vacancies
+job_id: teaching-vacancies-send-administrator-250c2370-257c-44e4-a46b-416a6da254a6
 reason: Approved conservative Bristol launch catchment.
 ---
 

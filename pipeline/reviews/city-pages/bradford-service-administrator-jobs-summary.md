@@ -4,7 +4,7 @@
 - Live route: `/bradford/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 15
+- Effective included jobs: 17
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 15
-- automatic review: 32
-- automatic exclude: 67
-- effective include: 15
-- effective review: 32
-- effective exclude: 67
+- automatic include: 17
+- automatic review: 33
+- automatic exclude: 76
+- effective include: 17
+- effective review: 33
+- effective exclude: 76
 
-## INCLUDE (15)
+## INCLUDE (17)
 
 ---
 action: 
@@ -57,6 +57,30 @@ company: Cygnet - Agency - Permanent
 location: Bradford
 source: JobG8
 job_id: jobg8-2737014
+reason: Approved Bradford catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Administrator/ Receptionist
+company: New Otley Road Medical Practice - Hillside Bridge
+location: Bradford, BD3 0BS, BRADFORD, BD8 9DW
+source: NHS Jobs
+job_id: nhs-5816140
+reason: Approved Bradford catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Business Support Officer
+company: Eden Boys' Leadership Academy, Bradford
+location: Bradford
+source: Teaching Vacancies
+job_id: teaching-vacancies-business-support-officer-eden-boys-leadership-academy-bradford
 reason: Approved Bradford catchment.
 ---
 
@@ -204,7 +228,7 @@ job_id: jobg8-2736997
 reason: Approved Bradford catchment.
 ---
 
-## REVIEW (32)
+## REVIEW (33)
 
 ---
 action: 
@@ -498,6 +522,18 @@ reason: No approved Bradford catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
+title: Operations Administrator
+company: Great Heights Academy Trust
+location: Elland
+source: Teaching Vacancies
+job_id: teaching-vacancies-operations-administrator-great-heights-academy-trust
+reason: No approved Bradford catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: paralegal
 company: Kingsgate Recruitment Ltd - Agency - Permanent
 location: Yorkshire
@@ -590,7 +626,7 @@ job_id: jobg8-2740400
 reason: No approved Bradford catchment rule matched; local review required.
 ---
 
-## EXCLUDE (67)
+## EXCLUDE (76)
 
 ---
 action: 
@@ -656,6 +692,18 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Admin Assistant
+company: Thornhill Community Academy, A Share Academy
+location: Dewsbury
+source: Teaching Vacancies
+job_id: teaching-vacancies-admin-assistant-thornhill-community-academy-a-share-academy-dewsbury
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Administration Assistant
 company: Horbury Academy
 location: Wakefield
@@ -669,10 +717,46 @@ action:
 decision: exclude
 automatic_decision: exclude
 title: Administration Assistant
+company: Manor Wood Primary School
+location: Leeds
+source: Teaching Vacancies
+job_id: teaching-vacancies-administration-assistant-manor-wood-primary-school
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Administration Assistant
 company: South West Yorkshire Partnership NHS Trust
 location: Dewsbury, WF13 4AD
 source: NHS Jobs
 job_id: nhs-5800586
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Administrative Assistant
+company: Bruntcliffe Academy
+location: Leeds
+source: Teaching Vacancies
+job_id: teaching-vacancies-administrative-assistant-bruntcliffe-academy
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Administrative Assistant
+company: Middleton Primary School
+location: Leeds
+source: Teaching Vacancies
+job_id: teaching-vacancies-administrative-assistant-middleton-primary-school
 reason: Separate employment market.
 ---
 
@@ -769,6 +853,18 @@ company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Leeds
 source: JobG8
 job_id: jobg8-2645813
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Business Support Officer
+company: All Saints Catholic College
+location: Huddersfield
+source: Teaching Vacancies
+job_id: teaching-vacancies-business-support-officer-730515fe-0008-4a73-995a-3143228a533f
 reason: Separate employment market.
 ---
 
@@ -1292,6 +1388,42 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Receptionist
+company: Heart of Yorkshire Education Group
+location: Wakefield
+source: Teaching Vacancies
+job_id: teaching-vacancies-receptionist-heart-of-yorkshire-education-group
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Receptionist
+company: Leeds City Academy
+location: Leeds
+source: Teaching Vacancies
+job_id: teaching-vacancies-receptionist-leeds-city-academy
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Receptionist
+company: The Halifax Academy
+location: Halifax
+source: Teaching Vacancies
+job_id: teaching-vacancies-receptionist-the-halifax-academy
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Receptionist & Administration Support
 company: Leeds Mathematics School
 location: Leeds
@@ -1345,6 +1477,18 @@ company: Conway Medical Centre
 location: Leeds, LS8 5DE, LEEDS, LS10 2PE
 source: NHS Jobs
 job_id: nhs-5780735
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: School Administrator
+company: West Vale Academy
+location: Halifax
+source: Teaching Vacancies
+job_id: teaching-vacancies-school-administrator-west-vale-academy
 reason: Separate employment market.
 ---
 

@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 2
-- automatic review: 87
+- automatic review: 88
 - automatic exclude: 0
 - effective include: 2
-- effective review: 87
+- effective review: 88
 - effective exclude: 0
 
 ## INCLUDE (2)
@@ -48,7 +48,7 @@ job_id: teaching-vacancies-finance-officer-the-norton-knatchbull-school-ashford-
 reason: Exact approved Ashford workplace.
 ---
 
-## REVIEW (87)
+## REVIEW (88)
 
 ---
 action: 
@@ -887,6 +887,18 @@ company: Maritime Academy
 location: Rochester
 source: Teaching Vacancies
 job_id: teaching-vacancies-receptionist-maritime-academy-rochester-kent
+reason: No exact Ashford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Receptionist & Administrator
+company: Northfleet School for Girls
+location: Gravesend
+source: Teaching Vacancies
+job_id: teaching-vacancies-receptionist-administrator-northfleet-school-for-girls
 reason: No exact Ashford workplace matched; local geographic review is required.
 ---
 

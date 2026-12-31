@@ -17,10 +17,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 ## Counts
 - automatic include: 9
 - automatic review: 14
-- automatic exclude: 24
+- automatic exclude: 26
 - effective include: 9
 - effective review: 14
-- effective exclude: 24
+- effective exclude: 26
 
 ## INCLUDE (9)
 
@@ -302,7 +302,7 @@ job_id: jobg8-2746638
 reason: No approved Harrogate employment-market rule matched the stated location; local geographic review is required.
 ---
 
-## EXCLUDE (24)
+## EXCLUDE (26)
 
 ---
 action: 
@@ -397,6 +397,18 @@ company: Barchester Healthcare
 location: York, YO19 4QT
 source: NHS Jobs
 job_id: nhs-5780253
+reason: The stated workplace belongs outside the approved Harrogate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Care Home Administrator
+company: Barchester Healthcare
+location: York, YO10 3SJ
+source: NHS Jobs
+job_id: nhs-5816959
 reason: The stated workplace belongs outside the approved Harrogate employment market.
 ---
 
@@ -565,6 +577,18 @@ company: Haxby Road Primary Academy
 location: York
 source: Teaching Vacancies
 job_id: teaching-vacancies-receptionist-administrator-1da4461d-18d1-455d-a44a-b4ef88539c08
+reason: The stated workplace belongs outside the approved Harrogate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Receptionist Bank Care Home
+company: Barchester Healthcare
+location: York, YO30 5PD
+source: NHS Jobs
+job_id: nhs-5818184
 reason: The stated workplace belongs outside the approved Harrogate employment market.
 ---
 

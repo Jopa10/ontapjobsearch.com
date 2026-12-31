@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 2
-- automatic review: 84
+- automatic review: 85
 - automatic exclude: 0
 - effective include: 2
-- effective review: 84
+- effective review: 85
 - effective exclude: 0
 
 ## INCLUDE (2)
@@ -48,7 +48,7 @@ job_id: nhs-5797190
 reason: Exact approved Sunderland workplace.
 ---
 
-## REVIEW (84)
+## REVIEW (85)
 
 ---
 action: 
@@ -198,18 +198,6 @@ reason: No exact Sunderland workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Admin Assistant - Care Home
-company: Barchester Healthcare
-location: Peterlee, SR8 5UP
-source: NHS Jobs
-job_id: nhs-5801214
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Admin Assistant / Receptionist
 company: County Durham & Darlington NHS Foundation Trust
 location: DURHAM, DH1 5TW
@@ -234,11 +222,35 @@ reason: No exact Sunderland workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
+title: Administrative Assistant Level 3 (Attendance)
+company: Gosforth Academy
+location: Newcastle-upon-Tyne
+source: Teaching Vacancies
+job_id: teaching-vacancies-administrative-assistant-level-3-attendance
+reason: No exact Sunderland workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Administrator
 company: MTrec Recruitment - Agency - Permanent
 location: County Durham
 source: JobG8
 job_id: jobg8-2692508
+reason: No exact Sunderland workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrator (Part Time)
+company: Practice Plus Group - Health in Justice
+location: Consett, DH8 6QY
+source: NHS Jobs
+job_id: nhs-5816520
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 

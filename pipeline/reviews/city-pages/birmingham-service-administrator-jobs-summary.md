@@ -4,7 +4,7 @@
 - Live route: `/birmingham/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 75
+- Effective included jobs: 77
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 75
+- automatic include: 77
 - automatic review: 6
 - automatic exclude: 16
-- effective include: 75
+- effective include: 77
 - effective review: 6
 - effective exclude: 16
 
-## INCLUDE (75)
+## INCLUDE (77)
 
 ---
 action: 
@@ -652,18 +652,6 @@ reason: Approved conservative Birmingham launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Part Time Evening Receptionist
-company: Garretts Green Lane Surgery
-location: Birmingham, B26 2SB
-source: NHS Jobs
-job_id: nhs-5799825
-reason: Approved conservative Birmingham launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Part-time Credit Controller
 company: Mitchell Adam - Agency - Permanent
 location: Birmingham
@@ -773,10 +761,10 @@ action:
 decision: include
 automatic_decision: include
 title: Receptionist
-company: South Doc Services
-location: Birmingham, B8 3HE
-source: NHS Jobs
-job_id: nhs-5813726
+company: St Francis Church of England Aided Primary School and Nursery
+location: Birmingham
+source: Teaching Vacancies
+job_id: teaching-vacancies-receptionist-st-francis-church-of-england-aided-primary-school-and-nursery
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -784,11 +772,11 @@ reason: Approved conservative Birmingham launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Receptionist
-company: St Francis Church of England Aided Primary School and Nursery
-location: Birmingham
-source: Teaching Vacancies
-job_id: teaching-vacancies-receptionist-st-francis-church-of-england-aided-primary-school-and-nursery
+title: Receptionist/Administrator
+company: Dr S Raghavan - Balsall Heath Health Centre
+location: Birmingham, B12 9LP
+source: NHS Jobs
+job_id: nhs-5816118
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -820,11 +808,47 @@ reason: Approved conservative Birmingham launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: School Administrator
+company: Holy Name Catholic Primary School
+location: Birmingham
+source: Teaching Vacancies
+job_id: teaching-vacancies-school-administrator-holy-name-catholic-primary-school-birmingham-west-midlands
+reason: Approved conservative Birmingham launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: School Administrator
+company: Lakey Lane Primary School
+location: Birmingham
+source: Teaching Vacancies
+job_id: teaching-vacancies-school-administrator-lakey-lane-primary-school-birmingham-west-midlands
+reason: Approved conservative Birmingham launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: School Administrator (Romanian Speaking)
 company: Highfield Junior and Infant School
 location: Birmingham
 source: Teaching Vacancies
 job_id: teaching-vacancies-school-administrator-romanian-speaking
+reason: Approved conservative Birmingham launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: School Receptionist
+company: St Laurence Church Junior School
+location: Birmingham
+source: Teaching Vacancies
+job_id: teaching-vacancies-school-receptionist-st-laurence-church-junior-school
 reason: Approved conservative Birmingham launch catchment.
 ---
 

@@ -17,10 +17,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 ## Counts
 - automatic include: 9
 - automatic review: 45
-- automatic exclude: 23
+- automatic exclude: 24
 - effective include: 9
 - effective review: 45
-- effective exclude: 23
+- effective exclude: 24
 
 ## INCLUDE (9)
 
@@ -674,7 +674,7 @@ job_id: jobg8-2695444
 reason: Broad location; review before city inclusion.
 ---
 
-## EXCLUDE (23)
+## EXCLUDE (24)
 
 ---
 action: 
@@ -877,6 +877,18 @@ company: Reed - Agency - Permanent
 location: Worthing
 source: JobG8
 job_id: jobg8-2688006
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: PA to Headteacher
+company: Bohunt School Worthing
+location: Worthing
+source: Teaching Vacancies
+job_id: teaching-vacancies-pa-to-headteacher-bohunt-school-worthing
 reason: Separate employment market.
 ---
 

@@ -74,6 +74,81 @@
     "posted_date_basis": "ontap_first_published"
   },
   {
+    "job_id": "teaching-vacancies-administration-assistant-manor-wood-primary-school",
+    "title": "Administration Assistant",
+    "company": "Manor Wood Primary School",
+    "location": "Leeds",
+    "region": "Yorkshire - West",
+    "country": "UK",
+    "category": "Admin/Service – Office Support",
+    "employment_type": "['full time']",
+    "salary_min": "",
+    "salary_max": "",
+    "salary_text": "£25,614.00 - £26,847.00 Annually (FTE) £13.28 - £13.92 per hour",
+    "work_pattern": "",
+    "posted_date": "2026-12-22",
+    "closing_date": "2027-01-08",
+    "closing_datetime": "2027-01-08T09:00:00+00:00",
+    "summary": "Administration Assistant with Manor Wood Primary School in Leeds. ['full time']; £25,614.00 - £26,847.00 Annually (FTE) £13.28 - £13.92 per hour.",
+    "description": "Manor Wood Primary School is recruiting for this vacancy in Leeds.\n\nThe advertised position is Administration Assistant.\n\nThe source lists the employment type as ['full time'].\n\nThe advertised salary or pay scale is £25,614.00 - £26,847.00 Annually (FTE) £13.28 - £13.92 per hour.\n\nThe stated application deadline is 2027-01-08T09:00:00+00:00.\n\nUse the original Teaching Vacancies advert to check the complete duties, person specification and application requirements.",
+    "apply_url": "https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-manor-wood-primary-school?utm_source=ontap&utm_medium=referral&utm_campaign=teaching_vacancies_external",
+    "source": "Teaching Vacancies",
+    "working_arrangement": "onsite_or_not_stated",
+    "working_arrangement_text": "",
+    "working_arrangement_evidence": "",
+    "posted_date_basis": "source"
+  },
+  {
+    "job_id": "teaching-vacancies-administrative-assistant-bruntcliffe-academy",
+    "title": "Administrative Assistant",
+    "company": "Bruntcliffe Academy",
+    "location": "Leeds",
+    "region": "Yorkshire - West",
+    "country": "UK",
+    "category": "Admin/Service – Office Support",
+    "employment_type": "['full time', 'part time']",
+    "salary_min": "",
+    "salary_max": "",
+    "salary_text": "B1 (SCP4-6) £26,016 - £26,846 Actual Salary: £22,376 - £23,090",
+    "work_pattern": "",
+    "posted_date": "2026-12-18",
+    "closing_date": "2027-12-18",
+    "closing_datetime": "2027-12-18T09:00:00+00:00",
+    "summary": "Administrative Assistant with Bruntcliffe Academy in Leeds. ['full time', 'part time']; B1 (SCP4-6) £26,016 - £26,846 Actual Salary: £22,376 - £23,090.",
+    "description": "Bruntcliffe Academy is recruiting for this vacancy in Leeds.\n\nThe advertised position is Administrative Assistant.\n\nThe source lists the employment type as ['full time', 'part time'].\n\nThe advertised salary or pay scale is B1 (SCP4-6) £26,016 - £26,846 Actual Salary: £22,376 - £23,090.\n\nThe stated application deadline is 2027-12-18T09:00:00+00:00.\n\nUse the original Teaching Vacancies advert to check the complete duties, person specification and application requirements.",
+    "apply_url": "https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-bruntcliffe-academy?utm_source=ontap&utm_medium=referral&utm_campaign=teaching_vacancies_external",
+    "source": "Teaching Vacancies",
+    "working_arrangement": "onsite_or_not_stated",
+    "working_arrangement_text": "",
+    "working_arrangement_evidence": "",
+    "posted_date_basis": "source"
+  },
+  {
+    "job_id": "teaching-vacancies-administrative-assistant-middleton-primary-school",
+    "title": "Administrative Assistant",
+    "company": "Middleton Primary School",
+    "location": "Leeds",
+    "region": "Yorkshire - West",
+    "country": "UK",
+    "category": "Admin/Service – Office Support",
+    "employment_type": "['part time']",
+    "salary_min": "",
+    "salary_max": "",
+    "salary_text": "£20,839.00 - £21,842.00 Annually (Actual) A3-B1, SCP 3-6 (£25,614 - £26,846 per annum FTE)",
+    "work_pattern": "",
+    "posted_date": "2026-12-08",
+    "closing_date": "2027-01-04",
+    "closing_datetime": "2027-01-04T09:00:00+00:00",
+    "summary": "Administrative Assistant with Middleton Primary School in Leeds. ['part time']; £20,839.00 - £21,842.00 Annually (Actual) A3-B1, SCP 3-6 (£25,614 - £26,846 per annum FTE).",
+    "description": "Middleton Primary School is recruiting for this vacancy in Leeds.\n\nThe advertised position is Administrative Assistant.\n\nThe source lists the employment type as ['part time'].\n\nThe advertised salary or pay scale is £20,839.00 - £21,842.00 Annually (Actual) A3-B1, SCP 3-6 (£25,614 - £26,846 per annum FTE).\n\nThe stated application deadline is 2027-01-04T09:00:00+00:00.\n\nUse the original Teaching Vacancies advert to check the complete duties, person specification and application requirements.",
+    "apply_url": "https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-middleton-primary-school?utm_source=ontap&utm_medium=referral&utm_campaign=teaching_vacancies_external",
+    "source": "Teaching Vacancies",
+    "working_arrangement": "onsite_or_not_stated",
+    "working_arrangement_text": "",
+    "working_arrangement_evidence": "",
+    "posted_date_basis": "source"
+  },
+  {
     "job_id": "2743112",
     "title": "Administrator",
     "company": "Marks Sattin - Agency - Permanent",
@@ -121,9 +196,6 @@
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
     "working_arrangement_evidence": "",
-    "advertiser_name": "Luminate Education Group",
-    "advertiser_type": "",
-    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -421,9 +493,6 @@
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
     "working_arrangement_evidence": "",
-    "advertiser_name": "Richmond Hill Academy",
-    "advertiser_type": "",
-    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -449,9 +518,6 @@
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
     "working_arrangement_evidence": "",
-    "advertiser_name": "Benton Park School",
-    "advertiser_type": "",
-    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -901,9 +967,6 @@
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
     "working_arrangement_evidence": "",
-    "advertiser_name": "Leeds West Academy",
-    "advertiser_type": "",
-    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -929,9 +992,6 @@
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
     "working_arrangement_evidence": "",
-    "advertiser_name": "The Ruth Gorse Academy",
-    "advertiser_type": "",
-    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -983,6 +1043,31 @@
     "posted_date_basis": "ontap_first_published"
   },
   {
+    "job_id": "teaching-vacancies-receptionist-leeds-city-academy",
+    "title": "Receptionist",
+    "company": "Leeds City Academy",
+    "location": "Leeds",
+    "region": "Yorkshire - West",
+    "country": "UK",
+    "category": "Admin/Service – Office Support",
+    "employment_type": "['full time']",
+    "salary_min": "",
+    "salary_max": "",
+    "salary_text": "£22,951.00 - £23,684.00 Annually (Actual) 37 hours per week, term time only plus 10 days",
+    "work_pattern": "",
+    "posted_date": "2026-12-18",
+    "closing_date": "2027-01-04",
+    "closing_datetime": "2027-01-04T09:00:00+00:00",
+    "summary": "Receptionist with Leeds City Academy in Leeds. ['full time']; £22,951.00 - £23,684.00 Annually (Actual) 37 hours per week, term time only plus 10 days.",
+    "description": "Leeds City Academy is recruiting for this vacancy in Leeds.\n\nThe advertised position is Receptionist.\n\nThe source lists the employment type as ['full time'].\n\nThe advertised salary or pay scale is £22,951.00 - £23,684.00 Annually (Actual) 37 hours per week, term time only plus 10 days.\n\nThe stated application deadline is 2027-01-04T09:00:00+00:00.\n\nUse the original Teaching Vacancies advert to check the complete duties, person specification and application requirements.",
+    "apply_url": "https://teaching-vacancies.service.gov.uk/jobs/receptionist-leeds-city-academy?utm_source=ontap&utm_medium=referral&utm_campaign=teaching_vacancies_external",
+    "source": "Teaching Vacancies",
+    "working_arrangement": "onsite_or_not_stated",
+    "working_arrangement_text": "",
+    "working_arrangement_evidence": "",
+    "posted_date_basis": "source"
+  },
+  {
     "job_id": "teaching-vacancies-receptionist-administration-support-8a1bf19a-ee8d-46c1-ae2e-b312bc2b557f",
     "title": "Receptionist & Administration Support",
     "company": "Leeds Mathematics School",
@@ -1005,9 +1090,6 @@
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
     "working_arrangement_evidence": "",
-    "advertiser_name": "Leeds Mathematics School",
-    "advertiser_type": "",
-    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -1033,9 +1115,6 @@
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
     "working_arrangement_evidence": "",
-    "advertiser_name": "Meadowfield Primary School",
-    "advertiser_type": "",
-    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -1212,9 +1291,6 @@
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
     "working_arrangement_evidence": "",
-    "advertiser_name": "West Specialist Inclusive Learning Centre",
-    "advertiser_type": "",
-    "salary_period": "",
     "posted_date_basis": "source"
   }
 ]

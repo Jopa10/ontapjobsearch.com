@@ -4,7 +4,7 @@
 - Live route: `/poole/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 11
+- Effective included jobs: 10
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 11
-- automatic review: 22
+- automatic include: 10
+- automatic review: 24
 - automatic exclude: 0
-- effective include: 11
-- effective review: 22
+- effective include: 10
+- effective review: 24
 - effective exclude: 0
 
-## INCLUDE (11)
+## INCLUDE (10)
 
 ---
 action: 
@@ -136,18 +136,6 @@ reason: Exact approved Poole workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Patient Safety Administrator
-company: Dorset HealthCare University NHS Foundation Trust
-location: Poole, BH17 0RL
-source: NHS Jobs
-job_id: nhs-5806606
-reason: Exact approved Poole workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Payroll Clerk
 company: McGinnis Loy Associates Ltd - Agency - Permanent
 location: Poole
@@ -156,7 +144,7 @@ job_id: jobg8-2739425
 reason: Exact approved Poole workplace.
 ---
 
-## REVIEW (22)
+## REVIEW (24)
 
 ---
 action: 
@@ -251,6 +239,30 @@ company: Rubicon Recruitment - Agency - Permanent
 location: Dorset
 source: JobG8
 job_id: jobg8-2739795
+reason: No exact Poole workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: CAMHS Team Administrator
+company: Dorset HealthCare University NHS Foundation Trust
+location: Bournemouth, BH1 4LB
+source: NHS Jobs
+job_id: nhs-5816376
+reason: No exact Poole workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Clinical Administrator
+company: The Bridges Medical Practice
+location: Weymouth, DT4 7DW
+source: NHS Jobs
+job_id: nhs-5818667
 reason: No exact Poole workplace matched; local geographic review is required.
 ---
 
@@ -379,6 +391,18 @@ action:
 decision: review
 automatic_decision: review
 title: Receptionist
+company: Oak Academy
+location: Bournemouth
+source: Teaching Vacancies
+job_id: teaching-vacancies-receptionist-oak-academy
+reason: No exact Poole workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Receptionist
 company: Southbourne Surgery
 location: Bournemouth, BH6 5BF
 source: NHS Jobs
@@ -407,18 +431,6 @@ company: Reed - Agency - Permanent
 location: Dorset
 source: JobG8
 job_id: jobg8-2674975
-reason: No exact Poole workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Team Administrator
-company: Dorset HealthCare University NHS Foundation Trust
-location: Bournemouth, BH1 4LB
-source: NHS Jobs
-job_id: nhs-5793731
 reason: No exact Poole workplace matched; local geographic review is required.
 ---
 

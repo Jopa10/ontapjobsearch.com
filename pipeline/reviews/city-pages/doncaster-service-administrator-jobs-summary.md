@@ -4,7 +4,7 @@
 - Live route: `/doncaster/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 6
+- Effective included jobs: 7
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 6
+- automatic include: 7
 - automatic review: 10
-- automatic exclude: 24
-- effective include: 6
+- automatic exclude: 32
+- effective include: 7
 - effective review: 10
-- effective exclude: 24
+- effective exclude: 32
 
-## INCLUDE (6)
+## INCLUDE (7)
 
 ---
 action: 
@@ -69,6 +69,18 @@ company: CRA Consulting - Agency - Permanent
 location: Doncaster
 source: JobG8
 job_id: jobg8-2638988
+reason: Approved Doncaster catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: PA/HR and Exams Officer(8154)
+company: St Wilfrid's Academy, Doncaster
+location: Doncaster
+source: Teaching Vacancies
+job_id: teaching-vacancies-pa-hr-and-exams-officer-8154
 reason: Approved Doncaster catchment.
 ---
 
@@ -218,7 +230,7 @@ job_id: jobg8-2747906
 reason: No approved Doncaster catchment rule matched; local review required.
 ---
 
-## EXCLUDE (24)
+## EXCLUDE (32)
 
 ---
 action: 
@@ -344,6 +356,18 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Clerical Officer/Receptionist
+company: Sheffield Teaching Hospitals NHS Foundation Trust
+location: Sheffield, S5 7AU
+source: NHS Jobs
+job_id: nhs-5815277
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Credit Controller
 company: B. Braun Medical Limited - Agency - Permanent
 location: Sheffield
@@ -361,6 +385,66 @@ company: CRA Consulting - Agency - Permanent
 location: Sheffield
 source: JobG8
 job_id: jobg8-2638993
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: GP Practice Receptionist
+company: York Road Surgery
+location: Rotherham, S65 1PW
+source: NHS Jobs
+job_id: nhs-5817560
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: HR Administrator
+company: Chorus Education Trust
+location: Sheffield
+source: Teaching Vacancies
+job_id: teaching-vacancies-hr-administrator-76734f7c-3279-40cc-a668-2ae6ecd2f9a1
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: HR Administrator
+company: Sheffield Park Academy
+location: Sheffield
+source: Teaching Vacancies
+job_id: teaching-vacancies-hr-administrator-7d07ee7c-6b3a-4b19-8f2c-e934b785b4ec
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: HR People Administrator - Fixed Term
+company: Astrea Academy Trust
+location: Sheffield
+source: Teaching Vacancies
+job_id: teaching-vacancies-hr-people-administrator-fixed-term
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Office Administrator
+company: Birley Primary Academy
+location: Sheffield
+source: Teaching Vacancies
+job_id: teaching-vacancies-office-administrator-birley-primary-academy
 reason: Separate employment market.
 ---
 
@@ -505,5 +589,29 @@ company: The Rotherham NHS Foundation Trust
 location: Rotherham, S60 2ud
 source: NHS Jobs
 job_id: nhs-5800108
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: School Administrator
+company: Whiston Worrygoose Junior and Infant School
+location: Rotherham
+source: Teaching Vacancies
+job_id: teaching-vacancies-school-administrator-whiston-worrygoose-junior-and-infant-school
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: SEND Administrator
+company: Aston Academy
+location: Sheffield
+source: Teaching Vacancies
+job_id: teaching-vacancies-send-administrator-aa7fd2ca-797a-49b8-881c-a28b286209de
 reason: Separate employment market.
 ---

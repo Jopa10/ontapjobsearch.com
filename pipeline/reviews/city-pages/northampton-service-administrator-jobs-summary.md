@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 6
-- automatic review: 25
+- automatic review: 26
 - automatic exclude: 0
 - effective include: 6
-- effective review: 25
+- effective review: 26
 - effective exclude: 0
 
 ## INCLUDE (6)
@@ -65,10 +65,10 @@ action:
 decision: include
 automatic_decision: include
 title: Receptionist
-company: Northamptonshire Healthcare Foundation Trust
-location: Northampton, NN1 5DG
+company: Brook Medical Centre
+location: Northampton, NN3 5EN
 source: NHS Jobs
-job_id: nhs-5793936
+job_id: nhs-5817288
 reason: Exact approved Northampton workplace.
 ---
 
@@ -96,7 +96,7 @@ job_id: teaching-vacancies-send-administrator-moulton-primary-school-northampton
 reason: Exact approved Northampton workplace.
 ---
 
-## REVIEW (25)
+## REVIEW (26)
 
 ---
 action: 
@@ -143,6 +143,18 @@ company: Office Angels - Agency - Permanent
 location: Wellingborough
 source: JobG8
 job_id: jobg8-2699614
+reason: No exact Northampton workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrator
+company: Isham Church of England Primary School
+location: Kettering
+source: Teaching Vacancies
+job_id: teaching-vacancies-administrator-isham-church-of-england-primary-school
 reason: No exact Northampton workplace matched; local geographic review is required.
 ---
 

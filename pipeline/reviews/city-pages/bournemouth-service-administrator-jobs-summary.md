@@ -4,7 +4,7 @@
 - Live route: `/bournemouth/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 4
+- Effective included jobs: 5
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 4
+- automatic include: 5
 - automatic review: 29
 - automatic exclude: 0
-- effective include: 4
+- effective include: 5
 - effective review: 29
 - effective exclude: 0
 
-## INCLUDE (4)
+## INCLUDE (5)
 
 ---
 action: 
@@ -52,11 +52,11 @@ reason: Exact approved Bournemouth workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Receptionist
-company: Southbourne Surgery
-location: Bournemouth, BH6 5BF
+title: CAMHS Team Administrator
+company: Dorset HealthCare University NHS Foundation Trust
+location: Bournemouth, BH1 4LB
 source: NHS Jobs
-job_id: nhs-5800173
+job_id: nhs-5816376
 reason: Exact approved Bournemouth workplace.
 ---
 
@@ -64,11 +64,23 @@ reason: Exact approved Bournemouth workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Team Administrator
-company: Dorset HealthCare University NHS Foundation Trust
-location: Bournemouth, BH1 4LB
+title: Receptionist
+company: Oak Academy
+location: Bournemouth
+source: Teaching Vacancies
+job_id: teaching-vacancies-receptionist-oak-academy
+reason: Exact approved Bournemouth workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Receptionist
+company: Southbourne Surgery
+location: Bournemouth, BH6 5BF
 source: NHS Jobs
-job_id: nhs-5793731
+job_id: nhs-5800173
 reason: Exact approved Bournemouth workplace.
 ---
 
@@ -191,6 +203,18 @@ company: Rubicon Recruitment - Agency - Permanent
 location: Dorset
 source: JobG8
 job_id: jobg8-2739795
+reason: No exact Bournemouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Clinical Administrator
+company: The Bridges Medical Practice
+location: Weymouth, DT4 7DW
+source: NHS Jobs
+job_id: nhs-5818667
 reason: No exact Bournemouth workplace matched; local geographic review is required.
 ---
 
@@ -323,18 +347,6 @@ company: Longspee Academy
 location: Poole
 source: Teaching Vacancies
 job_id: teaching-vacancies-office-administrator-longspee-academy-poole-dorset
-reason: No exact Bournemouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Patient Safety Administrator
-company: Dorset HealthCare University NHS Foundation Trust
-location: Poole, BH17 0RL
-source: NHS Jobs
-job_id: nhs-5806606
 reason: No exact Bournemouth workplace matched; local geographic review is required.
 ---
 

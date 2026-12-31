@@ -4,7 +4,7 @@
 - Live route: `/sheffield/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 20
+- Effective included jobs: 26
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 20
+- automatic include: 26
 - automatic review: 10
-- automatic exclude: 10
-- effective include: 20
+- automatic exclude: 13
+- effective include: 26
 - effective review: 10
-- effective exclude: 10
+- effective exclude: 13
 
-## INCLUDE (20)
+## INCLUDE (26)
 
 ---
 action: 
@@ -136,6 +136,18 @@ reason: Approved Sheffield catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Clerical Officer/Receptionist
+company: Sheffield Teaching Hospitals NHS Foundation Trust
+location: Sheffield, S5 7AU
+source: NHS Jobs
+job_id: nhs-5815277
+reason: Approved Sheffield catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Credit Controller
 company: B. Braun Medical Limited - Agency - Permanent
 location: Sheffield
@@ -153,6 +165,54 @@ company: CRA Consulting - Agency - Permanent
 location: Sheffield
 source: JobG8
 job_id: jobg8-2638993
+reason: Approved Sheffield catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: HR Administrator
+company: Chorus Education Trust
+location: Sheffield
+source: Teaching Vacancies
+job_id: teaching-vacancies-hr-administrator-76734f7c-3279-40cc-a668-2ae6ecd2f9a1
+reason: Approved Sheffield catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: HR Administrator
+company: Sheffield Park Academy
+location: Sheffield
+source: Teaching Vacancies
+job_id: teaching-vacancies-hr-administrator-7d07ee7c-6b3a-4b19-8f2c-e934b785b4ec
+reason: Approved Sheffield catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: HR People Administrator - Fixed Term
+company: Astrea Academy Trust
+location: Sheffield
+source: Teaching Vacancies
+job_id: teaching-vacancies-hr-people-administrator-fixed-term
+reason: Approved Sheffield catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Office Administrator
+company: Birley Primary Academy
+location: Sheffield
+source: Teaching Vacancies
+job_id: teaching-vacancies-office-administrator-birley-primary-academy
 reason: Approved Sheffield catchment.
 ---
 
@@ -261,6 +321,18 @@ company: Sheffield Park Academy
 location: Sheffield
 source: Teaching Vacancies
 job_id: teaching-vacancies-receptionist-administrator-679cebdf-3983-4e98-9e3a-07a18c3f430a
+reason: Approved Sheffield catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: SEND Administrator
+company: Aston Academy
+location: Sheffield
+source: Teaching Vacancies
+job_id: teaching-vacancies-send-administrator-aa7fd2ca-797a-49b8-881c-a28b286209de
 reason: Approved Sheffield catchment.
 ---
 
@@ -386,7 +458,7 @@ job_id: jobg8-2747906
 reason: No approved Sheffield catchment rule matched; local review required.
 ---
 
-## EXCLUDE (10)
+## EXCLUDE (13)
 
 ---
 action: 
@@ -452,6 +524,30 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: GP Practice Receptionist
+company: York Road Surgery
+location: Rotherham, S65 1PW
+source: NHS Jobs
+job_id: nhs-5817560
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: PA/HR and Exams Officer(8154)
+company: St Wilfrid's Academy, Doncaster
+location: Doncaster
+source: Teaching Vacancies
+job_id: teaching-vacancies-pa-hr-and-exams-officer-8154
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Part Time Payroll Administrator
 company: Elevation Recruitment Group - Agency - Permanent
 location: Rotherham
@@ -505,5 +601,17 @@ company: The Rotherham NHS Foundation Trust
 location: Rotherham, S60 2ud
 source: NHS Jobs
 job_id: nhs-5800108
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: School Administrator
+company: Whiston Worrygoose Junior and Infant School
+location: Rotherham
+source: Teaching Vacancies
+job_id: teaching-vacancies-school-administrator-whiston-worrygoose-junior-and-infant-school
 reason: Separate employment market.
 ---

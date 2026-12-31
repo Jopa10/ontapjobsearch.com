@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 2
-- automatic review: 64
+- automatic review: 65
 - automatic exclude: 23
 - effective include: 2
-- effective review: 64
+- effective review: 65
 - effective exclude: 23
 
 ## INCLUDE (2)
@@ -48,7 +48,7 @@ job_id: nhs-5744526
 reason: Exact approved Dartford workplace.
 ---
 
-## REVIEW (64)
+## REVIEW (65)
 
 ---
 action: 
@@ -671,6 +671,18 @@ company: Reed - Agency - Permanent
 location: Kent
 source: JobG8
 job_id: jobg8-2735689
+reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Receptionist & Administrator
+company: Northfleet School for Girls
+location: Gravesend
+source: Teaching Vacancies
+job_id: teaching-vacancies-receptionist-administrator-northfleet-school-for-girls
 reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
 ---
 

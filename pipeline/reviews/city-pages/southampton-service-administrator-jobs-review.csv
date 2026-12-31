@@ -16,6 +16,7 @@ review,jobg8-2694264,Accounts Assistant,CMA Recruitment Group - Agency - Permane
 review,jobg8-2721626,Accounts Assistant,The Niche Partnership - Agency - Permanent,Hampshire,JobG8,review,review,Broad location; review before city inclusion.,hampshire,southampton-service-administrator-jobs
 review,jobg8-2688500,Accounts Payable Clerk,Michael Page Finance - Agency - Permanent,Hampshire,JobG8,review,review,Broad location; review before city inclusion.,hampshire,southampton-service-administrator-jobs
 review,jobg8-2722837,Accounts Senior,TPF Recruitment - Agency - Permanent,Waterlooville,JobG8,review,review,No approved Southampton catchment rule matched; local review required.,fallback,southampton-service-administrator-jobs
+review,teaching-vacancies-admin-assistant-bordon-infant-school,Admin Assistant,Bordon Infant School,Bordon,Teaching Vacancies,review,review,No approved Southampton catchment rule matched; local review required.,fallback,southampton-service-administrator-jobs
 review,jobg8-2685422,Assistant Accountant,Sheridan Maine - Agency - Permanent,Hampshire,JobG8,review,review,Broad location; review before city inclusion.,hampshire,southampton-service-administrator-jobs
 review,jobg8-2688010,Assistant Accountant,The Niche Partnership - Agency - Permanent,Hampshire,JobG8,review,review,Broad location; review before city inclusion.,hampshire,southampton-service-administrator-jobs
 review,jobg8-2716673,Bookkeeper,Reed - Agency - Permanent,Hampshire,JobG8,review,review,Broad location; review before city inclusion.,hampshire,southampton-service-administrator-jobs
@@ -59,6 +60,7 @@ exclude,nhs-5778031,Admin Assistant - Bank - Care Home,Barchester Healthcare,"Wi
 exclude,nhs-5778812,Admin Assistant - Care Home,Barchester Healthcare,"Fareham, PO14 2NF",NHS Jobs,exclude,exclude,Separate employment market.,fareham,southampton-service-administrator-jobs
 exclude,nhs-5787196,Administrator,Inclusion,"Aldershot, GU11 3HU",NHS Jobs,exclude,exclude,Separate employment market.,aldershot,southampton-service-administrator-jobs
 exclude,jobg8-2639324,Bookkeeper,CMA Recruitment Group - Agency - Permanent,Portsmouth,JobG8,exclude,exclude,Separate employment market.,portsmouth,southampton-service-administrator-jobs
+exclude,nhs-5815211,Care Home Administrator,Barchester Healthcare,"Winchester, SO21 2RT",NHS Jobs,exclude,exclude,Separate employment market.,winchester,southampton-service-administrator-jobs
 exclude,jobg8-2661770,Entry Level Accounts with AAT study Support,Source4 Personnel Solutions - Agency - Permanent,Farnborough,JobG8,exclude,exclude,Separate employment market.,farnborough,southampton-service-administrator-jobs
 exclude,teaching-vacancies-examinations-officer-brighton-hill-community-school,Examinations Officer,Brighton Hill Community School,Basingstoke,Teaching Vacancies,exclude,exclude,Separate employment market.,basingstoke,southampton-service-administrator-jobs
 exclude,jobg8-2644404,Marketing Executive,Reality HR - Agency - Permanent,Basingstoke,JobG8,exclude,exclude,Separate employment market.,basingstoke,southampton-service-administrator-jobs

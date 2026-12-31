@@ -196,11 +196,11 @@ reason: Approved conservative Liverpool launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Receptionist and Administrator
-company: GP Practice Riverside
-location: Liverpool, L8 6QP, Liverpool, L7 6HD
+title: Receptionist/Administrator
+company: SSP Health
+location: Liverpool, L21 1HP
 source: NHS Jobs
-job_id: nhs-5790008
+job_id: nhs-5815444
 reason: Approved conservative Liverpool launch catchment.
 ---
 

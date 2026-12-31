@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 4
-- automatic review: 30
+- automatic review: 31
 - automatic exclude: 0
 - effective include: 4
-- effective review: 30
+- effective review: 31
 - effective exclude: 0
 
 ## INCLUDE (4)
@@ -72,7 +72,7 @@ job_id: teaching-vacancies-learning-support-administrator-city-college-plymouth
 reason: Exact approved Plymouth workplace.
 ---
 
-## REVIEW (30)
+## REVIEW (31)
 
 ---
 action: 
@@ -167,6 +167,18 @@ company: Trial Balance Consulting - Agency - Permanent
 location: Devon
 source: JobG8
 job_id: jobg8-2749780
+reason: No exact Plymouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrative Assistant
+company: Dawlish College
+location: Dawlish
+source: Teaching Vacancies
+job_id: teaching-vacancies-administrative-assistant-dawlish-college
 reason: No exact Plymouth workplace matched; local geographic review is required.
 ---
 

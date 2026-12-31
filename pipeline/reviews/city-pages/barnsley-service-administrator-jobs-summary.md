@@ -17,10 +17,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 ## Counts
 - automatic include: 0
 - automatic review: 10
-- automatic exclude: 30
+- automatic exclude: 39
 - effective include: 0
 - effective review: 10
-- effective exclude: 30
+- effective exclude: 39
 
 ## INCLUDE (0)
 
@@ -146,7 +146,7 @@ job_id: jobg8-2747906
 reason: No approved Barnsley catchment rule matched; local review required.
 ---
 
-## EXCLUDE (30)
+## EXCLUDE (39)
 
 ---
 action: 
@@ -308,6 +308,18 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Clerical Officer/Receptionist
+company: Sheffield Teaching Hospitals NHS Foundation Trust
+location: Sheffield, S5 7AU
+source: NHS Jobs
+job_id: nhs-5815277
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Commercial Property Paralegal
 company: CRA Consulting - Agency - Permanent
 location: Doncaster
@@ -337,6 +349,78 @@ company: CRA Consulting - Agency - Permanent
 location: Sheffield
 source: JobG8
 job_id: jobg8-2638993
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: GP Practice Receptionist
+company: York Road Surgery
+location: Rotherham, S65 1PW
+source: NHS Jobs
+job_id: nhs-5817560
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: HR Administrator
+company: Chorus Education Trust
+location: Sheffield
+source: Teaching Vacancies
+job_id: teaching-vacancies-hr-administrator-76734f7c-3279-40cc-a668-2ae6ecd2f9a1
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: HR Administrator
+company: Sheffield Park Academy
+location: Sheffield
+source: Teaching Vacancies
+job_id: teaching-vacancies-hr-administrator-7d07ee7c-6b3a-4b19-8f2c-e934b785b4ec
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: HR People Administrator - Fixed Term
+company: Astrea Academy Trust
+location: Sheffield
+source: Teaching Vacancies
+job_id: teaching-vacancies-hr-people-administrator-fixed-term
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Office Administrator
+company: Birley Primary Academy
+location: Sheffield
+source: Teaching Vacancies
+job_id: teaching-vacancies-office-administrator-birley-primary-academy
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: PA/HR and Exams Officer(8154)
+company: St Wilfrid's Academy, Doncaster
+location: Doncaster
+source: Teaching Vacancies
+job_id: teaching-vacancies-pa-hr-and-exams-officer-8154
 reason: Separate employment market.
 ---
 
@@ -505,5 +589,29 @@ company: The Rotherham NHS Foundation Trust
 location: Rotherham, S60 2ud
 source: NHS Jobs
 job_id: nhs-5800108
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: School Administrator
+company: Whiston Worrygoose Junior and Infant School
+location: Rotherham
+source: Teaching Vacancies
+job_id: teaching-vacancies-school-administrator-whiston-worrygoose-junior-and-infant-school
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: SEND Administrator
+company: Aston Academy
+location: Sheffield
+source: Teaching Vacancies
+job_id: teaching-vacancies-send-administrator-aa7fd2ca-797a-49b8-881c-a28b286209de
 reason: Separate employment market.
 ---

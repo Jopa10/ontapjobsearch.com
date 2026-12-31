@@ -4,7 +4,7 @@
 - Live route: `/huddersfield/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 6
+- Effective included jobs: 7
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 6
-- automatic review: 32
-- automatic exclude: 76
-- effective include: 6
-- effective review: 32
-- effective exclude: 76
+- automatic include: 7
+- automatic review: 33
+- automatic exclude: 86
+- effective include: 7
+- effective review: 33
+- effective exclude: 86
 
-## INCLUDE (6)
+## INCLUDE (7)
 
 ---
 action: 
@@ -45,6 +45,18 @@ company: RG Consultancy Ltd - Agency - Permanent
 location: Huddersfield
 source: JobG8
 job_id: jobg8-2740725
+reason: Approved Huddersfield catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Business Support Officer
+company: All Saints Catholic College
+location: Huddersfield
+source: Teaching Vacancies
+job_id: teaching-vacancies-business-support-officer-730515fe-0008-4a73-995a-3143228a533f
 reason: Approved Huddersfield catchment.
 ---
 
@@ -96,7 +108,7 @@ job_id: nhs-5782055
 reason: Approved Huddersfield catchment.
 ---
 
-## REVIEW (32)
+## REVIEW (33)
 
 ---
 action: 
@@ -390,6 +402,18 @@ reason: No approved Huddersfield catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
+title: Operations Administrator
+company: Great Heights Academy Trust
+location: Elland
+source: Teaching Vacancies
+job_id: teaching-vacancies-operations-administrator-great-heights-academy-trust
+reason: No approved Huddersfield catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: paralegal
 company: Kingsgate Recruitment Ltd - Agency - Permanent
 location: Yorkshire
@@ -482,7 +506,7 @@ job_id: jobg8-2740400
 reason: No approved Huddersfield catchment rule matched; local review required.
 ---
 
-## EXCLUDE (76)
+## EXCLUDE (86)
 
 ---
 action: 
@@ -560,6 +584,18 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Admin Assistant
+company: Thornhill Community Academy, A Share Academy
+location: Dewsbury
+source: Teaching Vacancies
+job_id: teaching-vacancies-admin-assistant-thornhill-community-academy-a-share-academy-dewsbury
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Administration Assistant
 company: Horbury Academy
 location: Wakefield
@@ -573,10 +609,46 @@ action:
 decision: exclude
 automatic_decision: exclude
 title: Administration Assistant
+company: Manor Wood Primary School
+location: Leeds
+source: Teaching Vacancies
+job_id: teaching-vacancies-administration-assistant-manor-wood-primary-school
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Administration Assistant
 company: South West Yorkshire Partnership NHS Trust
 location: Dewsbury, WF13 4AD
 source: NHS Jobs
 job_id: nhs-5800586
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Administrative Assistant
+company: Bruntcliffe Academy
+location: Leeds
+source: Teaching Vacancies
+job_id: teaching-vacancies-administrative-assistant-bruntcliffe-academy
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Administrative Assistant
+company: Middleton Primary School
+location: Leeds
+source: Teaching Vacancies
+job_id: teaching-vacancies-administrative-assistant-middleton-primary-school
 reason: Separate employment market.
 ---
 
@@ -601,6 +673,18 @@ company: Meanwood Group Practice
 location: Leeds, LS6 4JN
 source: NHS Jobs
 job_id: nhs-5806246
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Administrator/ Receptionist
+company: New Otley Road Medical Practice - Hillside Bridge
+location: Bradford, BD3 0BS, BRADFORD, BD8 9DW
+source: NHS Jobs
+job_id: nhs-5816140
 reason: Separate employment market.
 ---
 
@@ -685,6 +769,18 @@ company: Conexus Healthcare CIC
 location: Wakefield, WF2 7PJ
 source: NHS Jobs
 job_id: nhs-5808103
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Business Support Officer
+company: Eden Boys' Leadership Academy, Bradford
+location: Bradford
+source: Teaching Vacancies
+job_id: teaching-vacancies-business-support-officer-eden-boys-leadership-academy-bradford
 reason: Separate employment market.
 ---
 
@@ -1280,6 +1376,42 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Receptionist
+company: Heart of Yorkshire Education Group
+location: Wakefield
+source: Teaching Vacancies
+job_id: teaching-vacancies-receptionist-heart-of-yorkshire-education-group
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Receptionist
+company: Leeds City Academy
+location: Leeds
+source: Teaching Vacancies
+job_id: teaching-vacancies-receptionist-leeds-city-academy
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Receptionist
+company: The Halifax Academy
+location: Halifax
+source: Teaching Vacancies
+job_id: teaching-vacancies-receptionist-the-halifax-academy
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Receptionist & Administration Support
 company: Leeds Mathematics School
 location: Leeds
@@ -1333,6 +1465,18 @@ company: The Bridge Project - Agency - Permanent
 location: Bradford
 source: JobG8
 job_id: jobg8-2749735
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: School Administrator
+company: West Vale Academy
+location: Halifax
+source: Teaching Vacancies
+job_id: teaching-vacancies-school-administrator-west-vale-academy
 reason: Separate employment market.
 ---
 

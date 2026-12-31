@@ -17,10 +17,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 ## Counts
 - automatic include: 17
 - automatic review: 6
-- automatic exclude: 13
+- automatic exclude: 15
 - effective include: 17
 - effective review: 6
-- effective exclude: 13
+- effective exclude: 15
 
 ## INCLUDE (17)
 
@@ -302,7 +302,7 @@ job_id: jobg8-2718269
 reason: No approved Cambridge catchment rule matched; local review required.
 ---
 
-## EXCLUDE (13)
+## EXCLUDE (15)
 
 ---
 action: 
@@ -440,11 +440,35 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Medical Receptionist/ Administrator
+company: Dr Laliwala and Partners
+location: Peterborough, PE1 4FS
+source: NHS Jobs
+job_id: nhs-5818541
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Quality & Training Co-Ordinator
 company: Diligenta - Agency - Permanent
 location: Peterborough
 source: JobG8
 job_id: jobg8-2721231
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Receptionist
+company: Greater Peterborough UTC
+location: Peterborough
+source: Teaching Vacancies
+job_id: teaching-vacancies-receptionist-greater-peterborough-utc
 reason: Separate employment market.
 ---
 

@@ -198,11 +198,11 @@ reason: No exact Wigston workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Finance Assistant
-company: WQE and Regent College Group
+title: Graduate Marketing Executive
+company: Step - Agency - Permanent
 location: Leicester
-source: Teaching Vacancies
-job_id: teaching-vacancies-finance-assistant-wqe-and-regent-college-group
+source: JobG8
+job_id: jobg8-2653807
 reason: No exact Wigston workplace matched; local geographic review is required.
 ---
 
@@ -210,11 +210,11 @@ reason: No exact Wigston workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Graduate Marketing Executive
-company: Step - Agency - Permanent
+title: HR Administrator
+company: Life Multi Academy Trust
 location: Leicester
-source: JobG8
-job_id: jobg8-2653807
+source: Teaching Vacancies
+job_id: teaching-vacancies-hr-administrator-life-multi-academy-trust-leicester-not-recorded
 reason: No exact Wigston workplace matched; local geographic review is required.
 ---
 

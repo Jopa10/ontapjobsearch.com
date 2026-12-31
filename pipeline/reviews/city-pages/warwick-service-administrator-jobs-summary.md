@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 4
-- automatic review: 39
+- automatic review: 43
 - automatic exclude: 0
 - effective include: 4
-- effective review: 39
+- effective review: 43
 - effective exclude: 0
 
 ## INCLUDE (4)
@@ -72,7 +72,7 @@ job_id: jobg8-2748637
 reason: Exact approved Warwick workplace.
 ---
 
-## REVIEW (39)
+## REVIEW (43)
 
 ---
 action: 
@@ -294,6 +294,18 @@ reason: No exact Warwick workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Care Home Administrator
+company: Avery Healthcare Group Ltd.
+location: Rugby, CV21 3FE
+source: NHS Jobs
+job_id: nhs-5816950
+reason: No exact Warwick workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Clerical Assistant
 company: South Warwickshire University NHS Foundation Trust
 location: Rugby, CV21 3SR
@@ -330,18 +342,6 @@ reason: No exact Warwick workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: ED Receptionist
-company: George Eliot Hospital NHS Trust
-location: Nuneaton, CV10 7DJ
-source: NHS Jobs
-job_id: nhs-5811609
-reason: No exact Warwick workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Jaguar Land Rover Service Advisor
 company: Sytner Group - Agency - Permanent
 location: Warwickshire
@@ -359,6 +359,54 @@ company: Rother House Medical Centre
 location: Stratford-upon-avon, CV37 6PP
 source: NHS Jobs
 job_id: nhs-5789490
+reason: No exact Warwick workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Office Administrator
+company: St Anthony's Catholic Primary Academy
+location: Leamington Spa
+source: Teaching Vacancies
+job_id: teaching-vacancies-office-administrator-st-anthony-s-catholic-primary-academy-leamington-spa-warwickshire
+reason: No exact Warwick workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Office Administrator
+company: St Joseph's Catholic Primary Academy
+location: Leamington Spa
+source: Teaching Vacancies
+job_id: teaching-vacancies-office-administrator-st-joseph-s-catholic-primary-academy-leamington-spa-warwickshire
+reason: No exact Warwick workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Office Administrator
+company: Tudor Grange Primary Academy Meon Vale
+location: Stratford-upon-Avon
+source: Teaching Vacancies
+job_id: teaching-vacancies-office-administrator-tudor-grange-primary-academy-meon-vale-stratford-upon-avon
+reason: No exact Warwick workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: PA to Principal (Fixed Term)
+company: Nuneaton Academy
+location: Nuneaton
+source: Teaching Vacancies
+job_id: teaching-vacancies-pa-to-principal-fixed-term
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 

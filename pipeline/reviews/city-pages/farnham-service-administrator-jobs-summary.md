@@ -210,18 +210,6 @@ reason: No exact Farnham workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Administrator/Receptionist
-company: Springfield Surgery
-location: Godalming, GU8 6EG
-source: NHS Jobs
-job_id: nhs-5781983
-reason: No exact Farnham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Apprentice - Finance
 company: Reed - Agency - Permanent
 location: Egham
@@ -1067,6 +1055,18 @@ company: St David's Family Practice
 location: Staines, TW19 7HE
 source: NHS Jobs
 job_id: nhs-5730660
+reason: No exact Farnham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Receptionist
+company: St Dominic's School
+location: Godalming
+source: Teaching Vacancies
+job_id: teaching-vacancies-receptionist-st-dominic-s-school
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 

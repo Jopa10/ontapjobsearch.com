@@ -4,7 +4,7 @@
 - Live route: `/york/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 9
+- Effective included jobs: 11
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 9
+- automatic include: 11
 - automatic review: 14
 - automatic exclude: 24
-- effective include: 9
+- effective include: 11
 - effective review: 14
 - effective exclude: 24
 
-## INCLUDE (9)
+## INCLUDE (11)
 
 ---
 action: 
@@ -76,6 +76,18 @@ reason: Approved York catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Care Home Administrator
+company: Barchester Healthcare
+location: York, YO10 3SJ
+source: NHS Jobs
+job_id: nhs-5816959
+reason: Approved York catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Conveyancing Assistant
 company: Clayton Legal - Agency - Permanent
 location: York
@@ -117,6 +129,18 @@ company: Haxby Road Primary Academy
 location: York
 source: Teaching Vacancies
 job_id: teaching-vacancies-receptionist-administrator-1da4461d-18d1-455d-a44a-b4ef88539c08
+reason: Approved York catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Receptionist Bank Care Home
+company: Barchester Healthcare
+location: York, YO30 5PD
+source: NHS Jobs
+job_id: nhs-5818184
 reason: Approved York catchment.
 ---
 

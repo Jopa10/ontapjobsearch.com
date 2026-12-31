@@ -4,7 +4,7 @@
 - Live route: `/manchester/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 46
+- Effective included jobs: 47
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 46
+- automatic include: 47
 - automatic review: 29
 - automatic exclude: 2
-- effective include: 46
+- effective include: 47
 - effective review: 29
 - effective exclude: 2
 
-## INCLUDE (46)
+## INCLUDE (47)
 
 ---
 action: 
@@ -525,6 +525,18 @@ company: Eastlands Medical Practice
 location: Manchester, M11 4EJ
 source: NHS Jobs
 job_id: nhs-5813395
+reason: Approved conservative Manchester launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Receptionist/Administrator
+company: Woodside Medical Centre
+location: Manchester, M24 5QL
+source: NHS Jobs
+job_id: nhs-5818578
 reason: Approved conservative Manchester launch catchment.
 ---
 

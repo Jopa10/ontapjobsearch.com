@@ -4,8 +4,8 @@
 - Live route: `/halifax/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 4
-- Threshold currently met: no
+- Effective included jobs: 6
+- Threshold currently met: yes
 
 ## How to review
 Edit only the `action:` line inside a job block.
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 4
-- automatic review: 29
-- automatic exclude: 81
-- effective include: 4
-- effective review: 29
-- effective exclude: 81
+- automatic include: 6
+- automatic review: 30
+- automatic exclude: 90
+- effective include: 6
+- effective review: 30
+- effective exclude: 90
 
-## INCLUDE (4)
+## INCLUDE (6)
 
 ---
 action: 
@@ -72,7 +72,31 @@ job_id: jobg8-2641712
 reason: Exact approved Halifax workplace.
 ---
 
-## REVIEW (29)
+---
+action: 
+decision: include
+automatic_decision: include
+title: Receptionist
+company: The Halifax Academy
+location: Halifax
+source: Teaching Vacancies
+job_id: teaching-vacancies-receptionist-the-halifax-academy
+reason: Exact approved Halifax workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: School Administrator
+company: West Vale Academy
+location: Halifax
+source: Teaching Vacancies
+job_id: teaching-vacancies-school-administrator-west-vale-academy
+reason: Exact approved Halifax workplace.
+---
+
+## REVIEW (30)
 
 ---
 action: 
@@ -342,6 +366,18 @@ reason: No approved Halifax employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
+title: Operations Administrator
+company: Great Heights Academy Trust
+location: Elland
+source: Teaching Vacancies
+job_id: teaching-vacancies-operations-administrator-great-heights-academy-trust
+reason: No approved Halifax employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: paralegal
 company: Kingsgate Recruitment Ltd - Agency - Permanent
 location: Yorkshire
@@ -422,7 +458,7 @@ job_id: jobg8-2740400
 reason: No approved Halifax employment-market rule matched the stated location; local geographic review is required.
 ---
 
-## EXCLUDE (81)
+## EXCLUDE (90)
 
 ---
 action: 
@@ -524,6 +560,18 @@ reason: The stated workplace belongs outside the approved Halifax employment mar
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Admin Assistant
+company: Thornhill Community Academy, A Share Academy
+location: Dewsbury
+source: Teaching Vacancies
+job_id: teaching-vacancies-admin-assistant-thornhill-community-academy-a-share-academy-dewsbury
+reason: The stated workplace belongs outside the approved Halifax employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Administration Assistant
 company: Horbury Academy
 location: Wakefield
@@ -537,10 +585,46 @@ action:
 decision: exclude
 automatic_decision: exclude
 title: Administration Assistant
+company: Manor Wood Primary School
+location: Leeds
+source: Teaching Vacancies
+job_id: teaching-vacancies-administration-assistant-manor-wood-primary-school
+reason: The stated workplace belongs outside the approved Halifax employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Administration Assistant
 company: South West Yorkshire Partnership NHS Trust
 location: Dewsbury, WF13 4AD
 source: NHS Jobs
 job_id: nhs-5800586
+reason: The stated workplace belongs outside the approved Halifax employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Administrative Assistant
+company: Bruntcliffe Academy
+location: Leeds
+source: Teaching Vacancies
+job_id: teaching-vacancies-administrative-assistant-bruntcliffe-academy
+reason: The stated workplace belongs outside the approved Halifax employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Administrative Assistant
+company: Middleton Primary School
+location: Leeds
+source: Teaching Vacancies
+job_id: teaching-vacancies-administrative-assistant-middleton-primary-school
 reason: The stated workplace belongs outside the approved Halifax employment market.
 ---
 
@@ -565,6 +649,18 @@ company: Meanwood Group Practice
 location: Leeds, LS6 4JN
 source: NHS Jobs
 job_id: nhs-5806246
+reason: The stated workplace belongs outside the approved Halifax employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Administrator/ Receptionist
+company: New Otley Road Medical Practice - Hillside Bridge
+location: Bradford, BD3 0BS, BRADFORD, BD8 9DW
+source: NHS Jobs
+job_id: nhs-5816140
 reason: The stated workplace belongs outside the approved Halifax employment market.
 ---
 
@@ -645,10 +741,34 @@ action:
 decision: exclude
 automatic_decision: exclude
 title: Business Support Officer
+company: All Saints Catholic College
+location: Huddersfield
+source: Teaching Vacancies
+job_id: teaching-vacancies-business-support-officer-730515fe-0008-4a73-995a-3143228a533f
+reason: The stated workplace belongs outside the approved Halifax employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Business Support Officer
 company: Conexus Healthcare CIC
 location: Wakefield, WF2 7PJ
 source: NHS Jobs
 job_id: nhs-5808103
+reason: The stated workplace belongs outside the approved Halifax employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Business Support Officer
+company: Eden Boys' Leadership Academy, Bradford
+location: Bradford
+source: Teaching Vacancies
+job_id: teaching-vacancies-business-support-officer-eden-boys-leadership-academy-bradford
 reason: The stated workplace belongs outside the approved Halifax employment market.
 ---
 
@@ -1249,6 +1369,30 @@ company: Affinity Care
 location: Bradford, BD12 9NG, Bradford, BD14 6ES
 source: NHS Jobs
 job_id: nhs-5802738
+reason: The stated workplace belongs outside the approved Halifax employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Receptionist
+company: Heart of Yorkshire Education Group
+location: Wakefield
+source: Teaching Vacancies
+job_id: teaching-vacancies-receptionist-heart-of-yorkshire-education-group
+reason: The stated workplace belongs outside the approved Halifax employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Receptionist
+company: Leeds City Academy
+location: Leeds
+source: Teaching Vacancies
+job_id: teaching-vacancies-receptionist-leeds-city-academy
 reason: The stated workplace belongs outside the approved Halifax employment market.
 ---
 

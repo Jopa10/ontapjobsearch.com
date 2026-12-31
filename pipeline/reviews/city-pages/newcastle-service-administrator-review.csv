@@ -1,4 +1,5 @@
 decision,job_id,title,company,location,source,automatic_decision,effective_decision,reason,matched_rule,city_key
+include,teaching-vacancies-administrative-assistant-level-3-attendance,Administrative Assistant Level 3 (Attendance),Gosforth Academy,Newcastle-upon-Tyne,Teaching Vacancies,include,include,Approved Newcastle catchment.,newcastle,newcastle-service-administrator
 include,jobg8-2737896,Audit & Accounts Assistant,Reed - Agency - Permanent,Newcastle,JobG8,include,include,Approved Newcastle catchment.,newcastle,newcastle-service-administrator
 include,jobg8-2742305,Care Coordinator,Loomer Medical Ltd - Agency - Permanent,Newcastle,JobG8,include,include,Approved Newcastle catchment.,newcastle,newcastle-service-administrator
 include,jobg8-2740778,Client Administrator,IDEX Consulting Ltd - Agency - Permanent,Newcastle,JobG8,include,include,Approved Newcastle catchment.,newcastle,newcastle-service-administrator
@@ -13,7 +14,7 @@ review,jobg8-2652883,Accounts Payable Assistant,Michael Page Finance - Agency - 
 review,jobg8-2734158,Accounts Payable Assistant,Nigel Wright Group - Agency - Permanent,Northumberland,JobG8,review,review,No approved Newcastle catchment rule matched; local review required.,fallback,newcastle-service-administrator
 review,jobg8-2752244,Accounts Payable Assistant,Nigel Wright Group - Agency - Permanent,Tyne And Wear,JobG8,review,review,Broad location; review before city inclusion.,tyne and wear,newcastle-service-administrator
 review,jobg8-2746474,Accounts Payable Assistant,Norton Rose Fulbright LLP - Agency - Permanent,Tyne And Wear,JobG8,review,review,Broad location; review before city inclusion.,tyne and wear,newcastle-service-administrator
-review,nhs-5801214,Admin Assistant - Care Home,Barchester Healthcare,"Peterlee, SR8 5UP",NHS Jobs,review,review,No approved Newcastle catchment rule matched; local review required.,fallback,newcastle-service-administrator
+review,nhs-5816520,Administrator (Part Time),Practice Plus Group - Health in Justice,"Consett, DH8 6QY",NHS Jobs,review,review,No approved Newcastle catchment rule matched; local review required.,fallback,newcastle-service-administrator
 review,jobg8-2745749,Direct Marketing Executive,Executive Compass - Agency - Permanent,Tyne And Wear,JobG8,review,review,Broad location; review before city inclusion.,tyne and wear,newcastle-service-administrator
 review,jobg8-2731207,E-Commerce Executive,Sarah Minto Recruitment - Agency - Permanent,Tyne And Wear,JobG8,review,review,Broad location; review before city inclusion.,tyne and wear,newcastle-service-administrator
 review,jobg8-2709757,Finance Administrator,Robert Walters - Agency - Permanent,Tyne And Wear,JobG8,review,review,Broad location; review before city inclusion.,tyne and wear,newcastle-service-administrator

@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 3
-- automatic review: 85
+- automatic review: 86
 - automatic exclude: 0
 - effective include: 3
-- effective review: 85
+- effective review: 86
 - effective exclude: 0
 
 ## INCLUDE (3)
@@ -60,7 +60,7 @@ job_id: nhs-5772715
 reason: Exact approved Chelmsford workplace.
 ---
 
-## REVIEW (85)
+## REVIEW (86)
 
 ---
 action: 
@@ -191,6 +191,18 @@ company: Reed - Agency - Permanent
 location: Essex
 source: JobG8
 job_id: jobg8-2713760
+reason: No exact Chelmsford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administration Assistant
+company: Deneholm Primary School
+location: Grays
+source: Teaching Vacancies
+job_id: teaching-vacancies-administration-assistant-deneholm-primary-school
 reason: No exact Chelmsford workplace matched; local geographic review is required.
 ---
 

@@ -16,11 +16,11 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 13
-- automatic review: 41
-- automatic exclude: 13
+- automatic review: 42
+- automatic exclude: 14
 - effective include: 13
-- effective review: 41
-- effective exclude: 13
+- effective review: 42
+- effective exclude: 14
 
 ## INCLUDE (13)
 
@@ -180,7 +180,7 @@ job_id: nhs-5804252
 reason: Approved Southampton catchment.
 ---
 
-## REVIEW (41)
+## REVIEW (42)
 
 ---
 action: 
@@ -227,6 +227,18 @@ company: TPF Recruitment - Agency - Permanent
 location: Waterlooville
 source: JobG8
 job_id: jobg8-2722837
+reason: No approved Southampton catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Admin Assistant
+company: Bordon Infant School
+location: Bordon
+source: Teaching Vacancies
+job_id: teaching-vacancies-admin-assistant-bordon-infant-school
 reason: No approved Southampton catchment rule matched; local review required.
 ---
 
@@ -674,7 +686,7 @@ job_id: jobg8-2748711
 reason: Broad location; review before city inclusion.
 ---
 
-## EXCLUDE (13)
+## EXCLUDE (14)
 
 ---
 action: 
@@ -745,6 +757,18 @@ company: CMA Recruitment Group - Agency - Permanent
 location: Portsmouth
 source: JobG8
 job_id: jobg8-2639324
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Care Home Administrator
+company: Barchester Healthcare
+location: Winchester, SO21 2RT
+source: NHS Jobs
+job_id: nhs-5815211
 reason: Separate employment market.
 ---
 

@@ -175,10 +175,10 @@ action:
 decision: review
 automatic_decision: review
 title: Administration Assistant
-company: Springwell Alternative Academy Spalding
-location: Spalding
+company: Charles Read Academy
+location: Grantham
 source: Teaching Vacancies
-job_id: teaching-vacancies-administration-assistant-d4511382-bb55-43ca-bdf6-23c4ca5f1f62
+job_id: teaching-vacancies-administration-assistant-charles-read-academy
 reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
 ---
 

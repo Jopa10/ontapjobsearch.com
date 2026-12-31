@@ -16,11 +16,11 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 3
-- automatic review: 41
-- automatic exclude: 23
+- automatic review: 42
+- automatic exclude: 24
 - effective include: 3
-- effective review: 41
-- effective exclude: 23
+- effective review: 42
+- effective exclude: 24
 
 ## INCLUDE (3)
 
@@ -60,7 +60,7 @@ job_id: jobg8-2711668
 reason: Exact approved Fareham workplace.
 ---
 
-## REVIEW (41)
+## REVIEW (42)
 
 ---
 action: 
@@ -107,6 +107,18 @@ company: TPF Recruitment - Agency - Permanent
 location: Waterlooville
 source: JobG8
 job_id: jobg8-2722837
+reason: No approved Fareham employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Admin Assistant
+company: Bordon Infant School
+location: Bordon
+source: Teaching Vacancies
+job_id: teaching-vacancies-admin-assistant-bordon-infant-school
 reason: No approved Fareham employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -554,7 +566,7 @@ job_id: jobg8-2748711
 reason: The stated location is broader or less specific than the approved Fareham employment market and needs review.
 ---
 
-## EXCLUDE (23)
+## EXCLUDE (24)
 
 ---
 action: 
@@ -661,6 +673,18 @@ company: Hampshire and Isle of Wight Healthcare NHS Foundation Trust
 location: Southampton, SO18 6BT, Chandlers Ford, SO53 3LG
 source: NHS Jobs
 job_id: nhs-5800461
+reason: The stated workplace belongs outside the approved Fareham employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Care Home Administrator
+company: Barchester Healthcare
+location: Winchester, SO21 2RT
+source: NHS Jobs
+job_id: nhs-5815211
 reason: The stated workplace belongs outside the approved Fareham employment market.
 ---
 

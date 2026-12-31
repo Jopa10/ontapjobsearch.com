@@ -16,15 +16,15 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 0
-- automatic review: 86
+- automatic review: 87
 - automatic exclude: 0
 - effective include: 0
-- effective review: 86
+- effective review: 87
 - effective exclude: 0
 
 ## INCLUDE (0)
 
-## REVIEW (86)
+## REVIEW (87)
 
 ---
 action: 
@@ -174,18 +174,6 @@ reason: No exact Chester Le Street workplace matched; local geographic review is
 action: 
 decision: review
 automatic_decision: review
-title: Admin Assistant - Care Home
-company: Barchester Healthcare
-location: Peterlee, SR8 5UP
-source: NHS Jobs
-job_id: nhs-5801214
-reason: No exact Chester Le Street workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Admin Assistant / Receptionist
 company: County Durham & Darlington NHS Foundation Trust
 location: DURHAM, DH1 5TW
@@ -210,11 +198,35 @@ reason: No exact Chester Le Street workplace matched; local geographic review is
 action: 
 decision: review
 automatic_decision: review
+title: Administrative Assistant Level 3 (Attendance)
+company: Gosforth Academy
+location: Newcastle-upon-Tyne
+source: Teaching Vacancies
+job_id: teaching-vacancies-administrative-assistant-level-3-attendance
+reason: No exact Chester Le Street workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Administrator
 company: MTrec Recruitment - Agency - Permanent
 location: County Durham
 source: JobG8
 job_id: jobg8-2692508
+reason: No exact Chester Le Street workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrator (Part Time)
+company: Practice Plus Group - Health in Justice
+location: Consett, DH8 6QY
+source: NHS Jobs
+job_id: nhs-5816520
 reason: No exact Chester Le Street workplace matched; local geographic review is required.
 ---
 

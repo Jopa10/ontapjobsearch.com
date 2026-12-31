@@ -17,10 +17,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 ## Counts
 - automatic include: 2
 - automatic review: 45
-- automatic exclude: 30
+- automatic exclude: 31
 - effective include: 2
 - effective review: 45
-- effective exclude: 30
+- effective exclude: 31
 
 ## INCLUDE (2)
 
@@ -590,7 +590,7 @@ job_id: jobg8-2695444
 reason: The stated location is broader or less specific than the approved Horsham employment market and needs review.
 ---
 
-## EXCLUDE (30)
+## EXCLUDE (31)
 
 ---
 action: 
@@ -829,6 +829,18 @@ company: Reed - Agency - Permanent
 location: Worthing
 source: JobG8
 job_id: jobg8-2688006
+reason: The stated workplace belongs outside the approved Horsham employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: PA to Headteacher
+company: Bohunt School Worthing
+location: Worthing
+source: Teaching Vacancies
+job_id: teaching-vacancies-pa-to-headteacher-bohunt-school-worthing
 reason: The stated workplace belongs outside the approved Horsham employment market.
 ---
 

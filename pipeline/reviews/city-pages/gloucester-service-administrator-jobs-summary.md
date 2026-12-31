@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 3
-- automatic review: 28
+- automatic review: 29
 - automatic exclude: 0
 - effective include: 3
-- effective review: 28
+- effective review: 29
 - effective exclude: 0
 
 ## INCLUDE (3)
@@ -40,6 +40,18 @@ reason: Exact approved Gloucester workplace.
 action: 
 decision: include
 automatic_decision: include
+title: Administrator
+company: Gloucestershire Health and Care NHS Foundation Trust
+location: Gloucester, GL1 3NF
+source: NHS Jobs
+job_id: nhs-5815050
+reason: Exact approved Gloucester workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Finance Assistant - Excellent Opportunity!
 company: Anderson Recruitment Ltd - Agency - Permanent
 location: Gloucester
@@ -48,19 +60,7 @@ job_id: jobg8-2738582
 reason: Exact approved Gloucester workplace.
 ---
 
----
-action: 
-decision: include
-automatic_decision: include
-title: Medical Receptionist
-company: Aspen Medical Practice
-location: Gloucester, GL1 3PX, GLOUCESTER, GL4 4SH, GLOUCESTER, GL4 0SL
-source: NHS Jobs
-job_id: nhs-5806215
-reason: Exact approved Gloucester workplace.
----
-
-## REVIEW (28)
+## REVIEW (29)
 
 ---
 action: 
@@ -127,10 +127,10 @@ action:
 decision: review
 automatic_decision: review
 title: Administrator
-company: Agincare
-location: Cirencester, GL7 1JR
+company: G DOC Ltd
+location: Lydney, GL15 5NQ
 source: NHS Jobs
-job_id: nhs-5778388
+job_id: nhs-5815896
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 
@@ -335,6 +335,18 @@ company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Gloucestershire
 source: JobG8
 job_id: jobg8-2734532
+reason: No exact Gloucester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Receptionist
+company: G DOC Ltd
+location: Lydney, GL15 5NQ
+source: NHS Jobs
+job_id: nhs-5816362
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 

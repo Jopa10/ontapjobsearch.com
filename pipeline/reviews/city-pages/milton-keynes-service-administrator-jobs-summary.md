@@ -4,7 +4,7 @@
 - Live route: `/milton-keynes/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 12
+- Effective included jobs: 13
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 12
+- automatic include: 13
 - automatic review: 44
 - automatic exclude: 0
-- effective include: 12
+- effective include: 13
 - effective review: 44
 - effective exclude: 0
 
-## INCLUDE (12)
+## INCLUDE (13)
 
 ---
 action: 
@@ -57,6 +57,18 @@ company: Scania (Great Britain) Limited - Agency - Permanent
 location: Milton Keynes
 source: JobG8
 job_id: jobg8-2712188
+reason: Exact approved Milton Keynes workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Administrator
+company: Oakgrove School
+location: Milton Keynes
+source: Teaching Vacancies
+job_id: teaching-vacancies-administrator-oakgrove-school
 reason: Exact approved Milton Keynes workplace.
 ---
 
@@ -227,6 +239,18 @@ company: Reed - Agency - Permanent
 location: Buckinghamshire
 source: JobG8
 job_id: jobg8-2640604
+reason: No exact Milton Keynes workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrator
+company: E-Act Ousedale School
+location: Newport Pagnell
+source: Teaching Vacancies
+job_id: teaching-vacancies-administrator-e-act-ousedale-school-newport-pagnell-buckinghamshire
 reason: No exact Milton Keynes workplace matched; local geographic review is required.
 ---
 
@@ -558,35 +582,23 @@ reason: No exact Milton Keynes workplace matched; local geographic review is req
 action: 
 decision: review
 automatic_decision: review
-title: Medical Receptionist
-company: Primary Care Management Solutions Ltd
-location: Aylesbury, HP21 8TR
-source: NHS Jobs
-job_id: nhs-5717360
-reason: No exact Milton Keynes workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Medical Receptionist
-company: Primary Care Management Solutions Ltd
-location: High Wycombe, HP135DN
-source: NHS Jobs
-job_id: nhs-5717373
-reason: No exact Milton Keynes workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Mortgage Administrator
 company: Premier Jobs UK Limited - Agency - Permanent
 location: Buckinghamshire
 source: JobG8
 job_id: jobg8-2738475
+reason: No exact Milton Keynes workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Office Administrator
+company: Sir William Ramsay School
+location: High Wycombe
+source: Teaching Vacancies
+job_id: teaching-vacancies-office-administrator-019d0e2c-babe-4ef9-ae0c-8ce11a0932c9
 reason: No exact Milton Keynes workplace matched; local geographic review is required.
 ---
 

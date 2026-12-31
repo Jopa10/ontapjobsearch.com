@@ -75,6 +75,31 @@
     "posted_date_basis": "ontap_first_published"
   },
   {
+    "job_id": "teaching-vacancies-administrator-oakgrove-school",
+    "title": "Administrator",
+    "company": "Oakgrove School",
+    "location": "Milton Keynes",
+    "region": "Buckinghamshire",
+    "country": "UK",
+    "category": "Admin/Service – Office Support",
+    "employment_type": "['part time']",
+    "salary_min": "",
+    "salary_max": "",
+    "salary_text": "£16,600.00 Annually (Actual) Term time only, Mandatory training days to be paid in addition",
+    "work_pattern": "",
+    "posted_date": "2026-12-11",
+    "closing_date": "2027-01-11",
+    "closing_datetime": "2027-01-11T08:00:00+00:00",
+    "summary": "Administrator with Oakgrove School in Milton Keynes. ['part time']; £16,600.00 Annually (Actual) Term time only, Mandatory training days to be paid in addition.",
+    "description": "Oakgrove School is recruiting for this vacancy in Milton Keynes.\n\nThe advertised position is Administrator.\n\nThe source lists the employment type as ['part time'].\n\nThe advertised salary or pay scale is £16,600.00 Annually (Actual) Term time only, Mandatory training days to be paid in addition.\n\nThe stated application deadline is 2027-01-11T08:00:00+00:00.\n\nUse the original Teaching Vacancies advert to check the complete duties, person specification and application requirements.",
+    "apply_url": "https://teaching-vacancies.service.gov.uk/jobs/administrator-oakgrove-school?utm_source=ontap&utm_medium=referral&utm_campaign=teaching_vacancies_external",
+    "source": "Teaching Vacancies",
+    "working_arrangement": "onsite_or_not_stated",
+    "working_arrangement_text": "",
+    "working_arrangement_evidence": "",
+    "posted_date_basis": "source"
+  },
+  {
     "job_id": "2742080",
     "display_reference": "2742080",
     "title": "Assistant Accountant",
@@ -145,9 +170,6 @@
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
     "working_arrangement_evidence": "",
-    "advertiser_name": "Kents Hill Park all-through school",
-    "advertiser_type": "",
-    "salary_period": "",
     "posted_date_basis": "source"
   },
   {

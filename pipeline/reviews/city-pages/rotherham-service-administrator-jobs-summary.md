@@ -4,7 +4,7 @@
 - Live route: `/rotherham/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 4
+- Effective included jobs: 6
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 4
-- automatic review: 36
+- automatic include: 6
+- automatic review: 43
 - automatic exclude: 0
-- effective include: 4
-- effective review: 36
+- effective include: 6
+- effective review: 43
 - effective exclude: 0
 
-## INCLUDE (4)
+## INCLUDE (6)
 
 ---
 action: 
@@ -33,6 +33,18 @@ company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Rotherham
 source: JobG8
 job_id: jobg8-2746848
+reason: Exact approved Rotherham workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: GP Practice Receptionist
+company: York Road Surgery
+location: Rotherham, S65 1PW
+source: NHS Jobs
+job_id: nhs-5817560
 reason: Exact approved Rotherham workplace.
 ---
 
@@ -72,7 +84,19 @@ job_id: nhs-5800108
 reason: Exact approved Rotherham workplace.
 ---
 
-## REVIEW (36)
+---
+action: 
+decision: include
+automatic_decision: include
+title: School Administrator
+company: Whiston Worrygoose Junior and Infant School
+location: Rotherham
+source: Teaching Vacancies
+job_id: teaching-vacancies-school-administrator-whiston-worrygoose-junior-and-infant-school
+reason: Exact approved Rotherham workplace.
+---
+
+## REVIEW (43)
 
 ---
 action: 
@@ -246,6 +270,18 @@ reason: No exact Rotherham workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
+title: Clerical Officer/Receptionist
+company: Sheffield Teaching Hospitals NHS Foundation Trust
+location: Sheffield, S5 7AU
+source: NHS Jobs
+job_id: nhs-5815277
+reason: No exact Rotherham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Commercial Property Paralegal
 company: CRA Consulting - Agency - Permanent
 location: Doncaster
@@ -318,6 +354,42 @@ reason: No exact Rotherham workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
+title: HR Administrator
+company: Chorus Education Trust
+location: Sheffield
+source: Teaching Vacancies
+job_id: teaching-vacancies-hr-administrator-76734f7c-3279-40cc-a668-2ae6ecd2f9a1
+reason: No exact Rotherham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: HR Administrator
+company: Sheffield Park Academy
+location: Sheffield
+source: Teaching Vacancies
+job_id: teaching-vacancies-hr-administrator-7d07ee7c-6b3a-4b19-8f2c-e934b785b4ec
+reason: No exact Rotherham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: HR People Administrator - Fixed Term
+company: Astrea Academy Trust
+location: Sheffield
+source: Teaching Vacancies
+job_id: teaching-vacancies-hr-people-administrator-fixed-term
+reason: No exact Rotherham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Marketing Executive
 company: PHS Group Limited - Company - Permanent
 location: Yorkshire
@@ -335,6 +407,30 @@ company: Reed - Agency - Permanent
 location: Yorkshire
 source: JobG8
 job_id: jobg8-2725097
+reason: No exact Rotherham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Office Administrator
+company: Birley Primary Academy
+location: Sheffield
+source: Teaching Vacancies
+job_id: teaching-vacancies-office-administrator-birley-primary-academy
+reason: No exact Rotherham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: PA/HR and Exams Officer(8154)
+company: St Wilfrid's Academy, Doncaster
+location: Doncaster
+source: Teaching Vacancies
+job_id: teaching-vacancies-pa-hr-and-exams-officer-8154
 reason: No exact Rotherham workplace matched; local geographic review is required.
 ---
 
@@ -491,6 +587,18 @@ company: Sheffield Park Academy
 location: Sheffield
 source: Teaching Vacancies
 job_id: teaching-vacancies-receptionist-administrator-679cebdf-3983-4e98-9e3a-07a18c3f430a
+reason: No exact Rotherham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: SEND Administrator
+company: Aston Academy
+location: Sheffield
+source: Teaching Vacancies
+job_id: teaching-vacancies-send-administrator-aa7fd2ca-797a-49b8-881c-a28b286209de
 reason: No exact Rotherham workplace matched; local geographic review is required.
 ---
 

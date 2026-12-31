@@ -29,10 +29,10 @@ action:
 decision: include
 automatic_decision: include
 title: Administrator
-company: Herefordshire and Worcestershire Health and Care NHS Trust
-location: Worcester, WR5 1JR
+company: Severn Valley Medical Practice
+location: Worcester, WR2 5HL, WORCESTER, WR4 0DZ
 source: NHS Jobs
-job_id: nhs-5809646
+job_id: nhs-5817503
 reason: Exact approved Worcester workplace.
 ---
 

@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 5
-- automatic review: 29
+- automatic review: 30
 - automatic exclude: 0
 - effective include: 5
-- effective review: 29
+- effective review: 30
 - effective exclude: 0
 
 ## INCLUDE (5)
@@ -84,7 +84,7 @@ job_id: nhs-5814578
 reason: Exact approved Exeter workplace.
 ---
 
-## REVIEW (29)
+## REVIEW (30)
 
 ---
 action: 
@@ -179,6 +179,18 @@ company: Trial Balance Consulting - Agency - Permanent
 location: Devon
 source: JobG8
 job_id: jobg8-2749780
+reason: No exact Exeter workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrative Assistant
+company: Dawlish College
+location: Dawlish
+source: Teaching Vacancies
+job_id: teaching-vacancies-administrative-assistant-dawlish-college
 reason: No exact Exeter workplace matched; local geographic review is required.
 ---
 

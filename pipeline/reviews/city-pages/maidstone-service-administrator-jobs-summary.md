@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 3
-- automatic review: 86
+- automatic review: 87
 - automatic exclude: 0
 - effective include: 3
-- effective review: 86
+- effective review: 87
 - effective exclude: 0
 
 ## INCLUDE (3)
@@ -60,7 +60,7 @@ job_id: nhs-5755486
 reason: Exact approved Maidstone workplace.
 ---
 
-## REVIEW (86)
+## REVIEW (87)
 
 ---
 action: 
@@ -887,6 +887,18 @@ company: Maritime Academy
 location: Rochester
 source: Teaching Vacancies
 job_id: teaching-vacancies-receptionist-maritime-academy-rochester-kent
+reason: No exact Maidstone workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Receptionist & Administrator
+company: Northfleet School for Girls
+location: Gravesend
+source: Teaching Vacancies
+job_id: teaching-vacancies-receptionist-administrator-northfleet-school-for-girls
 reason: No exact Maidstone workplace matched; local geographic review is required.
 ---
 

@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 7
-- automatic review: 54
+- automatic review: 56
 - automatic exclude: 0
 - effective include: 7
-- effective review: 54
+- effective review: 56
 - effective exclude: 0
 
 ## INCLUDE (7)
@@ -108,7 +108,7 @@ job_id: jobg8-2737615
 reason: Exact approved Bath workplace.
 ---
 
-## REVIEW (54)
+## REVIEW (56)
 
 ---
 action: 
@@ -702,11 +702,35 @@ reason: No approved Bath employment-market rule matched the stated location; loc
 action: 
 decision: review
 automatic_decision: review
+title: School Administrator
+company: St Nicholas of Tolentine Catholic Primary School
+location: Bristol
+source: Teaching Vacancies
+job_id: teaching-vacancies-school-administrator-st-nicholas-of-tolentine-catholic-primary-school-bristol
+reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: School Administrator (School Office Level 2)
 company: St Bonaventure's Catholic Primary School
 location: Bristol
 source: Teaching Vacancies
 job_id: teaching-vacancies-school-administrator-school-office-level-2-st-bonaventure-s-catholic-primary-school
+reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: SEND Administrator
+company: Chipping Sodbury School
+location: Bristol
+source: Teaching Vacancies
+job_id: teaching-vacancies-send-administrator-250c2370-257c-44e4-a46b-416a6da254a6
 reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
 ---
 

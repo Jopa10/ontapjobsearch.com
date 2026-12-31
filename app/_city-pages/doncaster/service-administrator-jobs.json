@@ -47,9 +47,6 @@
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
     "working_arrangement_evidence": "",
-    "advertiser_name": "The McAuley Catholic High School",
-    "advertiser_type": "",
-    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -75,9 +72,6 @@
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
     "working_arrangement_evidence": "",
-    "advertiser_name": "Kingfisher Primary Academy",
-    "advertiser_type": "",
-    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -103,6 +97,31 @@
     "work_pattern": "Full Time",
     "salary_period": "Annual",
     "posted_date_basis": "ontap_first_published"
+  },
+  {
+    "job_id": "teaching-vacancies-pa-hr-and-exams-officer-8154",
+    "title": "PA/HR and Exams Officer(8154)",
+    "company": "St Wilfrid's Academy, Doncaster",
+    "location": "Doncaster",
+    "region": "Yorkshire - South",
+    "country": "UK",
+    "category": "Admin/Service – Office Support",
+    "employment_type": "['full time']",
+    "salary_min": "",
+    "salary_max": "",
+    "salary_text": "£33,673.00 - £36,581.00 Annually (FTE) Grade G Points 20 to 24 (£33673 to £36581 Full Time Equivalent) subject to pro rata. The minimum actual pro rata salary per annum for this job starts at £29,351.35",
+    "work_pattern": "",
+    "posted_date": "2026-12-21",
+    "closing_date": "2027-01-10",
+    "closing_datetime": "2027-01-10T23:59:00+00:00",
+    "summary": "PA/HR and Exams Officer(8154) with St Wilfrid's Academy, Doncaster in Doncaster. ['full time']; £33,673.00 - £36,581.00 Annually (FTE) Grade G Points 20 to 24 (£33673 to £36581 Full Time Equivalent) subject to pro rata. The minimum actual pro rata salary per annum for this job starts at £29,351.35.",
+    "description": "St Wilfrid's Academy, Doncaster is recruiting for this vacancy in Doncaster.\n\nThe advertised position is PA/HR and Exams Officer(8154).\n\nThe source lists the employment type as ['full time'].\n\nThe advertised salary or pay scale is £33,673.00 - £36,581.00 Annually (FTE) Grade G Points 20 to 24 (£33673 to £36581 Full Time Equivalent) subject to pro rata. The minimum actual pro rata salary per annum for this job starts at £29,351.35.\n\nThe stated application deadline is 2027-01-10T23:59:00+00:00.\n\nUse the original Teaching Vacancies advert to check the complete duties, person specification and application requirements.",
+    "apply_url": "https://teaching-vacancies.service.gov.uk/jobs/pa-hr-and-exams-officer-8154?utm_source=ontap&utm_medium=referral&utm_campaign=teaching_vacancies_external",
+    "source": "Teaching Vacancies",
+    "working_arrangement": "onsite_or_not_stated",
+    "working_arrangement_text": "",
+    "working_arrangement_evidence": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "2660799",

@@ -75,6 +75,31 @@
     "posted_date_basis": "ontap_first_published"
   },
   {
+    "job_id": "teaching-vacancies-business-support-officer-eden-boys-leadership-academy-bradford",
+    "title": "Business Support Officer",
+    "company": "Eden Boys' Leadership Academy, Bradford",
+    "location": "Bradford",
+    "region": "Yorkshire - West",
+    "country": "UK",
+    "category": "Admin/Service – Office Support",
+    "employment_type": "['full time']",
+    "salary_min": "",
+    "salary_max": "",
+    "salary_text": "£27,709 to £29,071 per annum (Pro rata £25,666 to £26,928 per annum)",
+    "work_pattern": "",
+    "posted_date": "2026-12-23",
+    "closing_date": "2027-01-14",
+    "closing_datetime": "2027-01-14T23:59:00+00:00",
+    "summary": "Business Support Officer with Eden Boys' Leadership Academy, Bradford in Bradford. ['full time']; £27,709 to £29,071 per annum (Pro rata £25,666 to £26,928 per annum).",
+    "description": "Eden Boys' Leadership Academy, Bradford is recruiting for this vacancy in Bradford.\n\nThe advertised position is Business Support Officer.\n\nThe source lists the employment type as ['full time'].\n\nThe advertised salary or pay scale is £27,709 to £29,071 per annum (Pro rata £25,666 to £26,928 per annum).\n\nThe stated application deadline is 2027-01-14T23:59:00+00:00.\n\nUse the original Teaching Vacancies advert to check the complete duties, person specification and application requirements.",
+    "apply_url": "https://teaching-vacancies.service.gov.uk/jobs/business-support-officer-eden-boys-leadership-academy-bradford?utm_source=ontap&utm_medium=referral&utm_campaign=teaching_vacancies_external",
+    "source": "Teaching Vacancies",
+    "working_arrangement": "onsite_or_not_stated",
+    "working_arrangement_text": "",
+    "working_arrangement_evidence": "",
+    "posted_date_basis": "source"
+  },
+  {
     "job_id": "2739770",
     "display_reference": "2739770",
     "title": "Conveyancing Assistant - Fantastic Commercial Firm - Bradford",
@@ -171,9 +196,6 @@
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
     "working_arrangement_evidence": "",
-    "advertiser_name": "Bradford Academy",
-    "advertiser_type": "",
-    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -199,9 +221,6 @@
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
     "working_arrangement_evidence": "",
-    "advertiser_name": "Lady Royd Primary School",
-    "advertiser_type": "",
-    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -312,6 +331,25 @@
     "description": "As a key member of the Patient Services team you will be responsible for providing an efficient reception function that includes some specific administration duties. To ensure the front of house service of meeting and greeting is welcoming and portrays our standards of high quality, professional and patient-focused care. To ensure a high focus on customer satisfaction by dealing with queries in a speedy and accurate manner, applying emotionally conscious responses as relevant. To deal with patients and visitors in a courteous manner, using your skills to ensure matters are dealt with efficiently; providing effective management to patient demand, and reducing undue delay or queues at the front desk/phones To work to protocols with regard booking appointments, repeat prescriptions, ordering of patient transport including emergency ambulances and all other duties as explained to you by the Patient Services Manager. To deal with general queries and liaise effectively with clinicians and other staff as required. To support clinicians during their clinics by dealing with their queries and tasks as requested. This may be the need for some stock in their rooms, following up an appointment with the hospital, or other ad hoc requests. To provide chaperoning service where requested by the clinician and/or patient. To ensure patient confidentiality, including the use of the computer system and visibility of the screen as well as the transfer of written and verbal communication. To converse with patients and visitors by speaking clearly, precisely and with confidence both over the phone and face-to-face at the desk. To signpost patients to the most appropriate service.",
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A1863-26-00006",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A1863-26-00006",
+    "switchability": "OPEN_SWITCH",
+    "hc_tier": "A",
+    "posted_date_basis": "source"
+  },
+  {
+    "job_id": "nhs-5816140",
+    "source": "NHS Jobs",
+    "title": "Administrator/ Receptionist",
+    "company": "New Otley Road Medical Practice - Hillside Bridge",
+    "advertiser_name": "New Otley Road Medical Practice - Hillside Bridge",
+    "location": "Bradford, BD3 0BS, BRADFORD, BD8 9DW",
+    "region": "Yorkshire - West",
+    "salary": "Negotiable",
+    "employment_type": "Fixed-Term",
+    "posted_date": "2026-12-30T12:43:55.275170186",
+    "closing_date": "2027-01-13",
+    "description": "We are recruiting for two experienced GP Receptionist/Administrator to compliment our existing team. The clinical system the practice uses is systmone. Part time position available 25 hours per week. Our opening hours 08:00-18:30 Monday to Friday. Duties and responsibilities of the role: General Reception Duties Management of Appointment Systems Scanning & Photocopying GP Pathology Links Operation of the Telephone System Start & End of Day Procedures Repeat Prescriptions Call & Recall of patients with Long Term Conditions Excellent communication skills, both written and verbal Strong organisational and time-management skills Ability to deal with confidential information and follow set processes. Good team player High attention to detail Reliable, trustworthy, and hardworking. Other administrative duties considered appropriate to the post. If you wish to apply, please attach CV with covering letter including 2 referees. Day-to-day responsibilities include but are not limited to meeting and greeting patients, answering telephone calls dealing with queries from patients any other service providers e.g. hospitals and pharmacies, and other administrative duties associated with patient care.",
+    "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A4884-26-00000",
+    "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A4884-26-00000",
     "switchability": "OPEN_SWITCH",
     "hc_tier": "A",
     "posted_date_basis": "source"

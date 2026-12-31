@@ -32,7 +32,7 @@ title: Administrator
 company: Hull University Teaching Hospitals NHS Trust
 location: Hull, HU3 2JZ
 source: NHS Jobs
-job_id: nhs-5797470
+job_id: nhs-5815372
 reason: Approved conservative Hull launch catchment.
 ---
 
@@ -44,7 +44,7 @@ title: Administrator
 company: Hull University Teaching Hospitals NHS Trust
 location: Hull, HU3 2JZ
 source: NHS Jobs
-job_id: nhs-5808085
+job_id: nhs-5818159
 reason: Approved conservative Hull launch catchment.
 ---
 

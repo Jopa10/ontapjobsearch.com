@@ -365,9 +365,6 @@
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
     "working_arrangement_evidence": "",
-    "advertiser_name": "Highfield Junior and Infant School",
-    "advertiser_type": "",
-    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -393,9 +390,6 @@
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
     "working_arrangement_evidence": "",
-    "advertiser_name": "Lakey Lane Primary School",
-    "advertiser_type": "",
-    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -421,9 +415,6 @@
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
     "working_arrangement_evidence": "",
-    "advertiser_name": "The Olive School, Small Heath",
-    "advertiser_type": "",
-    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -449,9 +440,6 @@
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
     "working_arrangement_evidence": "",
-    "advertiser_name": "Starbank School",
-    "advertiser_type": "",
-    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -797,9 +785,6 @@
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
     "working_arrangement_evidence": "",
-    "advertiser_name": "Queensbridge School",
-    "advertiser_type": "",
-    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -850,9 +835,6 @@
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
     "working_arrangement_evidence": "",
-    "advertiser_name": "The Waverley Education Foundation Ltd",
-    "advertiser_type": "",
-    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -1099,9 +1081,6 @@
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
     "working_arrangement_evidence": "",
-    "advertiser_name": "Abbey Catholic Primary School",
-    "advertiser_type": "",
-    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -1151,9 +1130,6 @@
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
     "working_arrangement_evidence": "",
-    "advertiser_name": "Boa Trust",
-    "advertiser_type": "",
-    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -1423,9 +1399,6 @@
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
     "working_arrangement_evidence": "",
-    "advertiser_name": "Fioretti Trust",
-    "advertiser_type": "",
-    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -1451,9 +1424,6 @@
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
     "working_arrangement_evidence": "",
-    "advertiser_name": "St Francis Church of England Aided Primary School and Nursery",
-    "advertiser_type": "",
-    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -1504,9 +1474,56 @@
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
     "working_arrangement_evidence": "",
-    "advertiser_name": "Kings Norton Girls' School",
-    "advertiser_type": "",
-    "salary_period": "",
+    "posted_date_basis": "source"
+  },
+  {
+    "job_id": "teaching-vacancies-school-administrator-holy-name-catholic-primary-school-birmingham-west-midlands",
+    "title": "School Administrator",
+    "company": "Holy Name Catholic Primary School",
+    "location": "Birmingham",
+    "region": "West Midlands - Birmingham & Solihull",
+    "country": "UK",
+    "category": "Admin/Service – Office Support",
+    "employment_type": "['part time']",
+    "salary_min": "",
+    "salary_max": "",
+    "salary_text": "£26,427.00 - £26,847.00 Annually (FTE) Pro-rata Salary £12,341.74- £12,537.89 p.a.",
+    "work_pattern": "",
+    "posted_date": "2026-11-27",
+    "closing_date": "2027-01-04",
+    "closing_datetime": "2027-01-04T10:00:00+00:00",
+    "summary": "School Administrator with Holy Name Catholic Primary School in Birmingham. ['part time']; £26,427.00 - £26,847.00 Annually (FTE) Pro-rata Salary £12,341.74- £12,537.89 p.a..",
+    "description": "Holy Name Catholic Primary School is recruiting for this vacancy in Birmingham.\n\nThe advertised position is School Administrator.\n\nThe source lists the employment type as ['part time'].\n\nThe advertised salary or pay scale is £26,427.00 - £26,847.00 Annually (FTE) Pro-rata Salary £12,341.74- £12,537.89 p.a..\n\nThe stated application deadline is 2027-01-04T10:00:00+00:00.\n\nUse the original Teaching Vacancies advert to check the complete duties, person specification and application requirements.",
+    "apply_url": "https://teaching-vacancies.service.gov.uk/jobs/school-administrator-holy-name-catholic-primary-school-birmingham-west-midlands?utm_source=ontap&utm_medium=referral&utm_campaign=teaching_vacancies_external",
+    "source": "Teaching Vacancies",
+    "working_arrangement": "onsite_or_not_stated",
+    "working_arrangement_text": "",
+    "working_arrangement_evidence": "",
+    "posted_date_basis": "source"
+  },
+  {
+    "job_id": "teaching-vacancies-school-administrator-lakey-lane-primary-school-birmingham-west-midlands",
+    "title": "School Administrator",
+    "company": "Lakey Lane Primary School",
+    "location": "Birmingham",
+    "region": "West Midlands - Birmingham & Solihull",
+    "country": "UK",
+    "category": "Admin/Service – Office Support",
+    "employment_type": "['full time']",
+    "salary_min": "",
+    "salary_max": "",
+    "salary_text": "£21,775.00 - £23,933.00 Annually (Actual)",
+    "work_pattern": "",
+    "posted_date": "2026-12-08",
+    "closing_date": "2027-01-05",
+    "closing_datetime": "2027-01-05T23:59:00+00:00",
+    "summary": "School Administrator with Lakey Lane Primary School in Birmingham. ['full time']; £21,775.00 - £23,933.00 Annually (Actual).",
+    "description": "Lakey Lane Primary School is recruiting for this vacancy in Birmingham.\n\nThe advertised position is School Administrator.\n\nThe source lists the employment type as ['full time'].\n\nThe advertised salary or pay scale is £21,775.00 - £23,933.00 Annually (Actual).\n\nThe stated application deadline is 2027-01-05T23:59:00+00:00.\n\nUse the original Teaching Vacancies advert to check the complete duties, person specification and application requirements.",
+    "apply_url": "https://teaching-vacancies.service.gov.uk/jobs/school-administrator-lakey-lane-primary-school-birmingham-west-midlands?utm_source=ontap&utm_medium=referral&utm_campaign=teaching_vacancies_external",
+    "source": "Teaching Vacancies",
+    "working_arrangement": "onsite_or_not_stated",
+    "working_arrangement_text": "",
+    "working_arrangement_evidence": "",
     "posted_date_basis": "source"
   },
   {
@@ -1532,9 +1549,31 @@
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
     "working_arrangement_evidence": "",
-    "advertiser_name": "Highfield Junior and Infant School",
-    "advertiser_type": "",
-    "salary_period": "",
+    "posted_date_basis": "source"
+  },
+  {
+    "job_id": "teaching-vacancies-school-receptionist-st-laurence-church-junior-school",
+    "title": "School Receptionist",
+    "company": "St Laurence Church Junior School",
+    "location": "Birmingham",
+    "region": "West Midlands - Birmingham & Solihull",
+    "country": "UK",
+    "category": "Admin/Service – Office Support",
+    "employment_type": "['full time']",
+    "salary_min": "",
+    "salary_max": "",
+    "salary_text": "£25,664.00 - £27,763.00 Annually (FTE) This is a term time only role",
+    "work_pattern": "",
+    "posted_date": "2026-12-10",
+    "closing_date": "2027-01-04",
+    "closing_datetime": "2027-01-04T12:00:00+00:00",
+    "summary": "School Receptionist with St Laurence Church Junior School in Birmingham. ['full time']; £25,664.00 - £27,763.00 Annually (FTE) This is a term time only role.",
+    "description": "St Laurence Church Junior School is recruiting for this vacancy in Birmingham.\n\nThe advertised position is School Receptionist.\n\nThe source lists the employment type as ['full time'].\n\nThe advertised salary or pay scale is £25,664.00 - £27,763.00 Annually (FTE) This is a term time only role.\n\nThe stated application deadline is 2027-01-04T12:00:00+00:00.\n\nUse the original Teaching Vacancies advert to check the complete duties, person specification and application requirements.",
+    "apply_url": "https://teaching-vacancies.service.gov.uk/jobs/school-receptionist-st-laurence-church-junior-school?utm_source=ontap&utm_medium=referral&utm_campaign=teaching_vacancies_external",
+    "source": "Teaching Vacancies",
+    "working_arrangement": "onsite_or_not_stated",
+    "working_arrangement_text": "",
+    "working_arrangement_evidence": "",
     "posted_date_basis": "source"
   },
   {
@@ -1560,9 +1599,6 @@
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
     "working_arrangement_evidence": "",
-    "advertiser_name": "Holyhead School",
-    "advertiser_type": "",
-    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -1738,6 +1774,25 @@
     "posted_date_basis": "ontap_first_published"
   },
   {
+    "job_id": "nhs-5816118",
+    "source": "NHS Jobs",
+    "title": "Receptionist/Administrator",
+    "company": "Dr S Raghavan - Balsall Heath Health Centre",
+    "advertiser_name": "Dr S Raghavan - Balsall Heath Health Centre",
+    "location": "Birmingham, B12 9LP",
+    "region": "West Midlands - Birmingham & Solihull",
+    "salary": "Negotiable",
+    "employment_type": "Permanent",
+    "posted_date": "2026-12-30T12:33:22.521654228",
+    "closing_date": "2027-01-13",
+    "description": "Receptionist and Administrator required for 20 Hours Monday - Friday 2:30pm - 6:30pm at our GP Practice in Balsall Heath, Birmingham. We are rated Good by CQC in all domains and looking for the right addition to join our team. Candidate must have excellent customer care skills. Previous GP experience is desirable but not essential. Other qualities sought include being friendly, reliable, punctual, possessing good telephone manner and being able to work as part of a team and independently. Basic IT skills are essential. Flexibility to work overtime when requested is required as part of this role. Duties include front reception duties and administration, answering calls and making every contact count. 20 Hours Monday - Friday 2:30pm - 6:30pm . Rate of pay: Dependent on experience. Suitable training will be provided during induction. You are expected to provide an efficient service, be the focal point of the surgery and to act as a liaison between patients, clinicians and other members of your practice team. You will be smart, pleasant and courteous to patients at all times providing the highest level of care and ensuring the practice runs smoothly. Whilst in post, Staff are expected to acquire & complete all mandatory training and update their knowledge on safeguarding as per the Intercollegiate document requirements. Training must include knowledge of the Mental Capacity Act and Deprivation of Liberties. Duties & Responsibilities Telephone Making appointments. Taking home visit requests and reporting to the doctors on duty. Deal with general enquiries and complaints or redirecting as necessary. Reception Booking, cancelling and re-arranging appointments. Dealing with incoming online Triage Contacting other providers as necessary i.e. chasing up results, referrals etc. Booking patients in on arrival for appointments. Registering new patients and temporary residents Offering, booking new patient health check as per practice policy Offering, booking language, sign language interpreters as required or requested. Greeting and directing patients and visitors. File letters into medical records and scanning of documents into medical records and read coding as instructed Respond to needs of doctors and nurses during surgery. Recall patients for health checks, flu vaccinations, Diabetes checks, Asthma reviews etc. Collect payments from patients for non-NHS services and record in log book. Deal with general enquiries and complaints. Open mail, stamp with date and distribute as per practice procedure. Check patient record alerts when dealing with patients i.e. during arrival for appointment or raising a repeat prescription and act appropriately. Be vigilant and alert at all times of the environment and raise any concerns with patients or public with the manager or duty doctor. Prepare and give out blood test forms and other investigation forms for routine monitoring as indicated by the clinical system for certain chronic conditions e.g. Diabetes. Maintain stock supplies as per stock list in reception area. Enter appropriate read codes as instructed by practice when entering certain data. For example, Telephone call to patients. Ensure that clinic attendance appointments e.g. Nurse appointments are confirmed prior to appointment date as per allocation of tasks. Send referrals via e-mail or e-referral in line with practice guidelines. Manage documents on EmisWEB and Docman. Record, check, Emergency equipment i.e. Fridge, Defibrillator in line with practice policy and allocation of tasks. You must complete all mandatory e-learning/ training and attend practice meetings. Ensure any outstanding queries are explained and handed over appropriately to the next shift, as necessary. Respond to the needs of doctors and nurses during surgery promptly. Observe health and safety and infection control guidelines at all times. Deal with Home visit requests as per practice procedure in a timely manner. Maintain supplies of stationary in the reception area as required. Register patients for online services in accordance with practice policy. Filing Patient records and letters. Process patient medical request in line with practice policy. Photocopying as required Prescriptions Dealing with requests for repeat prescriptions as per practice procedures. Raising prescriptions as per Practice protocols. Deal with queries related to prescriptions. General An understanding of a General Practice Reception environment Each morning, open and check premises. Closing surgery at the end of working day as per practice procedures. Input and extract information from clinical computer system. Observe health and safety guidelines at all times. General housekeeping, keeping reception and waiting areas tidy at all time and clear of clutter. Any other duties considered to be necessary. All Information relating to any matter relating to patients, carers, colleagues, other healthcare workers or the business of the practice is regarded as strictly confidential and may only be divulged to authorised persons in accordance with the practice policies and procedures relating to confidentiality and the protection of personal and sensitive data. This is not an exhaustive list. You may be expected to perform all or some of these duties. You must follow all Practice procedures and policies at all times. This job description may need to be reviewed or revised from time to time as the practice develops and improves systems. Job may close early if sufficient applications received",
+    "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A4833-26-00000",
+    "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A4833-26-00000",
+    "switchability": "OPEN_SWITCH",
+    "hc_tier": "A",
+    "posted_date_basis": "source"
+  },
+  {
     "job_id": "nhs-5794201",
     "source": "NHS Jobs",
     "title": "Medical Receptionist",
@@ -1776,25 +1831,6 @@
     "posted_date_basis": "source"
   },
   {
-    "job_id": "nhs-5799825",
-    "source": "NHS Jobs",
-    "title": "Part Time Evening Receptionist",
-    "company": "Garretts Green Lane Surgery",
-    "advertiser_name": "Garretts Green Lane Surgery",
-    "location": "Birmingham, B26 2SB",
-    "region": "West Midlands - Birmingham & Solihull",
-    "salary": "£12.71",
-    "employment_type": "Permanent",
-    "posted_date": "2026-12-18T14:45:55.835824870",
-    "closing_date": "2027-01-04",
-    "description": "We are a small single handed GP practice in the heart of Sheldon. We are a family run business with around 4,000 patients. We are a small team in a fast paced environment. We are part of the Bordesley Green East PCN and make up a team of around 14 members of staff. You will be required to partake in all reception responsibilities, including handover, administrative tasks, all e-learning and other duties. You will be the face of the practice during your working hours. We are looking for a receptionist with a good telephone manner, good typing skills, knowledge of clinical systems (although training will be provided), good time keeping, a great team player and most of all someone who enjoys their work. This is an evening receptionist role which requires you to work alone some hours of the evening. This is a key holder position. All receptionist duties will be required including handover and liaising with external agencies. This role will also include the need for additional hours for cover and attending practice meetings. Answering telephone Booking and cancelling appointments All administrative duties Actioning generic email requests Registration of patients Maintaining patient confidentiality Cooperation of clinical staff Keep reception and waiting area clean and tidy Clinical system queries Hospital letter filing And other related duties/tasks",
-    "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A5987-26-00002",
-    "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A5987-26-00002",
-    "switchability": "OPEN_SWITCH",
-    "hc_tier": "A",
-    "posted_date_basis": "source"
-  },
-  {
     "job_id": "nhs-5789993",
     "source": "NHS Jobs",
     "title": "Receptionist",
@@ -1809,25 +1845,6 @@
     "description": "Midlands Medical Partnership (MMP) is a Birmingham super-partnership currently caring for 65,000 Birmingham Cross-City CCG patients across North and South Birmingham operating out of 11sites. The partnership was established in April 2009 and continues to grow as a single integrated primary care provider, alongside collaborative working with other similar organisations in our region as part of its strategic forward view. The vision behind the creation of MMP is to improve and develop all that is excellent about traditional GP services local GPs leading and working in local surgeries to provide long-term doctor/patient relationships based on the established values of trust and personalised care, whilst at the same time being part of a larger, more corporate business structure, allowing our practices and patients to benefit from the resources of a larger organisation, enabling us to improve the range and quality of patient services, improve access and patient responsiveness and improve learning across our organisation. Job Role/Purpose: To provide clerical and reception support to the organisation to ensure the delivery of an effective and efficient service at all times to staff, patients and relatives. To deal with enquiries from medical staff, patients and the general public. To records patient information and make appointments To be conversant with organisational policies and procedures to ensure an efficient and effective delivery of service provision To adhere to MMPs Health and Safety Policy 2. Key Duties & Responsibilities: Opening the premises, deactivating alarm systems, checking the heating and ventilation Restoring the telephone system, opening the post and distributing medical records or other documentation to the clinicians’ rooms at the commencement of surgery The registration of patients to the list ensuring a comprehensive capture of all relevant data Receiving and directing patients on arrival. Monitoring of patients whilst waiting in the reception area. Escorting patients and visitors around the building as requested Booking appointments for the doctors, nurses, and other healthcare staff Preparation of repeat prescriptions, sickness notifications, and other documentation for the partners’ signature prior to collection by the patient; answering general queries, explaining practice procedures and receiving requests for medication Filing and extracting medical records and any documents relating to medical records, to include the scanning of letters and automated filing of pathology reports and typing duties as required by the manager or clinicians Receiving and recording requests for home visits; preparation of visiting lists; recording patient contact details following visits Ensuring adequate supplies of stationery/equipment is available in the consulting and reception areas. This may include moving stationery to and from the storeroom as required Ventilation and tidying consulting rooms and waiting area following surgeries; ensuring the reception area is kept tidy for incoming colleagues; ensuring there is a handover of information to incoming colleagues Receiving and recording messages for district nursing and other healthcare staff The recording and despatch of medical specimens with accurate detail on the relevant accompanying forms. The recording of statistical information as required in line with MMP Policies and Procedure’s Use of the practice computing system as necessary, to undertake recall procedures and any other related duties as defined by the Site Lead Officer. Responding as a first contact in an emergency situation in line with training given Performing the evening checklist procedure prior to departing the building; liaising with the practice cleaners as required Securing the premises, exterior gates, shutters and windows – setting alarms as required To work collaboratively with other users of the centre; to work in a flexible and positive manner with colleagues, to assist in the promotion of a professional, competent and caring delivery of healthcare to the users of the service. To work safely at all times in accordance with Legislative requirements and MMP Policy and Procedures 3. Other Responsibilities: Health and Safety To comply with the Health and Safety at Work etc. Act 1974. To take responsibility for their own health and safety and that of other persons who may be affected by their own acts or omissions. To ensure you are fully trained and conversant with fire regulations and health and safety and understand what to do in an emergency. Equality and Diversity To carry out at all times their responsibilities in line with Equal Opportunities Policy and Procedure. Risk Management and Clinical Governance To work within the Clinical Governance Framework of the practice, incorporating Risk Management and all other quality initiatives and all aspects of CQC implementation. Confidentiality To maintain confidentiality of information relating to patients, clients, staff and other users of the services in accordance with the Data Protection Act 1998 including outside of the work environment. Any breach of confidentiality may render an individual liable for dismissal and/or prosecution. Safeguarding Whilst in post, Staff are expected to acquire and update their knowledge on safeguarding as per the Intercollegiate document requirements and MMP policies. General To undertake any other duties commensurate with the role, within the bounds of his/her own competence as guided by the attached management framework. To work at Dudley Park Covering core working hours for MMP which may extend in line with future NHS policies. In light of national policy and due the needs of the business it may be necessary for the Partnership to alter the opening hours of the surgeries. This could incorporate different opening hours and weekend working which may affect when you are required to work. The post holder is expected to be flexible and accommodating, following consultation, in terms of any changes to operating times in the future. Location: All Saints Medical Centre Salary: £18,284.00-£19,023.00 per year Job Types: Part-time, Permanent",
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A2078-26-00004-BM",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A2078-26-00004-BM",
-    "switchability": "OPEN_SWITCH",
-    "hc_tier": "A",
-    "posted_date_basis": "source"
-  },
-  {
-    "job_id": "nhs-5813726",
-    "source": "NHS Jobs",
-    "title": "Receptionist",
-    "company": "South Doc Services",
-    "advertiser_name": "South Doc Services",
-    "location": "Birmingham, B8 3HE",
-    "region": "West Midlands - Birmingham & Solihull",
-    "salary": "£12.71",
-    "employment_type": "Permanent",
-    "posted_date": "2026-12-29T14:12:33.733722353",
-    "closing_date": "2027-01-05",
-    "description": "The post holder is responsible for providing the first point of contact for patients and act as a focal point of communication between patients, doctors and other medical staff. The role is part time working 30 hours Shift Pattern tbc at interview at Naseby Medical Centre, 32 Naseby Road, Birmingham, B8 3HE. Salary starts at £12.71. Reception Receiving and directing patients Handling telephone and general enquiries Making appointments and taking requests for home visits Taking Messages Processing all forms of communication relating to patients Administrative workflow tasks on the clinical system Ensuring work areas are tidy Making appointments for medical representatives All forms of data entry and recording relating to patients, including scanning Assisting with the onward management of patients as required, e.g. booking further appointments, referrals Assisting clinicians as a chaperone where required Providing administrative support to clinicians and managers within the organisation Follow and adhere to Health and Safety procedures Any other delegated duties considered appropriate for the post Communication Communicate effectively to deliver excellent customer service to patients Promote effective teamwork with all staff Provide appropriate communication to identify problems and solutions promptly Special Requirements of the post An understanding, acceptance and adherence to the need for strict confidentiality Key responsibilities 1. Receiving and directing patients 2. Handling telephone and general enquiries 3. Making appointments and taking requests for home visits 4. Taking Messages 5. Processing all forms of communication relating to patients 6. Administrative workflow tasks on the clinical system 7. Ensuring work areas are tidy 8. Making appointments for medical representatives 9. All forms of data entry and recording relating to patients, including scanning 10. Assisting with the onward management of patients as required, e.g. booking further appointments, referrals 11. Assisting clinicians as a chaperone where required 12. Providing administrative support to clinicians and managers within the organisation 13. Follow and adhere to Health and Safety procedures 14. Any other delegated duties considered appropriate for the post 1. Communicate effectively to deliver excellent customer service to patients 2. Promote effective teamwork with all staff 3. Provide appropriate communication to identify problems and solutions promptly 1. An understanding, acceptance and adherence to the need for strict confidentiality",
-    "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A3716-00-0584",
-    "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A3716-00-0584",
     "switchability": "OPEN_SWITCH",
     "hc_tier": "A",
     "posted_date_basis": "source"

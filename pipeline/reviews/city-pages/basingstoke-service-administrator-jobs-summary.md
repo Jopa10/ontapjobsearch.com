@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 4
-- automatic review: 63
+- automatic review: 65
 - automatic exclude: 0
 - effective include: 4
-- effective review: 63
+- effective review: 65
 - effective exclude: 0
 
 ## INCLUDE (4)
@@ -72,7 +72,7 @@ job_id: jobg8-2746879
 reason: Exact approved Basingstoke workplace.
 ---
 
-## REVIEW (63)
+## REVIEW (65)
 
 ---
 action: 
@@ -155,6 +155,18 @@ company: TPF Recruitment - Agency - Permanent
 location: Waterlooville
 source: JobG8
 job_id: jobg8-2722837
+reason: No exact Basingstoke workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Admin Assistant
+company: Bordon Infant School
+location: Bordon
+source: Teaching Vacancies
+job_id: teaching-vacancies-admin-assistant-bordon-infant-school
 reason: No exact Basingstoke workplace matched; local geographic review is required.
 ---
 
@@ -299,6 +311,18 @@ company: Hampshire and Isle of Wight Healthcare NHS Foundation Trust
 location: Southampton, SO18 6BT, Chandlers Ford, SO53 3LG
 source: NHS Jobs
 job_id: nhs-5800461
+reason: No exact Basingstoke workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Care Home Administrator
+company: Barchester Healthcare
+location: Winchester, SO21 2RT
+source: NHS Jobs
+job_id: nhs-5815211
 reason: No exact Basingstoke workplace matched; local geographic review is required.
 ---
 
