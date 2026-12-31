@@ -1,23 +1,25 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-12-19T15:49:47+00:00",
+  "generated_at": "2026-12-31T19:03:15+00:00",
   "source": "Teaching Vacancies",
   "region": "Oxfordshire",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-12-19",
-  "review_fingerprint": "1a918066cfa4f1c7ded79e3aac1f0d049a5d9e44f4cf5c69e8a5b43849777cc6",
-  "routing_manifest_sha256": "b2874d8c409f4df76a5fbf7fed8637d3b5fdf79714a6de76b2c16444df99f0c5",
-  "review_csv_sha256": "f1c9199f6e1e774b6ed2d591a1fcaf136203155fe3983464dc60bcdaeb8425f3",
-  "summary_md_sha256": "5b970949c2871a436dd270a0f7702c7cd5f1aeb49d4e03c4e97c4ddb68e7e4cb",
-  "approved_snapshot_sha256": "7ac4dd28189887921b2dc92b56636659ffdd02f86b6e053fbf8d86583848992f",
-  "approved_rows": 6,
+  "review_date": "2026-12-31",
+  "review_fingerprint": "7c33644da3646be7b0dd1cfc7f4f74cfd62be6aa9c255f916a8b11851a433dd7",
+  "routing_manifest_sha256": "541926a2e15037f1767a7306b072c3f1396acc0321cbc840047241ef954d2394",
+  "review_csv_sha256": "3e9af6aa9a0b819a5067c8bb2f25721c26009029c4e7c83f7f09ca2794829045",
+  "summary_md_sha256": "e436d01477683a6bbdd4d4bc09481c2b82a1fb567dfdf2178b0eea8016fe056b",
+  "approved_snapshot_sha256": "bee93abf1b4ca7b918573a9b5f20936953a0d4fb6c4c9734169b650eb887540f",
+  "approved_rows": 8,
   "approved_job_ids": [
     "teaching-vacancies-cover-and-general-administrator-bartholomew-school",
     "teaching-vacancies-part-time-receptionist-bartholomew-school",
     "teaching-vacancies-inclusion-administrator-819c3c60-8927-40f6-9f71-2ca0025c149c",
     "teaching-vacancies-safeguarding-administrator-maternity-cover",
+    "teaching-vacancies-receptionist-st-johns-cofe-academy",
     "teaching-vacancies-receptionist-administrator-the-oxford-academy",
-    "teaching-vacancies-school-administrator-ae8cc77d-56cb-4b1e-8865-81df96edc9af"
+    "teaching-vacancies-school-administrator-ae8cc77d-56cb-4b1e-8865-81df96edc9af",
+    "teaching-vacancies-office-administrator-fbbfa4a9-0038-4a4a-a262-6457e0e04bc6"
   ]
 }

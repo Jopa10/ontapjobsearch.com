@@ -1,16 +1,18 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-12-19T15:49:44+00:00",
+  "generated_at": "2026-12-31T19:03:12+00:00",
   "source": "Teaching Vacancies",
   "region": "Greater Manchester - Wigan & Bolton",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-12-19",
-  "review_fingerprint": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-  "routing_manifest_sha256": "b2874d8c409f4df76a5fbf7fed8637d3b5fdf79714a6de76b2c16444df99f0c5",
-  "review_csv_sha256": "f2314206a84534cc084b1141765bfefd2928add43368da8dafbdf6f1600269e9",
-  "summary_md_sha256": "1ce68c8622d19de76963a8965ecb3ed9eacf486285300ce9dc393ae8224af0fd",
-  "approved_snapshot_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
-  "approved_rows": 0,
-  "approved_job_ids": []
+  "review_date": "2026-12-31",
+  "review_fingerprint": "422fa0b9f3262aa97df38d2731804789c1c3d0d98e4d95fb9e456475c78440fa",
+  "routing_manifest_sha256": "541926a2e15037f1767a7306b072c3f1396acc0321cbc840047241ef954d2394",
+  "review_csv_sha256": "5cca9ff6a77b2c161ac17ffd75f383aa642d7cbb42b5bad17f3bc6186384d57b",
+  "summary_md_sha256": "da4649a5398832305adac3f93076e8e5976d78b0b279d3f54b998475c83d5181",
+  "approved_snapshot_sha256": "31518087111b0077ef14206bbbce0a4714c5527186c47fec9a6b551f40aae266",
+  "approved_rows": 1,
+  "approved_job_ids": [
+    "teaching-vacancies-school-administrator-receptionist-firwood-high-school"
+  ]
 }

@@ -1,5 +1,29 @@
 [
   {
+    "job_id": "teaching-vacancies-admin-assistant-bordon-infant-school",
+    "title": "Admin Assistant",
+    "company": "Bordon Infant School",
+    "location": "Bordon",
+    "region": "Hampshire",
+    "country": "UK",
+    "category": "Admin/Service – Office Support",
+    "employment_type": "['part time']",
+    "salary_min": "",
+    "salary_max": "",
+    "salary_text": "£13,328.80 Annually (Actual)",
+    "work_pattern": "",
+    "posted_date": "2026-11-25",
+    "closing_date": "2027-01-02",
+    "closing_datetime": "2027-01-02T23:59:00+00:00",
+    "summary": "Admin Assistant with Bordon Infant School in Bordon. ['part time']; £13,328.80 Annually (Actual).",
+    "description": "Bordon Infant School is recruiting for this vacancy in Bordon.\n\nThe advertised position is Admin Assistant.\n\nThe source lists the employment type as ['part time'].\n\nThe advertised salary or pay scale is £13,328.80 Annually (Actual).\n\nThe stated application deadline is 2027-01-02T23:59:00+00:00.\n\nUse the original Teaching Vacancies advert to check the complete duties, person specification and application requirements.",
+    "apply_url": "https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-bordon-infant-school?utm_source=ontap&utm_medium=referral&utm_campaign=teaching_vacancies_external",
+    "source": "Teaching Vacancies",
+    "working_arrangement": "onsite_or_not_stated",
+    "working_arrangement_text": "",
+    "working_arrangement_evidence": ""
+  },
+  {
     "job_id": "teaching-vacancies-send-administrator-brockenhurst-college",
     "title": "SEND Administrator",
     "company": "Brockenhurst College",
@@ -21,11 +45,7 @@
     "source": "Teaching Vacancies",
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
-    "working_arrangement_evidence": "",
-    "advertiser_name": "Brockenhurst College",
-    "advertiser_type": "",
-    "salary_period": "",
-    "posted_date_basis": "source"
+    "working_arrangement_evidence": ""
   },
   {
     "job_id": "teaching-vacancies-attendance-officer-weston-park-primary-school",
@@ -49,11 +69,7 @@
     "source": "Teaching Vacancies",
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
-    "working_arrangement_evidence": "",
-    "advertiser_name": "Weston Park Primary School",
-    "advertiser_type": "",
-    "salary_period": "",
-    "posted_date_basis": "source"
+    "working_arrangement_evidence": ""
   },
   {
     "job_id": "teaching-vacancies-receptionist-robert-may-s-school",
@@ -77,11 +93,7 @@
     "source": "Teaching Vacancies",
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
-    "working_arrangement_evidence": "",
-    "advertiser_name": "Robert May's School",
-    "advertiser_type": "",
-    "salary_period": "",
-    "posted_date_basis": "source"
+    "working_arrangement_evidence": ""
   },
   {
     "job_id": "teaching-vacancies-examinations-officer-brighton-hill-community-school",
@@ -105,11 +117,7 @@
     "source": "Teaching Vacancies",
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
-    "working_arrangement_evidence": "",
-    "advertiser_name": "Brighton Hill Community School",
-    "advertiser_type": "",
-    "salary_period": "",
-    "posted_date_basis": "source"
+    "working_arrangement_evidence": ""
   },
   {
     "job_id": "teaching-vacancies-sixth-form-study-supervisor-administrator-and-mentor",
@@ -133,11 +141,7 @@
     "source": "Teaching Vacancies",
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
-    "working_arrangement_evidence": "",
-    "advertiser_name": "King's Academy Bay House",
-    "advertiser_type": "",
-    "salary_period": "",
-    "posted_date_basis": "source"
+    "working_arrangement_evidence": ""
   },
   {
     "job_id": "2662390",

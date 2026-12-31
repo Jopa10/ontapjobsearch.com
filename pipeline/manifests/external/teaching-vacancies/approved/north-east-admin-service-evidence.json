@@ -1,19 +1,20 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-12-19T15:49:46+00:00",
+  "generated_at": "2026-12-31T19:03:14+00:00",
   "source": "Teaching Vacancies",
   "region": "North East",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-12-19",
-  "review_fingerprint": "a26be21f5fc72c1d3a3c54f58abc2779ffecb7f0858368828559f9b502414ea4",
-  "routing_manifest_sha256": "b2874d8c409f4df76a5fbf7fed8637d3b5fdf79714a6de76b2c16444df99f0c5",
-  "review_csv_sha256": "1e32d4d876361747d7f9780205fe9444e0cc44bd32dba5004941dc7d0fe26678",
-  "summary_md_sha256": "6ad5b963c46ad1f773713af2389977f667a3939a288922a9c949052ae0b17df2",
-  "approved_snapshot_sha256": "b312cba7b91e7ea29eee3e2f3b30c6cb94633a35cd7faf2bff04e5c2d1bbf8bb",
-  "approved_rows": 2,
+  "review_date": "2026-12-31",
+  "review_fingerprint": "4f6141b26d4f11959dab8cc679f1b2963fb471dab7be476e7a7565e33ad150b7",
+  "routing_manifest_sha256": "541926a2e15037f1767a7306b072c3f1396acc0321cbc840047241ef954d2394",
+  "review_csv_sha256": "acda445d38f2bffd37286ce9b4b7d05166db4ae12bb393a7cadd5ada0aa0b09e",
+  "summary_md_sha256": "3ac27841c0468b43759b5ffd220cba9a8a4220c98b5393d39b730595fd3be529",
+  "approved_snapshot_sha256": "f73c57412e7a013a34b361ad22390e357542f4ac0f337d5cb00e94689a235666",
+  "approved_rows": 3,
   "approved_job_ids": [
     "teaching-vacancies-administrative-assistant-947f8da8-4a29-497d-8ed2-d54b62187345",
-    "teaching-vacancies-safeguarding-support-administrator"
+    "teaching-vacancies-safeguarding-support-administrator",
+    "teaching-vacancies-administrative-assistant-level-3-attendance"
   ]
 }

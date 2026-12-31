@@ -1,23 +1,23 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-12-19T15:49:45+00:00",
+  "generated_at": "2026-12-31T19:03:13+00:00",
   "source": "Teaching Vacancies",
   "region": "Lincolnshire",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-12-19",
-  "review_fingerprint": "ee734d81d706046f0d44c655a1f971484d0c88fc1871d18de9b2aa7c5e74ce48",
-  "routing_manifest_sha256": "b2874d8c409f4df76a5fbf7fed8637d3b5fdf79714a6de76b2c16444df99f0c5",
-  "review_csv_sha256": "99a811f5dab91e99e2cf50060a3a4c6276a78ea3c6ffb1ed5e008bf67668059a",
-  "summary_md_sha256": "911db338156f6633c30b28a97da1e950bf25ef00f77c3453571b6a64de23d1d7",
-  "approved_snapshot_sha256": "e69db2ee778b16fa8994468e577c4aa1468901ea75373083eaec0fe848f34575",
+  "review_date": "2026-12-31",
+  "review_fingerprint": "ac04e46032ee3d0ad9084bd7ab55d281a0c732c063364e50e48ed12b9bcb65e1",
+  "routing_manifest_sha256": "541926a2e15037f1767a7306b072c3f1396acc0321cbc840047241ef954d2394",
+  "review_csv_sha256": "a3b3defe702ead95a3a332c56a0cc2b04ab6674eb8f71b28c3176a4f287684e3",
+  "summary_md_sha256": "d2a99c8a5f9607b4dd8decd71b76dd20e11e680136d3111179d472695ea401b5",
+  "approved_snapshot_sha256": "7cab4264deefef8aadd4d9ff53d84a62e00cf5e79cb910863a3b521ca0d2d14f",
   "approved_rows": 6,
   "approved_job_ids": [
-    "teaching-vacancies-administration-assistant-d4511382-bb55-43ca-bdf6-23c4ca5f1f62",
     "teaching-vacancies-apprenticeships-administrator",
     "teaching-vacancies-administrative-assistant-st-bede-s-catholic-voluntary-academy",
     "teaching-vacancies-student-receptionist-8044",
     "teaching-vacancies-recruitment-hr-administrator",
-    "teaching-vacancies-hr-finance-administrator-chapel-st-leonards-primary-school-skegness-lincolnshire"
+    "teaching-vacancies-hr-finance-administrator-chapel-st-leonards-primary-school-skegness-lincolnshire",
+    "teaching-vacancies-administration-assistant-charles-read-academy"
   ]
 }

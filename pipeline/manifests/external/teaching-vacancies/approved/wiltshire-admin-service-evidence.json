@@ -1,23 +1,24 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-12-19T15:49:49+00:00",
+  "generated_at": "2026-12-31T19:03:17+00:00",
   "source": "Teaching Vacancies",
   "region": "Wiltshire",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-12-19",
-  "review_fingerprint": "a399d263ad88b69f89b974d18c06e1f36f4988b590fdb0fa8f750b51a454c28e",
-  "routing_manifest_sha256": "b2874d8c409f4df76a5fbf7fed8637d3b5fdf79714a6de76b2c16444df99f0c5",
-  "review_csv_sha256": "4d9676067360ca8fe687db910cb1b1f28f148245e205289ae8bdafa242185e80",
-  "summary_md_sha256": "89d44e1cf998fdafe00e397c688f63bf98cfbc479326a5542699c90a695eb985",
-  "approved_snapshot_sha256": "012b6d4c75826d5c0b477356b57229da8f4c5753b7bdfed2921fe4061b5b5068",
-  "approved_rows": 6,
+  "review_date": "2026-12-31",
+  "review_fingerprint": "e21543257bf7edf2214196a254a70a8e032274ebd8efe9ee28b89b79ceaf93cd",
+  "routing_manifest_sha256": "541926a2e15037f1767a7306b072c3f1396acc0321cbc840047241ef954d2394",
+  "review_csv_sha256": "484705c0bb0571d8a8cbd2173d7212b6cbe48395242d0be1c79f8748f088d665",
+  "summary_md_sha256": "9f084e55dac00c3983b14cbc9e374865220139116db909c755747efdab3b2c69",
+  "approved_snapshot_sha256": "1b0c15747f4538f076c72b2d2f2ec642f22813d56a98e6e04a2dc740f1edf82c",
+  "approved_rows": 7,
   "approved_job_ids": [
     "teaching-vacancies-261210-administrator",
     "teaching-vacancies-receptionist-and-administrator-royal-wootton-bassett-academy",
     "teaching-vacancies-admin-attendance-officer",
     "teaching-vacancies-administrator-preshute-church-of-england-primary-school",
     "teaching-vacancies-progress-coach-and-interventions-administrator",
-    "teaching-vacancies-administrative-assistant-saint-edmund-s-roman-catholic-primary-school"
+    "teaching-vacancies-administrative-assistant-saint-edmund-s-roman-catholic-primary-school",
+    "teaching-vacancies-administrator-to-slt-and-student-support-team-lawn-manor-academy-swindon"
   ]
 }

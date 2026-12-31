@@ -1,22 +1,23 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-12-19T15:49:48+00:00",
+  "generated_at": "2026-12-31T19:03:16+00:00",
   "source": "Teaching Vacancies",
   "region": "Sussex",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-12-19",
-  "review_fingerprint": "d19e2492e438ec58370a529208dfe32b5f538fce41b885f9812319922cfbfeb2",
-  "routing_manifest_sha256": "b2874d8c409f4df76a5fbf7fed8637d3b5fdf79714a6de76b2c16444df99f0c5",
-  "review_csv_sha256": "f8bc84709efbdf34a721ab367f089e1af3f57cce1a7d9fb878f46b704bf3401c",
-  "summary_md_sha256": "8fb400b5d0fb625d3a50a62ce0cfe33d87a34d9fc29ed37453a32b1555595201",
-  "approved_snapshot_sha256": "d19bc17f083251f12a685ff981e67bc1163e6dea9ce1f5306fd7328c4727d863",
-  "approved_rows": 5,
+  "review_date": "2026-12-31",
+  "review_fingerprint": "bf72eca89b4711ab067a7131b1679f145028e9b6a19957de3ad2b641d121c38e",
+  "routing_manifest_sha256": "541926a2e15037f1767a7306b072c3f1396acc0321cbc840047241ef954d2394",
+  "review_csv_sha256": "d25053bd8e93814e285d3d8ae91145fc68b2daa253ce67f2f6d628c102737703",
+  "summary_md_sha256": "c2047b703bddf63bd7e0ce707a1064110c5581e53e9d09edae12186f53fb1dd9",
+  "approved_snapshot_sha256": "c1b2448eb5df3707624142e30091ae487b3ce350d04e6e12a06f789804589b9e",
+  "approved_rows": 6,
   "approved_job_ids": [
     "teaching-vacancies-administration-and-finance-assistant-moulsecoomb-primary-school",
     "teaching-vacancies-people-administrator-southgate-primary",
     "teaching-vacancies-safeguarding-support-administrator-varndean-college",
     "teaching-vacancies-receptionist-and-administrative-assistant-oakwood-primary-academy-eastbourne-east-sussex",
-    "teaching-vacancies-trust-receptionist-admin-assistant"
+    "teaching-vacancies-trust-receptionist-admin-assistant",
+    "teaching-vacancies-pa-to-headteacher-bohunt-school-worthing"
   ]
 }

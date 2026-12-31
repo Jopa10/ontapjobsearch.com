@@ -1,22 +1,22 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-12-19T15:49:46+00:00",
+  "generated_at": "2026-12-31T19:03:14+00:00",
   "source": "Teaching Vacancies",
   "region": "Norfolk",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-12-19",
-  "review_fingerprint": "53623b6114901e53fec044203d2cceb7db2a5835b9863057513f0dc69102c986",
-  "routing_manifest_sha256": "b2874d8c409f4df76a5fbf7fed8637d3b5fdf79714a6de76b2c16444df99f0c5",
-  "review_csv_sha256": "9c3522e6eaf79bcae962f13a3bff109bad0c27e9d3a05068ae60b5693db890d9",
-  "summary_md_sha256": "0b04c333f7ceeeb2113c089fcc9cf05f601013db8fc8c9744acc0a80669ec83a",
-  "approved_snapshot_sha256": "6ddc34796587dbdb98636b71f8b6744e5bdf7cdb1aa28e9ef1086d3bee8a61e4",
+  "review_date": "2026-12-31",
+  "review_fingerprint": "7e2a6e402fcae6b2d44950f33ef3023eb0a7de211e3c994804722bcf86135126",
+  "routing_manifest_sha256": "541926a2e15037f1767a7306b072c3f1396acc0321cbc840047241ef954d2394",
+  "review_csv_sha256": "2854e1cacdcb475327fc84862b000192475984073df3bac132e00da66087e107",
+  "summary_md_sha256": "f68caf80ec5ee738c88ddf87cd0a08962ad1c7dd73e12295b24920ec5d948dfa",
+  "approved_snapshot_sha256": "1d066c9f1422203656ad5c66af31cbcd6d15bd91c0ef3e078a87d2ed62575bc1",
   "approved_rows": 5,
   "approved_job_ids": [
-    "teaching-vacancies-school-receptionist-clenchwarton-primary-school",
     "teaching-vacancies-exams-officer-litcham-school-king-s-lynn-norfolk",
     "teaching-vacancies-attendance-administrator-city-of-norwich-school-an-ormiston-academy",
     "teaching-vacancies-pastoral-support-attendance-officer-part-time",
-    "teaching-vacancies-school-nursery-administrator-nelson-infant-school"
+    "teaching-vacancies-school-nursery-administrator-nelson-infant-school",
+    "teaching-vacancies-school-secretary-narborough-church-of-england-primary-academy-king-s-lynn-norfolk"
   ]
 }

@@ -1,22 +1,28 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-12-19T15:49:47+00:00",
+  "generated_at": "2026-12-31T19:03:15+00:00",
   "source": "Teaching Vacancies",
   "region": "Nottinghamshire",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-12-19",
-  "review_fingerprint": "c2a68ef831236df21efe1fba72d38d2e5ce5c0d640707c8560da4ae579b414da",
-  "routing_manifest_sha256": "b2874d8c409f4df76a5fbf7fed8637d3b5fdf79714a6de76b2c16444df99f0c5",
-  "review_csv_sha256": "dbcbab696e58d439d4e85ed95eff8d5913aa2fb642d80b50d2f7146a082d02ed",
-  "summary_md_sha256": "f4deff5d327deebe8e7f4355a7a9775b9d46e3b0937476dde283ce815f8c9a28",
-  "approved_snapshot_sha256": "8db5181faef80783abf2172e4ca044a72d69b48360e6c23c013eb85a1ea697f7",
-  "approved_rows": 5,
+  "review_date": "2026-12-31",
+  "review_fingerprint": "64d88a304ec406ff878b27fff8f92b63e6a63eda4a8b34866598d9cba6c2a1af",
+  "routing_manifest_sha256": "541926a2e15037f1767a7306b072c3f1396acc0321cbc840047241ef954d2394",
+  "review_csv_sha256": "ba096b3e8c213933cb4528bccdf6ec307b15dc4836a73746454e28a215caa717",
+  "summary_md_sha256": "ece798f04291c28a4742f621e9537df794d9cccdb997c783f325bec66d2cfa75",
+  "approved_snapshot_sha256": "85f5bfb2f912b1a318457c33f3bebb6aaaedd26fc194edf690bb137b023550b3",
+  "approved_rows": 11,
   "approved_job_ids": [
+    "teaching-vacancies-administrator-ashfield-comprehensive-school",
+    "teaching-vacancies-receptionist-2bc00f76-59ea-4621-907f-23618be7d88d",
     "teaching-vacancies-administrator-secondary-site-nottingham-academy",
+    "teaching-vacancies-receptionist-419f4bcb-6243-452b-beba-feec8444718c",
     "teaching-vacancies-receptionist-admin-assistant-the-newark-academy",
     "teaching-vacancies-send-administrator-ashfield-comprehensive-school",
     "teaching-vacancies-administrative-assistant-the-elizabethan-academy",
-    "teaching-vacancies-administration-assistant-yeoman-park-academy"
+    "teaching-vacancies-receptionist-all-saints-catholic-voluntary-academy",
+    "teaching-vacancies-administration-assistant-yeoman-park-academy",
+    "teaching-vacancies-administrator-the-bramble-academy-mansfield-nottinghamshire",
+    "teaching-vacancies-finance-administrator-fernwood-school-nottingham-nottinghamshire"
   ]
 }
