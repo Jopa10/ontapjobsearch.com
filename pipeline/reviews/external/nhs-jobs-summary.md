@@ -2,11 +2,11 @@
 
 review_date: 2026-12-31
 
-- Open Administrative & Clerical rows reviewed: 2161
+- Open Administrative & Clerical rows reviewed: 2159
 - Auto/remembered selected: 347
 - Selected HC Tier A: 173
 - Selected HC Tier B: 174
-- POSS awaiting decision: 1688
+- POSS awaiting decision: 1686
 - Excluded: 0
 - HARD_PASS: 126
 
@@ -250,18 +250,6 @@ region: London
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9337-26-00093
 factual_fingerprint: b3134eb19eb9047254a9a618605b2681177aaf14d698c64912dfad1028c8edee
----
-
----
-action:
-POSS | NHS Jobs | — | Hampstead, NW3 2QG | £34186.00 to £37389.00 | Band 4 Clinical Pathway Navigator Cardiology
-source_job_id: 5817766
-title: Band 4 Clinical Pathway Navigator Cardiology
-employer: Royal Free London NHS Foundation Trust
-region: 
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9391-26-00318
-factual_fingerprint: ed598974ba0876e73be285710d62132bdccb4d8426ab7f8efcfedcbaf445ef8f
 ---
 
 ---
@@ -14674,18 +14662,6 @@ region: Berkshire
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/A3584-26-00006
 factual_fingerprint: a5ef1ab7869d9d77327aa987a2c7f6b33958af3b611f763921506a2fa5e2f7c5
----
-
----
-action:
-POSS | NHS Jobs | Greater Manchester - Manchester & Salford | Manchester, M13 9WL | £25760.00 to £27476.00 | Complaints Administrator
-source_job_id: 5791885
-title: Complaints Administrator
-employer: Manchester University NHS Foundation Trust
-region: Greater Manchester - Manchester & Salford
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9349-26-00390
-factual_fingerprint: 7eb6537faa3a0be7759f1f1ca6e4acc59078177a3ee136bb09e598047432113c
 ---
 
 ---

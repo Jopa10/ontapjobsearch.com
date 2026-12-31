@@ -320,6 +320,24 @@
     "posted_date_basis": ""
   },
   {
+    "job_id": "nhs-5817539",
+    "source": "NHS Jobs",
+    "title": "Receptionist/admin",
+    "company": "Neville Road Surgery",
+    "advertiser_name": "Neville Road Surgery",
+    "location": "Luton, LU3 2JG",
+    "region": "Bedfordshire",
+    "salary": "£12.71",
+    "employment_type": "Permanent",
+    "posted_date": "2026-12-31T10:24:00.518004161",
+    "closing_date": "2027-01-15",
+    "description": "looking for a part time receptionist to join our friendly team. To answer calls and book appointments to deal with online triage queries, to deal with patient queries over the telephone and online. Ordering of stocks, scanning of letters, answering emails, provide administrative support for clinical staff. To answer calls and book appointments, to deal with online triage queries, to deal with patient queries over the telephone and online, ordering of stocks, scanning of letters, answering emails, provide administrative support for clinical staff To answer calls and book appointments, to deal with online triage queries, to deal with patient queries over the telephone and online, ordering of stocks, scanning of letters, answering emails, provide administrative support for clinical staff.",
+    "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A1854-26-00000",
+    "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A1854-26-00000",
+    "switchability": "OPEN_SWITCH",
+    "hc_tier": "A"
+  },
+  {
     "job_id": "nhs-5802948",
     "source": "NHS Jobs",
     "title": "Receptionist",
@@ -354,23 +372,5 @@
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0472-26-00001",
     "switchability": "OPEN_SWITCH",
     "hc_tier": "A"
-  },
-  {
-    "job_id": "nhs-5784333",
-    "source": "NHS Jobs",
-    "title": "Receptionist / Care Navigator",
-    "company": "Primary Care Careers",
-    "advertiser_name": "Primary Care Careers",
-    "location": "Ampthill, MK45 2TG",
-    "region": "Bedfordshire",
-    "salary": "Negotiable",
-    "employment_type": "Permanent",
-    "posted_date": "2026-12-17T11:38:54.003479033",
-    "closing_date": "2027-01-31",
-    "description": "Houghton Close Surgery has an opportunity for an enthusiastic and proactive receptionist/care navigator to join our team on a part - time basis for approximately 21 hours per week on a Monday, Wednesday, Thursday between the hours of 07.45 - 18.30. Unfortunately we will not be able to consider applications from candidates unless they can cover these hours. The receptionist plays a pivotal role in the experience of patients at our practice, helping them to access the right services and dealing with their queries face-to-face, online and by telephone. Greeting and directing all patients. Making appointments. Answering queries and complaints from patients and outside agencies, signposting to the appropriate staff member as appropriate. Accepting, issuing and handing out prescriptions, letters, completed forms, specimen bottles, etc. Advising patients of practice procedures. Registering new patients. Accurately maintaining patient database and records, photocopying, filing and scanning. If you would like to find out more information about this role, please see the attached job specification.",
-    "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/M0038-26-00065",
-    "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/M0038-26-00065",
-    "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
   }
 ]
