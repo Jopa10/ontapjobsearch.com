@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Lincolnshire
 
-review_date: 2026-12-30
-review_fingerprint: 59ef99a26b93345d36822173eacae8f10331d5f4ef8ab793a00a5e28748b3f28
-routing_manifest_sha256: cf3ca99a97fb95b04c5833ad16092191d048fb4a9f7f0a9d5288371433849d82
+review_date: 2026-12-31
+review_fingerprint: ac04e46032ee3d0ad9084bd7ab55d281a0c732c063364e50e48ed12b9bcb65e1
+routing_manifest_sha256: 541926a2e15037f1767a7306b072c3f1396acc0321cbc840047241ef954d2394
 ontap_region: Lincolnshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,8 +13,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 25
-- Selected: 7
+- Records: 24
+- Selected: 6
 - POSS awaiting decision: 4
 - Excluded: 0
 - Hard pass: 14
@@ -34,21 +34,6 @@ factual_fingerprint: 880ef33bd1024410cba3666ea15e9a5938ca5fc330775d3cc18d83fa553
 source: Teaching Vacancies
 source_job_id: administration-assistant-charles-read-academy
 source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-charles-read-academy
----
-
----
-action: 
-SELECTED | Lincolnshire | Spalding, East Midlands, PE11 2PN | £21,906.00 - £22,961.00 Annually (Actual) Grade 3, term time only plus 5 inset days (working 39 weeks a year plus holiday allowance equating to 44.474 paid weeks per year) | Administration Assistant
-employer: Springwell Alternative Academy Spalding
-closing_date: 2027-01-03T12:00:00+00:00
-reason: Clear admin/service title: administration assistant
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: b9206cea8e95c81422712f9889da1d3ac5cbaf7950c7d547a680fa5bc5b65941
-source: Teaching Vacancies
-source_job_id: administration-assistant-d4511382-bb55-43ca-bdf6-23c4ca5f1f62
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-d4511382-bb55-43ca-bdf6-23c4ca5f1f62
 ---
 
 ---

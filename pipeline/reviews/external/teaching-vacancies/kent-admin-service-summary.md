@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Kent
 
-review_date: 2026-12-30
+review_date: 2026-12-31
 review_fingerprint: d37388bbb7c829ee5e2f0535f9166474d842ba66a3ffd3d20bdead3d66f6d9ff
-routing_manifest_sha256: cf3ca99a97fb95b04c5833ad16092191d048fb4a9f7f0a9d5288371433849d82
+routing_manifest_sha256: 541926a2e15037f1767a7306b072c3f1396acc0321cbc840047241ef954d2394
 ontap_region: Kent
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 11
+- Records: 10
 - Selected: 7
 - POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 4
+- Hard pass: 3
 
 ## SELECTED
 
@@ -137,7 +137,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-and-admi
 ## HARD_PASS
 
 - [Agency/Bank Staff Coordinator](https://teaching-vacancies.service.gov.uk/jobs/agency-bank-staff-coordinator) — Insufficient admin/service evidence.
-- [Chief Finance Officer](https://teaching-vacancies.service.gov.uk/jobs/chief-finance-officer-the-howard-academy-trust) — Excluded senior/management title.
 - [People Officer- Employee Relations & Compliance](https://teaching-vacancies.service.gov.uk/jobs/people-officer-employee-relations-compliance-0a60239e-db73-4c6a-948a-4d68dc1dc110) — Insufficient admin/service evidence.
 - [Senior Attendance and Admissions Officer](https://teaching-vacancies.service.gov.uk/jobs/senior-attendance-and-admissions-officer) — Excluded senior/management title.
 

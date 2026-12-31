@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Greater Manchester - South
 
-review_date: 2026-12-30
-review_fingerprint: 2300b4631897354f169bffff84d62b612928ebafe2807f56136c861818c5038a
-routing_manifest_sha256: cf3ca99a97fb95b04c5833ad16092191d048fb4a9f7f0a9d5288371433849d82
+review_date: 2026-12-31
+review_fingerprint: 1b683c3688ee49f0663b7055d8ba07319a8e4f0a43a4d05344481034ff421988
+routing_manifest_sha256: 541926a2e15037f1767a7306b072c3f1396acc0321cbc840047241ef954d2394
 ontap_region: Greater Manchester - South
 slice_category: admin_service
 slice_status: LIVE
@@ -13,28 +13,13 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 14
-- Selected: 3
+- Records: 13
+- Selected: 2
 - POSS awaiting decision: 0
 - Excluded: 0
 - Hard pass: 11
 
 ## SELECTED
-
----
-action: 
-SELECTED | Greater Manchester - South | Stockport, North West, SK2 5LB | £27,274.00 - £29,071.00 Annually (FTE) Grade 4 scp. 7-11 pro rata to 35 hours per week over 39 weeks a year . Actual Salary: £23,465 - £25,569 | Admin Data & Finance Officer
-employer: St Philip's Catholic Primary School, a Voluntary Academy
-closing_date: 2026-12-31T12:00:00+00:00
-reason: Owner-approved reception/finance role within salary limit
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: a8e190ed4b22708f31fa6e32e71edb7bc1be75b0e0044360ea454fc4b4f06535
-source: Teaching Vacancies
-source_job_id: admin-data-finance-officer
-source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-data-finance-officer
----
 
 ---
 action: 

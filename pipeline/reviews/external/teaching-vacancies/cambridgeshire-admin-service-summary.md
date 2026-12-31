@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Cambridgeshire
 
-review_date: 2026-12-30
+review_date: 2026-12-31
 review_fingerprint: 8d76b2123b82b00861d0353cd8c934723f4cc73540fb24643eb3a459d7f45e4b
-routing_manifest_sha256: cf3ca99a97fb95b04c5833ad16092191d048fb4a9f7f0a9d5288371433849d82
+routing_manifest_sha256: 541926a2e15037f1767a7306b072c3f1396acc0321cbc840047241ef954d2394
 ontap_region: Cambridgeshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 19
+- Records: 18
 - Selected: 9
 - POSS awaiting decision: 2
 - Excluded: 0
-- Hard pass: 8
+- Hard pass: 7
 
 ## SELECTED
 
@@ -199,7 +199,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/sen-administration-as
 - [Internal Compliance Officer](https://teaching-vacancies.service.gov.uk/jobs/internal-compliance-officer) — Insufficient admin/service evidence.
 - [Personal Care Assistant](https://teaching-vacancies.service.gov.uk/jobs/personal-care-assistant-632dee9d-d25c-4d27-abd4-eaa5fa45660d) — Insufficient admin/service evidence.
 - [Resolutions and Complaints Manager](https://teaching-vacancies.service.gov.uk/jobs/resolutions-and-complaints-manager) — Excluded senior/management title.
-- [School Administrator](https://teaching-vacancies.service.gov.uk/jobs/school-administrator-walpole-highway-primary-school-wisbech-cambridgeshire) — No usable numeric salary.
 - [Senior Data Assistant](https://teaching-vacancies.service.gov.uk/jobs/senior-data-assistant) — Excluded senior/management title.
 - [Trust Finance Manager](https://teaching-vacancies.service.gov.uk/jobs/trust-finance-manager-hampton-academies-trust) — Excluded senior/management title.
 

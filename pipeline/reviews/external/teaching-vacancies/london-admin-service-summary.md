@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — London
 
-review_date: 2026-12-30
-review_fingerprint: 6150369a1d87d5134bc95e3cdb4bd851a246e70698b4fadfc1c532cff1762410
-routing_manifest_sha256: cf3ca99a97fb95b04c5833ad16092191d048fb4a9f7f0a9d5288371433849d82
+review_date: 2026-12-31
+review_fingerprint: 1d5cd8afc3880c953c25fa04cf2479a8f18ca3fb06bdb400d2e897bbd6ac5040
+routing_manifest_sha256: 541926a2e15037f1767a7306b072c3f1396acc0321cbc840047241ef954d2394
 ontap_region: London
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 95
-- Selected: 30
-- POSS awaiting decision: 12
+- Records: 94
+- Selected: 29
+- POSS awaiting decision: 11
 - Excluded: 0
-- Hard pass: 53
+- Hard pass: 54
 
 ## SELECTED
 
@@ -184,21 +184,6 @@ factual_fingerprint: e26ca131eccfbf8394808c5355681fee2e5412574628c97723ba0f06c03
 source: Teaching Vacancies
 source_job_id: exams-online-administrator-invigilator
 source_url: https://teaching-vacancies.service.gov.uk/jobs/exams-online-administrator-invigilator
----
-
----
-action: 
-SELECTED | London | Wembley, London, HA9 7RY | Scale 4, SCP 7 - 11 (£27,274 - £29,071) pro rata | Finance and Admin Assistant
-employer: Park Lane Primary School
-closing_date: 2026-12-31T15:00:00+00:00
-reason: Clear admin/service title: admin assistant
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: e99d67dfb1669a30060063a098d834ddfbee34e76b64b603bf1d1480c2a8e4a9
-source: Teaching Vacancies
-source_job_id: finance-and-admin-assistant-park-lane-primary-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-and-admin-assistant-park-lane-primary-school
 ---
 
 ---
@@ -582,12 +567,12 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-officer-langl
 action: 
 POSS | London | London, London, NW6 6HJ | £15,738 - £17,652 Actual per year | Finance Officer (Maternity Cover)
 employer: Ark Franklin Primary Academy
-closing_date: 2027-12-30T14:00:10+00:00
+closing_date: 2027-12-31T15:00:09+00:00
 reason: Part-time finance requires actual earnings/hours and qualification checks
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: 5a5e23f3a6a3d83fc29f545ba8d96c049f1a7e1e8720785a5f8410a57ca31849
+factual_fingerprint: 13535926dda25ef86bcebbf99840cee052dbc34ff49f488223e1f163690b354d
 source: Teaching Vacancies
 source_job_id: finance-officer-maternity-cover-ark-franklin-primary-academy
 source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-officer-maternity-cover-ark-franklin-primary-academy
@@ -621,21 +606,6 @@ factual_fingerprint: 99689d66903474f60f08f556c71c2d2b6974065f2bf6f4e9cec9eae9bae
 source: Teaching Vacancies
 source_job_id: send-administrative-support-assistant-1-day-per-week-7-5-hours
 source_url: https://teaching-vacancies.service.gov.uk/jobs/send-administrative-support-assistant-1-day-per-week-7-5-hours
----
-
----
-action: 
-POSS | London | Bromley, London, BR2 9EH | £26,008.00 - £26,760.00 Annually (Actual) NJC Scale 3 Points 5 - 7 | Sixth Form Attendance & Administration Assistant
-employer: Orion Ravensbourne
-closing_date: 2026-12-31T12:00:00+00:00
-reason: Administrative duties evidenced in description
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 572bf4bc732f678eb8b1f37e99af6708b0799ef9f27febd4fe55a68022b5bea0
-source: Teaching Vacancies
-source_job_id: sixth-form-attendance-administration-assistant-orion-ravensbourne
-source_url: https://teaching-vacancies.service.gov.uk/jobs/sixth-form-attendance-administration-assistant-orion-ravensbourne
 ---
 
 ---
@@ -680,6 +650,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/trust-finance-officer
 - [Exams and Data Officer](https://teaching-vacancies.service.gov.uk/jobs/exams-and-data-officer-oasis-academy-silvertown) — No usable numeric salary.
 - [Exams Assistant](https://teaching-vacancies.service.gov.uk/jobs/exams-assistant-carshalton-high-school-for-girls) — Insufficient admin/service evidence.
 - [Finance & HR Support Officer](https://teaching-vacancies.service.gov.uk/jobs/finance-hr-support-officer) — No usable numeric salary.
+- [Finance and Admin Assistant](https://teaching-vacancies.service.gov.uk/jobs/finance-and-admin-assistant-park-lane-primary-school) — Expired, closed or invalid deadline.
 - [Finance and Admissions Assistant](https://teaching-vacancies.service.gov.uk/jobs/finance-and-admissions-assistant-john-perry-primary-school-dagenham-essex) — Insufficient admin/service evidence.
 - [Finance Assistant](https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-rutlish-school) — No usable numeric salary.
 - [Finance Business Partner](https://teaching-vacancies.service.gov.uk/jobs/finance-business-partner-feec0708-8cac-454f-8890-7daafb1d5429) — Salary over £50k.
@@ -694,7 +665,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/trust-finance-officer
 - [HR Officer](https://teaching-vacancies.service.gov.uk/jobs/hr-officer-harris-academy-beulah-hill-london) — Insufficient admin/service evidence.
 - [Human Resources Business Partner](https://teaching-vacancies.service.gov.uk/jobs/human-resources-business-partner-1d4d8f5a-3a5d-43df-b956-d4423a726932) — Insufficient admin/service evidence.
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-360ba185-fe87-4133-904d-331e9f629249) — Excluded senior/management title.
-- [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-499c7255-aedd-435f-adcf-f6a39289d612) — Excluded senior/management title.
+- [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-397be976-c881-4a72-aff1-f2be4dfae246) — Excluded senior/management title.
 - [Office Manager College Park School](https://teaching-vacancies.service.gov.uk/jobs/office-manager-college-park-school) — Excluded senior/management title.
 - [Operations Manager](https://teaching-vacancies.service.gov.uk/jobs/operations-manager-deer-park-school) — Excluded senior/management title.
 - [Operations Manager- Maternity Cover](https://teaching-vacancies.service.gov.uk/jobs/operations-manager-maternity-cover) — Excluded senior/management title.

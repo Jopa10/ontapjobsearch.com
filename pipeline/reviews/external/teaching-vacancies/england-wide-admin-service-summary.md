@@ -12,14 +12,14 @@ Edit only the `action:` line in each unresolved block:
 
 ## TOTALS
 
-- All routed roles: **859**
-- REVIEW NOW (LIVE regions): **835**
-- EDITABLE NOW (no remembered action): **835**
+- All routed roles: **857**
+- REVIEW NOW (LIVE regions): **832**
+- EDITABLE NOW (no remembered action): **832**
 - REMEMBERED / RESOLVED: **0**
-- DEFERRED - REGION NOT LIVE: **24**
-- SELECTED: **324**
+- DEFERRED - REGION NOT LIVE: **25**
+- SELECTED: **322**
 - POSS: **59**
-- HARD PASS / EXCLUDED: **452**
+- HARD PASS / EXCLUDED: **451**
 
 ## BEDFORDSHIRE — SELECTED
 
@@ -80,7 +80,16 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrator-
 
 ## BEDFORDSHIRE — POSSIBLES
 
-_No jobs in this group._
+---
+action:
+POSS | Bedfordshire | Bedford, East of England, MK42 6BH | £31,015.00 - £33,672.00 Annually (Actual) | School Operations Officer
+employer: Lakeview School
+closing_date: 2027-01-02T12:00:00+00:00
+reason: Borderline school administration title: operations officer
+factual_fingerprint: cb6037bae8534f17a252e87169a0a633c3641f008aab4d427f0b085892b2662f
+source_job_id: school-operations-officer-lakeview-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/school-operations-officer-lakeview-school
+---
 
 ## BERKSHIRE — SELECTED
 
@@ -1117,17 +1126,6 @@ _No jobs in this group._
 
 ---
 action:
-SELECTED | Greater Manchester - South | Stockport, North West, SK2 5LB | £27,274.00 - £29,071.00 Annually (FTE) Grade 4 scp. 7-11 pro rata to 35 hours per week over 39 weeks a year . Actual Salary: £23,465 - £25,569 | Admin Data & Finance Officer
-employer: St Philip's Catholic Primary School, a Voluntary Academy
-closing_date: 2026-12-31T12:00:00+00:00
-reason: Owner-approved reception/finance role within salary limit
-factual_fingerprint: a8e190ed4b22708f31fa6e32e71edb7bc1be75b0e0044360ea454fc4b4f06535
-source_job_id: admin-data-finance-officer
-source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-data-finance-officer
----
-
----
-action:
 SELECTED | Greater Manchester - South | Cheadle, SK8 7JY | £27,275 - £28,608 (Actual salary) | HR Administrator
 employer: The Laurus Trust
 closing_date: 2027-01-07T09:00:59+00:00
@@ -1679,17 +1677,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assist
 
 ---
 action:
-SELECTED | Lincolnshire | Spalding, East Midlands, PE11 2PN | £21,906.00 - £22,961.00 Annually (Actual) Grade 3, term time only plus 5 inset days (working 39 weeks a year plus holiday allowance equating to 44.474 paid weeks per year) | Administration Assistant
-employer: Springwell Alternative Academy Spalding
-closing_date: 2027-01-03T12:00:00+00:00
-reason: Clear admin/service title: administration assistant
-factual_fingerprint: b9206cea8e95c81422712f9889da1d3ac5cbaf7950c7d547a680fa5bc5b65941
-source_job_id: administration-assistant-d4511382-bb55-43ca-bdf6-23c4ca5f1f62
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-d4511382-bb55-43ca-bdf6-23c4ca5f1f62
----
-
----
-action:
 SELECTED | Lincolnshire | Scunthorpe, Yorkshire and the Humber, DN16 2TF | £22,092.00 - £24,281.00 Annually (Actual) | Administrative Assistant
 employer: St Bede's Catholic Voluntary Academy
 closing_date: 2027-01-04T08:00:00+00:00
@@ -1910,17 +1897,6 @@ reason: Clear admin/service title: administrator
 factual_fingerprint: e26ca131eccfbf8394808c5355681fee2e5412574628c97723ba0f06c0390388
 source_job_id: exams-online-administrator-invigilator
 source_url: https://teaching-vacancies.service.gov.uk/jobs/exams-online-administrator-invigilator
----
-
----
-action:
-SELECTED | London | Wembley, London, HA9 7RY | Scale 4, SCP 7 - 11 (£27,274 - £29,071) pro rata | Finance and Admin Assistant
-employer: Park Lane Primary School
-closing_date: 2026-12-31T15:00:00+00:00
-reason: Clear admin/service title: admin assistant
-factual_fingerprint: e99d67dfb1669a30060063a098d834ddfbee34e76b64b603bf1d1480c2a8e4a9
-source_job_id: finance-and-admin-assistant-park-lane-primary-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-and-admin-assistant-park-lane-primary-school
 ---
 
 ---
@@ -2204,9 +2180,9 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-officer-langl
 action:
 POSS | London | London, London, NW6 6HJ | £15,738 - £17,652 Actual per year | Finance Officer (Maternity Cover)
 employer: Ark Franklin Primary Academy
-closing_date: 2027-12-30T14:00:10+00:00
+closing_date: 2027-12-31T15:00:09+00:00
 reason: Part-time finance requires actual earnings/hours and qualification checks
-factual_fingerprint: 5a5e23f3a6a3d83fc29f545ba8d96c049f1a7e1e8720785a5f8410a57ca31849
+factual_fingerprint: 13535926dda25ef86bcebbf99840cee052dbc34ff49f488223e1f163690b354d
 source_job_id: finance-officer-maternity-cover-ark-franklin-primary-academy
 source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-officer-maternity-cover-ark-franklin-primary-academy
 ---
@@ -2231,17 +2207,6 @@ reason: Administrative duties evidenced in description
 factual_fingerprint: 99689d66903474f60f08f556c71c2d2b6974065f2bf6f4e9cec9eae9baeacd7d
 source_job_id: send-administrative-support-assistant-1-day-per-week-7-5-hours
 source_url: https://teaching-vacancies.service.gov.uk/jobs/send-administrative-support-assistant-1-day-per-week-7-5-hours
----
-
----
-action:
-POSS | London | Bromley, London, BR2 9EH | £26,008.00 - £26,760.00 Annually (Actual) NJC Scale 3 Points 5 - 7 | Sixth Form Attendance & Administration Assistant
-employer: Orion Ravensbourne
-closing_date: 2026-12-31T12:00:00+00:00
-reason: Administrative duties evidenced in description
-factual_fingerprint: 572bf4bc732f678eb8b1f37e99af6708b0799ef9f27febd4fe55a68022b5bea0
-source_job_id: sixth-form-attendance-administration-assistant-orion-ravensbourne
-source_url: https://teaching-vacancies.service.gov.uk/jobs/sixth-form-attendance-administration-assistant-orion-ravensbourne
 ---
 
 ---
@@ -3206,6 +3171,17 @@ reason: Owner-approved reception/finance role within salary limit
 factual_fingerprint: c87888c79e1194d0a7a3347ae4859e862012e50f4788a96d005ffda691226ac4
 source_job_id: receptionist-and-administrative-assistant-oakwood-primary-academy-eastbourne-east-sussex
 source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-and-administrative-assistant-oakwood-primary-academy-eastbourne-east-sussex
+---
+
+---
+action:
+SELECTED | Sussex | Brighton, South East, BN1 6WQ | £29,636 per annum | Safeguarding Support Administrator
+employer: Varndean College
+closing_date: 2027-01-04T12:00:00+00:00
+reason: Clear admin/service title: administrator
+factual_fingerprint: c41a016ee98d1d3799dc679b7cd326a21c039747d6d6cb5f67d37b192ccf3060
+source_job_id: safeguarding-support-administrator-varndean-college
+source_url: https://teaching-vacancies.service.gov.uk/jobs/safeguarding-support-administrator-varndean-college
 ---
 
 ---
@@ -4494,7 +4470,7 @@ These roles remain visible in the CSV but are not individually marked until the 
 
 | Region | Total | Selected | POSS | Hard pass / excluded |
 |---|---:|---:|---:|---:|
-| East Midlands / admin_service | 5 | 1 | 0 | 4 |
+| East Midlands / admin_service | 6 | 1 | 0 | 5 |
 | Lancashire - North / admin_service | 1 | 1 | 0 | 0 |
 | Merseyside - Sefton / admin_service | 1 | 0 | 0 | 1 |
 | North East - Tees Valley / admin_service | 5 | 1 | 1 | 3 |
