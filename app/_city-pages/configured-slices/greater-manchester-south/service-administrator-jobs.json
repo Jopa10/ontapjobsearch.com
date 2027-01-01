@@ -667,5 +667,26 @@
     "switchability": "OPEN_SWITCH",
     "hc_tier": "B",
     "posted_date_basis": "source"
+  },
+  {
+    "title": "Welding Coordinator",
+    "job_id": "whatjobs-ab832743e1258f2dbb897e96da822e09eb64ca8e8e613aac33dace393cfd761a",
+    "region": "Greater Manchester - South",
+    "source": "WhatJobs",
+    "company": "Hyde Group Ltd",
+    "country": "UK",
+    "category": "Admin/Service – Office Support",
+    "location": "dukinfield",
+    "apply_url": "https://uk.whatjobs.com/coopob__cpl___5744_3661814__4280?utm_source=4280&utm_medium=feed&keyword=Welding-Coordinator&location=dukinfield&geoID=9808",
+    "salary_max": "",
+    "salary_min": "",
+    "description": "Hyde Details (Fabrications and Welding) Ltd is a specialist aerospace fabrication and welding company recognised for precision, quality and innovation.\n\nWe manufacture complex, high-integrity fabricated and welded assemblies for customers across the aerospace and defence sectors, operating to demanding technical specifications and quality standards.\n\nAs our business continues to grow, we are investing...",
+    "posted_date": "2027-01-01",
+    "salary_text": "",
+    "closing_date": "",
+    "salary_period": "",
+    "advertiser_name": "Hyde Group Ltd",
+    "employment_type": "",
+    "posted_date_basis": "source"
   }
 ]

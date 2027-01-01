@@ -4,8 +4,8 @@
 - Live route: `/worcester/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 2
-- Threshold currently met: no
+- Effective included jobs: 4
+- Threshold currently met: yes
 
 ## How to review
 Edit only the `action:` line inside a job block.
@@ -15,14 +15,26 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 2
-- automatic review: 5
+- automatic include: 4
+- automatic review: 28
 - automatic exclude: 0
-- effective include: 2
-- effective review: 5
+- effective include: 4
+- effective review: 28
 - effective exclude: 0
 
-## INCLUDE (2)
+## INCLUDE (4)
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Administrator
+company: Herefordshire and Worcestershire Health and Care NHS Trust
+location: Worcester, WR5 1JR
+source: NHS Jobs
+job_id: nhs-5809646
+reason: Exact approved Worcester workplace.
+---
 
 ---
 action: 
@@ -48,7 +60,31 @@ job_id: jobg8-2748071
 reason: Exact approved Worcester workplace.
 ---
 
-## REVIEW (5)
+---
+action: 
+decision: include
+automatic_decision: include
+title: Purchase Ledger Clerk
+company: Hays Accounts and Finance - Agency - Temporary
+location: Worcester
+source: JobG8
+job_id: jobg8-23643_225967651
+reason: Exact approved Worcester workplace.
+---
+
+## REVIEW (28)
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: 3x Planner/Scheduler
+company: RG Setsquare - Agency - Temporary
+location: Worcestershire
+source: JobG8
+job_id: jobg8-23643_225890304
+reason: No exact Worcester workplace matched; local geographic review is required.
+---
 
 ---
 action: 
@@ -66,11 +102,11 @@ reason: No exact Worcester workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
-title: BMW Service Advisor
-company: Sytner Group - Agency - Permanent
+title: Accounts Senior
+company: Hays Senior Finance - Agency - Permanent
 location: Worcestershire
 source: JobG8
-job_id: jobg8-2648751
+job_id: jobg8-23643_225897270
 reason: No exact Worcester workplace matched; local geographic review is required.
 ---
 
@@ -78,11 +114,203 @@ reason: No exact Worcester workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
-title: Marketing Coordinator
-company: Reed - Agency - Permanent
+title: Administrator
+company: Build Recruitment - Agency - Permanent
 location: Evesham
 source: JobG8
-job_id: jobg8-2741639
+job_id: jobg8-23643_225902410
+reason: No exact Worcester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrator
+company: DR & Partners - Agency - Permanent
+location: Worcestershire
+source: JobG8
+job_id: jobg8-23643_225916378
+reason: No exact Worcester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: B2b Sales Executive
+company: SourceCo Recruitment - Agency - Permanent
+location: Bromsgrove
+source: JobG8
+job_id: jobg8-23643_225945445
+reason: No exact Worcester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Bookkeeper
+company: Autograph Specialist Recruitment - Agency - Permanent
+location: Worcestershire
+source: JobG8
+job_id: jobg8-23643_225924858
+reason: No exact Worcester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Bookkeeper
+company: Workforce Staffing Ltd - Agency - Permanent
+location: Bromsgrove
+source: JobG8
+job_id: jobg8-23643_225927911
+reason: No exact Worcester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Business Development Executive
+company: Jobsworth Recruitment Solutions LTD - Agency - Permanent
+location: Evesham
+source: JobG8
+job_id: jobg8-23643_225905980
+reason: No exact Worcester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Business Development Executive
+company: Rise Technical Recruitment - Agency - Permanent
+location: Evesham
+source: JobG8
+job_id: jobg8-23643_225906576
+reason: No exact Worcester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Contact Centre Team Leader
+company: Workforce Staffing Ltd - Agency - Permanent
+location: Worcestershire
+source: JobG8
+job_id: jobg8-23643_225949817
+reason: No exact Worcester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Credit Controller
+company: SF Partners - Agency - Temporary
+location: Worcestershire
+source: JobG8
+job_id: jobg8-23643_225903335
+reason: No exact Worcester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Customer Services / Administrator
+company: Colbern Limited - Agency - Contract
+location: Redditch
+source: JobG8
+job_id: jobg8-23643_225951217
+reason: No exact Worcester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Education Delivery Coordinator, Alternative Provision West Midlands (new office opening mid-2027)
+company: AP Education - Agency - Permanent
+location: Worcestershire
+source: JobG8
+job_id: jobg8-23643_225938846
+reason: No exact Worcester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: HR & Payroll Coordinator
+company: Michael Page - Agency - Permanent
+location: Worcestershire
+source: JobG8
+job_id: jobg8-23643_225911322
+reason: No exact Worcester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Immediate Start Accounts Payable Clerk
+company: Mitchell Adam - Agency - Permanent
+location: Worcestershire
+source: JobG8
+job_id: jobg8-2747924
+reason: No exact Worcester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Installation Coordinator/Scheduler
+company: Complii
+location: bromsgrove
+source: WhatJobs
+job_id: whatjobs-9084c88e8a931ee476a0cf541f9f684b05afb818159c6503f98443c0c395da83
+reason: No exact Worcester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Installation Coordinator/Scheduler
+company: Complii - Agency - Permanent
+location: Bromsgrove
+source: JobG8
+job_id: jobg8-23643_225955882
+reason: No exact Worcester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Manufacturing Administrator
+company: Jonathan Lee Recruitment Ltd - Agency - Permanent
+location: Worcestershire
+source: JobG8
+job_id: jobg8-23643_225911763
+reason: No exact Worcester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Operations and Customer Service Coordinator
+company: Adecco - Agency - Permanent
+location: Worcestershire
+source: JobG8
+job_id: jobg8-23643_225949688
 reason: No exact Worcester workplace matched; local geographic review is required.
 ---
 
@@ -95,6 +323,78 @@ company: South Bromsgrove High
 location: Bromsgrove
 source: Teaching Vacancies
 job_id: teaching-vacancies-part-time-student-receptionist-main-receptionist-south-bromsgrove-high
+reason: No exact Worcester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Payroll Officer
+company: Plum Personnel - Agency - Contract
+location: Worcestershire
+source: JobG8
+job_id: jobg8-23643_214040217
+reason: No exact Worcester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Purchase Ledger Clerk
+company: Alliance Personnel - Agency - Permanent
+location: Redditch
+source: JobG8
+job_id: jobg8-23643_225896606
+reason: No exact Worcester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Receptionist
+company: Elysium Healthcare
+location: Redditch, B975PD
+source: NHS Jobs
+job_id: nhs-5806492
+reason: No exact Worcester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Receptionist
+company: Pershore Medical Practice
+location: Pershore, WR10 1PX
+source: NHS Jobs
+job_id: nhs-5783991
+reason: No exact Worcester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Sales Administrator
+company: Workforce Staffing Ltd - Agency - Permanent
+location: Malvern
+source: JobG8
+job_id: jobg8-23643_225896679
+reason: No exact Worcester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: School Administrator
+company: Smile Education Recruitment - Agency - Temporary
+location: Worcestershire
+source: JobG8
+job_id: jobg8-23643_225939988
 reason: No exact Worcester workplace matched; local geographic review is required.
 ---
 

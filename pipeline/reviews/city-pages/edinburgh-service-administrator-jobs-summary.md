@@ -4,7 +4,7 @@
 - Live route: `/edinburgh/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 7
+- Effective included jobs: 18
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 7
-- automatic review: 3
+- automatic include: 18
+- automatic review: 4
 - automatic exclude: 0
-- effective include: 7
-- effective review: 3
+- effective include: 18
+- effective review: 4
 - effective exclude: 0
 
-## INCLUDE (7)
+## INCLUDE (18)
 
 ---
 action: 
@@ -33,6 +33,54 @@ company: Three Bridges Recruitment LTD - Agency - Permanent
 location: Edinburgh
 source: JobG8
 job_id: jobg8-2682244
+reason: Approved conservative Edinburgh launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Bookings Administrator
+company: Spire Healthcare - Company - Permanent
+location: Edinburgh
+source: JobG8
+job_id: jobg8-23643_225912059
+reason: Approved conservative Edinburgh launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Bookkeeper
+company: Search Consultancy Ltd - Agency - Permanent
+location: Edinburgh
+source: JobG8
+job_id: jobg8-23643_225917256
+reason: Approved conservative Edinburgh launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Commercial Finance Assistant
+company: Sodexo
+location: edinburgh
+source: WhatJobs
+job_id: whatjobs-5cb80afc9db2ecb589a9f9783d20bfb9457db898c6358edf342d42e2f8b47593
+reason: Approved conservative Edinburgh launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Credit Controller
+company: Anderson Knight - Agency - Contract
+location: Edinburgh
+source: JobG8
+job_id: jobg8-23643_225211705
 reason: Approved conservative Edinburgh launch catchment.
 ---
 
@@ -52,6 +100,42 @@ reason: Approved conservative Edinburgh launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Customer Service Advisor
+company: Pontoon - Agency - Temporary
+location: Edinburgh
+source: JobG8
+job_id: jobg8-23643_225949139
+reason: Approved conservative Edinburgh launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Customer Service Advisor
+company: Search Consultancy Ltd - Agency - Contract
+location: Edinburgh
+source: JobG8
+job_id: jobg8-23643_225952419
+reason: Approved conservative Edinburgh launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Document Controller
+company: Contract Scotland - Agency - Permanent
+location: Edinburgh
+source: JobG8
+job_id: jobg8-23643_225901036
+reason: Approved conservative Edinburgh launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Junior Planner (Trainee)
 company: IDEX Consulting Ltd - Agency - Permanent
 location: Edinburgh
@@ -64,11 +148,11 @@ reason: Approved conservative Edinburgh launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Legal PA / Secretary
-company: Creideas - Agency - Permanent
+title: Lab assistant/ Administrator
+company: Stem Recruitment - Agency - Temporary
 location: Edinburgh
 source: JobG8
-job_id: jobg8-2643598
+job_id: jobg8-23643_225939931
 reason: Approved conservative Edinburgh launch catchment.
 ---
 
@@ -88,11 +172,11 @@ reason: Approved conservative Edinburgh launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Paralegal
-company: Robert Half - Agency - Permanent
+title: Part Time Administrator / Customer Service
+company: Michael Page - Agency - Permanent
 location: Edinburgh
 source: JobG8
-job_id: jobg8-2645446
+job_id: jobg8-23643_225917040
 reason: Approved conservative Edinburgh launch catchment.
 ---
 
@@ -100,15 +184,63 @@ reason: Approved conservative Edinburgh launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Payroll Operations Practitioner
-company: LHH Recruitment Solutions - Agency - Permanent
+title: Part Time Legal Assistant
+company: Office Angels - Agency - Permanent
 location: Edinburgh
 source: JobG8
-job_id: jobg8-2655454
+job_id: jobg8-23643_225937280
 reason: Approved conservative Edinburgh launch catchment.
 ---
 
-## REVIEW (3)
+---
+action: 
+decision: include
+automatic_decision: include
+title: Reception Administrator
+company: Spire Healthcare - Company - Permanent
+location: Edinburgh
+source: JobG8
+job_id: jobg8-23643_225912188
+reason: Approved conservative Edinburgh launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Receptionist
+company: Office Angels - Agency - Temporary
+location: Edinburgh
+source: JobG8
+job_id: jobg8-23643_225907880
+reason: Approved conservative Edinburgh launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Temporary HR Administrator
+company: Creideas - Agency - Temporary
+location: Edinburgh
+source: JobG8
+job_id: jobg8-23643_225620197
+reason: Approved conservative Edinburgh launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Temporary Receptionist/Administrator
+company: Office Angels - Agency - Temporary
+location: Edinburgh
+source: JobG8
+job_id: jobg8-23643_225917619
+reason: Approved conservative Edinburgh launch catchment.
+---
+
+## REVIEW (4)
 
 ---
 action: 
@@ -126,11 +258,11 @@ reason: No approved Edinburgh catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: paralegal
-company: Kingsgate Recruitment Ltd - Agency - Permanent
-location: Midlothian
+title: Commercial Administrator
+company: Michael Page - Agency - Permanent
+location: Dalkeith
 source: JobG8
-job_id: jobg8-2717603
+job_id: jobg8-23643_225922936
 reason: No approved Edinburgh catchment rule matched; local review required.
 ---
 
@@ -138,11 +270,23 @@ reason: No approved Edinburgh catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Payroll Team Leader
-company: Hays Specialist Recruitment Limited - Agency - Permanent
-location: Dalkeith
+title: Facilities Coordinator
+company: Apleona
+location: tranent
+source: WhatJobs
+job_id: whatjobs-a2eb1a33269eea96872481a338b7f79b99a1a78ec4a217b66d50f679c3adfb13
+reason: No approved Edinburgh catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: paralegal
+company: Kingsgate Recruitment Ltd - Agency - Permanent
+location: Midlothian
 source: JobG8
-job_id: jobg8-2645450
+job_id: jobg8-2717603
 reason: No approved Edinburgh catchment rule matched; local review required.
 ---
 

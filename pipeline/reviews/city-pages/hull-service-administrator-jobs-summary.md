@@ -4,7 +4,7 @@
 - Live route: `/hull/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 7
+- Effective included jobs: 18
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,62 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 7
-- automatic review: 8
+- automatic include: 18
+- automatic review: 9
 - automatic exclude: 0
-- effective include: 7
-- effective review: 8
+- effective include: 18
+- effective review: 9
 - effective exclude: 0
 
-## INCLUDE (7)
+## INCLUDE (18)
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Account Coordinator
+company: Stafforce Recruitment - Agency - Permanent
+location: Hull
+source: JobG8
+job_id: jobg8-23643_225908344
+reason: Approved conservative Hull launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Administrator
+company: Hull University Teaching Hospitals NHS Trust
+location: Hull, HU3 2JZ
+source: NHS Jobs
+job_id: nhs-5797449
+reason: Approved conservative Hull launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Administrator
+company: Hull University Teaching Hospitals NHS Trust
+location: Hull, HU3 2JZ
+source: NHS Jobs
+job_id: nhs-5797470
+reason: Approved conservative Hull launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Administrator
+company: Hull University Teaching Hospitals NHS Trust
+location: Hull, HU3 2JZ
+source: NHS Jobs
+job_id: nhs-5808085
+reason: Approved conservative Hull launch catchment.
+---
 
 ---
 action: 
@@ -52,11 +100,59 @@ reason: Approved conservative Hull launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Customer Service Assistant
-company: Riverside Group - Agency - Permanent
+title: Administrator / Receptionist
+company: KFM Recuitment - Agency - Permanent
 location: Hull
 source: JobG8
-job_id: jobg8-2737344
+job_id: jobg8-23643_225896730
+reason: Approved conservative Hull launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Credit Control Administrator
+company: Amour Recruitment - Agency - Permanent
+location: Hull
+source: JobG8
+job_id: jobg8-23643_225943314
+reason: Approved conservative Hull launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Credit Controller
+company: Axon Moore - Agency - Temporary
+location: Hull
+source: JobG8
+job_id: jobg8-23643_225932287
+reason: Approved conservative Hull launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Customer Service Advisor
+company: Michael Page - Agency - Permanent
+location: Hull
+source: JobG8
+job_id: jobg8-23643_225926720
+reason: Approved conservative Hull launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Customer Service Advisors
+company: Michael Page - Agency - Permanent
+location: Hull
+source: JobG8
+job_id: jobg8-23643_225910398
 reason: Approved conservative Hull launch catchment.
 ---
 
@@ -76,11 +172,23 @@ reason: Approved conservative Hull launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Purchase Ledger Clerk
-company: Hays Specialist Recruitment Limited - Agency - Permanent
+title: Finance Assistant - Temporary
+company: Adecco - Agency - Temporary
 location: Hull
 source: JobG8
-job_id: jobg8-2738304
+job_id: jobg8-23643_225956320
+reason: Approved conservative Hull launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Remortgage Legal Assistant
+company: Search Consultancy Ltd - Agency - Permanent
+location: Hull
+source: JobG8
+job_id: jobg8-23643_225906738
 reason: Approved conservative Hull launch catchment.
 ---
 
@@ -100,6 +208,30 @@ reason: Approved conservative Hull launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Service Co-Ordinator
+company: Black Cat Recruitment Ltd - Agency - Permanent
+location: Hull
+source: JobG8
+job_id: jobg8-23643_225949699
+reason: Approved conservative Hull launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Shipping Planner
+company: Hays Business Support - Agency - Permanent
+location: Hull
+source: JobG8
+job_id: jobg8-23643_225918281
+reason: Approved conservative Hull launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Trainee Graduate Finance Assistant
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Hull
@@ -108,7 +240,7 @@ job_id: jobg8-2660395
 reason: Approved conservative Hull launch catchment.
 ---
 
-## REVIEW (8)
+## REVIEW (9)
 
 ---
 action: 
@@ -138,11 +270,11 @@ reason: No approved Hull catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: BOM Administrator
-company: Consortium Professional Recruitment - Agency - Permanent
-location: Hessle
+title: Business Support Administrator
+company: SaB Consulting Yorkshire Limited - Agency - Permanent
+location: Beverley
 source: JobG8
-job_id: jobg8-2684791
+job_id: jobg8-23643_225731702
 reason: No approved Hull catchment rule matched; local review required.
 ---
 
@@ -150,11 +282,47 @@ reason: No approved Hull catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Credit Controller
-company: PRATAP PARTNERSHIP LTD - Agency - Permanent
-location: Beverley
+title: Commercial Administrator
+company: Consortium Professional Recruitment Ltd - Agency - Permanent
+location: East Yorkshire
 source: JobG8
-job_id: jobg8-2619872
+job_id: jobg8-23643_225944981
+reason: Broad regional location; review before Hull inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Commercial Administrator
+company: Winsearch - Agency - Permanent
+location: East Yorkshire
+source: JobG8
+job_id: jobg8-23643_225939394
+reason: Broad regional location; review before Hull inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Finance & Payroll Assistant
+company: Castle Employment - Agency - Permanent
+location: Bridlington
+source: JobG8
+job_id: jobg8-23643_225906245
+reason: No approved Hull catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Office Manager
+company: Philosophy Education - Agency - Contract
+location: Brough
+source: JobG8
+job_id: jobg8-23643_225925765
 reason: No approved Hull catchment rule matched; local review required.
 ---
 
@@ -174,35 +342,11 @@ reason: No approved Hull catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Payroll Administrator
-company: Si Recruitment - Agency - Permanent
-location: Goole
+title: Payroll Officer
+company: Edwards & Pearce - Agency - Temporary
+location: North Humberside
 source: JobG8
-job_id: jobg8-2577229
-reason: No approved Hull catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Purchase Ledger Controller
-company: Headstar - Agency - Permanent
-location: Yorkshire
-source: JobG8
-job_id: jobg8-2638611
-reason: No approved Hull catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Sales Ledger Controller
-company: Headstar - Agency - Permanent
-location: Yorkshire
-source: JobG8
-job_id: jobg8-2638423
+job_id: jobg8-23643_225967927
 reason: No approved Hull catchment rule matched; local review required.
 ---
 

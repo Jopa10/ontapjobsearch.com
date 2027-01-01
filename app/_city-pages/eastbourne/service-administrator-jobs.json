@@ -46,6 +46,9 @@
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
     "working_arrangement_evidence": "",
+    "advertiser_name": "Oakwood Primary Academy",
+    "advertiser_type": "",
+    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -71,6 +74,9 @@
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
     "working_arrangement_evidence": "",
+    "advertiser_name": "The Southfield Trust",
+    "advertiser_type": "",
+    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -109,6 +115,27 @@
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/B0237-26-00010",
     "switchability": "OPEN_SWITCH",
     "hc_tier": "B",
+    "posted_date_basis": "source"
+  },
+  {
+    "title": "QMS Coordinator",
+    "job_id": "whatjobs-0c93cd38c3294a1a657277ce1b910ca7d5a7a0369e24b209bcf490656c8a3996",
+    "region": "Sussex",
+    "source": "WhatJobs",
+    "company": "Redline Group Ltd",
+    "country": "UK",
+    "category": "Admin/Service – Office Support",
+    "location": "eastbourne, east sussex",
+    "apply_url": "https://uk.whatjobs.com/coopob__cpl___5744_3665537__4280?utm_source=4280&utm_medium=feed&keyword=QMS-Coordinator&location=eastbourne-east-sussex&geoID=19647",
+    "salary_max": "",
+    "salary_min": "",
+    "description": "An exciting opportunity has arisen for a QMS Coordinator (1 Year FTC) to join a global leader in the design and manufacture of leading-edge technology. This position is based at their site in Eastbourne, East Sussex.\n\nThe QMS Coordinator (1 Year FTC) will play a key role in maintaining and continuously improving the Quality Management System (QMS), ensuring compliance with ISO standards, customer re...",
+    "posted_date": "2027-01-01",
+    "salary_text": "",
+    "closing_date": "",
+    "salary_period": "",
+    "advertiser_name": "Redline Group Ltd",
+    "employment_type": "",
     "posted_date_basis": "source"
   }
 ]

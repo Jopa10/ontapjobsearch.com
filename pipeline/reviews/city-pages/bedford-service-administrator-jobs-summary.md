@@ -4,7 +4,7 @@
 - Live route: `/bedford/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 9
+- Effective included jobs: 10
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,26 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 9
-- automatic review: 13
+- automatic include: 10
+- automatic review: 31
 - automatic exclude: 0
-- effective include: 9
-- effective review: 13
+- effective include: 10
+- effective review: 31
 - effective exclude: 0
 
-## INCLUDE (9)
+## INCLUDE (10)
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Administrator
+company: Vision Recruitment Ltd - Agency - Permanent
+location: Bedford
+source: JobG8
+job_id: jobg8-23643_225919166
+reason: Exact approved Bedford workplace.
+---
 
 ---
 action: 
@@ -100,11 +112,11 @@ reason: Exact approved Bedford workplace.
 action: 
 decision: include
 automatic_decision: include
-title: School Administrator
-company: Thurleigh Primary School
+title: Internal Sales & Account Coordinator
+company: Redline Group Ltd - Agency - Permanent
 location: Bedford
-source: Teaching Vacancies
-job_id: teaching-vacancies-school-administrator-thurleigh-primary-school
+source: JobG8
+job_id: jobg8-23643_225920017
 reason: Exact approved Bedford workplace.
 ---
 
@@ -132,17 +144,29 @@ job_id: jobg8-2677511
 reason: Exact approved Bedford workplace.
 ---
 
-## REVIEW (13)
+## REVIEW (31)
 
 ---
 action: 
 decision: review
 automatic_decision: review
 title: Accounts Assistant
-company: Get Recruited (UK) Ltd - Agency - Permanent
+company: Get-Recruited (UK) Ltd - Agency - Permanent
 location: Bedfordshire
 source: JobG8
-job_id: jobg8-2640005
+job_id: jobg8-23643_225896802
+reason: No exact Bedford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant
+company: NLB Solutions - Agency - Permanent
+location: Luton
+source: JobG8
+job_id: jobg8-23643_225573039
 reason: No exact Bedford workplace matched; local geographic review is required.
 ---
 
@@ -162,11 +186,59 @@ reason: No exact Bedford workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Accounts Payable Assistant (FTC)
-company: Absolute Recruit - Agency - Permanent
+title: Activity Leader / Lifeguard Coordinator
+company: Active Luton - Agency - Permanent
 location: Bedfordshire
 source: JobG8
-job_id: jobg8-2640018
+job_id: jobg8-108469895
+reason: No exact Bedford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Admin/Payroll Assistant
+company: R&V Recruitment Ltd - Agency - Permanent
+location: Bedfordshire
+source: JobG8
+job_id: jobg8-23643_225898459
+reason: No exact Bedford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Automotive Service Advisor
+company: Just Recruitment Solutions - Agency - Permanent
+location: Bedfordshire
+source: JobG8
+job_id: jobg8-23643_224503453
+reason: No exact Bedford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Bookkeeper
+company: Bennett and Game Recruitment LTD - Agency - Permanent
+location: Leighton Buzzard
+source: JobG8
+job_id: jobg8-23643_225958635
+reason: No exact Bedford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Bookkeeper
+company: Hello Recruitment Associates - Agency - Permanent
+location: Leighton Buzzard
+source: JobG8
+job_id: jobg8-23643_225905053
 reason: No exact Bedford workplace matched; local geographic review is required.
 ---
 
@@ -179,6 +251,18 @@ company: Hello Recruitment Associates Ltd - Agency - Permanent
 location: Leighton Buzzard
 source: JobG8
 job_id: jobg8-2658037
+reason: No exact Bedford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Bookkeeping, Payroll & Accounts Administrator
+company: SJP recruitment services - Agency - Permanent
+location: Bedfordshire
+source: JobG8
+job_id: jobg8-23643_225905814
 reason: No exact Bedford workplace matched; local geographic review is required.
 ---
 
@@ -210,6 +294,54 @@ reason: No exact Bedford workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Community Engagement Coordinator
+company: Social Interest Group - Agency - Contract
+location: Luton
+source: JobG8
+job_id: jobg8-23643_225891177
+reason: No exact Bedford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Customer Service Advisor
+company: Quest Technical Ltd - Agency - Permanent
+location: Leighton Buzzard
+source: JobG8
+job_id: jobg8-23643_225912558
+reason: No exact Bedford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Document Controller
+company: MPL Site Service (Heathrow) Limited - Agency - Permanent
+location: Bedfordshire
+source: JobG8
+job_id: jobg8-23643_225854968
+reason: No exact Bedford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Document Controller
+company: Velocity Recruitment - Agency - Permanent
+location: Bedfordshire
+source: JobG8
+job_id: jobg8-23643_225923843
+reason: No exact Bedford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Family Law Paralegal
 company: GEMINI RECRUITMENT SERVICES LTD - Agency - Permanent
 location: Bedfordshire
@@ -234,6 +366,42 @@ reason: No exact Bedford workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Order Processing Administrator
+company: Hales Group - Agency - Temporary
+location: Biggleswade
+source: JobG8
+job_id: jobg8-23643_225955920
+reason: No exact Bedford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Outbound Sales Representative - Remote
+company: Pertemps SSDC DDT - Agency - Permanent
+location: Luton
+source: JobG8
+job_id: jobg8-23643_225921771
+reason: No exact Bedford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Paralegal (Recent Graduate)
+company: Orion Recruitment Ltd - Agency - Permanent
+location: Bedfordshire
+source: JobG8
+job_id: jobg8-23643_225932512
+reason: No exact Bedford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Payroll Administrator
 company: Oasis Business Personnel Ltd - Agency - Permanent
 location: Bedfordshire
@@ -247,10 +415,10 @@ action:
 decision: review
 automatic_decision: review
 title: Receptionist
-company: Dr Imran Ismail and Partners T/A Marston Forest Healthcare
-location: Marston Moretaine, MK43 0LA, Bedford, MK43 0HZ
-source: NHS Jobs
-job_id: nhs-5781333
+company: FS1 Recruitment - Agency - Temporary
+location: Bedfordshire
+source: JobG8
+job_id: jobg8-23643_225905835
 reason: No exact Bedford workplace matched; local geographic review is required.
 ---
 
@@ -263,6 +431,30 @@ company: Woodland Avenue Practice
 location: Luton, LU3 1RW
 source: NHS Jobs
 job_id: nhs-5802948
+reason: No exact Bedford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Receptionist & Office Administrator
+company: Cowley Holmes - Agency - Permanent
+location: Bedfordshire
+source: JobG8
+job_id: jobg8-23643_225965991
+reason: No exact Bedford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Receptionist / Care Navigator
+company: Primary Care Careers
+location: Ampthill, MK45 2TG
+source: NHS Jobs
+job_id: nhs-5784333
 reason: No exact Bedford workplace matched; local geographic review is required.
 ---
 
@@ -287,6 +479,42 @@ company: Neville Road Surgery
 location: Luton, LU3 2JG
 source: NHS Jobs
 job_id: nhs-5817539
+reason: No exact Bedford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Sales Support & Marketing Coordinator
+company: Hales Group - Agency - Permanent
+location: Luton
+source: JobG8
+job_id: jobg8-23643_225904949
+reason: No exact Bedford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: School Receptionist
+company: Supply Desk - Agency - Contract
+location: Bedfordshire
+source: JobG8
+job_id: jobg8-23643_225945857
+reason: No exact Bedford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Telesales Executive
+company: Scarlet Selection - Agency - Permanent
+location: Luton
+source: JobG8
+job_id: jobg8-23643_225920537
 reason: No exact Bedford workplace matched; local geographic review is required.
 ---
 

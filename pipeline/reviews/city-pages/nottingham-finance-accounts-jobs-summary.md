@@ -4,7 +4,7 @@
 - Live route: `/nottingham/finance-accounts-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 5
+- Effective included jobs: 3
 - Threshold currently met: no
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 5
+- automatic include: 3
 - automatic review: 0
-- automatic exclude: 10
-- effective include: 5
+- automatic exclude: 11
+- effective include: 3
 - effective review: 0
-- effective exclude: 10
+- effective exclude: 11
 
-## INCLUDE (5)
+## INCLUDE (3)
 
 ---
 action: 
@@ -41,34 +41,10 @@ action:
 decision: include
 automatic_decision: include
 title: Accounts Payable Clerk
-company: SF Partners - Agency - Permanent
+company: SF Partners - Agency - Temporary
 location: Nottingham
 source: JobG8
-job_id: jobg8-2751830
-reason: Exact approved Nottingham workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Assistant Accountant -12mnth FTC
-company: Macildowie Recruitment and Retention - Agency - Permanent
-location: Nottingham
-source: JobG8
-job_id: jobg8-2740920
-reason: Exact approved Nottingham workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Interim Accounts Assistant
-company: Hays Specialist Recruitment Limited - Agency - Permanent
-location: Nottingham
-source: JobG8
-job_id: jobg8-2751283
+job_id: jobg8-23643_225946999
 reason: Exact approved Nottingham workplace.
 ---
 
@@ -86,7 +62,7 @@ reason: Exact approved Nottingham workplace.
 
 ## REVIEW (0)
 
-## EXCLUDE (10)
+## EXCLUDE (11)
 
 ---
 action: 
@@ -97,6 +73,18 @@ company: HARKAYE CORE TALENT LIMITED - Agency - Permanent
 location: Mansfield
 source: JobG8
 job_id: jobg8-2718666
+reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Accounts Technician
+company: Barker Ross - Agency - Permanent
+location: Nottinghamshire
+source: JobG8
+job_id: jobg8-23643_225914890
 reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
 ---
 
@@ -117,22 +105,10 @@ action:
 decision: exclude
 automatic_decision: exclude
 title: Assistant Management Accountant
-company: SF Partners - Agency - Permanent
+company: SF Partners - Agency - Temporary
 location: Nottinghamshire
 source: JobG8
-job_id: jobg8-2715367
-reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Credit Control Clerk
-company: Distinct Recruitment - Agency - Permanent
-location: Mansfield
-source: JobG8
-job_id: jobg8-2737522
+job_id: jobg8-23643_225926342
 reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
 ---
 
@@ -153,10 +129,10 @@ action:
 decision: exclude
 automatic_decision: exclude
 title: Finance Assistant (Purchase Ledger)
-company: SF Partners - Agency - Permanent
+company: SF Partners - Agency - Temporary
 location: Mansfield
 source: JobG8
-job_id: jobg8-2643611
+job_id: jobg8-23643_225898654
 reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
 ---
 
@@ -176,11 +152,11 @@ reason: Only an exact stated city locality is approved; no wider catchment or si
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Interim Purchase Ledger
-company: Cherry Professional - Relationship Led Recruitment - Agency - Permanent
+title: Part Time Accounts Receivable - 6 month FTC
+company: Cherry Professional - Agency - Permanent
 location: Nottinghamshire
 source: JobG8
-job_id: jobg8-2699577
+job_id: jobg8-23643_225956024
 reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
 ---
 
@@ -200,10 +176,22 @@ reason: Only an exact stated city locality is approved; no wider catchment or si
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Senior Purchase Ledger Clerk
-company: SF Partners - Agency - Permanent
+title: Part-time Payroll Administrator
+company: Portfolio Payroll Limited - Agency - Contract
 location: Nottinghamshire
 source: JobG8
-job_id: jobg8-2651969
+job_id: jobg8-23643_225923540
+reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Payroll Administrator
+company: Blusource Professional Services Ltd - Agency - Contract
+location: Nottinghamshire
+source: JobG8
+job_id: jobg8-23643_225915319
 reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
 ---

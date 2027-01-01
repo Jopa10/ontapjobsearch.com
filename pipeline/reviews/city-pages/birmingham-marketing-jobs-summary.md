@@ -4,8 +4,8 @@
 - Live route: `/birmingham/marketing-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 5
-- Threshold currently met: no
+- Effective included jobs: 12
+- Threshold currently met: yes
 
 ## How to review
 Edit only the `action:` line inside a job block.
@@ -15,14 +15,26 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 5
+- automatic include: 12
 - automatic review: 0
 - automatic exclude: 2
-- effective include: 5
+- effective include: 12
 - effective review: 0
 - effective exclude: 2
 
-## INCLUDE (5)
+## INCLUDE (12)
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Bid & Marketing Coordinator
+company: Bell Cornwall Recruitment - Agency - Permanent
+location: Birmingham
+source: JobG8
+job_id: jobg8-23643_225892152
+reason: Exact approved Birmingham workplace.
+---
 
 ---
 action: 
@@ -33,6 +45,18 @@ company: Jenkins Recruitment Solutions Ltd - Agency - Permanent
 location: Birmingham
 source: JobG8
 job_id: jobg8-2691690
+reason: Exact approved Birmingham workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Marketing Coordinator / Aesthetic Clinic Group
+company: Frontier Consulting - Agency - Permanent
+location: Birmingham
+source: JobG8
+job_id: jobg8-23643_225960947
 reason: Exact approved Birmingham workplace.
 ---
 
@@ -52,6 +76,18 @@ reason: Exact approved Birmingham workplace.
 action: 
 decision: include
 automatic_decision: include
+title: Marketing Executive/Manager
+company: Alma Personnel - Agency - Permanent
+location: Birmingham
+source: JobG8
+job_id: jobg8-23643_225922126
+reason: Exact approved Birmingham workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Marketing Manager
 company: Jarmy Recruitment Ltd - Agency - Permanent
 location: Birmingham
@@ -64,11 +100,59 @@ reason: Exact approved Birmingham workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Senior Marketing Officer
-company: University College Birmingham - Company - Permanent
+title: Paid Media Specialist
+company: Rise Technical Recruitment - Agency - Permanent
 location: Birmingham
 source: JobG8
-job_id: jobg8-2663750
+job_id: jobg8-23643_225925683
+reason: Exact approved Birmingham workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Paid Social Specialist
+company: Rise Technical Recruitment - Agency - Permanent
+location: Birmingham
+source: JobG8
+job_id: jobg8-23643_225925697
+reason: Exact approved Birmingham workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Senior Marketing Officer
+company: University College Birmingham - Company - Contract
+location: Birmingham
+source: JobG8
+job_id: jobg8-23643_225913006
+reason: Exact approved Birmingham workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Seo Manager
+company: ADA Recruitment & Talent - Agency - Permanent
+location: Birmingham
+source: JobG8
+job_id: jobg8-23643_225924361
+reason: Exact approved Birmingham workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: SEO Manager
+company: Kairos Recruitment - Agency - Permanent
+location: Birmingham
+source: JobG8
+job_id: jobg8-23643_225956939
 reason: Exact approved Birmingham workplace.
 ---
 

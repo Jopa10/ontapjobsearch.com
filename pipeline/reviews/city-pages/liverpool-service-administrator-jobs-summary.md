@@ -4,7 +4,7 @@
 - Live route: `/liverpool/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 17
+- Effective included jobs: 33
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 17
+- automatic include: 33
 - automatic review: 8
 - automatic exclude: 0
-- effective include: 17
+- effective include: 33
 - effective review: 8
 - effective exclude: 0
 
-## INCLUDE (17)
+## INCLUDE (33)
 
 ---
 action: 
@@ -100,6 +100,30 @@ reason: Approved conservative Liverpool launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Complaints Officer (Financial Services)
+company: Search Consultancy Ltd - Agency - Permanent
+location: Liverpool
+source: JobG8
+job_id: jobg8-23643_225937958
+reason: Approved conservative Liverpool launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Complex Care Coordinator
+company: Premier Recruitment Solutions Ltd - Agency - Permanent
+location: Liverpool
+source: JobG8
+job_id: jobg8-23643_225901296
+reason: Approved conservative Liverpool launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Credit Controller
 company: No1 Legal and Professional - Agency - Permanent
 location: Liverpool
@@ -117,6 +141,78 @@ company: RG Consultancy Ltd - Agency - Permanent
 location: Liverpool
 source: JobG8
 job_id: jobg8-2752192
+reason: Approved conservative Liverpool launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Customer Service Advisor
+company: CCA Recruitment Group - Agency - Contract
+location: Liverpool
+source: JobG8
+job_id: jobg8-23643_225919377
+reason: Approved conservative Liverpool launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Customer Support Coordinator
+company: Rise Technical Recruitment - Agency - Permanent
+location: Liverpool
+source: JobG8
+job_id: jobg8-23643_225956351
+reason: Approved conservative Liverpool launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Document Controller
+company: CSS - Agency - Permanent
+location: Liverpool
+source: JobG8
+job_id: jobg8-23643_225864776
+reason: Approved conservative Liverpool launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Engagement and Employment Coach
+company: Transform Lives Company - Agency - Permanent
+location: Liverpool
+source: JobG8
+job_id: jobg8-2673260
+reason: Approved conservative Liverpool launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Executive Assistant
+company: Adecco - Agency - Temporary
+location: Liverpool
+source: JobG8
+job_id: jobg8-23643_225925921
+reason: Approved conservative Liverpool launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Financial Services Administrator
+company: Search Consultancy Ltd - Agency - Permanent
+location: Liverpool
+source: JobG8
+job_id: jobg8-23643_225920832
 reason: Approved conservative Liverpool launch catchment.
 ---
 
@@ -148,11 +244,47 @@ reason: Approved conservative Liverpool launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: OIC Legal Assistant
-company: Bond Turner - Agency - Permanent
+title: Legal Secretary / Administrator
+company: Hays Business Support - Agency - Permanent
 location: Liverpool
 source: JobG8
-job_id: jobg8-2742345
+job_id: jobg8-23643_225941531
+reason: Approved conservative Liverpool launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Marketing Manager
+company: Construction Resources - Agency - Permanent
+location: Liverpool
+source: JobG8
+job_id: jobg8-23643_225896512
+reason: Approved conservative Liverpool launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Medical Receptionist
+company: Bigham Road Medical Centre
+location: Liverpool, L6 6DW
+source: NHS Jobs
+job_id: nhs-5087192
+reason: Approved conservative Liverpool launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Part Time Receptionist
+company: Adecco - Agency - Temporary
+location: Liverpool
+source: JobG8
+job_id: jobg8-23643_225938971
 reason: Approved conservative Liverpool launch catchment.
 ---
 
@@ -161,10 +293,10 @@ action:
 decision: include
 automatic_decision: include
 title: Payroll Administrator
-company: Michael Page Finance - Agency - Permanent
+company: JGA Recruitment - Agency - Permanent
 location: Liverpool
 source: JobG8
-job_id: jobg8-2742992
+job_id: jobg8-23643_225896332
 reason: Approved conservative Liverpool launch catchment.
 ---
 
@@ -172,11 +304,11 @@ reason: Approved conservative Liverpool launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Purchase ledger clerk
-company: Adele Carr Recruitment Limited - Agency - Permanent
+title: Payroll Officer
+company: Portfolio Payroll Limited - Agency - Permanent
 location: Liverpool
 source: JobG8
-job_id: jobg8-2640173
+job_id: jobg8-23643_225968071
 reason: Approved conservative Liverpool launch catchment.
 ---
 
@@ -220,11 +352,71 @@ reason: Approved conservative Liverpool launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: School Administrator - Liverpool
+company: Equitas Group - Agency - Permanent
+location: Liverpool
+source: JobG8
+job_id: jobg8-23643_225928661
+reason: Approved conservative Liverpool launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Senior Bookkeeper
 company: Reed - Agency - Permanent
 location: Liverpool
 source: JobG8
 job_id: jobg8-2696285
+reason: Approved conservative Liverpool launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Senior Coordinator
+company: IRIS Recruitment - Agency - Permanent
+location: Liverpool
+source: JobG8
+job_id: jobg8-2683081
+reason: Approved conservative Liverpool launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Senior CRM Executive
+company: Zachary Daniels Recruitment - Agency - Permanent
+location: Liverpool
+source: JobG8
+job_id: jobg8-23643_225918982
+reason: Approved conservative Liverpool launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Service Delivery Coordinator - HMRC Liverpool
+company: Sodexo - Company - Permanent
+location: Liverpool
+source: JobG8
+job_id: jobg8-23643_225963535
+reason: Approved conservative Liverpool launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Welfare Benefits Administrator
+company: New Start - Agency - Permanent
+location: Liverpool
+source: JobG8
+job_id: jobg8-23643_225905807
 reason: Approved conservative Liverpool launch catchment.
 ---
 
@@ -262,7 +454,7 @@ title: Family Paralegal
 company: Clayton Legal - Agency - Permanent
 location: Merseyside
 source: JobG8
-job_id: jobg8-2733941
+job_id: jobg8-2754122
 reason: Broad county location; review before Liverpool inclusion.
 ---
 

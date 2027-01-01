@@ -814,5 +814,26 @@
     "switchability": "OPEN_SWITCH",
     "hc_tier": "B",
     "posted_date_basis": "source"
+  },
+  {
+    "title": "Accounts and Administration Manager",
+    "job_id": "whatjobs-16ba33b22198023aa9467c7d143a59b927d04cf64453957e8582ae73c571b242",
+    "region": "Shropshire",
+    "source": "WhatJobs",
+    "company": "Prince Personnel Limited",
+    "country": "UK",
+    "category": "Admin/Service – Office Support",
+    "location": "shrewsbury",
+    "apply_url": "https://uk.whatjobs.com/coopob__cpl___5744_3661642__4280?utm_source=4280&utm_medium=feed&keyword=Accounts-and-Administration&location=shrewsbury&geoID=809",
+    "salary_max": "",
+    "salary_min": "32500.0",
+    "description": "Accounts and Administration Manager\n\nShrewsbury\n\nPermanent\n\nMon – Friday 9am to 5pm\n\nSalary up to £32,500 per annum\n\nPrince Personnel are working with a growing owner managed business located to the west of Shrewsbury. They are recruiting for an Accounts and Administration Manager on a permanent basis. This role will play a key role in the day-to-day running of the finance and administration functions. Th...",
+    "posted_date": "2027-01-01",
+    "salary_text": "Up to £32500 per year",
+    "closing_date": "",
+    "salary_period": "annual",
+    "advertiser_name": "Prince Personnel Limited",
+    "employment_type": "Permanent",
+    "posted_date_basis": "source"
   }
 ]

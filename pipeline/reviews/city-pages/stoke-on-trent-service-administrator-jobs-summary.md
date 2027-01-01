@@ -4,8 +4,8 @@
 - Live route: `/stoke-on-trent/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 1
-- Threshold currently met: no
+- Effective included jobs: 5
+- Threshold currently met: yes
 
 ## How to review
 Edit only the `action:` line inside a job block.
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 1
-- automatic review: 15
+- automatic include: 5
+- automatic review: 62
 - automatic exclude: 0
-- effective include: 1
-- effective review: 15
+- effective include: 5
+- effective review: 62
 - effective exclude: 0
 
-## INCLUDE (1)
+## INCLUDE (5)
 
 ---
 action: 
@@ -36,7 +36,55 @@ job_id: teaching-vacancies-administrative-assistant-first-aider-painsley-catholi
 reason: Exact approved Stoke-on-trent workplace.
 ---
 
-## REVIEW (15)
+---
+action: 
+decision: include
+automatic_decision: include
+title: Business Administrator
+company: Forrest Recruitment - Agency - Permanent
+location: Stoke-On-Trent
+source: JobG8
+job_id: jobg8-23643_225937904
+reason: Exact approved Stoke-on-trent workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Executive Assistant & HR Administrator
+company: Seymour John Ltd - Agency - Permanent
+location: Stoke-On-Trent
+source: JobG8
+job_id: jobg8-23643_225933332
+reason: Exact approved Stoke-on-trent workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Medical Receptionist/Administrator
+company: Talke Clinic
+location: Stoke-on-trent, ST7 1QQ
+source: NHS Jobs
+job_id: nhs-5791169
+reason: Exact approved Stoke-on-trent workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Receptionist / Administrator
+company: Adderley Green Medical Services Ltd
+location: Stoke-on-trent, ST3 1EQ, Stoke-on-trent, ST3 6AB
+source: NHS Jobs
+job_id: nhs-5805870
+reason: Exact approved Stoke-on-trent workplace.
+---
+
+## REVIEW (62)
 
 ---
 action: 
@@ -46,7 +94,31 @@ title: Accounting Specialist
 company: Adecco - Agency - Permanent
 location: Staffordshire
 source: JobG8
-job_id: jobg8-2735844
+job_id: jobg8-23643_225957010
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: accounts admin
+company: Siamo Recruitment a division of Siamo Group - Agency - Permanent
+location: Staffordshire
+source: JobG8
+job_id: jobg8-23643_225935952
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Administrator
+company: March Group Ltd - Agency - Permanent
+location: Staffordshire
+source: JobG8
+job_id: jobg8-23643_225955108
 reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
 ---
 
@@ -67,18 +139,6 @@ action:
 decision: review
 automatic_decision: review
 title: Accounts Assistant
-company: Astute Recruitment Ltd - Agency - Permanent
-location: Staffordshire
-source: JobG8
-job_id: jobg8-2590626
-reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant
 company: Blusource - Agency - Permanent
 location: Staffordshire
 source: JobG8
@@ -90,11 +150,35 @@ reason: No exact Stoke-on-trent workplace matched; local geographic review is re
 action: 
 decision: review
 automatic_decision: review
+title: Accounts Assistant
+company: Blusource Professional Services Ltd - Agency - Permanent
+location: Staffordshire
+source: JobG8
+job_id: jobg8-23643_225939971
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Accounts Payable Clerk - temp to perm
 company: Gleeson Recruitment Group - Agency - Permanent
 location: Staffordshire
 source: JobG8
-job_id: jobg8-2741568
+job_id: jobg8-23643_225952845
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Payable Clerk - temp to perm
+company: Gleeson Recruitment Group - Agency - Permanent
+location: Staffordshire
+source: JobG8
+job_id: jobg8-23643_225960886
 reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
 ---
 
@@ -114,11 +198,287 @@ reason: No exact Stoke-on-trent workplace matched; local geographic review is re
 action: 
 decision: review
 automatic_decision: review
+title: Accounts Payable Specialist - temp
+company: Gleeson Recruitment Group - Agency - Temporary
+location: Staffordshire
+source: JobG8
+job_id: jobg8-23643_225918131
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Admin Assistant
+company: MET Recruitment UK LTD - Agency - Permanent
+location: Staffordshire
+source: JobG8
+job_id: jobg8-23643_225959777
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administration Assistant
+company: Chase Taylor Recruitment Ltd - Agency - Permanent
+location: Staffordshire
+source: JobG8
+job_id: jobg8-23643_225915263
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Administration Assistant
 company: Langton Medical Group
 location: Lichfield, WS13 7FA, Lichfield, WS14 9LR, Burntwood, WS7 2EY
 source: NHS Jobs
 job_id: nhs-5818514
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrative Assistant
+company: Shorterm Group - Agency - Contract
+location: Staffordshire
+source: JobG8
+job_id: jobg8-23643_225918120
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrator
+company: Aspire People - Agency - Temporary
+location: Staffordshire
+source: JobG8
+job_id: jobg8-23643_225949821
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrator
+company: Aspire People - Agency - Temporary
+location: Staffordshire
+source: JobG8
+job_id: jobg8-23643_225949831
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrator
+company: Aspire People - Agency - Temporary
+location: Staffordshire
+source: JobG8
+job_id: jobg8-23643_225950013
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrator
+company: Aspire People - Agency - Temporary
+location: Staffordshire
+source: JobG8
+job_id: jobg8-23643_225950125
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrator
+company: Harvey Beric Associates - Agency - Permanent
+location: Uttoxeter
+source: JobG8
+job_id: jobg8-23643_225916647
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Assistant HR Shared Services Manager
+company: Hays HR - Agency - Contract
+location: Staffordshire
+source: JobG8
+job_id: jobg8-23643_225903159
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Bathroom Installation Support Coordinator
+company: Blue Sky Luxury Bathrooms - Agency - Permanent
+location: Staffordshire
+source: JobG8
+job_id: jobg8-23643_225966411
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Business Development Executive
+company: Red Recruitment Group Ltd - Agency - Permanent
+location: Uttoxeter
+source: JobG8
+job_id: jobg8-23643_225952921
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Business Support Officer
+company: Penkridge Medical Practice
+location: Stafford, ST19 5AP
+source: NHS Jobs
+job_id: nhs-5784600
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Client Coordinator
+company: KPI Recruiting - Agency - Permanent
+location: Staffordshire
+source: JobG8
+job_id: jobg8-23643_225917373
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Credit Control
+company: Pertemps Wolverhampton and Walsall - Agency - Temporary
+location: Staffordshire
+source: JobG8
+job_id: jobg8-23643_225925649
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Credit Controller
+company: Morson Edge - Agency - Contract
+location: Staffordshire
+source: JobG8
+job_id: jobg8-23643_225911117
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Customer Service Advisor
+company: Anderson Wright Consulting - Agency - Permanent
+location: Staffordshire
+source: JobG8
+job_id: jobg8-23643_225915273
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Customer Service Advisor
+company: Oakley Recruitment Limited - Agency - Permanent
+location: Tamworth
+source: JobG8
+job_id: jobg8-23643_225957321
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Customer Service Advisor
+company: Proprec - Agency - Permanent
+location: Tamworth
+source: JobG8
+job_id: jobg8-23643_225962013
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Customer Service Assistant Manager
+company: Oakley Recruitment Limited - Agency - Permanent
+location: Tamworth
+source: JobG8
+job_id: jobg8-23643_225957580
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Customer Service Assistant Manager
+company: Proprec - Agency - Permanent
+location: Staffordshire
+source: JobG8
+job_id: jobg8-23643_225952467
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Digital Marketing Executive
+company: Coburg Banks Limited - Agency - Permanent
+location: Staffordshire
+source: JobG8
+job_id: jobg8-23643_225918088
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Finance Assistant
+company: Jelly Technical - Agency - Temporary
+location: Staffordshire
+source: JobG8
+job_id: jobg8-23643_225911598
 reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
 ---
 
@@ -138,11 +498,11 @@ reason: No exact Stoke-on-trent workplace matched; local geographic review is re
 action: 
 decision: review
 automatic_decision: review
-title: Immediate Start Accounts Payable Clerk
-company: Mitchell Adam - Agency - Permanent
+title: Financial Administrator
+company: Brampton Recruitment Ltd - Agency - Permanent
 location: Staffordshire
 source: JobG8
-job_id: jobg8-2655263
+job_id: jobg8-23643_225920604
 reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
 ---
 
@@ -150,11 +510,11 @@ reason: No exact Stoke-on-trent workplace matched; local geographic review is re
 action: 
 decision: review
 automatic_decision: review
-title: Interim Finance Officer
-company: Robertson Bell - Agency - Permanent
-location: Stafford
+title: Human Resources Apprentice (Level 5)
+company: SAFRAN UK - Agency - Permanent
+location: Staffordshire
 source: JobG8
-job_id: jobg8-2622362
+job_id: jobg8-23643_225927402
 reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
 ---
 
@@ -162,11 +522,95 @@ reason: No exact Stoke-on-trent workplace matched; local geographic review is re
 action: 
 decision: review
 automatic_decision: review
-title: Marketing Executive
-company: Forward Role - Agency - Permanent
+title: Insolvency Case Administrator
+company: Bell Cornwall Recruitment - Agency - Permanent
 location: Staffordshire
 source: JobG8
-job_id: jobg8-1704748
+job_id: jobg8-23643_225937176
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Internal Sales Coordinator
+company: ST Selection - Agency - Permanent
+location: Staffordshire
+source: JobG8
+job_id: jobg8-23643_225866921
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Logistics & Customer Service Coordinator
+company: Pertemps Black Country Perms - Agency - Permanent
+location: Staffordshire
+source: JobG8
+job_id: jobg8-23643_225926859
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Manufacturing Project Administrator
+company: Reevr Talent Ltd - Agency - Permanent
+location: Staffordshire
+source: JobG8
+job_id: jobg8-23643_225895292
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Onboarding Coordinator
+company: Adecco - Agency - Temporary
+location: Staffordshire
+source: JobG8
+job_id: jobg8-23643_225968098
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Operations Administrator
+company: Bis Henderson - Agency - Permanent
+location: Staffordshire
+source: JobG8
+job_id: jobg8-23643_225960017
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Operations Administrator
+company: Phoenix Health & Safety - Agency - Contract
+location: Cannock
+source: JobG8
+job_id: jobg8-23643_225912298
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Part time HR and Payroll Assistant (Maternity Cover)
+company: Jonathan Lee Recruitment Ltd - Agency - Contract
+location: Staffordshire
+source: JobG8
+job_id: jobg8-23643_225915947
 reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
 ---
 
@@ -186,11 +630,131 @@ reason: No exact Stoke-on-trent workplace matched; local geographic review is re
 action: 
 decision: review
 automatic_decision: review
+title: Property Administration Coordinator
+company: Daniel Owen Ltd - Agency - Temporary
+location: Staffordshire
+source: JobG8
+job_id: jobg8-23643_225898768
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Purchase Ledger Assistant
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Staffordshire
 source: JobG8
 job_id: jobg8-2752284
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Purchasing Assistant
+company: Adecco - Agency - Temporary
+location: Stafford
+source: JobG8
+job_id: jobg8-23643_225917772
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Receptionist
+company: Brereton Surgery
+location: Rugeley, WS15 1DU
+source: NHS Jobs
+job_id: nhs-5804046
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Sales & Order Administrator
+company: Direct Recruitment (Midlands) Ltd - Agency - Permanent
+location: Staffordshire
+source: JobG8
+job_id: jobg8-23643_225911023
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Sales Administrator
+company: Brampton Recruitment Ltd - Agency - Permanent
+location: Staffordshire
+source: JobG8
+job_id: jobg8-23643_225954325
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Sales Order Processor
+company: KPI Recruiting - Agency - Temporary
+location: Stone
+source: JobG8
+job_id: jobg8-23643_225923074
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Sales Order Processor/Sales Administrator
+company: Pertemps Black Country Perms - Agency - Permanent
+location: Staffordshire
+source: JobG8
+job_id: jobg8-23643_225897201
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Scheduler / Planner
+company: Brampton Recruitment Ltd - Agency - Permanent
+location: Staffordshire
+source: JobG8
+job_id: jobg8-23643_225920601
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: School Administrator
+company: The Supply Register - Agency - Temporary
+location: Cannock
+source: JobG8
+job_id: jobg8-23643_225894216
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Service Advisor
+company: Perfect Placement - Agency - Permanent
+location: Staffordshire
+source: JobG8
+job_id: jobg8-23643_225919075
 reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
 ---
 
@@ -210,11 +774,59 @@ reason: No exact Stoke-on-trent workplace matched; local geographic review is re
 action: 
 decision: review
 automatic_decision: review
+title: Service Controller
+company: Kemp Recruitment Ltd - Agency - Permanent
+location: Staffordshire
+source: JobG8
+job_id: jobg8-23643_225889910
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Service Delivery Coordinator
+company: March Group Ltd - Agency - Permanent
+location: Staffordshire
+source: JobG8
+job_id: jobg8-23643_225941867
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Team Administrator
 company: North Staffordshire Combined Healthcare Trust
 location: Stoke on Trent, ST6 5UD
 source: NHS Jobs
 job_id: nhs-5809801
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Warehouse Administrator Days
+company: Meridian Business Support - Agency - Permanent
+location: Stafford
+source: JobG8
+job_id: jobg8-23643_225967291
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Wave Planner
+company: Clinisupplies - Agency - Permanent
+location: Staffordshire
+source: JobG8
+job_id: jobg8-2745786
 reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
 ---
 

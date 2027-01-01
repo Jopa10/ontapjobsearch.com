@@ -4,7 +4,7 @@
 - Live route: `/altrincham/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 6
+- Effective included jobs: 11
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 6
-- automatic review: 7
+- automatic include: 11
+- automatic review: 18
 - automatic exclude: 0
-- effective include: 6
-- effective review: 7
+- effective include: 11
+- effective review: 18
 - effective exclude: 0
 
-## INCLUDE (6)
+## INCLUDE (11)
 
 ---
 action: 
@@ -33,6 +33,18 @@ company: JANE GORSE RECRUITMENT LIMITED - Agency - Permanent
 location: Altrincham
 source: JobG8
 job_id: jobg8-2721703
+reason: Exact approved Altrincham workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Administration Officer
+company: We Do Social Work - Agency - Contract
+location: Altrincham
+source: JobG8
+job_id: jobg8-23643_225897067
 reason: Exact approved Altrincham workplace.
 ---
 
@@ -52,11 +64,23 @@ reason: Exact approved Altrincham workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Client Servicing Administrator
-company: NJR Recruitment - Agency - Permanent
+title: Document Controller
+company: Conrad Consulting Ltd - Agency - Permanent
 location: Altrincham
 source: JobG8
-job_id: jobg8-2648979
+job_id: jobg8-23643_225935035
+reason: Exact approved Altrincham workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Executive Assistant/Account Coordinator
+company: Experis - Agency - Contract
+location: Altrincham
+source: JobG8
+job_id: jobg8-23643_225962860
 reason: Exact approved Altrincham workplace.
 ---
 
@@ -88,6 +112,18 @@ reason: Exact approved Altrincham workplace.
 action: 
 decision: include
 automatic_decision: include
+title: Part Time Accounts/Purchase Ledger Assistant
+company: Hays Accounts and Finance - Agency - Permanent
+location: Altrincham
+source: JobG8
+job_id: jobg8-23643_225946138
+reason: Exact approved Altrincham workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Part Time Accounts/Purchase Ledger Assistant.
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Altrincham
@@ -96,7 +132,31 @@ job_id: jobg8-2750816
 reason: Exact approved Altrincham workplace.
 ---
 
-## REVIEW (7)
+---
+action: 
+decision: include
+automatic_decision: include
+title: Production Administrator
+company: Adecco - Agency - Temporary
+location: Altrincham
+source: JobG8
+job_id: jobg8-23643_225963007
+reason: Exact approved Altrincham workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Scheduling Coordinator
+company: Halecroft Recruitment - Agency - Permanent
+location: Altrincham
+source: JobG8
+job_id: jobg8-23643_225955997
+reason: Exact approved Altrincham workplace.
+---
+
+## REVIEW (18)
 
 ---
 action: 
@@ -114,11 +174,23 @@ reason: No exact Altrincham workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Accounts Assistant
-company: RG Consultancy Ltd - Agency - Permanent
-location: Dukinfield
+title: Administrator / Resourcer
+company: Future Recruitment Ltd - Agency - Permanent
+location: Cheadle
 source: JobG8
-job_id: jobg8-2645076
+job_id: jobg8-23643_225925510
+reason: No exact Altrincham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Assistant Accountant
+company: Jane Gorse Recruitment Limited - Agency - Permanent
+location: Manchester
+source: JobG8
+job_id: jobg8-23643_225907816
 reason: No exact Altrincham workplace matched; local geographic review is required.
 ---
 
@@ -138,11 +210,47 @@ reason: No exact Altrincham workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
+title: Data Entry/Admin
+company: Alliance Personnel - Agency - Temporary
+location: Stockport
+source: JobG8
+job_id: jobg8-23643_225944220
+reason: No exact Altrincham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: HR Administrator
+company: Jobwise Ltd - Agency - Temporary
+location: Hyde
+source: JobG8
+job_id: jobg8-23643_225917558
+reason: No exact Altrincham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: HR Administrator
 company: The Laurus Trust
 location: Cheadle
 source: Teaching Vacancies
 job_id: teaching-vacancies-hr-administrator-the-laurus-trust-cheadle-not-recorded
+reason: No exact Altrincham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: HR Coordinator
+company: Aspire Recruitment - Agency - Permanent
+location: Stockport
+source: JobG8
+job_id: jobg8-23643_225946286
 reason: No exact Altrincham workplace matched; local geographic review is required.
 ---
 
@@ -174,11 +282,95 @@ reason: No exact Altrincham workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
+title: Part-time Payroll Administrator
+company: Portfolio Payroll Limited - Agency - Permanent
+location: Stockport
+source: JobG8
+job_id: jobg8-23643_225910946
+reason: No exact Altrincham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Planner
+company: Liberty Gas Group - Company - Permanent
+location: Trafford Park
+source: JobG8
+job_id: jobg8-23643_225943747
+reason: No exact Altrincham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Procurement Assistant
+company: Forrest Recruitment - Agency - Permanent
+location: Trafford Park
+source: JobG8
+job_id: jobg8-23643_225958049
+reason: No exact Altrincham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Sales Administrator
+company: Baseline Recruit Ltd - Agency - Permanent
+location: Stockport
+source: JobG8
+job_id: jobg8-23643_225950027
+reason: No exact Altrincham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Sales Administrator
+company: Forrest Recruitment - Agency - Permanent
+location: Urmston
+source: JobG8
+job_id: jobg8-23643_225928989
+reason: No exact Altrincham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: School Administrator
+company: Tradewind Recruitment - Agency - Temporary
+location: Tameside
+source: JobG8
+job_id: jobg8-23643_225890040
+reason: No exact Altrincham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Trust Finance Administrator
 company: The Laurus Trust
 location: Cheadle
 source: Teaching Vacancies
 job_id: teaching-vacancies-trust-finance-administrator-the-laurus-trust
+reason: No exact Altrincham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Welding Coordinator
+company: Hyde Group Ltd
+location: dukinfield
+source: WhatJobs
+job_id: whatjobs-ab832743e1258f2dbb897e96da822e09eb64ca8e8e613aac33dace393cfd761a
 reason: No exact Altrincham workplace matched; local geographic review is required.
 ---
 

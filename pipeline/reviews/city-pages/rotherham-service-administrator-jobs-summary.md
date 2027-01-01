@@ -4,7 +4,7 @@
 - Live route: `/rotherham/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 6
+- Effective included jobs: 5
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 6
-- automatic review: 43
+- automatic include: 5
+- automatic review: 72
 - automatic exclude: 0
-- effective include: 6
-- effective review: 43
+- effective include: 5
+- effective review: 72
 - effective exclude: 0
 
-## INCLUDE (6)
+## INCLUDE (5)
 
 ---
 action: 
@@ -76,18 +76,6 @@ reason: Exact approved Rotherham workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Receptionist/Administrator
-company: The Rotherham NHS Foundation Trust
-location: Rotherham, S60 2ud
-source: NHS Jobs
-job_id: nhs-5800108
-reason: Exact approved Rotherham workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: School Administrator
 company: Whiston Worrygoose Junior and Infant School
 location: Rotherham
@@ -96,7 +84,19 @@ job_id: teaching-vacancies-school-administrator-whiston-worrygoose-junior-and-in
 reason: Exact approved Rotherham workplace.
 ---
 
-## REVIEW (43)
+## REVIEW (72)
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: ACCOUNT COORDINATOR
+company: Gi Group - Agency - Temporary
+location: Sheffield
+source: JobG8
+job_id: jobg8-23643_225962772
+reason: No exact Rotherham workplace matched; local geographic review is required.
+---
 
 ---
 action: 
@@ -139,10 +139,10 @@ action:
 decision: review
 automatic_decision: review
 title: Accounts Receivable Interim
-company: Michael Page Finance - Agency - Permanent
-location: Yorkshire
+company: Michael Page - Agency - Temporary
+location: Sheffield
 source: JobG8
-job_id: jobg8-2745109
+job_id: jobg8-23643_225952372
 reason: No exact Rotherham workplace matched; local geographic review is required.
 ---
 
@@ -150,11 +150,11 @@ reason: No exact Rotherham workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
-title: Accounts Receivable Officer
-company: PRATAP PARTNERSHIP LTD - Agency - Permanent
-location: Doncaster
+title: Accounts Receivable Interim
+company: Michael Page Finance - Agency - Permanent
+location: Yorkshire
 source: JobG8
-job_id: jobg8-2740812
+job_id: jobg8-2745109
 reason: No exact Rotherham workplace matched; local geographic review is required.
 ---
 
@@ -198,6 +198,30 @@ reason: No exact Rotherham workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
+title: Administrator
+company: Rullion Managed Services - Agency - Contract
+location: Barnsley
+source: JobG8
+job_id: jobg8-23643_225911741
+reason: No exact Rotherham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Aftermarket Administrator
+company: Connected Search Group - Agency - Permanent
+location: Sheffield
+source: JobG8
+job_id: jobg8-23643_225945429
+reason: No exact Rotherham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Assistant Accountant
 company: Sharp Consultancy - Agency - Permanent
 location: Sheffield
@@ -211,10 +235,10 @@ action:
 decision: review
 automatic_decision: review
 title: BMW Purchase Ledger Clerk
-company: Sytner Group - Agency - Permanent
-location: Yorkshire
+company: Sytner - Company - Permanent
+location: Sheffield
 source: JobG8
-job_id: jobg8-2736842
+job_id: jobg8-23643_225950241
 reason: No exact Rotherham workplace matched; local geographic review is required.
 ---
 
@@ -227,6 +251,30 @@ company: Reed - Agency - Permanent
 location: Sheffield
 source: JobG8
 job_id: jobg8-2748986
+reason: No exact Rotherham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Business Development & Marketing Manager - Built Environment
+company: Monaghans Ltd - Agency - Permanent
+location: Sheffield
+source: JobG8
+job_id: jobg8-23643_225968376
+reason: No exact Rotherham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Care Navigator/Receptionist
+company: The Edlington Practice
+location: Doncaster, DN12 1BW
+source: NHS Jobs
+job_id: nhs-5807489
 reason: No exact Rotherham workplace matched; local geographic review is required.
 ---
 
@@ -282,11 +330,11 @@ reason: No exact Rotherham workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
-title: Commercial Property Paralegal
-company: CRA Consulting - Agency - Permanent
-location: Doncaster
+title: Commercial Administrator
+company: PSR Solutions - Agency - Contract
+location: Sheffield
 source: JobG8
-job_id: jobg8-2638988
+job_id: jobg8-23643_225907655
 reason: No exact Rotherham workplace matched; local geographic review is required.
 ---
 
@@ -294,11 +342,11 @@ reason: No exact Rotherham workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
-title: Conveyancing Assistant
-company: CRA Consulting - Agency - Permanent
-location: Yorkshire
+title: Conveyancing Paralegal/ Legal Assistant
+company: Sue Ross Recruitment Ltd - Agency - Permanent
+location: Sheffield
 source: JobG8
-job_id: jobg8-2649672
+job_id: jobg8-23643_224831378
 reason: No exact Rotherham workplace matched; local geographic review is required.
 ---
 
@@ -330,11 +378,11 @@ reason: No exact Rotherham workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
-title: Debt Recovery Paralegal
-company: CRA Consulting - Agency - Permanent
-location: Sheffield
+title: Customer Service & Account Executive
+company: Travail Employment Group - Agency - Permanent
+location: Doncaster
 source: JobG8
-job_id: jobg8-2638993
+job_id: jobg8-23643_225800042
 reason: No exact Rotherham workplace matched; local geographic review is required.
 ---
 
@@ -342,11 +390,119 @@ reason: No exact Rotherham workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
-title: Family paralegal
-company: CRA Consulting - Agency - Permanent
+title: Customer Service Advisor
+company: IMH Recruitment - Agency - Permanent
+location: Wath-upon-dearne
+source: JobG8
+job_id: jobg8-23643_225950250
+reason: No exact Rotherham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Customer Service Assistant
+company: Ritz Recruitment - Agency - Temporary
+location: Sheffield
+source: JobG8
+job_id: jobg8-23643_225955114
+reason: No exact Rotherham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Data Entry
+company: Adecco - Agency - Permanent
+location: Brinsworth
+source: JobG8
+job_id: jobg8-23643_225901304
+reason: No exact Rotherham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Digital Administration Assistant
+company: Back TO Work - Agency - Permanent
+location: Barnsley
+source: JobG8
+job_id: jobg8-23643_225959319
+reason: No exact Rotherham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Digital Administration Assistant
+company: Back TO Work - Agency - Permanent
+location: Sheffield
+source: JobG8
+job_id: jobg8-23643_225959329
+reason: No exact Rotherham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Digital Marketing Executive (Content Creation)
+company: Back TO Work - Agency - Permanent
 location: Yorkshire
 source: JobG8
-job_id: jobg8-2699710
+job_id: jobg8-23643_225959299
+reason: No exact Rotherham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: E-Commerce Marketing Assistant
+company: Back TO Work - Agency - Permanent
+location: Sheffield
+source: JobG8
+job_id: jobg8-23643_225944912
+reason: No exact Rotherham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: E-Commerce Marketing Assistant
+company: Back TO Work - Agency - Permanent
+location: Yorkshire
+source: JobG8
+job_id: jobg8-23643_225944913
+reason: No exact Rotherham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Employee Engagement Officer
+company: Belmont Recruitment - Agency - Contract
+location: Yorkshire
+source: JobG8
+job_id: jobg8-23643_225893757
+reason: No exact Rotherham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Executive Assistant
+company: The Talent Division - Agency - Permanent
+location: Sheffield
+source: JobG8
+job_id: jobg8-23643_225334218
 reason: No exact Rotherham workplace matched; local geographic review is required.
 ---
 
@@ -390,11 +546,59 @@ reason: No exact Rotherham workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
+title: Interim Operations Coordinator
+company: Slice Solutions - Agency - Permanent
+location: Brinsworth
+source: JobG8
+job_id: jobg8-23643_225941384
+reason: No exact Rotherham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Logistics Coordinator
+company: Questech Recruitment Ltd - Agency - Contract
+location: Doncaster
+source: JobG8
+job_id: jobg8-23643_225813718
+reason: No exact Rotherham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Marketing Co-ordinator
+company: Sue Ross Recruitment Ltd - Agency - Permanent
+location: Sheffield
+source: JobG8
+job_id: jobg8-23643_225731215
+reason: No exact Rotherham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Marketing Executive
 company: PHS Group Limited - Company - Permanent
 location: Yorkshire
 source: JobG8
 job_id: jobg8-2746526
+reason: No exact Rotherham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Marketing Executive
+company: Sue Ross Recruitment Ltd - Agency - Permanent
+location: Sheffield
+source: JobG8
+job_id: jobg8-23643_225941768
 reason: No exact Rotherham workplace matched; local geographic review is required.
 ---
 
@@ -414,11 +618,59 @@ reason: No exact Rotherham workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
+title: Medical Receptionist
+company: Mexborough Health Centre
+location: Mexborough, S64 0BY
+source: NHS Jobs
+job_id: nhs-5810928
+reason: No exact Rotherham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Office Administrator
+company: Bennett and Game Recruitment LTD - Agency - Permanent
+location: Sheffield
+source: JobG8
+job_id: jobg8-23643_225954285
+reason: No exact Rotherham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Office Administrator
 company: Birley Primary Academy
 location: Sheffield
 source: Teaching Vacancies
 job_id: teaching-vacancies-office-administrator-birley-primary-academy
+reason: No exact Rotherham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Office Administrator
+company: Elix Sourcing Solutions - Agency - Permanent
+location: Brinsworth
+source: JobG8
+job_id: jobg8-23643_225942771
+reason: No exact Rotherham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Operations and Project Coordinator
+company: Niyaa People Ltd - Agency - Permanent
+location: Doncaster
+source: JobG8
+job_id: jobg8-23643_225928079
 reason: No exact Rotherham workplace matched; local geographic review is required.
 ---
 
@@ -438,11 +690,11 @@ reason: No exact Rotherham workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
-title: Paralegal
-company: Thompsons Solicitors - Agency - Permanent
-location: Yorkshire
+title: Part time Legal Secretary
+company: Sue Ross Recruitment Ltd - Agency - Permanent
+location: Sheffield
 source: JobG8
-job_id: jobg8-2736149
+job_id: jobg8-23643_225917048
 reason: No exact Rotherham workplace matched; local geographic review is required.
 ---
 
@@ -450,11 +702,23 @@ reason: No exact Rotherham workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
-title: Part Time Purchase Ledger Clerk
-company: Elevation Recruitment Group - Agency - Permanent
-location: Sheffield
+title: Payroll Administrator
+company: Beyond Talent Solutions Ltd - Agency - Contract
+location: Brinsworth
 source: JobG8
-job_id: jobg8-2738211
+job_id: jobg8-23643_225890701
+reason: No exact Rotherham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Payroll Administrator
+company: Edwards & Pearce - Agency - Permanent
+location: Doncaster
+source: JobG8
+job_id: jobg8-23643_225927825
 reason: No exact Rotherham workplace matched; local geographic review is required.
 ---
 
@@ -486,6 +750,18 @@ reason: No exact Rotherham workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
+title: Payroll Administrator
+company: SARIA - Agency - Permanent
+location: Bentley
+source: JobG8
+job_id: jobg8-23643_225893428
+reason: No exact Rotherham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Payroll Controls Officer - Local Authority
 company: Reed - Agency - Permanent
 location: Sheffield
@@ -503,6 +779,30 @@ company: CRA Consulting - Agency - Permanent
 location: Sheffield
 source: JobG8
 job_id: jobg8-2744627
+reason: No exact Rotherham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Planning Coordinator
+company: Staffline Divisions
+location: doncaster
+source: WhatJobs
+job_id: whatjobs-612fafa8d52da51a29b82b2ad6a5c5c6ff5f18cefc4da02d425e7c73d516606f
+reason: No exact Rotherham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Polish speaking E-Commerce Executive
+company: French Selection - Agency - Permanent
+location: Sheffield
+source: JobG8
+job_id: jobg8-23643_225920298
 reason: No exact Rotherham workplace matched; local geographic review is required.
 ---
 
@@ -534,42 +834,6 @@ reason: No exact Rotherham workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
-title: Purchase Ledger Clerk
-company: PRATAP PARTNERSHIP LTD - Agency - Permanent
-location: Sheffield
-source: JobG8
-job_id: jobg8-2741860
-reason: No exact Rotherham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Purchase Ledger Clerk
-company: Sharp Consultancy - Agency - Permanent
-location: Sheffield
-source: JobG8
-job_id: jobg8-2742484
-reason: No exact Rotherham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Receptionist
-company: Sheffield Health Partnership University NHS Foundation Trust
-location: Sheffield, S11 9BJ
-source: NHS Jobs
-job_id: nhs-5788706
-reason: No exact Rotherham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Receptionist
 company: Westfield School
 location: Sheffield
@@ -594,11 +858,83 @@ reason: No exact Rotherham workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
+title: Repairs Administrator
+company: Hamilton Woods - Agency - Temporary
+location: Sheffield
+source: JobG8
+job_id: jobg8-23643_225934908
+reason: No exact Rotherham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Sales Administrator
+company: Adecco - Agency - Permanent
+location: Sheffield
+source: JobG8
+job_id: jobg8-23643_225920420
+reason: No exact Rotherham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Sales Administrator
+company: Nicholas Associates - Agency - Permanent
+location: Sheffield
+source: JobG8
+job_id: jobg8-23643_225890020
+reason: No exact Rotherham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Sales Executive (Office Based)
+company: Ernest Gordon Recruitment Limited - Agency - Permanent
+location: Brinsworth
+source: JobG8
+job_id: jobg8-23643_225907693
+reason: No exact Rotherham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: SEND Administrator
 company: Aston Academy
 location: Sheffield
 source: Teaching Vacancies
 job_id: teaching-vacancies-send-administrator-aa7fd2ca-797a-49b8-881c-a28b286209de
+reason: No exact Rotherham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Supply Chain & Logistics Coordinator
+company: Michael Page - Agency - Permanent
+location: Doncaster
+source: JobG8
+job_id: jobg8-23643_225923336
+reason: No exact Rotherham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Temporary Business Support Administrator
+company: Office Angels - Agency - Temporary
+location: Sheffield
+source: JobG8
+job_id: jobg8-23643_225923394
 reason: No exact Rotherham workplace matched; local geographic review is required.
 ---
 
