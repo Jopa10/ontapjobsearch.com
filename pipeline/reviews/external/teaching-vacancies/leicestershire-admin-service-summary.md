@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Leicestershire
 
-review_date: 2026-12-31
-review_fingerprint: d44b92128b01866998e21d276a205ae2d28d69e685ae533d3f4c98068c93b856
-routing_manifest_sha256: 541926a2e15037f1767a7306b072c3f1396acc0321cbc840047241ef954d2394
+review_date: 2027-01-01
+review_fingerprint: 3f02a906b9101c833bc9caf62c9abab17c6981d1ce29aebe8b4509a0e57ed57e
+routing_manifest_sha256: a3fdefb7967204f6f2b41b83d8992974c63c4e33765deead15321b1be1491741
 ontap_region: Leicestershire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 14
-- Selected: 8
-- POSS awaiting decision: 2
+- Records: 11
+- Selected: 5
+- POSS awaiting decision: 3
 - Excluded: 0
-- Hard pass: 4
+- Hard pass: 3
 
 ## SELECTED
 
@@ -38,36 +38,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assist
 
 ---
 action: 
-SELECTED | Leicestershire | Leicester, East Midlands, LE3 8DL | £21,935.00 - £22,279.00 Annually (Actual) Grade 2, point 3-4 | Administrative Assistant
-employer: Glenfield Primary School
-closing_date: 2027-01-01T09:00:00+00:00
-reason: Clear admin/service title: administrative assistant
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 93230e36101179835a98f44c6eb22036a2ccb34f9c1ae1f33ca00c70d6491843
-source: Teaching Vacancies
-source_job_id: administrative-assistant-glenfield-primary-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-glenfield-primary-school
----
-
----
-action: 
-SELECTED | Leicestershire | Leicester, East Midlands, LE3 8DL | £24,375.00 - £25,155.00 Annually (Actual) Grade 3, points 5-7 | Administrative Assistant
-employer: Glenfield Primary School
-closing_date: 2027-01-01T09:00:00+00:00
-reason: Clear admin/service title: administrative assistant
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 3d137db1643264b4669e4fad9de232efab5aedfd17d440dedbc06eec92b03353
-source: Teaching Vacancies
-source_job_id: administrative-assistant-glenfield-primary-school-leicester-leicestershire
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-glenfield-primary-school-leicester-leicestershire
----
-
----
-action: 
 SELECTED | Leicestershire | Leicester, East Midlands, LE9 6PT | Grade 7 point 11 currently £27,717.00 | Careers Co-ordinator & Administrator
 employer: Thomas Estley Community College
 closing_date: 2027-01-13T09:00:00+00:00
@@ -79,21 +49,6 @@ factual_fingerprint: 054e2f88ce6301037014f9adf1ffd86a6aac2ec2d899d10e80e2dec2049
 source: Teaching Vacancies
 source_job_id: careers-co-ordinator-administrator
 source_url: https://teaching-vacancies.service.gov.uk/jobs/careers-co-ordinator-administrator
----
-
----
-action: 
-SELECTED | Leicestershire | Leicester, LE9 9JL | £27,715 - £29,075 FTE | HR Administrator
-employer: Life Multi Academy Trust
-closing_date: 2027-01-06T09:00:59+00:00
-reason: Clear admin/service title: administrator
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 715ce2b3fe8bc8befd41faecddc940ddf99094e6017c61e8f45aab74a6e0cfe5
-source: Teaching Vacancies
-source_job_id: hr-administrator-life-multi-academy-trust-leicester-not-recorded
-source_url: https://teaching-vacancies.service.gov.uk/jobs/hr-administrator-life-multi-academy-trust-leicester-not-recorded
 ---
 
 ---
@@ -173,6 +128,21 @@ source_job_id: finance-assistant-wqe-and-regent-college-group
 source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-wqe-and-regent-college-group
 ---
 
+---
+action: 
+POSS | Leicestershire | Leicester, LE9 9JL | £27,715 - £29,075 FTE | HR Administrator
+employer: Life Multi Academy Trust
+closing_date: 2027-01-06T09:00:59+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 715ce2b3fe8bc8befd41faecddc940ddf99094e6017c61e8f45aab74a6e0cfe5
+source: Teaching Vacancies
+source_job_id: hr-administrator-life-multi-academy-trust-leicester-not-recorded
+source_url: https://teaching-vacancies.service.gov.uk/jobs/hr-administrator-life-multi-academy-trust-leicester-not-recorded
+---
+
 ## EXCLUDED BY REVIEW
 
 - None.
@@ -181,7 +151,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-wqe
 
 - [Payroll & Pensions Officer - Maternity Cover](https://teaching-vacancies.service.gov.uk/jobs/payroll-pensions-officer-maternity-cover) — Insufficient admin/service evidence.
 - [Receptionist Administrative Assistant](https://teaching-vacancies.service.gov.uk/jobs/receptionist-administrative-assistant-avanti-fields-school) — No usable numeric salary.
-- [School Business Lead](https://teaching-vacancies.service.gov.uk/jobs/school-business-lead-29caa445-7add-4363-912f-9757c1195469) — Excluded senior/management title.
 - [Wraparound Care Club Manager (EXS031BC)](https://teaching-vacancies.service.gov.uk/jobs/wraparound-care-club-manager-exs031bc) — Excluded senior/management title.
 
 ## Safety boundary

@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Lincolnshire
 
-review_date: 2026-12-31
-review_fingerprint: ac04e46032ee3d0ad9084bd7ab55d281a0c732c063364e50e48ed12b9bcb65e1
-routing_manifest_sha256: 541926a2e15037f1767a7306b072c3f1396acc0321cbc840047241ef954d2394
+review_date: 2027-01-01
+review_fingerprint: 5ae5b3e42fdcf68c5044bad51bb7db9cf7023ea04026f3cfcd6ff2a2435482bf
+routing_manifest_sha256: a3fdefb7967204f6f2b41b83d8992974c63c4e33765deead15321b1be1491741
 ontap_region: Lincolnshire
 slice_category: admin_service
 slice_status: LIVE
@@ -133,8 +133,8 @@ action:
 POSS | Lincolnshire | Louth, LN11 0HG | £31,866.00 - £35,449.00 Annually (Actual) | HR & Payroll Administrator
 employer: Lincolnshire Gateway Academies Trust
 closing_date: 2027-01-11T09:00:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
+reason: Part-time finance requires actual earnings/hours and qualification checks
+jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
 factual_fingerprint: 512f8a8d3f2f10ec4a804ab8cb6a86fb73749d5c8af6e742e67cb5529fc3c591

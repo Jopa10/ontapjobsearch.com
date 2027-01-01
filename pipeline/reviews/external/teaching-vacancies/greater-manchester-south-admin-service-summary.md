@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Greater Manchester - South
 
-review_date: 2026-12-31
-review_fingerprint: 1b683c3688ee49f0663b7055d8ba07319a8e4f0a43a4d05344481034ff421988
-routing_manifest_sha256: 541926a2e15037f1767a7306b072c3f1396acc0321cbc840047241ef954d2394
+review_date: 2027-01-01
+review_fingerprint: 247b921a2bd0490150ae8eca080e47c74632c8c7372112c7193d0ab4b7dde0c5
+routing_manifest_sha256: a3fdefb7967204f6f2b41b83d8992974c63c4e33765deead15321b1be1491741
 ontap_region: Greater Manchester - South
 slice_category: admin_service
 slice_status: LIVE
@@ -14,27 +14,12 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 ## Counts
 
 - Records: 13
-- Selected: 2
-- POSS awaiting decision: 0
+- Selected: 1
+- POSS awaiting decision: 1
 - Excluded: 0
 - Hard pass: 11
 
 ## SELECTED
-
----
-action: 
-SELECTED | Greater Manchester - South | Cheadle, SK8 7JY | £27,275 - £28,608 (Actual salary) | HR Administrator
-employer: The Laurus Trust
-closing_date: 2027-01-07T09:00:59+00:00
-reason: Clear admin/service title: administrator
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 65d6323ec34ddc4985fac6b02283f301fa0c3c6ab57853a1e054a1357d5ef48b
-source: Teaching Vacancies
-source_job_id: hr-administrator-the-laurus-trust-cheadle-not-recorded
-source_url: https://teaching-vacancies.service.gov.uk/jobs/hr-administrator-the-laurus-trust-cheadle-not-recorded
----
 
 ---
 action: 
@@ -53,7 +38,20 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/trust-finance-adminis
 
 ## POSS — choose SELECT or EXCLUDE
 
-- None.
+---
+action: 
+POSS | Greater Manchester - South | Cheadle, SK8 7JY | £27,275 - £28,608 (Actual salary) | HR Administrator
+employer: The Laurus Trust
+closing_date: 2027-01-07T09:00:59+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 65d6323ec34ddc4985fac6b02283f301fa0c3c6ab57853a1e054a1357d5ef48b
+source: Teaching Vacancies
+source_job_id: hr-administrator-the-laurus-trust-cheadle-not-recorded
+source_url: https://teaching-vacancies.service.gov.uk/jobs/hr-administrator-the-laurus-trust-cheadle-not-recorded
+---
 
 ## EXCLUDED BY REVIEW
 

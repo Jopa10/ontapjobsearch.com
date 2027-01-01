@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Yorkshire - West
 
-review_date: 2026-12-31
-review_fingerprint: ae5688ce65a877a1e7c721b85cdefaace2bbe0504e06898e42af3f54afcf3d16
-routing_manifest_sha256: 541926a2e15037f1767a7306b072c3f1396acc0321cbc840047241ef954d2394
+review_date: 2027-01-01
+review_fingerprint: dfd05f261e04bd7467c10a6b5a470b4780ed8b127dd25e8281b83aa53da14a86
+routing_manifest_sha256: a3fdefb7967204f6f2b41b83d8992974c63c4e33765deead15321b1be1491741
 ontap_region: Yorkshire - West
 slice_category: admin_service
 slice_status: LIVE
@@ -14,27 +14,12 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 ## Counts
 
 - Records: 68
-- Selected: 29
-- POSS awaiting decision: 5
+- Selected: 22
+- POSS awaiting decision: 12
 - Excluded: 0
 - Hard pass: 34
 
 ## SELECTED
-
----
-action: 
-SELECTED | Yorkshire - West | Dewsbury, Yorkshire and the Humber, WF12 0HE | £20,222.00 - £20,543.00 Annually (Actual) Band C SCP 5-6 | Admin Assistant
-employer: Thornhill Community Academy, A Share Academy
-closing_date: 2027-01-06T23:59:00+00:00
-reason: Clear admin/service title: admin assistant
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: NEW_REVIEW
-factual_fingerprint: 28e69e200a684245ec78c48ea9772088c873ed735373ae2635ee63cf5a14d1fb
-source: Teaching Vacancies
-source_job_id: admin-assistant-thornhill-community-academy-a-share-academy-dewsbury
-source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-thornhill-community-academy-a-share-academy-dewsbury
----
 
 ---
 action: 
@@ -143,36 +128,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-admissions
 
 ---
 action: 
-SELECTED | Yorkshire - West | Huddersfield, Yorkshire and the Humber, HD2 2JT | £25,583.00 - £25,989.00 Annually (FTE) Kirklees Grade 5 | Business Support Officer
-employer: All Saints Catholic College
-closing_date: 2027-01-05T09:00:00+00:00
-reason: Clear admin/service title: business support officer
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: NEW_REVIEW
-factual_fingerprint: 22fbd545017f677d5cce36107fef15c6e3ecac9830a93af8e362246454ccb3eb
-source: Teaching Vacancies
-source_job_id: business-support-officer-730515fe-0008-4a73-995a-3143228a533f
-source_url: https://teaching-vacancies.service.gov.uk/jobs/business-support-officer-730515fe-0008-4a73-995a-3143228a533f
----
-
----
-action: 
-SELECTED | Yorkshire - West | Bradford, Yorkshire and the Humber, BD8 9AR | £27,709 to £29,071 per annum (Pro rata £25,666 to £26,928 per annum) | Business Support Officer
-employer: Eden Boys' Leadership Academy, Bradford
-closing_date: 2027-01-14T23:59:00+00:00
-reason: Clear admin/service title: business support officer
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: NEW_REVIEW
-factual_fingerprint: 611490eeed426b618afc345d26e832dec1d642e8c7ee9bb60b63b018f3974923
-source: Teaching Vacancies
-source_job_id: business-support-officer-eden-boys-leadership-academy-bradford
-source_url: https://teaching-vacancies.service.gov.uk/jobs/business-support-officer-eden-boys-leadership-academy-bradford
----
-
----
-action: 
 SELECTED | Yorkshire - West | Wakefield, WF2 6LD | £26,288.26 Annually (Actual) Grade 6 SCP 12-17 FTE £29542 - £32046 | Business Support Officer - HR
 employer: Waterton Academy Trust
 closing_date: 2027-01-04T09:00:00+00:00
@@ -263,21 +218,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrator-
 
 ---
 action: 
-SELECTED | Yorkshire - West | Elland, HX5 0RY | £27,269.00 Annually (Actual) Scale 5, Point 12 (£29,542 FTE) | Operations Administrator
-employer: Great Heights Academy Trust
-closing_date: 2027-01-05T09:00:00+00:00
-reason: Clear admin/service title: administrator
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: NEW_REVIEW
-factual_fingerprint: dc0c95b466ed04a33e7a8a7aa781371b6353c30e3bf7c7d73b4f83f91b514e0b
-source: Teaching Vacancies
-source_job_id: operations-administrator-great-heights-academy-trust
-source_url: https://teaching-vacancies.service.gov.uk/jobs/operations-administrator-great-heights-academy-trust
----
-
----
-action: 
 SELECTED | Yorkshire - West | Wakefield, Yorkshire and the Humber, WF1 2DH | £33,202 to £35,224 per annum | PA to the Executive Team
 employer: Heart of Yorkshire Education Group
 closing_date: 2027-01-07T23:59:00+00:00
@@ -334,51 +274,6 @@ factual_fingerprint: 061905fec12644d5adfd51162b8eefd2dc11f46ca2c1fc316cec9cb26f8
 source: Teaching Vacancies
 source_job_id: personal-assistant-pa-to-the-principal-the-ruth-gorse-academy
 source_url: https://teaching-vacancies.service.gov.uk/jobs/personal-assistant-pa-to-the-principal-the-ruth-gorse-academy
----
-
----
-action: 
-SELECTED | Yorkshire - West | Wakefield, Yorkshire and the Humber, WF1 2DH | £28,316 to £29,754 | Receptionist
-employer: Heart of Yorkshire Education Group
-closing_date: 2027-01-08T23:59:00+00:00
-reason: Owner-approved reception/finance role within salary limit
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: NEW_REVIEW
-factual_fingerprint: 38b6191b82a2cfe967511bb43fe22f16a1995c46100bf7026fa62afe15e67537
-source: Teaching Vacancies
-source_job_id: receptionist-heart-of-yorkshire-education-group
-source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-heart-of-yorkshire-education-group
----
-
----
-action: 
-SELECTED | Yorkshire - West | Leeds, Yorkshire and the Humber, LS6 2LG | £22,951.00 - £23,684.00 Annually (Actual) 37 hours per week, term time only plus 10 days | Receptionist
-employer: Leeds City Academy
-closing_date: 2027-01-04T09:00:00+00:00
-reason: Owner-approved reception/finance role within salary limit
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: NEW_REVIEW
-factual_fingerprint: 82d58efd63eb103be10fb8252b67765922e45f747bc361bab14b27f15c85ea85
-source: Teaching Vacancies
-source_job_id: receptionist-leeds-city-academy
-source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-leeds-city-academy
----
-
----
-action: 
-SELECTED | Yorkshire - West | Halifax, Yorkshire and the Humber, HX2 0BA | £23,479.00 - £23,852.00 Annually (FTE) | Receptionist
-employer: The Halifax Academy
-closing_date: 2027-01-05T12:00:00+00:00
-reason: Owner-approved reception/finance role within salary limit
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: NEW_REVIEW
-factual_fingerprint: 03a1985ea3314a1e36325d1b78cabfb04932d5ef623a79020a63a9c5ee03511a
-source: Teaching Vacancies
-source_job_id: receptionist-the-halifax-academy
-source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-the-halifax-academy
 ---
 
 ---
@@ -460,6 +355,21 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrator-
 
 ---
 action: 
+POSS | Yorkshire - West | Dewsbury, Yorkshire and the Humber, WF12 0HE | £20,222.00 - £20,543.00 Annually (Actual) Band C SCP 5-6 | Admin Assistant
+employer: Thornhill Community Academy, A Share Academy
+closing_date: 2027-01-06T23:59:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: NEW_REVIEW
+factual_fingerprint: 28e69e200a684245ec78c48ea9772088c873ed735373ae2635ee63cf5a14d1fb
+source: Teaching Vacancies
+source_job_id: admin-assistant-thornhill-community-academy-a-share-academy-dewsbury
+source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-thornhill-community-academy-a-share-academy-dewsbury
+---
+
+---
+action: 
 POSS | Yorkshire - West | Halifax, Yorkshire and the Humber, HX2 0BA | £24,231.00 - £25,828.00 Annually (Actual) Scale 4, SCP 7-11 (FTE £27,274 - £29,071), Term Time Plus 10 Days, 37 Hours Per Week | Administrator
 employer: The Halifax Academy
 closing_date: 2027-01-04T09:00:00+00:00
@@ -471,6 +381,36 @@ factual_fingerprint: e4b48768fa42be2900a7e00730f78a6facc1a1231513ef6206f9889b988
 source: Teaching Vacancies
 source_job_id: administrator-e6314fd5-3a3c-4a98-97b2-f253750e23e8
 source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-e6314fd5-3a3c-4a98-97b2-f253750e23e8
+---
+
+---
+action: 
+POSS | Yorkshire - West | Huddersfield, Yorkshire and the Humber, HD2 2JT | £25,583.00 - £25,989.00 Annually (FTE) Kirklees Grade 5 | Business Support Officer
+employer: All Saints Catholic College
+closing_date: 2027-01-05T09:00:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: NEW_REVIEW
+factual_fingerprint: 22fbd545017f677d5cce36107fef15c6e3ecac9830a93af8e362246454ccb3eb
+source: Teaching Vacancies
+source_job_id: business-support-officer-730515fe-0008-4a73-995a-3143228a533f
+source_url: https://teaching-vacancies.service.gov.uk/jobs/business-support-officer-730515fe-0008-4a73-995a-3143228a533f
+---
+
+---
+action: 
+POSS | Yorkshire - West | Bradford, Yorkshire and the Humber, BD8 9AR | £27,709 to £29,071 per annum (Pro rata £25,666 to £26,928 per annum) | Business Support Officer
+employer: Eden Boys' Leadership Academy, Bradford
+closing_date: 2027-01-14T23:59:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: NEW_REVIEW
+factual_fingerprint: 611490eeed426b618afc345d26e832dec1d642e8c7ee9bb60b63b018f3974923
+source: Teaching Vacancies
+source_job_id: business-support-officer-eden-boys-leadership-academy-bradford
+source_url: https://teaching-vacancies.service.gov.uk/jobs/business-support-officer-eden-boys-leadership-academy-bradford
 ---
 
 ---
@@ -516,6 +456,66 @@ factual_fingerprint: be8452f02411a2fd056f2f32b214d8dcd4df2cceb9d35de92b892cb4e0f
 source: Teaching Vacancies
 source_job_id: governance-professional-x2-job-share
 source_url: https://teaching-vacancies.service.gov.uk/jobs/governance-professional-x2-job-share
+---
+
+---
+action: 
+POSS | Yorkshire - West | Elland, HX5 0RY | £27,269.00 Annually (Actual) Scale 5, Point 12 (£29,542 FTE) | Operations Administrator
+employer: Great Heights Academy Trust
+closing_date: 2027-01-05T09:00:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: NEW_REVIEW
+factual_fingerprint: dc0c95b466ed04a33e7a8a7aa781371b6353c30e3bf7c7d73b4f83f91b514e0b
+source: Teaching Vacancies
+source_job_id: operations-administrator-great-heights-academy-trust
+source_url: https://teaching-vacancies.service.gov.uk/jobs/operations-administrator-great-heights-academy-trust
+---
+
+---
+action: 
+POSS | Yorkshire - West | Wakefield, Yorkshire and the Humber, WF1 2DH | £28,316 to £29,754 | Receptionist
+employer: Heart of Yorkshire Education Group
+closing_date: 2027-01-08T23:59:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: NEW_REVIEW
+factual_fingerprint: 38b6191b82a2cfe967511bb43fe22f16a1995c46100bf7026fa62afe15e67537
+source: Teaching Vacancies
+source_job_id: receptionist-heart-of-yorkshire-education-group
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-heart-of-yorkshire-education-group
+---
+
+---
+action: 
+POSS | Yorkshire - West | Leeds, Yorkshire and the Humber, LS6 2LG | £22,951.00 - £23,684.00 Annually (Actual) 37 hours per week, term time only plus 10 days | Receptionist
+employer: Leeds City Academy
+closing_date: 2027-01-04T09:00:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: NEW_REVIEW
+factual_fingerprint: 82d58efd63eb103be10fb8252b67765922e45f747bc361bab14b27f15c85ea85
+source: Teaching Vacancies
+source_job_id: receptionist-leeds-city-academy
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-leeds-city-academy
+---
+
+---
+action: 
+POSS | Yorkshire - West | Halifax, Yorkshire and the Humber, HX2 0BA | £23,479.00 - £23,852.00 Annually (FTE) | Receptionist
+employer: The Halifax Academy
+closing_date: 2027-01-05T12:00:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: NEW_REVIEW
+factual_fingerprint: 03a1985ea3314a1e36325d1b78cabfb04932d5ef623a79020a63a9c5ee03511a
+source: Teaching Vacancies
+source_job_id: receptionist-the-halifax-academy
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-the-halifax-academy
 ---
 
 ---

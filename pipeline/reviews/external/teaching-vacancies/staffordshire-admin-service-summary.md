@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Staffordshire
 
-review_date: 2026-12-31
+review_date: 2027-01-01
 review_fingerprint: 097f2f2b41ba6b2604cc6249e49fd253f2f710c8eda738f915b89d1632f72249
-routing_manifest_sha256: 541926a2e15037f1767a7306b072c3f1396acc0321cbc840047241ef954d2394
+routing_manifest_sha256: a3fdefb7967204f6f2b41b83d8992974c63c4e33765deead15321b1be1491741
 ontap_region: Staffordshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 8
+- Records: 9
 - Selected: 1
 - POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 7
+- Hard pass: 8
 
 ## SELECTED
 
@@ -53,6 +53,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assist
 - [Finance Business Partner](https://teaching-vacancies.service.gov.uk/jobs/finance-business-partner-4f413e8d-7e1c-49e1-aaf0-63e95366db3e) — Insufficient admin/service evidence.
 - [HR Manager](https://teaching-vacancies.service.gov.uk/jobs/hr-manager-community-academies-trust) — Excluded senior/management title.
 - [Personal Welfare Support Assistant](https://teaching-vacancies.service.gov.uk/jobs/personal-welfare-support-assistant-the-king-s-cofe-academy-stoke-on-trent-staffordshire) — Insufficient admin/service evidence.
+- [Trust Finance Officer – Systems & Banking](https://teaching-vacancies.service.gov.uk/jobs/trust-finance-officer-systems-banking) — Salary over £50k.
 
 ## Safety boundary
 

@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Hampshire
 
-review_date: 2026-12-31
-review_fingerprint: 2c148361f7a3de0fbb34c251d1daddbf94e6d0b6c6058a83d99f053ff27f74ac
-routing_manifest_sha256: 541926a2e15037f1767a7306b072c3f1396acc0321cbc840047241ef954d2394
+review_date: 2027-01-01
+review_fingerprint: 4e146885ff3e5d9d49f5714d7363cd7be58f751ba6f1da44e76c53b374871522
+routing_manifest_sha256: a3fdefb7967204f6f2b41b83d8992974c63c4e33765deead15321b1be1491741
 ontap_region: Hampshire
 slice_category: admin_service
 slice_status: LIVE
@@ -14,8 +14,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 ## Counts
 
 - Records: 15
-- Selected: 6
-- POSS awaiting decision: 1
+- Selected: 7
+- POSS awaiting decision: 0
 - Excluded: 0
 - Hard pass: 8
 
@@ -68,6 +68,21 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/examinations-officer-
 
 ---
 action: 
+SELECTED | Hampshire | Alton, South East, GU34 2BZ | £26,018.00 - £27,111.00 Annually (FTE) | Finance Assistant
+employer: Amery Hill School
+closing_date: 2027-01-11T23:59:00+00:00
+reason: Owner-approved reception/finance role within salary limit
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 707519cdb2f2617e79652492053f56ae8f223343635d9385446529cf4aa17a00
+source: Teaching Vacancies
+source_job_id: finance-assistant-amery-hill-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-amery-hill-school
+---
+
+---
+action: 
 SELECTED | Hampshire | Hook, South East, RG29 1NA | £22,471.00 - £22,771.00 Annually (Actual) Grade B - £25,614 - £25,956 FTE (£22,471 - £22,771 actual salary) | Receptionist
 employer: Robert May's School
 closing_date: 2027-01-05T12:00:00+00:00
@@ -113,20 +128,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/sixth-form-study-supe
 
 ## POSS — choose SELECT or EXCLUDE
 
----
-action: 
-POSS | Hampshire | Alton, South East, GU34 2BZ | £26,018.00 - £27,111.00 Annually (FTE) | Finance Assistant
-employer: Amery Hill School
-closing_date: 2027-01-11T23:59:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 707519cdb2f2617e79652492053f56ae8f223343635d9385446529cf4aa17a00
-source: Teaching Vacancies
-source_job_id: finance-assistant-amery-hill-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-amery-hill-school
----
+- None.
 
 ## EXCLUDED BY REVIEW
 

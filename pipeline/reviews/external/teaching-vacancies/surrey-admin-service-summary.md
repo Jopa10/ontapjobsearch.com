@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Surrey
 
-review_date: 2026-12-31
-review_fingerprint: 857e7e869a5068dbbf2aa178bc14c0bf2698c245fbe3e555820d176039161703
-routing_manifest_sha256: 541926a2e15037f1767a7306b072c3f1396acc0321cbc840047241ef954d2394
+review_date: 2027-01-01
+review_fingerprint: ec41274da62ee0a293d43154797148753a0e87a0a1d74c4486c89a998fda5a62
+routing_manifest_sha256: a3fdefb7967204f6f2b41b83d8992974c63c4e33765deead15321b1be1491741
 ontap_region: Surrey
 slice_category: admin_service
 slice_status: LIVE
@@ -14,8 +14,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 ## Counts
 
 - Records: 28
-- Selected: 12
-- POSS awaiting decision: 3
+- Selected: 10
+- POSS awaiting decision: 5
 - Excluded: 0
 - Hard pass: 13
 
@@ -49,21 +49,6 @@ factual_fingerprint: d66d36a92ec8ae78ec73ca42678c9b23d87ca8757852382f20bcfd8ed10
 source: Teaching Vacancies
 source_job_id: admin-assistant-fernhurst-primary-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-fernhurst-primary-school
----
-
----
-action: 
-SELECTED | Surrey | Camberley, South East, GU16 9RE | £25,879.00 Annually (FTE) £13,915 pro rata | Administration Assistant
-employer: Ravenscote Junior School
-closing_date: 2027-01-04T12:00:00+00:00
-reason: Clear admin/service title: administration assistant
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: d1c2dcdc1d9baa4e2cf7295a587b85242f3c6605764b3d0942f881a51cfa7efd
-source: Teaching Vacancies
-source_job_id: administration-assistant-ravenscote-junior-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-ravenscote-junior-school
 ---
 
 ---
@@ -143,21 +128,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/quality-administrator
 
 ---
 action: 
-SELECTED | Surrey | Godalming, South East, GU8 4DX | Grade S3, scale point 20.1 – 23; FTE £29,583.00 - £31,491.00; Actual: £25,331.89 - £26,965.71; Dependent on qualifications and experience | Receptionist
-employer: St Dominic's School
-closing_date: 2027-01-10T23:59:00+00:00
-reason: Owner-approved reception/finance role within salary limit
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 2d2d277d53e59b1e98d7fc4335f993ad5efa75f534d6e986dd52dbd3adc1fa4e
-source: Teaching Vacancies
-source_job_id: receptionist-st-dominic-s-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-st-dominic-s-school
----
-
----
-action: 
 SELECTED | Surrey | Shepperton, South East, TW17 9EE | £21,510.00 - £23,043.00 Annually (Actual) | Safeguarding and Inclusion Administrator
 employer: Thamesmead School
 closing_date: 2027-01-11T09:00:00+00:00
@@ -205,6 +175,21 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/sen-administrator-087
 
 ---
 action: 
+POSS | Surrey | Camberley, South East, GU16 9RE | £25,879.00 Annually (FTE) £13,915 pro rata | Administration Assistant
+employer: Ravenscote Junior School
+closing_date: 2027-01-04T12:00:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: d1c2dcdc1d9baa4e2cf7295a587b85242f3c6605764b3d0942f881a51cfa7efd
+source: Teaching Vacancies
+source_job_id: administration-assistant-ravenscote-junior-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-ravenscote-junior-school
+---
+
+---
+action: 
 POSS | Surrey | Epsom, South East, KT18 7AD | £15,406.00 - £16,803.00 Annually (Actual) PS5 FTE range £28,769 - £30,819 | Attendance & Communications Officer
 employer: St Martin's Church of England Junior School
 closing_date: 2027-01-12T09:00:00+00:00
@@ -231,6 +216,21 @@ factual_fingerprint: 956a87598c0d5967edda132a409bc8fdceb063667fc73b7426bb3c00c2d
 source: Teaching Vacancies
 source_job_id: clerk-to-the-local-advisory-board-heathside-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/clerk-to-the-local-advisory-board-heathside-school
+---
+
+---
+action: 
+POSS | Surrey | Godalming, South East, GU8 4DX | Grade S3, scale point 20.1 – 23; FTE £29,583.00 - £31,491.00; Actual: £25,331.89 - £26,965.71; Dependent on qualifications and experience | Receptionist
+employer: St Dominic's School
+closing_date: 2027-01-10T23:59:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 2d2d277d53e59b1e98d7fc4335f993ad5efa75f534d6e986dd52dbd3adc1fa4e
+source: Teaching Vacancies
+source_job_id: receptionist-st-dominic-s-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-st-dominic-s-school
 ---
 
 ---

@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Devon
 
-review_date: 2026-12-31
+review_date: 2027-01-01
 review_fingerprint: ad056c099c8ee7534281ec002eae1e15a5aa5b19c2fdb1a9dffa24fb49f099c5
-routing_manifest_sha256: 541926a2e15037f1767a7306b072c3f1396acc0321cbc840047241ef954d2394
+routing_manifest_sha256: a3fdefb7967204f6f2b41b83d8992974c63c4e33765deead15321b1be1491741
 ontap_region: Devon
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 21
+- Records: 20
 - Selected: 6
 - POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 15
+- Hard pass: 14
 
 ## SELECTED
 
@@ -126,7 +126,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-administ
 - [Attendance Support Officer](https://teaching-vacancies.service.gov.uk/jobs/attendance-support-officer-holsworthy-community-college-holsworthy-devon) — Insufficient admin/service evidence.
 - [Business Manager](https://teaching-vacancies.service.gov.uk/jobs/business-manager-the-ted-wragg-multi-academy-trust) — Excluded senior/management title.
 - [DTEC Regional Business Development Officer](https://teaching-vacancies.service.gov.uk/jobs/dtec-regional-business-development-officer) — Insufficient admin/service evidence.
-- [Events & Lettings Officer (weekends)](https://teaching-vacancies.service.gov.uk/jobs/events-lettings-officer-weekends) — No usable numeric salary.
 - [Executive Assistant & Programme Management Coordinator](https://teaching-vacancies.service.gov.uk/jobs/executive-assistant-programme-management-coordinator) — Insufficient admin/service evidence.
 - [Finance Business Partner](https://teaching-vacancies.service.gov.uk/jobs/finance-business-partner-ivy-education-trust-teignmouth-not-recorded) — Insufficient admin/service evidence.
 - [Management Accountant](https://teaching-vacancies.service.gov.uk/jobs/management-accountant-ivy-education-trust) — Insufficient admin/service evidence.

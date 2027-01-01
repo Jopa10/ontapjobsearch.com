@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Suffolk
 
-review_date: 2026-12-31
-review_fingerprint: 25df327c9211151a6d7f0a4515efec1e10b122a4ba9800b74fdaf0638c99c35c
-routing_manifest_sha256: 541926a2e15037f1767a7306b072c3f1396acc0321cbc840047241ef954d2394
+review_date: 2027-01-01
+review_fingerprint: f87a0ae2deb16c8557de8e66c1cf634fad9d743372c9714464c9eba1b5faba4b
+routing_manifest_sha256: a3fdefb7967204f6f2b41b83d8992974c63c4e33765deead15321b1be1491741
 ontap_region: Suffolk
 slice_category: admin_service
 slice_status: LIVE
@@ -13,8 +13,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 15
-- Selected: 6
+- Records: 14
+- Selected: 5
 - POSS awaiting decision: 2
 - Excluded: 0
 - Hard pass: 7
@@ -94,21 +94,6 @@ factual_fingerprint: e665e112dff82b037db0fe152b4187f9a256ffc86ef07c87beb0cd30183
 source: Teaching Vacancies
 source_job_id: inclusive-learning-administrator
 source_url: https://teaching-vacancies.service.gov.uk/jobs/inclusive-learning-administrator
----
-
----
-action: 
-SELECTED | Suffolk | Ipswich, East of England, IP2 0NR | £26,016.00 - £26,847.00 Annually (FTE) Grade 3, Point 4 to Point 6 | School Administrator Maternity cover
-employer: The Oaks Primary School
-closing_date: 2026-12-31T23:59:00+00:00
-reason: Clear admin/service title: administrator
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: e61aeee316b9cb58a2e0846d6c34bacf5a7ec4c9e7dcb07d262161cb5a1dd66e
-source: Teaching Vacancies
-source_job_id: school-administrator-maternity-cover-the-oaks-primary-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrator-maternity-cover-the-oaks-primary-school
 ---
 
 ## POSS — choose SELECT or EXCLUDE

@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Cornwall
 
-review_date: 2026-12-31
+review_date: 2027-01-01
 review_fingerprint: 49e2022eec03318fac8e657838fa0b4b47a1b933592fd1aa499567d003b671d6
-routing_manifest_sha256: 541926a2e15037f1767a7306b072c3f1396acc0321cbc840047241ef954d2394
+routing_manifest_sha256: a3fdefb7967204f6f2b41b83d8992974c63c4e33765deead15321b1be1491741
 ontap_region: Cornwall
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 18
+- Records: 17
 - Selected: 8
 - POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 9
+- Hard pass: 8
 
 ## SELECTED
 
@@ -166,7 +166,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/assistant-governance-
 
 - [Admissions and Student Information Co-ordinator](https://teaching-vacancies.service.gov.uk/jobs/admissions-and-student-information-co-ordinator-a067a25b-285e-4f70-8ad4-c1097d0b138b) — Insufficient admin/service evidence.
 - [Cover lead](https://teaching-vacancies.service.gov.uk/jobs/cover-lead-88be7642-b453-41ab-8314-63e75f41b432) — Excluded senior/management title.
-- [Finance and Admin Assistant](https://teaching-vacancies.service.gov.uk/jobs/finance-and-admin-assistant-richard-lander-school) — No usable numeric salary.
 - [Minibus Driver](https://teaching-vacancies.service.gov.uk/jobs/minibus-driver-104babdb-863b-4900-8121-25129beb540f) — No usable numeric salary.
 - [People Lead](https://teaching-vacancies.service.gov.uk/jobs/people-lead-fdcbcb29-9c31-4d7e-9b22-3fb648291eef) — Excluded senior/management title.
 - [Personal care & accessibility assistant](https://teaching-vacancies.service.gov.uk/jobs/personal-care-accessibility-assistant) — Insufficient admin/service evidence.

@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Berkshire
 
-review_date: 2026-12-31
-review_fingerprint: 7ed36aa1d00aacea1986c5a0c4a3e7cbd1885d672bb41b9c543a7ca6e4654a48
-routing_manifest_sha256: 541926a2e15037f1767a7306b072c3f1396acc0321cbc840047241ef954d2394
+review_date: 2027-01-01
+review_fingerprint: 1fc1a554cc1aa6502eaa7fdea3cc5f6c299a5ee0e2c0979fc36f6ce37d53a8b7
+routing_manifest_sha256: a3fdefb7967204f6f2b41b83d8992974c63c4e33765deead15321b1be1491741
 ontap_region: Berkshire
 slice_category: admin_service
 slice_status: LIVE
@@ -14,8 +14,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 ## Counts
 
 - Records: 21
-- Selected: 6
-- POSS awaiting decision: 1
+- Selected: 5
+- POSS awaiting decision: 2
 - Excluded: 0
 - Hard pass: 14
 
@@ -34,21 +34,6 @@ factual_fingerprint: d2cd3f027b363ba829e4d490d9359c8b9a8eb8e18585d37f73806e67266
 source: Teaching Vacancies
 source_job_id: inclusion-and-finance-administrator
 source_url: https://teaching-vacancies.service.gov.uk/jobs/inclusion-and-finance-administrator
----
-
----
-action: 
-SELECTED | Berkshire | Slough, South East, SL3 7EF | £26,744.00 - £28,404.00 Annually (FTE) Actual Salary: £24,785 – £26,323 per annum Timings: Monday-Thursday 7.00am-16.30pm and Fridays 7.20am-13.40pm | Receptionist
-employer: The Langley Academy
-closing_date: 2027-01-03T23:59:00+00:00
-reason: Owner-approved reception/finance role within salary limit
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 7604ca3e06148a8070d6fb483accc0447e3a4f430cd49a17f12f6d43e01fa5a6
-source: Teaching Vacancies
-source_job_id: receptionist-f929da05-9d16-443b-91e0-9dc3bcc49203
-source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-f929da05-9d16-443b-91e0-9dc3bcc49203
 ---
 
 ---
@@ -126,6 +111,21 @@ factual_fingerprint: a91a143f988127729a82473738fbb2fb5d999b7ca3b77d6551127d6a3bb
 source: Teaching Vacancies
 source_job_id: finance-assistant-oak-tree-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-oak-tree-school
+---
+
+---
+action: 
+POSS | Berkshire | Slough, South East, SL3 7EF | £26,744.00 - £28,404.00 Annually (FTE) Actual Salary: £24,785 – £26,323 per annum Timings: Monday-Thursday 7.00am-16.30pm and Fridays 7.20am-13.40pm | Receptionist
+employer: The Langley Academy
+closing_date: 2027-01-03T23:59:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 7604ca3e06148a8070d6fb483accc0447e3a4f430cd49a17f12f6d43e01fa5a6
+source: Teaching Vacancies
+source_job_id: receptionist-f929da05-9d16-443b-91e0-9dc3bcc49203
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-f929da05-9d16-443b-91e0-9dc3bcc49203
 ---
 
 ## EXCLUDED BY REVIEW

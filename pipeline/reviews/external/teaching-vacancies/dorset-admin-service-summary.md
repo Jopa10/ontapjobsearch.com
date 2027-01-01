@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Dorset
 
-review_date: 2026-12-31
-review_fingerprint: 5446b6faa7c930330d7ad36751d873e5af18eb8a29e50344c72332ef9934cd42
-routing_manifest_sha256: 541926a2e15037f1767a7306b072c3f1396acc0321cbc840047241ef954d2394
+review_date: 2027-01-01
+review_fingerprint: f589dded14e3f8d83c1ad9bafb5816f9a9202f092bb9db377e65bf3b405d051d
+routing_manifest_sha256: a3fdefb7967204f6f2b41b83d8992974c63c4e33765deead15321b1be1491741
 ontap_region: Dorset
 slice_category: admin_service
 slice_status: LIVE
@@ -14,8 +14,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 ## Counts
 
 - Records: 13
-- Selected: 6
-- POSS awaiting decision: 1
+- Selected: 4
+- POSS awaiting decision: 3
 - Excluded: 0
 - Hard pass: 6
 
@@ -81,36 +81,6 @@ source_job_id: office-administrator-longspee-academy-poole-dorset
 source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrator-longspee-academy-poole-dorset
 ---
 
----
-action: 
-SELECTED | Dorset | Bournemouth, South West, BH11 9JJ | £14,896.00 Annually (Actual) | Receptionist
-employer: Oak Academy
-closing_date: 2027-01-10T23:59:00+00:00
-reason: Owner-approved reception/finance role within salary limit
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 7f08762dce9cbed7ea293ef1b3825340be69e3a4cbfe8de02da231379819c3a2
-source: Teaching Vacancies
-source_job_id: receptionist-oak-academy
-source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-oak-academy
----
-
----
-action: 
-SELECTED | Dorset | Shaftesbury, South West, SP7 8ER | £20,894.00 - £21,910.00 Annually (Actual) Grade 6, Point 6 - 9 (subject to experience) | School Administrator
-employer: Shaftesbury School
-closing_date: 2027-01-11T09:00:00+00:00
-reason: Clear admin/service title: administrator
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: a74ab904e02532b30dd2c9950a9c6848d2b698e2e914e7cc76161253e450934c
-source: Teaching Vacancies
-source_job_id: school-administrator-shaftesbury-school-shaftesbury-dorset
-source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrator-shaftesbury-school-shaftesbury-dorset
----
-
 ## POSS — choose SELECT or EXCLUDE
 
 ---
@@ -126,6 +96,36 @@ factual_fingerprint: 89a23da85814f36148102c40f9933cc81764eb7ad35e8dcfea0b612eac8
 source: Teaching Vacancies
 source_job_id: cluster-governance-clerk-bournemouth-poole-and-weymouth-secondaries
 source_url: https://teaching-vacancies.service.gov.uk/jobs/cluster-governance-clerk-bournemouth-poole-and-weymouth-secondaries
+---
+
+---
+action: 
+POSS | Dorset | Bournemouth, South West, BH11 9JJ | £14,896.00 Annually (Actual) | Receptionist
+employer: Oak Academy
+closing_date: 2027-01-10T23:59:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 7f08762dce9cbed7ea293ef1b3825340be69e3a4cbfe8de02da231379819c3a2
+source: Teaching Vacancies
+source_job_id: receptionist-oak-academy
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-oak-academy
+---
+
+---
+action: 
+POSS | Dorset | Shaftesbury, South West, SP7 8ER | £20,894.00 - £21,910.00 Annually (Actual) Grade 6, Point 6 - 9 (subject to experience) | School Administrator
+employer: Shaftesbury School
+closing_date: 2027-01-11T09:00:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: a74ab904e02532b30dd2c9950a9c6848d2b698e2e914e7cc76161253e450934c
+source: Teaching Vacancies
+source_job_id: school-administrator-shaftesbury-school-shaftesbury-dorset
+source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrator-shaftesbury-school-shaftesbury-dorset
 ---
 
 ## EXCLUDED BY REVIEW

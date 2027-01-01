@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Oxfordshire
 
-review_date: 2026-12-31
-review_fingerprint: 7c33644da3646be7b0dd1cfc7f4f74cfd62be6aa9c255f916a8b11851a433dd7
-routing_manifest_sha256: 541926a2e15037f1767a7306b072c3f1396acc0321cbc840047241ef954d2394
+review_date: 2027-01-01
+review_fingerprint: 501b72fa40e437d9d23c58c841b5bbda2de38d6aab3c4f0cafd55a55b2da066d
+routing_manifest_sha256: a3fdefb7967204f6f2b41b83d8992974c63c4e33765deead15321b1be1491741
 ontap_region: Oxfordshire
 slice_category: admin_service
 slice_status: LIVE
@@ -14,8 +14,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 ## Counts
 
 - Records: 19
-- Selected: 8
-- POSS awaiting decision: 4
+- Selected: 7
+- POSS awaiting decision: 5
 - Excluded: 0
 - Hard pass: 7
 
@@ -79,21 +79,6 @@ factual_fingerprint: 44004604a4078eff22b2c34c92faed1013cf4ddb250323a7ae4044115ce
 source: Teaching Vacancies
 source_job_id: part-time-receptionist-bartholomew-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/part-time-receptionist-bartholomew-school
----
-
----
-action: 
-SELECTED | Oxfordshire | Wantage, South East, OX12 0GR | £26,016.00 - £26,427.00 Annually (FTE) £15076- £15,315 | Receptionist
-employer: St Johns CofE Academy
-closing_date: 2027-01-08T23:59:00+00:00
-reason: Owner-approved reception/finance role within salary limit
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 72d652dd3dd0c83a3f0b519d8f0ed0cb3b575e5a2d990a17d7fc4d721f2ceb9e
-source: Teaching Vacancies
-source_job_id: receptionist-st-johns-cofe-academy
-source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-st-johns-cofe-academy
 ---
 
 ---
@@ -186,6 +171,21 @@ factual_fingerprint: f3e4ac1e735615e0fdb1d99108c61d24f949c816fb3888f36dfca86f530
 source: Teaching Vacancies
 source_job_id: finance-assistant-carterton-community-college
 source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-carterton-community-college
+---
+
+---
+action: 
+POSS | Oxfordshire | Wantage, South East, OX12 0GR | £26,016.00 - £26,427.00 Annually (FTE) £15076- £15,315 | Receptionist
+employer: St Johns CofE Academy
+closing_date: 2027-01-08T23:59:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 72d652dd3dd0c83a3f0b519d8f0ed0cb3b575e5a2d990a17d7fc4d721f2ceb9e
+source: Teaching Vacancies
+source_job_id: receptionist-st-johns-cofe-academy
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-st-johns-cofe-academy
 ---
 
 ---

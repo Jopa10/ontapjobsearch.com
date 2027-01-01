@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — West Midlands - Coventry & Warwickshire
 
-review_date: 2026-12-31
-review_fingerprint: 8d017e2bd5380683520d8207eec5d05299787940e271f4884ef4fdb50ef4e89f
-routing_manifest_sha256: 541926a2e15037f1767a7306b072c3f1396acc0321cbc840047241ef954d2394
+review_date: 2027-01-01
+review_fingerprint: 3c9b1968b74af2e5cafdef031b820b9d943d55f9a63c108714f975fdf8cb3907
+routing_manifest_sha256: a3fdefb7967204f6f2b41b83d8992974c63c4e33765deead15321b1be1491741
 ontap_region: West Midlands - Coventry & Warwickshire
 slice_category: admin_service
 slice_status: LIVE
@@ -14,8 +14,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 ## Counts
 
 - Records: 15
-- Selected: 10
-- POSS awaiting decision: 0
+- Selected: 7
+- POSS awaiting decision: 3
 - Excluded: 0
 - Hard pass: 5
 
@@ -83,51 +83,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-officer-sh
 
 ---
 action: 
-SELECTED | West Midlands - Coventry & Warwickshire | Leamington Spa, West Midlands, CV31 1NJ | £4,734.00 - £5,045.00 Annually (Actual) Band F - SCP 7 - 10 | Office Administrator
-employer: St Anthony's Catholic Primary Academy
-closing_date: 2027-01-04T09:00:00+00:00
-reason: Clear admin/service title: administrator, office administrator
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 7e2bd889af7f6a9cbdc9bddca1acceed5b482bddead7bf25ee8baa9b8d990e87
-source: Teaching Vacancies
-source_job_id: office-administrator-st-anthony-s-catholic-primary-academy-leamington-spa-warwickshire
-source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrator-st-anthony-s-catholic-primary-academy-leamington-spa-warwickshire
----
-
----
-action: 
-SELECTED | West Midlands - Coventry & Warwickshire | Leamington Spa, West Midlands, CV31 2LJ | £22,278.00 - £22,630.00 Annually (Actual) Band D - SCP 4 -5 | Office Administrator
-employer: St Joseph's Catholic Primary Academy
-closing_date: 2027-01-15T16:00:00+00:00
-reason: Clear admin/service title: administrator, office administrator
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: e9b5e198287153c649b550a3a6e06aa15013f13f52c8f12842899dfd205d4a6c
-source: Teaching Vacancies
-source_job_id: office-administrator-st-joseph-s-catholic-primary-academy-leamington-spa-warwickshire
-source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrator-st-joseph-s-catholic-primary-academy-leamington-spa-warwickshire
----
-
----
-action: 
-SELECTED | West Midlands - Coventry & Warwickshire | Stratford-upon-Avon, West Midlands, CV37 8QW | £26,428.00 - £26,847.00 Annually (FTE) Grade 3, points 5 to 6. Salary will be pro-rated based on hours/weeks worked. | Office Administrator
-employer: Tudor Grange Primary Academy Meon Vale
-closing_date: 2027-01-04T12:00:00+00:00
-reason: Clear admin/service title: administrator, office administrator
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 14ec0c81b4f991c15c1ba93445c9ea3a8c530ecc7dc19e2906a36cf53fc2a791
-source: Teaching Vacancies
-source_job_id: office-administrator-tudor-grange-primary-academy-meon-vale-stratford-upon-avon
-source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrator-tudor-grange-primary-academy-meon-vale-stratford-upon-avon
----
-
----
-action: 
 SELECTED | West Midlands - Coventry & Warwickshire | Nuneaton, West Midlands, CV10 7PD | £32,000.00 - £35,000.00 Annually (Actual) | PA to Principal (Fixed Term)
 employer: Nuneaton Academy
 closing_date: 2027-01-04T23:59:00+00:00
@@ -173,7 +128,50 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/technical-services-te
 
 ## POSS — choose SELECT or EXCLUDE
 
-- None.
+---
+action: 
+POSS | West Midlands - Coventry & Warwickshire | Leamington Spa, West Midlands, CV31 1NJ | £4,734.00 - £5,045.00 Annually (Actual) Band F - SCP 7 - 10 | Office Administrator
+employer: St Anthony's Catholic Primary Academy
+closing_date: 2027-01-04T09:00:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 7e2bd889af7f6a9cbdc9bddca1acceed5b482bddead7bf25ee8baa9b8d990e87
+source: Teaching Vacancies
+source_job_id: office-administrator-st-anthony-s-catholic-primary-academy-leamington-spa-warwickshire
+source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrator-st-anthony-s-catholic-primary-academy-leamington-spa-warwickshire
+---
+
+---
+action: 
+POSS | West Midlands - Coventry & Warwickshire | Leamington Spa, West Midlands, CV31 2LJ | £22,278.00 - £22,630.00 Annually (Actual) Band D - SCP 4 -5 | Office Administrator
+employer: St Joseph's Catholic Primary Academy
+closing_date: 2027-01-15T16:00:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: e9b5e198287153c649b550a3a6e06aa15013f13f52c8f12842899dfd205d4a6c
+source: Teaching Vacancies
+source_job_id: office-administrator-st-joseph-s-catholic-primary-academy-leamington-spa-warwickshire
+source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrator-st-joseph-s-catholic-primary-academy-leamington-spa-warwickshire
+---
+
+---
+action: 
+POSS | West Midlands - Coventry & Warwickshire | Stratford-upon-Avon, West Midlands, CV37 8QW | £26,428.00 - £26,847.00 Annually (FTE) Grade 3, points 5 to 6. Salary will be pro-rated based on hours/weeks worked. | Office Administrator
+employer: Tudor Grange Primary Academy Meon Vale
+closing_date: 2027-01-04T12:00:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 14ec0c81b4f991c15c1ba93445c9ea3a8c530ecc7dc19e2906a36cf53fc2a791
+source: Teaching Vacancies
+source_job_id: office-administrator-tudor-grange-primary-academy-meon-vale-stratford-upon-avon
+source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrator-tudor-grange-primary-academy-meon-vale-stratford-upon-avon
+---
 
 ## EXCLUDED BY REVIEW
 

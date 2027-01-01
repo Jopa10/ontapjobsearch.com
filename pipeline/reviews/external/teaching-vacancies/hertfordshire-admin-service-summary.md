@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Hertfordshire
 
-review_date: 2026-12-31
-review_fingerprint: ff1d168c13eda47137e7239e60cba33f451e44dae4a8c61edabd9b58364ccb74
-routing_manifest_sha256: 541926a2e15037f1767a7306b072c3f1396acc0321cbc840047241ef954d2394
+review_date: 2027-01-01
+review_fingerprint: a50e77049a27524c6a11799aa069ce9f97483e15cf7e3331cdbff7e49923b019
+routing_manifest_sha256: a3fdefb7967204f6f2b41b83d8992974c63c4e33765deead15321b1be1491741
 ontap_region: Hertfordshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,28 +13,13 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 15
-- Selected: 5
+- Records: 14
+- Selected: 4
 - POSS awaiting decision: 0
 - Excluded: 0
 - Hard pass: 10
 
 ## SELECTED
-
----
-action: 
-SELECTED | Hertfordshire | Hemel Hempstead, East of England, HP2 4DE | £24,728.00 - £26,803.00 Annually (Actual) | Academy Administrator
-employer: The Adeyfield Academy
-closing_date: 2026-12-31T23:59:00+00:00
-reason: Clear admin/service title: administrator
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 8242c5e318174bd13cbdf3e9c42b30e53dd7ffa581c92ad538b0c44b0ce8f6d0
-source: Teaching Vacancies
-source_job_id: academy-administrator-0edfde2b-7ea8-4c97-9259-5c24e711a39b
-source_url: https://teaching-vacancies.service.gov.uk/jobs/academy-administrator-0edfde2b-7ea8-4c97-9259-5c24e711a39b
----
 
 ---
 action: 

@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Bedfordshire
 
-review_date: 2026-12-31
-review_fingerprint: 2c250055b4e184dac8a831fc351359ad1e780ec4b20edd5a4dd4286582ebb964
-routing_manifest_sha256: 541926a2e15037f1767a7306b072c3f1396acc0321cbc840047241ef954d2394
+review_date: 2027-01-01
+review_fingerprint: ddaf725a06efc161fb917a7e24d89f18d92385ac3b263cca72c0ad61b43836ec
+routing_manifest_sha256: a3fdefb7967204f6f2b41b83d8992974c63c4e33765deead15321b1be1491741
 ontap_region: Bedfordshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 17
-- Selected: 5
+- Records: 15
+- Selected: 4
 - POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 11
+- Hard pass: 10
 
 ## SELECTED
 
@@ -81,21 +81,6 @@ source_job_id: receptionist-and-admin-assistant-702c717a-c78d-4af7-9169-cb9d2fb4
 source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-and-admin-assistant-702c717a-c78d-4af7-9169-cb9d2fb4265b
 ---
 
----
-action: 
-SELECTED | Bedfordshire | Bedford, East of England, MK44 2DB | £26,016.00 Annually (FTE) | School Administrator
-employer: Thurleigh Primary School
-closing_date: 2026-12-31T23:59:00+00:00
-reason: Clear admin/service title: administrator
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 033766f2016f1f84cef00e9ac762e929fa8cc5394e1108e2b8fafa254f0ba263
-source: Teaching Vacancies
-source_job_id: school-administrator-thurleigh-primary-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrator-thurleigh-primary-school
----
-
 ## POSS — choose SELECT or EXCLUDE
 
 ---
@@ -126,7 +111,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/school-operations-off
 - [Local Governing Board Administrator](https://teaching-vacancies.service.gov.uk/jobs/local-governing-board-administrator-de317fe2-2c38-4c7c-a903-fe399843f35c) — No usable numeric salary.
 - [Local Governing Board Administrator](https://teaching-vacancies.service.gov.uk/jobs/local-governing-board-administrator-f9382eb4-c9b5-447b-846a-08721756cac1) — No usable numeric salary.
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-totternhoe-church-of-england-academy) — Excluded senior/management title.
-- [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-haynes-lower-school) — Excluded senior/management title.
 - [School Office Receptionist / Administrator](https://teaching-vacancies.service.gov.uk/jobs/school-office-receptionist-administrator-greys-education-centre) — No usable numeric salary.
 - [School Operations Coordinator](https://teaching-vacancies.service.gov.uk/jobs/school-operations-coordinator-f1f6c125-5347-4189-a595-0d41e0045f62) — Insufficient admin/service evidence.
 - [Trust Governance Manager](https://teaching-vacancies.service.gov.uk/jobs/trust-governance-manager-bedfordshire-schools-trust-limited-shefford-not-recorded) — Excluded senior/management title.

@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Kent
 
-review_date: 2026-12-31
-review_fingerprint: d37388bbb7c829ee5e2f0535f9166474d842ba66a3ffd3d20bdead3d66f6d9ff
-routing_manifest_sha256: 541926a2e15037f1767a7306b072c3f1396acc0321cbc840047241ef954d2394
+review_date: 2027-01-01
+review_fingerprint: 6ef73f73c675e7c9d1aa76cb54b2339c9198acf14f022adff6fc6b61cca07303
+routing_manifest_sha256: a3fdefb7967204f6f2b41b83d8992974c63c4e33765deead15321b1be1491741
 ontap_region: Kent
 slice_category: admin_service
 slice_status: LIVE
@@ -13,9 +13,9 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 10
-- Selected: 7
-- POSS awaiting decision: 0
+- Records: 9
+- Selected: 5
+- POSS awaiting decision: 1
 - Excluded: 0
 - Hard pass: 3
 
@@ -68,21 +68,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-officer-the-n
 
 ---
 action: 
-SELECTED | Kent | Rochester, South East, ME2 4QN | £26,016.00 - £29,071.00 Annually (FTE) Actual Salary Between £11,464 - £12,811 | Nursery Admissions & Admin Assistant
-employer: Hilltop Primary School
-closing_date: 2027-01-01T09:00:00+00:00
-reason: Clear admin/service title: admin assistant
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 5e1ba45af8517dd3cfab6beee51944662d63760102923c6c705133e347062d07
-source: Teaching Vacancies
-source_job_id: nursery-admissions-admin-assistant
-source_url: https://teaching-vacancies.service.gov.uk/jobs/nursery-admissions-admin-assistant
----
-
----
-action: 
 SELECTED | Kent | Rochester, South East, ME2 4YG | Support Staff Pay Group 2 £22,356 - £24,962 (£25,905 - £28,925 FTE) | Receptionist
 employer: Maritime Academy
 closing_date: 2027-01-10T23:59:00+00:00
@@ -94,21 +79,6 @@ factual_fingerprint: 51fac0d7af29fbcc5b011dfc32af6cb6bd0ac99fbae49420e5addc6c73f
 source: Teaching Vacancies
 source_job_id: receptionist-maritime-academy-rochester-kent
 source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-maritime-academy-rochester-kent
----
-
----
-action: 
-SELECTED | Kent | Gravesend, South East, DA11 8AQ | £6,379.00 - £6,570.00 Annually (Actual) Kent Scheme Grade C | Receptionist & Administrator
-employer: Northfleet School for Girls
-closing_date: 2027-01-03T23:59:00+00:00
-reason: Owner-approved reception/finance role within salary limit
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: b2cb502bfb444ae87122143c43a4a2a7c13e7cbcc48eebcdf11852fc5e5527cd
-source: Teaching Vacancies
-source_job_id: receptionist-administrator-northfleet-school-for-girls
-source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-administrator-northfleet-school-for-girls
 ---
 
 ---
@@ -128,7 +98,20 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-and-admi
 
 ## POSS — choose SELECT or EXCLUDE
 
-- None.
+---
+action: 
+POSS | Kent | Gravesend, South East, DA11 8AQ | £6,379.00 - £6,570.00 Annually (Actual) Kent Scheme Grade C | Receptionist & Administrator
+employer: Northfleet School for Girls
+closing_date: 2027-01-03T23:59:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: b2cb502bfb444ae87122143c43a4a2a7c13e7cbcc48eebcdf11852fc5e5527cd
+source: Teaching Vacancies
+source_job_id: receptionist-administrator-northfleet-school-for-girls
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-administrator-northfleet-school-for-girls
+---
 
 ## EXCLUDED BY REVIEW
 

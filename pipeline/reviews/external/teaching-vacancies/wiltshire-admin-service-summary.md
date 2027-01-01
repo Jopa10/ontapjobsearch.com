@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Wiltshire
 
-review_date: 2026-12-31
-review_fingerprint: e21543257bf7edf2214196a254a70a8e032274ebd8efe9ee28b89b79ceaf93cd
-routing_manifest_sha256: 541926a2e15037f1767a7306b072c3f1396acc0321cbc840047241ef954d2394
+review_date: 2027-01-01
+review_fingerprint: a915681d6e3f44180c187915216fe2f6eae931f94b9c7ac7cb9a47c6eb12a91f
+routing_manifest_sha256: a3fdefb7967204f6f2b41b83d8992974c63c4e33765deead15321b1be1491741
 ontap_region: Wiltshire
 slice_category: admin_service
 slice_status: LIVE
@@ -14,8 +14,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 ## Counts
 
 - Records: 17
-- Selected: 7
-- POSS awaiting decision: 2
+- Selected: 6
+- POSS awaiting decision: 3
 - Excluded: 0
 - Hard pass: 8
 
@@ -64,21 +64,6 @@ factual_fingerprint: b412a4e741db8ae2e510694924efa0abb57c822e1616c82f34e3accd9d5
 source: Teaching Vacancies
 source_job_id: administrative-assistant-saint-edmund-s-roman-catholic-primary-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-saint-edmund-s-roman-catholic-primary-school
----
-
----
-action: 
-SELECTED | Wiltshire | Marlborough, South West, SN8 4HH | £26,016 - £26,847 | Administrator
-employer: Preshute Church of England Primary School
-closing_date: 2027-01-05T12:00:00+00:00
-reason: Clear admin/service title: administrator
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: c53808123d8cec2bfadaa800926d9cd7ab43d5fbe6c033fff5a498e60ef3b433
-source: Teaching Vacancies
-source_job_id: administrator-preshute-church-of-england-primary-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-preshute-church-of-england-primary-school
 ---
 
 ---
@@ -141,6 +126,21 @@ factual_fingerprint: 76212cacad108c926be9c6d6ee1df6e27c310e9148d06bc027f194f32bd
 source: Teaching Vacancies
 source_job_id: 261207-finance-assistant
 source_url: https://teaching-vacancies.service.gov.uk/jobs/261207-finance-assistant
+---
+
+---
+action: 
+POSS | Wiltshire | Marlborough, South West, SN8 4HH | £26,016 - £26,847 | Administrator
+employer: Preshute Church of England Primary School
+closing_date: 2027-01-05T12:00:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: c53808123d8cec2bfadaa800926d9cd7ab43d5fbe6c033fff5a498e60ef3b433
+source: Teaching Vacancies
+source_job_id: administrator-preshute-church-of-england-primary-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-preshute-church-of-england-primary-school
 ---
 
 ---

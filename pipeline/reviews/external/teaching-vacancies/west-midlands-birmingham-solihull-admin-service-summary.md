@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — West Midlands - Birmingham & Solihull
 
-review_date: 2026-12-31
-review_fingerprint: e65a33f0475182db4f5f610d80eef0bfa8c68b3719fa3694fe99339053304f37
-routing_manifest_sha256: 541926a2e15037f1767a7306b072c3f1396acc0321cbc840047241ef954d2394
+review_date: 2027-01-01
+review_fingerprint: a72828096dd4f0807710dffcef17b644a12e1991e4204bca7d5fafd11a2d11e5
+routing_manifest_sha256: a3fdefb7967204f6f2b41b83d8992974c63c4e33765deead15321b1be1491741
 ontap_region: West Midlands - Birmingham & Solihull
 slice_category: admin_service
 slice_status: LIVE
@@ -14,8 +14,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 ## Counts
 
 - Records: 34
-- Selected: 21
-- POSS awaiting decision: 0
+- Selected: 16
+- POSS awaiting decision: 5
 - Excluded: 0
 - Hard pass: 13
 
@@ -173,36 +173,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/hr-and-finance-admin-
 
 ---
 action: 
-SELECTED | West Midlands - Birmingham & Solihull | Birmingham, West Midlands, B23 6QL | £25,614.00 - £27,709.00 Annually (FTE) | Office Administrator
-employer: Abbey Catholic Primary School
-closing_date: 2027-01-06T12:00:00+00:00
-reason: Clear admin/service title: administrator, office administrator
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: acb7b24a03527b6a17026da42276306448432fc6996c9ef5ff73c25139ab2522
-source: Teaching Vacancies
-source_job_id: office-administrator-abbey-catholic-primary-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrator-abbey-catholic-primary-school
----
-
----
-action: 
-SELECTED | West Midlands - Birmingham & Solihull | Solihull, West Midlands, B91 3NZ | £25,614.00 - £26,427.00 Annually (FTE) | Office Administrator
-employer: St Augustine's Catholic Primary School
-closing_date: 2027-01-05T12:00:00+00:00
-reason: Clear admin/service title: administrator, office administrator
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: ad842329ec8848b7053b3f447fbae8476cda6fdbf678343cdc6a42de9a70018a
-source: Teaching Vacancies
-source_job_id: office-administrator-st-augustine-s-catholic-primary-school-solihull-west-midlands
-source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrator-st-augustine-s-catholic-primary-school-solihull-west-midlands
----
-
----
-action: 
 SELECTED | West Midlands - Birmingham & Solihull | Birmingham, B4 7QD | £28,607.00 - £31,014.00 Annually (FTE) Full Time (37.5 hours per week) will be considered for the right candidate. | Operations Administrator
 employer: Boa Trust
 closing_date: 2027-01-08T12:00:00+00:00
@@ -263,36 +233,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrative
 
 ---
 action: 
-SELECTED | West Midlands - Birmingham & Solihull | Birmingham, West Midlands, B43 6LN | £26,427.00 - £26,847.00 Annually (FTE) Pro-rata Salary £12,341.74- £12,537.89 p.a. | School Administrator
-employer: Holy Name Catholic Primary School
-closing_date: 2027-01-04T10:00:00+00:00
-reason: Clear admin/service title: administrator
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: ddbc46b33069cc7ee12d42bb5fc9e4b4ef8b420ef5937934d82a29888c6e3e3e
-source: Teaching Vacancies
-source_job_id: school-administrator-holy-name-catholic-primary-school-birmingham-west-midlands
-source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrator-holy-name-catholic-primary-school-birmingham-west-midlands
----
-
----
-action: 
-SELECTED | West Midlands - Birmingham & Solihull | Birmingham, West Midlands, B28 8RY | £21,775.00 - £23,933.00 Annually (Actual) | School Administrator
-employer: Lakey Lane Primary School
-closing_date: 2027-01-05T23:59:00+00:00
-reason: Clear admin/service title: administrator
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 593f7c2ed14028db9cc62960c5dd80c0f57d733f25302a84beec9a62f9381c80
-source: Teaching Vacancies
-source_job_id: school-administrator-lakey-lane-primary-school-birmingham-west-midlands
-source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrator-lakey-lane-primary-school-birmingham-west-midlands
----
-
----
-action: 
 SELECTED | West Midlands - Birmingham & Solihull | Birmingham, West Midlands, B8 3QF | £21,775.00 - £23,933.00 Annually (Actual) | School Administrator (Romanian Speaking)
 employer: Highfield Junior and Infant School
 closing_date: 2027-01-05T23:59:00+00:00
@@ -304,21 +244,6 @@ factual_fingerprint: 7839d5b90115b8846251003ebf7dbe2f6b271e13bf2640434e7daaccc0c
 source: Teaching Vacancies
 source_job_id: school-administrator-romanian-speaking
 source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrator-romanian-speaking
----
-
----
-action: 
-SELECTED | West Midlands - Birmingham & Solihull | Birmingham, West Midlands, B31 2DJ | £25,664.00 - £27,763.00 Annually (FTE) This is a term time only role | School Receptionist
-employer: St Laurence Church Junior School
-closing_date: 2027-01-04T12:00:00+00:00
-reason: Owner-approved reception/finance role within salary limit
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 13194766896073860fd904afd9dda691486ea0c0d607c8255da25541741bf24c
-source: Teaching Vacancies
-source_job_id: school-receptionist-st-laurence-church-junior-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/school-receptionist-st-laurence-church-junior-school
 ---
 
 ---
@@ -338,7 +263,80 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/send-administrator-ho
 
 ## POSS — choose SELECT or EXCLUDE
 
-- None.
+---
+action: 
+POSS | West Midlands - Birmingham & Solihull | Birmingham, West Midlands, B23 6QL | £25,614.00 - £27,709.00 Annually (FTE) | Office Administrator
+employer: Abbey Catholic Primary School
+closing_date: 2027-01-06T12:00:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: acb7b24a03527b6a17026da42276306448432fc6996c9ef5ff73c25139ab2522
+source: Teaching Vacancies
+source_job_id: office-administrator-abbey-catholic-primary-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrator-abbey-catholic-primary-school
+---
+
+---
+action: 
+POSS | West Midlands - Birmingham & Solihull | Solihull, West Midlands, B91 3NZ | £25,614.00 - £26,427.00 Annually (FTE) | Office Administrator
+employer: St Augustine's Catholic Primary School
+closing_date: 2027-01-05T12:00:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: ad842329ec8848b7053b3f447fbae8476cda6fdbf678343cdc6a42de9a70018a
+source: Teaching Vacancies
+source_job_id: office-administrator-st-augustine-s-catholic-primary-school-solihull-west-midlands
+source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrator-st-augustine-s-catholic-primary-school-solihull-west-midlands
+---
+
+---
+action: 
+POSS | West Midlands - Birmingham & Solihull | Birmingham, West Midlands, B43 6LN | £26,427.00 - £26,847.00 Annually (FTE) Pro-rata Salary £12,341.74- £12,537.89 p.a. | School Administrator
+employer: Holy Name Catholic Primary School
+closing_date: 2027-01-04T10:00:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: ddbc46b33069cc7ee12d42bb5fc9e4b4ef8b420ef5937934d82a29888c6e3e3e
+source: Teaching Vacancies
+source_job_id: school-administrator-holy-name-catholic-primary-school-birmingham-west-midlands
+source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrator-holy-name-catholic-primary-school-birmingham-west-midlands
+---
+
+---
+action: 
+POSS | West Midlands - Birmingham & Solihull | Birmingham, West Midlands, B28 8RY | £21,775.00 - £23,933.00 Annually (Actual) | School Administrator
+employer: Lakey Lane Primary School
+closing_date: 2027-01-05T23:59:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 593f7c2ed14028db9cc62960c5dd80c0f57d733f25302a84beec9a62f9381c80
+source: Teaching Vacancies
+source_job_id: school-administrator-lakey-lane-primary-school-birmingham-west-midlands
+source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrator-lakey-lane-primary-school-birmingham-west-midlands
+---
+
+---
+action: 
+POSS | West Midlands - Birmingham & Solihull | Birmingham, West Midlands, B31 2DJ | £25,664.00 - £27,763.00 Annually (FTE) This is a term time only role | School Receptionist
+employer: St Laurence Church Junior School
+closing_date: 2027-01-04T12:00:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 13194766896073860fd904afd9dda691486ea0c0d607c8255da25541741bf24c
+source: Teaching Vacancies
+source_job_id: school-receptionist-st-laurence-church-junior-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/school-receptionist-st-laurence-church-junior-school
+---
 
 ## EXCLUDED BY REVIEW
 

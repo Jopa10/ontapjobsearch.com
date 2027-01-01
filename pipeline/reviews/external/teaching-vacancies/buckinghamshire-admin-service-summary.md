@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Buckinghamshire
 
-review_date: 2026-12-31
-review_fingerprint: b64ef94aea49e35cd6c9de5894653ee25e3b45faf340757f232b2afeecdae4c3
-routing_manifest_sha256: 541926a2e15037f1767a7306b072c3f1396acc0321cbc840047241ef954d2394
+review_date: 2027-01-01
+review_fingerprint: 2ab89524773401847bc118f3883a63de03d913b87ae2b056f54ecc4cbe5bf8e8
+routing_manifest_sha256: a3fdefb7967204f6f2b41b83d8992974c63c4e33765deead15321b1be1491741
 ontap_region: Buckinghamshire
 slice_category: admin_service
 slice_status: LIVE
@@ -14,57 +14,12 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 ## Counts
 
 - Records: 18
-- Selected: 5
-- POSS awaiting decision: 0
+- Selected: 3
+- POSS awaiting decision: 2
 - Excluded: 0
 - Hard pass: 13
 
 ## SELECTED
-
----
-action: 
-SELECTED | Buckinghamshire | Newport Pagnell, South East, MK16 0BJ | £22,462.23 - £23,948.23 Annually (Actual) NJC 8-12 | Administrator
-employer: E-Act Ousedale School
-closing_date: 2027-01-04T09:00:00+00:00
-reason: Clear admin/service title: administrator
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: aa9278a07535f73ff5a19c7fae3d72f84d6f5f943a4b4835f854a80a669b5614
-source: Teaching Vacancies
-source_job_id: administrator-e-act-ousedale-school-newport-pagnell-buckinghamshire
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-e-act-ousedale-school-newport-pagnell-buckinghamshire
----
-
----
-action: 
-SELECTED | Buckinghamshire | Milton Keynes, South East, MK10 9JQ | £16,600.00 Annually (Actual) Term time only, Mandatory training days to be paid in addition | Administrator
-employer: Oakgrove School
-closing_date: 2027-01-11T08:00:00+00:00
-reason: Clear admin/service title: administrator
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 0c3af5756f3f7d173f129342ed3de85860790c737dc54e598fc6dbfa8e8e1f77
-source: Teaching Vacancies
-source_job_id: administrator-oakgrove-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-oakgrove-school
----
-
----
-action: 
-SELECTED | Buckinghamshire | High Wycombe, South East, HP11 1PW | £26,770.00 Annually (Actual) Working term time plus inset days. | Attendance Officer
-employer: St Michael's Catholic School
-closing_date: 2026-12-31T23:59:00+00:00
-reason: Clear admin/service title: attendance officer
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 9176c5c283fa776018281aab7c9840f1f0391890dc82334b153a70b344648b33
-source: Teaching Vacancies
-source_job_id: attendance-officer-st-michael-s-catholic-school-high-wycombe-buckinghamshire
-source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-officer-st-michael-s-catholic-school-high-wycombe-buckinghamshire
----
 
 ---
 action: 
@@ -96,9 +51,52 @@ source_job_id: office-administrator-019d0e2c-babe-4ef9-ae0c-8ce11a0932c9
 source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrator-019d0e2c-babe-4ef9-ae0c-8ce11a0932c9
 ---
 
+---
+action: 
+SELECTED | Buckinghamshire | Aylesbury, South East, HP19 7QP | £26,522.00 - £28,742.00 Annually (FTE) | Receptionist/Admissions Officer
+employer: Bearbrook Combined School
+closing_date: 2027-01-17T23:59:00+00:00
+reason: Owner-approved reception/finance role within salary limit
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 0e8274c0d21a01f216700f4c78b0ba7b3a3617d3ad1d812949ec8f2aaec77480
+source: Teaching Vacancies
+source_job_id: receptionist-admissions-officer-bearbrook-combined-school-aylesbury-buckinghamshire
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-admissions-officer-bearbrook-combined-school-aylesbury-buckinghamshire
+---
+
 ## POSS — choose SELECT or EXCLUDE
 
-- None.
+---
+action: 
+POSS | Buckinghamshire | Newport Pagnell, South East, MK16 0BJ | £22,462.23 - £23,948.23 Annually (Actual) NJC 8-12 | Administrator
+employer: E-Act Ousedale School
+closing_date: 2027-01-04T09:00:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: aa9278a07535f73ff5a19c7fae3d72f84d6f5f943a4b4835f854a80a669b5614
+source: Teaching Vacancies
+source_job_id: administrator-e-act-ousedale-school-newport-pagnell-buckinghamshire
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-e-act-ousedale-school-newport-pagnell-buckinghamshire
+---
+
+---
+action: 
+POSS | Buckinghamshire | Milton Keynes, South East, MK10 9JQ | £16,600.00 Annually (Actual) Term time only, Mandatory training days to be paid in addition | Administrator
+employer: Oakgrove School
+closing_date: 2027-01-11T08:00:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 0c3af5756f3f7d173f129342ed3de85860790c737dc54e598fc6dbfa8e8e1f77
+source: Teaching Vacancies
+source_job_id: administrator-oakgrove-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-oakgrove-school
+---
 
 ## EXCLUDED BY REVIEW
 

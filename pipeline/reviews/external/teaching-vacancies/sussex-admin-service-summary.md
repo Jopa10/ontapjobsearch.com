@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Sussex
 
-review_date: 2026-12-31
+review_date: 2027-01-01
 review_fingerprint: bf72eca89b4711ab067a7131b1679f145028e9b6a19957de3ad2b641d121c38e
-routing_manifest_sha256: 541926a2e15037f1767a7306b072c3f1396acc0321cbc840047241ef954d2394
+routing_manifest_sha256: a3fdefb7967204f6f2b41b83d8992974c63c4e33765deead15321b1be1491741
 ontap_region: Sussex
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 10
+- Records: 11
 - Selected: 6
 - POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 3
+- Hard pass: 4
 
 ## SELECTED
 
@@ -135,6 +135,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/data-and-admissions-o
 ## HARD_PASS
 
 - [Director of Estates and Commercial Operations](https://teaching-vacancies.service.gov.uk/jobs/director-of-estates-and-commercial-operations) — Excluded senior/management title.
+- [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-f92c371c-8058-4af3-9dfa-5c20a0b1d914) — Excluded senior/management title.
 - [SEND Administration Assistant](https://teaching-vacancies.service.gov.uk/jobs/send-administration-assistant-tanbridge-house-school-horsham-west-sussex) — No usable numeric salary.
 - [Senior Administrative Assistant](https://teaching-vacancies.service.gov.uk/jobs/senior-administrative-assistant-moulsecoomb-primary-school) — Excluded senior/management title.
 

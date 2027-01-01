@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — West Midlands - Black Country
 
-review_date: 2026-12-31
-review_fingerprint: 1c0e6217ece40a528a25be2452022fd3d46a5018a64c07ed53685e288f305a0a
-routing_manifest_sha256: 541926a2e15037f1767a7306b072c3f1396acc0321cbc840047241ef954d2394
+review_date: 2027-01-01
+review_fingerprint: 436995bbfcb5817c27709c35828b37057f3a988b051a19af55ddd56da90a63a9
+routing_manifest_sha256: a3fdefb7967204f6f2b41b83d8992974c63c4e33765deead15321b1be1491741
 ontap_region: West Midlands - Black Country
 slice_category: admin_service
 slice_status: LIVE
@@ -14,8 +14,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 ## Counts
 
 - Records: 18
-- Selected: 8
-- POSS awaiting decision: 1
+- Selected: 6
+- POSS awaiting decision: 3
 - Excluded: 0
 - Hard pass: 9
 
@@ -83,21 +83,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/exams-administrator-s
 
 ---
 action: 
-SELECTED | West Midlands - Black Country | Dudley, West Midlands, DY1 4AS | £26,159 - £28,561 per annum | Finance Assistant
-employer: Dudley College of Technology
-closing_date: 2027-01-03T23:59:00+00:00
-reason: Owner-approved reception/finance role within salary limit
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: edb1125b36d2be225fb0806ccfbd478478dfbb522e003ab1de537056fa66973d
-source: Teaching Vacancies
-source_job_id: finance-assistant-dudley-college-of-technology
-source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-dudley-college-of-technology
----
-
----
-action: 
 SELECTED | West Midlands - Black Country | Wolverhampton, West Midlands, WV6 0BY | £18,144.00 - £18,723.00 Annually (Actual) | Pastoral Admin Assistant
 employer: Wolverhampton Girls' High School
 closing_date: 2027-01-06T09:00:00+00:00
@@ -109,21 +94,6 @@ factual_fingerprint: 78b8f4ac31d522fa9e41726e7f2cdc3a9435fbe0f5b2402a2745b95e400
 source: Teaching Vacancies
 source_job_id: pastoral-admin-assistant-wolverhampton-girls-high-school-wolverhampton-west-midlands
 source_url: https://teaching-vacancies.service.gov.uk/jobs/pastoral-admin-assistant-wolverhampton-girls-high-school-wolverhampton-west-midlands
----
-
----
-action: 
-SELECTED | West Midlands - Black Country | Walsall, West Midlands, WS6 7JQ | £22,477.00 - £23,564.00 Annually (Actual) | Receptionist
-employer: Cheslyn Hay Academy
-closing_date: 2027-01-04T16:00:00+00:00
-reason: Owner-approved reception/finance role within salary limit
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: a2346c0f10374ccfd0db94df659837134c4db438d25905471c29a832b27069a4
-source: Teaching Vacancies
-source_job_id: receptionist-cheslyn-hay-academy
-source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-cheslyn-hay-academy
 ---
 
 ---
@@ -145,6 +115,21 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/safeguarding-and-well
 
 ---
 action: 
+POSS | West Midlands - Black Country | Dudley, West Midlands, DY1 4AS | £26,159 - £28,561 per annum | Finance Assistant
+employer: Dudley College of Technology
+closing_date: 2027-01-03T23:59:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: edb1125b36d2be225fb0806ccfbd478478dfbb522e003ab1de537056fa66973d
+source: Teaching Vacancies
+source_job_id: finance-assistant-dudley-college-of-technology
+source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-dudley-college-of-technology
+---
+
+---
+action: 
 POSS | West Midlands - Black Country | Dudley, West Midlands, DY1 4AS | FTE Salary: £31,868 - £34,621 per annum | Payroll Officer - full time and part time considered
 employer: Dudley College of Technology
 closing_date: 2027-01-03T23:59:00+00:00
@@ -156,6 +141,21 @@ factual_fingerprint: 2e8a76c722bb6759b9aaaf43fe1b0dc867e927c3a99faa5e3266ca0cc97
 source: Teaching Vacancies
 source_job_id: payroll-officer-full-time-and-part-time-considered
 source_url: https://teaching-vacancies.service.gov.uk/jobs/payroll-officer-full-time-and-part-time-considered
+---
+
+---
+action: 
+POSS | West Midlands - Black Country | Walsall, West Midlands, WS6 7JQ | £22,477.00 - £23,564.00 Annually (Actual) | Receptionist
+employer: Cheslyn Hay Academy
+closing_date: 2027-01-04T16:00:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: a2346c0f10374ccfd0db94df659837134c4db438d25905471c29a832b27069a4
+source: Teaching Vacancies
+source_job_id: receptionist-cheslyn-hay-academy
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-cheslyn-hay-academy
 ---
 
 ## EXCLUDED BY REVIEW
