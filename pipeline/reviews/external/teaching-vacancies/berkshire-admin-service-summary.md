@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Berkshire
 
-review_date: 2027-01-01
+review_date: 2027-01-02
 review_fingerprint: 1fc1a554cc1aa6502eaa7fdea3cc5f6c299a5ee0e2c0979fc36f6ce37d53a8b7
-routing_manifest_sha256: a3fdefb7967204f6f2b41b83d8992974c63c4e33765deead15321b1be1491741
+routing_manifest_sha256: 485e0f091a66838e372e37d6cbe9cb5381aa33042d9f9d9f68a62be68aeff4be
 ontap_region: Berkshire
 slice_category: admin_service
 slice_status: LIVE
@@ -138,7 +138,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-f929da05
 - [Federation Business Officer](https://teaching-vacancies.service.gov.uk/jobs/federation-business-officer-alwyn-infant-school) — Insufficient admin/service evidence.
 - [Federation Business Officer](https://teaching-vacancies.service.gov.uk/jobs/federation-business-officer-courthouse-junior-school) — Insufficient admin/service evidence.
 - [Finance Director](https://teaching-vacancies.service.gov.uk/jobs/finance-director-the-westgate-school) — Excluded senior/management title.
-- [HR Officer](https://teaching-vacancies.service.gov.uk/jobs/hr-officer-5a927f8c-843b-4cb3-b850-a06bad29c374) — Insufficient admin/service evidence.
+- [HR Officer](https://teaching-vacancies.service.gov.uk/jobs/hr-officer-e74321d5-d084-4ef0-9d54-dd7bcc7d0650) — Insufficient admin/service evidence.
 - [Inclusion Leader and Administrator](https://teaching-vacancies.service.gov.uk/jobs/inclusion-leader-and-administrator) — Excluded senior/management title.
 - [Learning Support Assistant](https://teaching-vacancies.service.gov.uk/jobs/learning-support-assistant-slough-and-eton-church-of-england-business-and-enterprise-college-slough-berkshire) — Insufficient admin/service evidence.
 - [Operations Manager](https://teaching-vacancies.service.gov.uk/jobs/operations-manager-earley-st-peter-s-church-of-england-primary-school) — Excluded senior/management title.

@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Bedfordshire
 
-review_date: 2027-01-01
-review_fingerprint: ddaf725a06efc161fb917a7e24d89f18d92385ac3b263cca72c0ad61b43836ec
-routing_manifest_sha256: a3fdefb7967204f6f2b41b83d8992974c63c4e33765deead15321b1be1491741
+review_date: 2027-01-02
+review_fingerprint: eef1e4af137e300d9a5c5b5b484c720e243305363009b948d1eced2a1a2f0477
+routing_manifest_sha256: 485e0f091a66838e372e37d6cbe9cb5381aa33042d9f9d9f68a62be68aeff4be
 ontap_region: Bedfordshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,28 +13,13 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 15
-- Selected: 4
-- POSS awaiting decision: 1
+- Records: 14
+- Selected: 3
+- POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 10
+- Hard pass: 11
 
 ## SELECTED
-
----
-action: 
-SELECTED | Bedfordshire | Bedford, East of England, MK42 6BH | £22,919.02 - £24,140.76 Annually (Actual) | Admissions and Attendance Officer
-employer: Lakeview School
-closing_date: 2027-01-01T23:59:00+00:00
-reason: Clear admin/service title: attendance officer
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: de125977defcb741e8032ef2f07e3e63bbe20a800ae1f7dc8e39724f65f95d31
-source: Teaching Vacancies
-source_job_id: admissions-and-attendance-officer-lakeview-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/admissions-and-attendance-officer-lakeview-school
----
 
 ---
 action: 
@@ -83,20 +68,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-and-admi
 
 ## POSS — choose SELECT or EXCLUDE
 
----
-action: 
-POSS | Bedfordshire | Bedford, East of England, MK42 6BH | £31,015.00 - £33,672.00 Annually (Actual) | School Operations Officer
-employer: Lakeview School
-closing_date: 2027-01-02T12:00:00+00:00
-reason: Borderline school administration title: operations officer
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: cb6037bae8534f17a252e87169a0a633c3641f008aab4d427f0b085892b2662f
-source: Teaching Vacancies
-source_job_id: school-operations-officer-lakeview-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/school-operations-officer-lakeview-school
----
+- None.
 
 ## EXCLUDED BY REVIEW
 
@@ -104,6 +76,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/school-operations-off
 
 ## HARD_PASS
 
+- [BEST - Finance Co-ordinator](https://teaching-vacancies.service.gov.uk/jobs/best-finance-co-ordinator-bedfordshire-schools-trust-limited-shefford-not-recorded) — Insufficient admin/service evidence.
 - [Clerk to Governors](https://teaching-vacancies.service.gov.uk/jobs/clerk-to-governors-biddenham-international-school-and-sports-college) — No usable numeric salary.
 - [Data Manager](https://teaching-vacancies.service.gov.uk/jobs/data-manager-icknield-high-school) — Excluded senior/management title.
 - [Inclusion Assistant](https://teaching-vacancies.service.gov.uk/jobs/inclusion-assistant-5dbc5ca7-6503-46fe-a2f1-bb68fd3c3608) — Insufficient admin/service evidence.

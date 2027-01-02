@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Merseyside - Liverpool
 
-review_date: 2027-01-01
+review_date: 2027-01-02
 review_fingerprint: a23647416bfa84213e080d9b00224a330194b8849ee85fe0e859c4bb81877c41
-routing_manifest_sha256: a3fdefb7967204f6f2b41b83d8992974c63c4e33765deead15321b1be1491741
+routing_manifest_sha256: 485e0f091a66838e372e37d6cbe9cb5381aa33042d9f9d9f68a62be68aeff4be
 ontap_region: Merseyside - Liverpool
 slice_category: admin_service
 slice_status: LIVE

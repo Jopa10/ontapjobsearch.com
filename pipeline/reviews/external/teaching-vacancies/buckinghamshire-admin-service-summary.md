@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Buckinghamshire
 
-review_date: 2027-01-01
-review_fingerprint: 2ab89524773401847bc118f3883a63de03d913b87ae2b056f54ecc4cbe5bf8e8
-routing_manifest_sha256: a3fdefb7967204f6f2b41b83d8992974c63c4e33765deead15321b1be1491741
+review_date: 2027-01-02
+review_fingerprint: d55fd059cd00a98d75965104319b1e534cc09e3633f9e4f08241b4831bbf1a94
+routing_manifest_sha256: 485e0f091a66838e372e37d6cbe9cb5381aa33042d9f9d9f68a62be68aeff4be
 ontap_region: Buckinghamshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,9 +13,9 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 18
+- Records: 17
 - Selected: 3
-- POSS awaiting decision: 2
+- POSS awaiting decision: 1
 - Excluded: 0
 - Hard pass: 13
 
@@ -67,21 +67,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-admissio
 ---
 
 ## POSS — choose SELECT or EXCLUDE
-
----
-action: 
-POSS | Buckinghamshire | Newport Pagnell, South East, MK16 0BJ | £22,462.23 - £23,948.23 Annually (Actual) NJC 8-12 | Administrator
-employer: E-Act Ousedale School
-closing_date: 2027-01-04T09:00:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: aa9278a07535f73ff5a19c7fae3d72f84d6f5f943a4b4835f854a80a669b5614
-source: Teaching Vacancies
-source_job_id: administrator-e-act-ousedale-school-newport-pagnell-buckinghamshire
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-e-act-ousedale-school-newport-pagnell-buckinghamshire
----
 
 ---
 action: 

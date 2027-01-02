@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Cornwall
 
-review_date: 2027-01-01
-review_fingerprint: 49e2022eec03318fac8e657838fa0b4b47a1b933592fd1aa499567d003b671d6
-routing_manifest_sha256: a3fdefb7967204f6f2b41b83d8992974c63c4e33765deead15321b1be1491741
+review_date: 2027-01-02
+review_fingerprint: 39fbbd0c06962429fb402e0917d43024ec4f601581eccda706ce702a24fecd75
+routing_manifest_sha256: 485e0f091a66838e372e37d6cbe9cb5381aa33042d9f9d9f68a62be68aeff4be
 ontap_region: Cornwall
 slice_category: admin_service
 slice_status: LIVE
@@ -13,8 +13,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 17
-- Selected: 8
+- Records: 16
+- Selected: 7
 - POSS awaiting decision: 1
 - Excluded: 0
 - Hard pass: 8
@@ -23,29 +23,14 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ---
 action: 
-SELECTED | Cornwall | Bodmin, South West, PL31 1LZ | NJC3 £26,546(FTE), Actual Salary £12,236 | Administration Assistant
-employer: North Cornwall Alternative Provision Academy
-closing_date: 2027-01-02T09:00:00+00:00
-reason: Clear admin/service title: administration assistant
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: bdc643e2457a8baab447ac666ce5677bc79f7ddd86cd4a922855bb54778f39d7
-source: Teaching Vacancies
-source_job_id: administration-assistant-north-cornwall-alternative-provision-academy
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-north-cornwall-alternative-provision-academy
----
-
----
-action: 
 SELECTED | Cornwall | Newquay, South West, TR7 3BH | £13,216.99 Annually (Actual) National Minimum Wage for Apprentices | Business Administrator Apprentice
 employer: Newquay Tretherras
-closing_date: 2027-01-01T23:59:00+00:00
+closing_date: 2027-01-03T23:59:00+00:00
 reason: Clear admin/service title: administrator
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: a11268fa8264cb32e5aaf291c0324aeb4c76cd99411ee0dbe1ae5464b66391e8
+factual_fingerprint: 23a0b152faae4bb70f2d6f8f6ecc74f7e5b2fb53e37554f4cdae3f1d3765e941
 source: Teaching Vacancies
 source_job_id: business-administrator-apprentice-newquay-tretherras
 source_url: https://teaching-vacancies.service.gov.uk/jobs/business-administrator-apprentice-newquay-tretherras

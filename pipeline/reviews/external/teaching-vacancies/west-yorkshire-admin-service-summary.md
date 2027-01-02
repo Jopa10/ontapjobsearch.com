@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Yorkshire - West
 
-review_date: 2027-01-01
-review_fingerprint: dfd05f261e04bd7467c10a6b5a470b4780ed8b127dd25e8281b83aa53da14a86
-routing_manifest_sha256: a3fdefb7967204f6f2b41b83d8992974c63c4e33765deead15321b1be1491741
+review_date: 2027-01-02
+review_fingerprint: e68e133eee0a222a48727de3236b35342805a993f48ec43bef662f4ae3efdbac
+routing_manifest_sha256: 485e0f091a66838e372e37d6cbe9cb5381aa33042d9f9d9f68a62be68aeff4be
 ontap_region: Yorkshire - West
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 68
+- Records: 66
 - Selected: 22
-- POSS awaiting decision: 12
+- POSS awaiting decision: 11
 - Excluded: 0
-- Hard pass: 34
+- Hard pass: 33
 
 ## SELECTED
 
@@ -518,21 +518,6 @@ source_job_id: receptionist-the-halifax-academy
 source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-the-halifax-academy
 ---
 
----
-action: 
-POSS | Yorkshire - West | Bradford, Yorkshire and the Humber, BD4 0LS | £30,515.00 - £33,119.00 Annually (FTE) Grade F Points 12 to 19 (£30,515 to £33,119 Full Time Equivalent) subject to pro rata. The minimum actual pro rata salary per annum for this job starts at £23,156.51. | SEN Support Officer (SENSO) (8082)
-employer: Ryecroft Primary Academy
-closing_date: 2027-01-01T23:59:00+00:00
-reason: Administrative duties evidenced in description
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: NEW_REVIEW
-factual_fingerprint: e0ab66c726a6b2a393484207794a7f6785586d2982201c087fad113dec8a3a9b
-source: Teaching Vacancies
-source_job_id: sen-support-officer-senso-8082
-source_url: https://teaching-vacancies.service.gov.uk/jobs/sen-support-officer-senso-8082
----
-
 ## EXCLUDED BY REVIEW
 
 - None.
@@ -555,7 +540,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/sen-support-officer-s
 - [HR Officer](https://teaching-vacancies.service.gov.uk/jobs/hr-officer-35069324-09e1-4340-965b-200143cf5c70) — Insufficient admin/service evidence.
 - [Human Resources Assistant](https://teaching-vacancies.service.gov.uk/jobs/human-resources-assistant-white-rose-academies-trust) — Insufficient admin/service evidence.
 - [Information Governance Coordinator](https://teaching-vacancies.service.gov.uk/jobs/information-governance-coordinator-dixons-academies-trust) — Insufficient admin/service evidence.
-- [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-397c2f2d-ad90-4166-84b6-608e3f6de121) — Excluded senior/management title.
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-beckfoot-priestthorpe-primary-school-nursery) — Excluded senior/management title.
 - [Operations Lead](https://teaching-vacancies.service.gov.uk/jobs/operations-lead-burley-oaks-primary-school) — Excluded senior/management title.
 - [PA and Office Manager (8028)](https://teaching-vacancies.service.gov.uk/jobs/pa-and-office-manager-8028) — Excluded senior/management title.

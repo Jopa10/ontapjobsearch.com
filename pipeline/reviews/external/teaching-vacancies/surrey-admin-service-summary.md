@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Surrey
 
-review_date: 2027-01-01
-review_fingerprint: ec41274da62ee0a293d43154797148753a0e87a0a1d74c4486c89a998fda5a62
-routing_manifest_sha256: a3fdefb7967204f6f2b41b83d8992974c63c4e33765deead15321b1be1491741
+review_date: 2027-01-02
+review_fingerprint: 6869c6fb8c5d38b6fc38129940a7c0e255b0c7b5faae89ab66e561cbae7c9293
+routing_manifest_sha256: 485e0f091a66838e372e37d6cbe9cb5381aa33042d9f9d9f68a62be68aeff4be
 ontap_region: Surrey
 slice_category: admin_service
 slice_status: LIVE
@@ -13,8 +13,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 28
-- Selected: 10
+- Records: 27
+- Selected: 9
 - POSS awaiting decision: 5
 - Excluded: 0
 - Hard pass: 13
@@ -109,21 +109,6 @@ factual_fingerprint: 9e80139b84994202bbc1c6bf6353b0db9eeb56063bc71167d9caab418b7
 source: Teaching Vacancies
 source_job_id: people-administrator-46cc97d5-2dfc-4cf8-80d0-e1acebfe7304
 source_url: https://teaching-vacancies.service.gov.uk/jobs/people-administrator-46cc97d5-2dfc-4cf8-80d0-e1acebfe7304
----
-
----
-action: 
-SELECTED | Surrey | Epsom, South East, KT17 3DS | £26,803 to £27,934 | Quality Administrator
-employer: North East Surrey College of Technology
-closing_date: 2027-01-01T23:59:00+00:00
-reason: Clear admin/service title: administrator
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 56e29974088402133a32efec139502a70118be82e7d856e2fb60e5229bc43ca0
-source: Teaching Vacancies
-source_job_id: quality-administrator
-source_url: https://teaching-vacancies.service.gov.uk/jobs/quality-administrator
 ---
 
 ---

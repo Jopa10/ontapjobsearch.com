@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — London
 
-review_date: 2027-01-01
-review_fingerprint: 49045f754840ec304ee55ed3f54ab4f53546ec3a443f8e1ac1a29b54382a9bdb
-routing_manifest_sha256: a3fdefb7967204f6f2b41b83d8992974c63c4e33765deead15321b1be1491741
+review_date: 2027-01-02
+review_fingerprint: 488ac2482fdd37f4511deddd478a8be8d438050ab2f79ee0897c9cc8967ae054
+routing_manifest_sha256: 485e0f091a66838e372e37d6cbe9cb5381aa33042d9f9d9f68a62be68aeff4be
 ontap_region: London
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 90
+- Records: 88
 - Selected: 22
-- POSS awaiting decision: 15
+- POSS awaiting decision: 14
 - Excluded: 0
-- Hard pass: 53
+- Hard pass: 52
 
 ## SELECTED
 
@@ -370,21 +370,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/accountant-part-time
 
 ---
 action: 
-POSS | London | Loughton, East of England, IG10 1HR | £9,338.44 Annually (Actual) | Admin Assistant
-employer: Staples Road Primary School
-closing_date: 2027-01-01T23:59:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: de90e85f5cb746f680441df5ebb359e8e93fc9eab4b5f8cbac16dd27dc31688e
-source: Teaching Vacancies
-source_job_id: admin-assistant-staples-road-primary-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-staples-road-primary-school
----
-
----
-action: 
 POSS | London | West Wickham, London, BR4 0BA | £17,125.00 - £23,353.00 Annually (Actual) BR5 SCP 13-17 | Administration Assistant
 employer: Hawes Down Primary School
 closing_date: 2027-01-04T12:00:00+00:00
@@ -507,12 +492,12 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-officer-langl
 action: 
 POSS | London | London, London, NW6 6HJ | £15,738 - £17,652 Actual per year | Finance Officer (Maternity Cover)
 employer: Ark Franklin Primary Academy
-closing_date: 2028-01-01T15:00:09+00:00
+closing_date: 2028-01-02T05:00:10+00:00
 reason: Part-time finance requires actual earnings/hours and qualification checks
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: 83179d35b118d79bafe542c469672d107527a103b0c0de020cb764cda3de518d
+factual_fingerprint: e3890f4f18456030a95a150736f63456b6b60e4b23b353f43be24f4a19f26cb7
 source: Teaching Vacancies
 source_job_id: finance-officer-maternity-cover-ark-franklin-primary-academy
 source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-officer-maternity-cover-ark-franklin-primary-academy
@@ -593,7 +578,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/sixth-form-administra
 - [Business Lead (Finance)](https://teaching-vacancies.service.gov.uk/jobs/business-lead-finance) — Excluded senior/management title.
 - [Clerk to the Governors](https://teaching-vacancies.service.gov.uk/jobs/clerk-to-the-governors-chessington-school) — Insufficient admin/service evidence.
 - [Clerk to the Local Advisory Boards/Governing Bodies](https://teaching-vacancies.service.gov.uk/jobs/clerk-to-the-local-advisory-boards-governing-bodies-chessington-school) — Insufficient admin/service evidence.
-- [Communications & Digital Media Intern](https://teaching-vacancies.service.gov.uk/jobs/communications-digital-media-intern-haberdashers-aske-s-federation-trust-london-not-recorded) — No usable numeric salary.
 - [Communications and Administration Officer](https://teaching-vacancies.service.gov.uk/jobs/communications-and-administration-officer) — Insufficient admin/service evidence.
 - [Communications and Events Assistant](https://teaching-vacancies.service.gov.uk/jobs/communications-and-events-assistant) — Insufficient admin/service evidence.
 - [Communications Development Officer](https://teaching-vacancies.service.gov.uk/jobs/communications-development-officer-saint-john-southworth-catholic-academy-trust) — Insufficient admin/service evidence.
@@ -609,7 +593,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/sixth-form-administra
 - [Finance Business Partner](https://teaching-vacancies.service.gov.uk/jobs/finance-business-partner-feec0708-8cac-454f-8890-7daafb1d5429) — Salary over £50k.
 - [First Aider and Administration Assistant](https://teaching-vacancies.service.gov.uk/jobs/first-aider-and-administration-assistant) — Insufficient admin/service evidence.
 - [Group Financial Controller](https://teaching-vacancies.service.gov.uk/jobs/group-financial-controller) — Salary over £50k.
-- [Head of Finance](https://teaching-vacancies.service.gov.uk/jobs/head-of-finance-8fc0a6b4-5e0b-4d7f-b5d4-016bc3b41dab) — Excluded senior/management title.
 - [Head of Finance](https://teaching-vacancies.service.gov.uk/jobs/head-of-finance-westminster-city-school-london) — Excluded senior/management title.
 - [Head of Operations & Compliance](https://teaching-vacancies.service.gov.uk/jobs/head-of-operations-compliance) — Excluded senior/management title.
 - [Home Attendance and Liaison Officer](https://teaching-vacancies.service.gov.uk/jobs/home-attendance-and-liaison-officer) — Insufficient admin/service evidence.
@@ -617,12 +600,13 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/sixth-form-administra
 - [HR Manager](https://teaching-vacancies.service.gov.uk/jobs/hr-manager-phoenix-school) — Excluded senior/management title.
 - [HR Officer](https://teaching-vacancies.service.gov.uk/jobs/hr-officer-harris-academy-beulah-hill-london) — Insufficient admin/service evidence.
 - [Human Resources Business Partner](https://teaching-vacancies.service.gov.uk/jobs/human-resources-business-partner-1d4d8f5a-3a5d-43df-b956-d4423a726932) — Insufficient admin/service evidence.
-- [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-1f727eee-9d70-4e0c-afde-2e6894a7782a) — Excluded senior/management title.
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-360ba185-fe87-4133-904d-331e9f629249) — Excluded senior/management title.
+- [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-e1bc710a-c2f5-4913-ae82-d02bb9311901) — Excluded senior/management title.
 - [Office Manager College Park School](https://teaching-vacancies.service.gov.uk/jobs/office-manager-college-park-school) — Excluded senior/management title.
 - [Operations Manager](https://teaching-vacancies.service.gov.uk/jobs/operations-manager-deer-park-school) — Excluded senior/management title.
 - [Operations Manager- Maternity Cover](https://teaching-vacancies.service.gov.uk/jobs/operations-manager-maternity-cover) — Excluded senior/management title.
 - [People Manager](https://teaching-vacancies.service.gov.uk/jobs/people-manager-oasis-community-learning) — Excluded senior/management title.
+- [People Partner](https://teaching-vacancies.service.gov.uk/jobs/people-partner-newham-college-of-further-education) — Salary over £50k.
 - [Receptionist](https://teaching-vacancies.service.gov.uk/jobs/receptionist-harris-federation) — Confirmed JobG8 duplicate.
 - [Safer Recruitment Compliance Manager](https://teaching-vacancies.service.gov.uk/jobs/safer-recruitment-compliance-manager) — Excluded senior/management title.
 - [School Business Lead](https://teaching-vacancies.service.gov.uk/jobs/school-business-lead-newbury-park-primary-school) — Excluded senior/management title.

@@ -12,27 +12,16 @@ Edit only the `action:` line in each unresolved block:
 
 ## TOTALS
 
-- All routed roles: **846**
-- REVIEW NOW (LIVE regions): **821**
-- EDITABLE NOW (no remembered action): **821**
+- All routed roles: **836**
+- REVIEW NOW (LIVE regions): **811**
+- EDITABLE NOW (no remembered action): **811**
 - REMEMBERED / RESOLVED: **0**
 - DEFERRED - REGION NOT LIVE: **25**
-- SELECTED: **266**
-- POSS: **106**
-- HARD PASS / EXCLUDED: **449**
+- SELECTED: **263**
+- POSS: **100**
+- HARD PASS / EXCLUDED: **448**
 
 ## BEDFORDSHIRE — SELECTED
-
----
-action:
-SELECTED | Bedfordshire | Bedford, East of England, MK42 6BH | £22,919.02 - £24,140.76 Annually (Actual) | Admissions and Attendance Officer
-employer: Lakeview School
-closing_date: 2027-01-01T23:59:00+00:00
-reason: Clear admin/service title: attendance officer
-factual_fingerprint: de125977defcb741e8032ef2f07e3e63bbe20a800ae1f7dc8e39724f65f95d31
-source_job_id: admissions-and-attendance-officer-lakeview-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/admissions-and-attendance-officer-lakeview-school
----
 
 ---
 action:
@@ -69,16 +58,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-and-admi
 
 ## BEDFORDSHIRE — POSSIBLES
 
----
-action:
-POSS | Bedfordshire | Bedford, East of England, MK42 6BH | £31,015.00 - £33,672.00 Annually (Actual) | School Operations Officer
-employer: Lakeview School
-closing_date: 2027-01-02T12:00:00+00:00
-reason: Borderline school administration title: operations officer
-factual_fingerprint: cb6037bae8534f17a252e87169a0a633c3641f008aab4d427f0b085892b2662f
-source_job_id: school-operations-officer-lakeview-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/school-operations-officer-lakeview-school
----
+_No jobs in this group._
 
 ## BERKSHIRE — SELECTED
 
@@ -289,17 +269,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-admissio
 ---
 
 ## BUCKINGHAMSHIRE — POSSIBLES
-
----
-action:
-POSS | Buckinghamshire | Newport Pagnell, South East, MK16 0BJ | £22,462.23 - £23,948.23 Annually (Actual) NJC 8-12 | Administrator
-employer: E-Act Ousedale School
-closing_date: 2027-01-04T09:00:00+00:00
-reason: Possible JobG8 duplicate requires review
-factual_fingerprint: aa9278a07535f73ff5a19c7fae3d72f84d6f5f943a4b4835f854a80a669b5614
-source_job_id: administrator-e-act-ousedale-school-newport-pagnell-buckinghamshire
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-e-act-ousedale-school-newport-pagnell-buckinghamshire
----
 
 ---
 action:
@@ -536,22 +505,11 @@ _No jobs in this group._
 
 ---
 action:
-SELECTED | Cornwall | Bodmin, South West, PL31 1LZ | NJC3 £26,546(FTE), Actual Salary £12,236 | Administration Assistant
-employer: North Cornwall Alternative Provision Academy
-closing_date: 2027-01-02T09:00:00+00:00
-reason: Clear admin/service title: administration assistant
-factual_fingerprint: bdc643e2457a8baab447ac666ce5677bc79f7ddd86cd4a922855bb54778f39d7
-source_job_id: administration-assistant-north-cornwall-alternative-provision-academy
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-north-cornwall-alternative-provision-academy
----
-
----
-action:
 SELECTED | Cornwall | Newquay, South West, TR7 3BH | £13,216.99 Annually (Actual) National Minimum Wage for Apprentices | Business Administrator Apprentice
 employer: Newquay Tretherras
-closing_date: 2027-01-01T23:59:00+00:00
+closing_date: 2027-01-03T23:59:00+00:00
 reason: Clear admin/service title: administrator
-factual_fingerprint: a11268fa8264cb32e5aaf291c0324aeb4c76cd99411ee0dbe1ae5464b66391e8
+factual_fingerprint: 23a0b152faae4bb70f2d6f8f6ecc74f7e5b2fb53e37554f4cdae3f1d3765e941
 source_job_id: business-administrator-apprentice-newquay-tretherras
 source_url: https://teaching-vacancies.service.gov.uk/jobs/business-administrator-apprentice-newquay-tretherras
 ---
@@ -1535,6 +1493,17 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/careers-co-ordinator-
 
 ---
 action:
+SELECTED | Leicestershire | Leicester, East Midlands, LE1 7RJ | The salary will be on the Sixth Form Colleges’ Support Staff pay scale 7 – 10 which ranges from £26,859 to £28,704 with the starting salary for this post being £26,859 per annum. | Finance Assistant
+employer: WQE and Regent College Group
+closing_date: 2027-01-10T15:00:00+00:00
+reason: Owner-approved reception/finance role within salary limit
+factual_fingerprint: 57fa06a06e35afaf1f3665a24b32be44e6bed4ceaaf34ac143bb38cbee5f37b1
+source_job_id: finance-assistant-wqe-and-regent-college-group
+source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-wqe-and-regent-college-group
+---
+
+---
+action:
 SELECTED | Leicestershire | Loughborough, East Midlands, LE12 9DB | £18,847.00 - £19,771.00 Annually (Actual) | Inclusion Administrator (SEND)
 employer: Iveshead School
 closing_date: 2027-01-18T23:59:00+00:00
@@ -1577,17 +1546,6 @@ reason: Borderline school administration title: data officer
 factual_fingerprint: 00fa91fa97de984eafd55524105d6c88ab0f263bad2c9742e20b96dfac99a5ca
 source_job_id: exams-and-data-officer-charnwood-college
 source_url: https://teaching-vacancies.service.gov.uk/jobs/exams-and-data-officer-charnwood-college
----
-
----
-action:
-POSS | Leicestershire | Leicester, East Midlands, LE1 7RJ | The salary will be on the Sixth Form Colleges’ Support Staff pay scale 7 – 10 which ranges from £26,859 to £28,704 with the starting salary for this post being £26,859 per annum. | Finance Assistant
-employer: WQE and Regent College Group
-closing_date: 2027-01-10T15:00:00+00:00
-reason: Possible JobG8 duplicate requires review
-factual_fingerprint: 57fa06a06e35afaf1f3665a24b32be44e6bed4ceaaf34ac143bb38cbee5f37b1
-source_job_id: finance-assistant-wqe-and-regent-college-group
-source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-wqe-and-regent-college-group
 ---
 
 ---
@@ -1702,17 +1660,6 @@ reason: Administrative duties evidenced in description
 factual_fingerprint: bdd98170a2d421062db77d5297490c7b87fcc935dc73d85edbba1880efe51c76
 source_job_id: safeguarding-team-assistant
 source_url: https://teaching-vacancies.service.gov.uk/jobs/safeguarding-team-assistant
----
-
----
-action:
-POSS | Lincolnshire | Grimsby, Yorkshire and the Humber, DN31 2ES | £30,515.00 - £33,119.00 Annually (FTE) Grade F Points 14 to 19 (£30,515 to £33,119 Full Time Equivalent) subject to pro rata. The minimum actual pro rata salary per annum for this job starts at £23,156.51. | SEN Support Officer (SENSO) (8121)
-employer: Macaulay Primary Academy
-closing_date: 2027-01-01T23:59:00+00:00
-reason: Administrative duties evidenced in description
-factual_fingerprint: 6a16d58ec06d37a76667a24661ba0e2b4a03359af50bf743ef6dbe95a3a630d7
-source_job_id: sen-support-officer-senso-8121
-source_url: https://teaching-vacancies.service.gov.uk/jobs/sen-support-officer-senso-8121
 ---
 
 ## LONDON — SELECTED
@@ -1974,17 +1921,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/accountant-part-time
 
 ---
 action:
-POSS | London | Loughton, East of England, IG10 1HR | £9,338.44 Annually (Actual) | Admin Assistant
-employer: Staples Road Primary School
-closing_date: 2027-01-01T23:59:00+00:00
-reason: Possible JobG8 duplicate requires review
-factual_fingerprint: de90e85f5cb746f680441df5ebb359e8e93fc9eab4b5f8cbac16dd27dc31688e
-source_job_id: admin-assistant-staples-road-primary-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-staples-road-primary-school
----
-
----
-action:
 POSS | London | West Wickham, London, BR4 0BA | £17,125.00 - £23,353.00 Annually (Actual) BR5 SCP 13-17 | Administration Assistant
 employer: Hawes Down Primary School
 closing_date: 2027-01-04T12:00:00+00:00
@@ -2075,9 +2011,9 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-officer-langl
 action:
 POSS | London | London, London, NW6 6HJ | £15,738 - £17,652 Actual per year | Finance Officer (Maternity Cover)
 employer: Ark Franklin Primary Academy
-closing_date: 2028-01-01T15:00:09+00:00
+closing_date: 2028-01-02T05:00:10+00:00
 reason: Part-time finance requires actual earnings/hours and qualification checks
-factual_fingerprint: 83179d35b118d79bafe542c469672d107527a103b0c0de020cb764cda3de518d
+factual_fingerprint: e3890f4f18456030a95a150736f63456b6b60e4b23b353f43be24f4a19f26cb7
 source_job_id: finance-officer-maternity-cover-ark-franklin-primary-academy
 source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-officer-maternity-cover-ark-franklin-primary-academy
 ---
@@ -2921,17 +2857,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/people-administrator-
 
 ---
 action:
-SELECTED | Surrey | Epsom, South East, KT17 3DS | £26,803 to £27,934 | Quality Administrator
-employer: North East Surrey College of Technology
-closing_date: 2027-01-01T23:59:00+00:00
-reason: Clear admin/service title: administrator
-factual_fingerprint: 56e29974088402133a32efec139502a70118be82e7d856e2fb60e5229bc43ca0
-source_job_id: quality-administrator
-source_url: https://teaching-vacancies.service.gov.uk/jobs/quality-administrator
----
-
----
-action:
 SELECTED | Surrey | Shepperton, South East, TW17 9EE | £21,510.00 - £23,043.00 Annually (Actual) | Safeguarding and Inclusion Administrator
 employer: Thamesmead School
 closing_date: 2027-01-11T09:00:00+00:00
@@ -3064,17 +2989,6 @@ reason: Owner-approved reception/finance role within salary limit
 factual_fingerprint: c87888c79e1194d0a7a3347ae4859e862012e50f4788a96d005ffda691226ac4
 source_job_id: receptionist-and-administrative-assistant-oakwood-primary-academy-eastbourne-east-sussex
 source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-and-administrative-assistant-oakwood-primary-academy-eastbourne-east-sussex
----
-
----
-action:
-SELECTED | Sussex | Brighton, South East, BN1 6WQ | £29,636 per annum | Safeguarding Support Administrator
-employer: Varndean College
-closing_date: 2027-01-04T12:00:00+00:00
-reason: Clear admin/service title: administrator
-factual_fingerprint: c41a016ee98d1d3799dc679b7cd326a21c039747d6d6cb5f67d37b192ccf3060
-source_job_id: safeguarding-support-administrator-varndean-college
-source_url: https://teaching-vacancies.service.gov.uk/jobs/safeguarding-support-administrator-varndean-college
 ---
 
 ---
@@ -4340,17 +4254,6 @@ reason: Possible JobG8 duplicate requires review
 factual_fingerprint: 03a1985ea3314a1e36325d1b78cabfb04932d5ef623a79020a63a9c5ee03511a
 source_job_id: receptionist-the-halifax-academy
 source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-the-halifax-academy
----
-
----
-action:
-POSS | Yorkshire - West | Bradford, Yorkshire and the Humber, BD4 0LS | £30,515.00 - £33,119.00 Annually (FTE) Grade F Points 12 to 19 (£30,515 to £33,119 Full Time Equivalent) subject to pro rata. The minimum actual pro rata salary per annum for this job starts at £23,156.51. | SEN Support Officer (SENSO) (8082)
-employer: Ryecroft Primary Academy
-closing_date: 2027-01-01T23:59:00+00:00
-reason: Administrative duties evidenced in description
-factual_fingerprint: e0ab66c726a6b2a393484207794a7f6785586d2982201c087fad113dec8a3a9b
-source_job_id: sen-support-officer-senso-8082
-source_url: https://teaching-vacancies.service.gov.uk/jobs/sen-support-officer-senso-8082
 ---
 
 ## DEFERRED REGIONS — NOT FOR MANUAL REVIEW

@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Lincolnshire
 
-review_date: 2027-01-01
-review_fingerprint: 5ae5b3e42fdcf68c5044bad51bb7db9cf7023ea04026f3cfcd6ff2a2435482bf
-routing_manifest_sha256: a3fdefb7967204f6f2b41b83d8992974c63c4e33765deead15321b1be1491741
+review_date: 2027-01-02
+review_fingerprint: 5d74c3c47fe366d1276b75dbc87a0c80ef5244eb4ee3cfad0e3c33965c99fbb3
+routing_manifest_sha256: 485e0f091a66838e372e37d6cbe9cb5381aa33042d9f9d9f68a62be68aeff4be
 ontap_region: Lincolnshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,9 +13,9 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 24
+- Records: 23
 - Selected: 6
-- POSS awaiting decision: 4
+- POSS awaiting decision: 3
 - Excluded: 0
 - Hard pass: 14
 
@@ -156,21 +156,6 @@ factual_fingerprint: bdd98170a2d421062db77d5297490c7b87fcc935dc73d85edbba1880efe
 source: Teaching Vacancies
 source_job_id: safeguarding-team-assistant
 source_url: https://teaching-vacancies.service.gov.uk/jobs/safeguarding-team-assistant
----
-
----
-action: 
-POSS | Lincolnshire | Grimsby, Yorkshire and the Humber, DN31 2ES | £30,515.00 - £33,119.00 Annually (FTE) Grade F Points 14 to 19 (£30,515 to £33,119 Full Time Equivalent) subject to pro rata. The minimum actual pro rata salary per annum for this job starts at £23,156.51. | SEN Support Officer (SENSO) (8121)
-employer: Macaulay Primary Academy
-closing_date: 2027-01-01T23:59:00+00:00
-reason: Administrative duties evidenced in description
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 6a16d58ec06d37a76667a24661ba0e2b4a03359af50bf743ef6dbe95a3a630d7
-source: Teaching Vacancies
-source_job_id: sen-support-officer-senso-8121
-source_url: https://teaching-vacancies.service.gov.uk/jobs/sen-support-officer-senso-8121
 ---
 
 ## EXCLUDED BY REVIEW
