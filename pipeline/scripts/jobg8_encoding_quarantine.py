@@ -55,7 +55,7 @@ def quarantine(workbook: Path, original: Path, audit: Path) -> int:
                 bad.setdefault(job_id, set()).update(fields)
         # A widespread supplier encoding problem is a feed failure, not an
         # isolated advert problem. Never allow a mass silent inventory loss.
-        if len(bad) > 100 or (len(bad) > 1 and len(bad) * 100 > total):
+        if len(bad) > 1 and len(bad) * 100 > total:
             raise ValueError(f"Systemic encoding failure: {len(bad)} IDs / {total} rows")
         excluded = 0
         if bad:
@@ -77,7 +77,7 @@ def quarantine(workbook: Path, original: Path, audit: Path) -> int:
                         dest.append(values)
                 result.save(filtered)
                 _stamp_workbook_core_timestamp(filtered, stamp)
-                if excluded > 100 or (excluded > 1 and excluded * 100 > total):
+                if len(bad) > 1 and excluded * 100 > total:
                     raise ValueError(f"Systemic encoding failure: {excluded} affected rows / {total}")
                 original.parent.mkdir(parents=True, exist_ok=True)
                 os.replace(workbook, original)

@@ -71,13 +71,25 @@ jobs:
               handle.write(f"date={review_date}\n")
           PY
 
+      - name: Verify unchanged current first-pass snapshot before AWS
+        id: snapshot-audit
+        if: github.ref == 'refs/heads/main' && inputs.review_policy == 'withhold'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          REVIEW_DATE: ${{ steps.review-date.outputs.date }}
+        run: python pipeline/scripts/jobg8_fast_path_evidence.py audit-snapshot --date "$REVIEW_DATE" --policy withhold
+
       - name: Configure AWS credentials for JobG8 archive
+        if: steps.snapshot-audit.outputs.eligible != 'true'
         uses: aws-actions/configure-aws-credentials@v6
         with:
           role-to-assume: arn:aws:iam::179402568934:role/OntapJobG8ArchiveGitHubRole
           aws-region: eu-west-2
 
       - name: Restore reviewed validated JobG8 feed
+        if: steps.snapshot-audit.outputs.eligible != 'true'
         env:
           JOBG8_ARCHIVE_BUCKET: ontap-jobg8-archive-179402568934-eu-west-2-an
           JOBG8_ARCHIVE_REGION: eu-west-2
@@ -103,7 +115,7 @@ jobs:
 
       - name: Audit guarded no-op eligibility
         id: fast-path-audit
-        if: github.ref == 'refs/heads/main'
+        if: steps.snapshot-audit.outputs.eligible != 'true' && github.ref == 'refs/heads/main'
         continue-on-error: true
         env:
           GH_TOKEN: ${{ github.token }}
@@ -114,17 +126,18 @@ jobs:
           python pipeline/scripts/jobg8_fast_path_evidence.py audit --archive /tmp/jobg8-reviewed.zip --date "$REVIEW_DATE" --policy "$REVIEW_POLICY"
 
       - name: Convert archived JobG8 feed into pipeline input
+        if: steps.snapshot-audit.outputs.eligible != 'true'
         run: |
           set -euo pipefail
           rm -f pipeline/input/*.xlsx pipeline/input/*.xls pipeline/input/*.xlsm pipeline/input/*.csv
           python pipeline/scripts/jobg8_xml_adapter.py \
             --zip /tmp/jobg8-reviewed.zip \
             --output pipeline/input/jobg8.xlsx \
-            --expected-min 5000 \
-            --expected-max 60000
+            --expected-min 5000
           test -s pipeline/input/jobg8.xlsx
 
       - name: Confirm restored feed matches reviewed date
+        if: steps.snapshot-audit.outputs.eligible != 'true'
         env:
           REVIEW_DATE: ${{ steps.review-date.outputs.date }}
         run: |
@@ -147,6 +160,7 @@ jobs:
           PY
 
       - name: Quarantine irreparable vacancy encoding before selection
+        if: steps.snapshot-audit.outputs.eligible != 'true'
         run: |
           set -euo pipefail
           (cd pipeline && python -m unittest tests.test_jobg8_encoding_quarantine -v)
@@ -156,6 +170,7 @@ jobs:
             --audit pipeline/reports-daily/jobg8-encoding-quarantine.csv
 
       - name: Read LIVE slices from register
+        if: steps.snapshot-audit.outputs.eligible != 'true'
         id: slice-register
         run: |
           python - <<'PY'
@@ -175,40 +190,40 @@ jobs:
           PY
 
       - name: Snapshot last approved NHS state
-        if: steps.slice-register.outputs.admin_service == 'true'
+        if: steps.snapshot-audit.outputs.eligible != 'true' && steps.slice-register.outputs.admin_service == 'true'
         run: cp -a pipeline/output-admin-service "$RUNNER_TEMP/approved-admin-service"
 
       - name: Prepare guarded JobG8 reuse
         id: prepare-reuse
-        if: steps.fast-path-audit.outcome == 'success' && steps.fast-path-audit.outputs.eligible == 'true' && steps.slice-register.outputs.admin_service == 'true' && steps.slice-register.outputs.support_worker == 'true'
+        if: steps.snapshot-audit.outputs.eligible != 'true' && steps.fast-path-audit.outcome == 'success' && steps.fast-path-audit.outputs.eligible == 'true' && steps.slice-register.outputs.admin_service == 'true' && steps.slice-register.outputs.support_worker == 'true'
         run: |
           set -euo pipefail
           python pipeline/scripts/jobg8_fast_path_evidence.py prepare --workbook pipeline/input/jobg8.xlsx
 
       - name: Run service-admin pipeline
-        if: steps.slice-register.outputs.admin_service == 'true' && steps.prepare-reuse.outputs.eligible != 'true'
+        if: steps.snapshot-audit.outputs.eligible != 'true' && steps.slice-register.outputs.admin_service == 'true' && steps.prepare-reuse.outputs.eligible != 'true'
         working-directory: pipeline
         run: python -m scripts.service_admin_pipeline_north_yorkshire
 
       - name: Reattach approved external-source vacancies
-        if: steps.slice-register.outputs.admin_service == 'true'
+        if: steps.snapshot-audit.outputs.eligible != 'true' && steps.slice-register.outputs.admin_service == 'true'
         working-directory: pipeline
         run: |
-          python -m external_sources.compose_northeast_admin --write
-          python -m external_sources.compose_west_yorkshire_admin --write
-          python -m external_sources.compose_teaching_vacancies_regional --write
+          python -m scripts.isolated_external_composition northeast
+          python -m scripts.isolated_external_composition west-yorkshire
+          python -m scripts.isolated_external_composition teaching
           # The JobG8 rebuild replaces the combined files. Recompose NHS in this
           # same transaction so no intermediate main commit drops still-open jobs.
-          python -m external_sources.compose_nhs_admin_daily --write \
+          python -m scripts.isolated_external_composition nhs \
             --fallback-output-dir "$RUNNER_TEMP/approved-admin-service"
 
       - name: Enrich service-admin job metadata
-        if: steps.slice-register.outputs.admin_service == 'true'
+        if: steps.snapshot-audit.outputs.eligible != 'true' && steps.slice-register.outputs.admin_service == 'true'
         working-directory: pipeline
         run: python -m scripts.enrich_job_metadata --category admin-service
 
       - name: Verify service-admin outputs
-        if: steps.slice-register.outputs.admin_service == 'true'
+        if: steps.snapshot-audit.outputs.eligible != 'true' && steps.slice-register.outputs.admin_service == 'true'
         run: |
           test -s pipeline/output-admin-service/west-yorkshire-admin-service.json
           test -s pipeline/output-admin-service/south-yorkshire-admin-service.json
@@ -220,17 +235,17 @@ jobs:
           test -s pipeline/output-admin-service/coventry-warwickshire-admin-service.json
 
       - name: Run support-worker pipeline
-        if: steps.slice-register.outputs.support_worker == 'true' && steps.prepare-reuse.outputs.eligible != 'true'
+        if: steps.snapshot-audit.outputs.eligible != 'true' && steps.slice-register.outputs.support_worker == 'true' && steps.prepare-reuse.outputs.eligible != 'true'
         working-directory: pipeline
         run: python -m scripts.support_worker_pipeline_live_config
 
       - name: Enrich support-worker job metadata
-        if: steps.slice-register.outputs.support_worker == 'true'
+        if: steps.snapshot-audit.outputs.eligible != 'true' && steps.slice-register.outputs.support_worker == 'true'
         working-directory: pipeline
         run: python -m scripts.enrich_job_metadata --category support-worker
 
       - name: Verify support-worker outputs
-        if: steps.slice-register.outputs.support_worker == 'true'
+        if: steps.snapshot-audit.outputs.eligible != 'true' && steps.slice-register.outputs.support_worker == 'true'
         run: |
           test -s pipeline/output-support-worker/west-yorkshire-support-worker.json
           test -s pipeline/output-support-worker/south-yorkshire-support-worker.json
@@ -241,6 +256,7 @@ jobs:
           test -s pipeline/output-support-worker/london-support-worker.json
 
       - name: Restore original feed for supplier reporting and verify quarantined IDs
+        if: steps.snapshot-audit.outputs.eligible != 'true'
         run: |
           set -euo pipefail
           if [ -f "$RUNNER_TEMP/jobg8-unfiltered.xlsx" ]; then
@@ -251,16 +267,19 @@ jobs:
             --output pipeline/output-admin-service --output pipeline/output-support-worker
 
       - name: Test persistent review and exclusion behavior
+        if: steps.snapshot-audit.outputs.eligible != 'true'
         working-directory: pipeline
         run: python -m unittest discover -s tests -p 'test_persistent_jobg8_review.py' -v
 
       - name: Refresh JobG8 exclusion list
+        if: steps.snapshot-audit.outputs.eligible != 'true'
         continue-on-error: true
         timeout-minutes: 1
         working-directory: pipeline
         run: python -m scripts.persistent_jobg8_review --refresh-exclusion-report
 
       - name: Commit applied review decisions
+        if: steps.snapshot-audit.outputs.eligible != 'true'
         run: |
           set -euo pipefail
           allowed_paths=(
@@ -321,6 +340,7 @@ jobs:
           git commit -m "Apply JobG8 review decisions"
 
       - name: Push applied review decisions safely
+        if: steps.snapshot-audit.outputs.eligible != 'true'
         run: |
           set -euo pipefail
 

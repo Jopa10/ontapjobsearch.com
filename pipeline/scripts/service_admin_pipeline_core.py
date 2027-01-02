@@ -3330,6 +3330,31 @@ def write_manual_review_markdown(
 # SELECT/EXCLUDE actions are applied only to jobs found in the current JobG8
 # feed; previous output JSON is not read to recover missing job IDs.
 
+def quarantine_output_encoding(outputs, report_rows, total_input):
+    """Fail closed per identity; reject a systemic encoding incident."""
+    markers = ("Â£", "Â", "â€“", "â€”", "â€", "Ã", "â?", "�", "“¢", '"¢')
+    bad_ids = set()
+    for items in outputs.values():
+        for item in items:
+            payload = json.dumps(clean_for_json(item), ensure_ascii=False)
+            if any(marker in payload for marker in markers):
+                job_id = str(item.get("job_id") or "").strip()
+                if not job_id:
+                    raise ValueError("Encoding quarantine requires a vacancy identity")
+                bad_ids.add(job_id)
+    if len(bad_ids) > 1 and len(bad_ids) * 100 > total_input:
+        raise ValueError(f"Systemic output encoding failure: {len(bad_ids)} IDs / {total_input}")
+    for job_id in sorted(bad_ids):
+        print(f"WITHHELD_OUTPUT_ENCODING {job_id}")
+    for row in report_rows:
+        if str(row.get("job_id") or "").strip() in bad_ids:
+            row["decision"] = "DROPPED"
+            row["selection_status"] = "WITHHELD_ENCODING"
+            row["reason"] = "irreparable output encoding; vacancy withheld"
+    return {region: [item for item in items if str(item.get("job_id") or "").strip() not in bad_ids]
+            for region, items in outputs.items()}
+
+
 def write_outputs(
     outputs: dict[str, list[dict[str, Any]]],
     report_rows: list[dict[str, Any]],
@@ -3340,7 +3365,9 @@ def write_outputs(
 
     manual_decisions = manual_decisions or ManualDecisionState(False, False, {}, set(), set())
 
-    # Select/order first, then write JSON and validation counts from the full selected output.
+    # Quarantine the identity across all scopes before ranking, so another
+    # clean candidate can fill its place and reports reflect actual output.
+    outputs = quarantine_output_encoding(outputs, report_rows, total_input)
     outputs, region_status = anchor_sort_and_select(
         outputs,
         report_rows,
@@ -3351,24 +3378,6 @@ def write_outputs(
     for region, filename in OUTPUT_FILES.items():
         path = OUTPUT_DIR / filename
         payload = [clean_for_json(item) for item in outputs[region]]
-
-        # HARD STOP: do not write user-facing JSON if encoding garbage remains.
-        payload_text = json.dumps(payload, ensure_ascii=False)
-        bad_markers = ["Â£", "Â", "â€“", "â€”", "â€", "Ã", "â?", "�", "“¢", "\"¢"]
-        remaining = [marker for marker in bad_markers if marker in payload_text]
-        if remaining:
-            raise SystemExit(
-                "STOP: encoding garbage still present in JSON payload for "
-                f"{region}: {', '.join(remaining)}; "
-                "affected job IDs/fields: " + repr([
-                    (item.get("job_id"), [key for key, value in item.items()
-                        if isinstance(value, str) and any(marker in value for marker in remaining)])
-                    for item in payload
-                    if any(isinstance(value, str) and any(marker in value for marker in remaining)
-                           for value in item.values())
-                ][:20])
-            )
-
         with path.open("w", encoding="utf-8") as f:
             json.dump(payload, f, ensure_ascii=False, indent=2)
 

@@ -5,6 +5,7 @@ from datetime import date
 from pathlib import Path
 
 from external_sources import compose_teaching_vacancies_regional as generic
+from scripts.isolated_external_composition import STAGES
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
 PIPELINE_ROOT = REPO_ROOT / "pipeline"
@@ -12,11 +13,13 @@ WORKFLOW = REPO_ROOT / ".github/workflows/run-full-jobg8-daily-process.yml"
 
 
 def test_daily_workflow_keeps_legacy_fallback_before_generic_composer() -> None:
-    expected = (
-        "python -m external_sources.compose_northeast_admin --write",
-        "python -m external_sources.compose_west_yorkshire_admin --write",
-        "python -m external_sources.compose_teaching_vacancies_regional --write",
+    stages = ("northeast", "west-yorkshire", "teaching")
+    assert tuple(STAGES[stage][0] for stage in stages) == (
+        "external_sources.compose_northeast_admin",
+        "external_sources.compose_west_yorkshire_admin",
+        "external_sources.compose_teaching_vacancies_regional",
     )
+    expected = tuple(f"python -m scripts.isolated_external_composition {stage}" for stage in stages)
     text = WORKFLOW.read_text(encoding="utf-8")
     positions = [text.index(command) for command in expected]
     assert positions == sorted(positions), WORKFLOW

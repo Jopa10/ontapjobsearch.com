@@ -45,7 +45,7 @@ try{
   const primary=JSON.parse(await fs.readFile(primaryPath,'utf8'));
   const pkg=JSON.parse(await fs.readFile(packagePath,'utf8'));
   assert.equal(pkg.date,londonDay());assert.equal(primary.feedDate,pkg.date);
-  if(production)assert.equal(pkg.limit,Number(process.env.ONTAP_WHATJOBS_MAX_LIVE));
+  if(production)assert.equal(pkg.limit,process.env.ONTAP_WHATJOBS_MAX_LIVE==='FULL'?'FULL':Number(process.env.ONTAP_WHATJOBS_MAX_LIVE));
   const allowed=new Set(primary.scopes.map(s=>s.scope));
   const saved=await writeWhatJobs(c,pkg,allowed,{production,expectedPrimaryHash:contentHash(primary),recoveryRunId});
   const ready={date:pkg.date,limit:pkg.limit,runId:saved.runId,recoveryRunId,records:saved.records.map(({publicId,scopes,display})=>({publicId,scopes,display})),primaryScopes:primary.scopes};

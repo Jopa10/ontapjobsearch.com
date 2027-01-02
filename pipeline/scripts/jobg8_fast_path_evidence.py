@@ -12,11 +12,12 @@ import json
 import os
 from pathlib import Path
 import re
+import shutil
 import subprocess
 import tempfile
 from zoneinfo import ZoneInfo
 
-from jobg8_fast_path_guard import evaluate, inventory, receipt, state
+from jobg8_fast_path_guard import MASTER, evaluate, inventory, receipt, state
 
 LONDON = ZoneInfo("Europe/London")
 CYCLE_STATE = "pipeline/reports-daily/jobg8-daily-cycle-state.json"
@@ -76,7 +77,7 @@ def capture(root: Path, archive: Path, date: str, target: Path) -> None:
     target.parent.mkdir(parents=True, exist_ok=True)
     target.write_text(json.dumps(result, sort_keys=True) + "\n")
 
-def audit(root: Path, archive: Path, date: str, policy: str) -> tuple[bool, str]:
+def audit(root: Path, archive: Path | None, date: str, policy: str) -> tuple[bool, str]:
     if policy != "withhold":
         return False, "manual or untrusted review mode"
     if date != datetime.now(LONDON).date().isoformat():
@@ -93,11 +94,25 @@ def audit(root: Path, archive: Path, date: str, policy: str) -> tuple[bool, str]
         expected = json.loads((folder/"receipt.json").read_text())
         plan_path = folder/"plan.json"
         # Read the live master plan, not a caller-provided claim of zero edits.
+        args = []
+        if archive is None:
+            # Rebuild an ephemeral review from the same checkout. A failed
+            # report commit cannot erase real actions: existing master edits
+            # are copied and the normal fingerprint reconciliation is used.
+            master = folder / "review.md"
+            if (root / MASTER).is_file():
+                shutil.copy2(root / MASTER, master)
+            command("python", "-m", "review_hub.master_review", "build",
+                    "--output", str(master), cwd=root/"pipeline")
+            args = ["--input", str(master)]
         command("python", "-m", "review_hub.master_review", "apply",
-                "--require-complete", "--unresolved-policy", "withhold",
+                *args, "--require-complete", "--unresolved-policy", "withhold",
                 "--plan", str(plan_path), cwd=root/"pipeline")
         rows = inventory(root)
-        current = receipt(date, archive_hash(archive), run_id, state(root), rows)
+        # The snapshot-only path trusts the checksum produced by the successful
+        # exact latest first-pass run, not a new download or arbitrary caller.
+        source_hash = archive_hash(archive) if archive is not None else expected["archive_sha"]
+        current = receipt(date, source_hash, run_id, state(root), rows)
         return evaluate(expected, current, json.loads(plan_path.read_text()), rows)
 
 def prepare(root: Path, workbook: Path) -> tuple[bool, str]:
@@ -159,7 +174,7 @@ def emit_eligibility(eligible: bool) -> None:
 
 def main() -> None:
     p = argparse.ArgumentParser()
-    p.add_argument("mode", choices=("capture", "audit", "prepare"))
+    p.add_argument("mode", choices=("capture", "audit", "audit-snapshot", "prepare"))
     p.add_argument("--root", type=Path, default=Path("."))
     p.add_argument("--archive", type=Path)
     p.add_argument("--date")
@@ -174,14 +189,14 @@ def main() -> None:
         print(f"Fast path preparation: eligible={str(eligible).lower()}; {reason}")
         emit_eligibility(eligible)
         return
-    if a.archive is None or a.date is None:
-        p.error("--archive and --date required")
+    if a.date is None or (a.mode != "audit-snapshot" and a.archive is None):
+        p.error("--date and, except for snapshot audit, --archive required")
     try:
         if a.mode == "capture":
             capture(a.root.resolve(), a.archive, a.date, a.target)
             print("Captured first selection metadata-only receipt")
         else:
-            eligible, reason = audit(a.root.resolve(), a.archive, a.date, a.policy)
+            eligible, reason = audit(a.root.resolve(), None if a.mode == "audit-snapshot" else a.archive, a.date, a.policy)
             print(f"Fast path audit: eligible={str(eligible).lower()}; {reason}")
             emit_eligibility(eligible)
     except (OSError, ValueError, KeyError, TypeError, AttributeError, subprocess.SubprocessError) as e:

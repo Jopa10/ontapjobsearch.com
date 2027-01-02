@@ -1,7 +1,6 @@
 from __future__ import annotations
 
 import argparse
-from collections import Counter
 from datetime import date, datetime
 import json
 from pathlib import Path
@@ -12,7 +11,6 @@ from .adapters import PIPELINE_ROOT, load_all_sources
 from .contracts import ParsedDecision, ReviewItem, SourceResult, VALID_ACTIONS, clean
 
 DEFAULT_MASTER = PIPELINE_ROOT / "reviews/daily/ontap-daily-review.md"
-MAX_JOB_LEVEL_QUARANTINE_PER_SOURCE = 15
 UNRESOLVED_POLICIES = {"quarantine", "withhold"}
 ACTION_ALIASES = {"sel": "select", "exc": "exclude"}
 
@@ -107,8 +105,7 @@ def master_text(
             "- `action: sel` (or `action: select`) = include the vacancy.",
             "- `action: exc` (or `action: exclude`) = reject the vacancy.",
             "- Leave `action:` blank while you are still deciding it.",
-            f"- Up to {MAX_JOB_LEVEL_QUARANTINE_PER_SOURCE} unresolved/bad action rows per source are fail-closed at job level: those jobs are withheld and flagged while the rest of that source can continue.",
-            f"- More than {MAX_JOB_LEVEL_QUARANTINE_PER_SOURCE} unresolved/bad action rows in one source isolate that source from the run; they do not block other clean sources.",
+            "- Unresolved/bad action rows are fail-closed at job level: those jobs are withheld and flagged while the rest of that source can continue.",
             "- Unchanged decisions are remembered by the source pipelines; they should not keep returning here.",
             "- If the vacancy facts change, its fingerprint changes and it must be reviewed again.",
             "",
@@ -377,19 +374,8 @@ def apply_master(
 
     unresolved = [decision for decision in decisions if not decision.action]
     if unresolved_policy == "quarantine":
-        unresolved_counts = Counter(
-            decision.source_key for decision in unresolved
-        )
-        isolated_sources = {
-            source
-            for source, count in unresolved_counts.items()
-            if count > MAX_JOB_LEVEL_QUARANTINE_PER_SOURCE
-        }
-        quarantined = [
-            decision
-            for decision in unresolved
-            if decision.source_key not in isolated_sources
-        ]
+        isolated_sources = set()
+        quarantined = unresolved
         withheld: list[ParsedDecision] = []
     else:
         # The scheduled day-off path must not turn an untouched review queue

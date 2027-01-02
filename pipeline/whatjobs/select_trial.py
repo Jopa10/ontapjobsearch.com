@@ -1,3 +1,4 @@
+import shutil
 import argparse, collections, contextlib, datetime as dt, gzip, hashlib, html, json, os, re, sys, tempfile, urllib.request, xml.etree.ElementTree as ET
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -8,7 +9,7 @@ from scripts import service_admin_pipeline as geo_admin
 from scripts import jobg8_geo_resolver as geo_resolver
 from scripts.shared_selection_policy import LISTING_MAX_AGE_DAYS, duplicate_provider_decision, explicit_salary_fields
 from selection_scope import live_scope_entries, region_aliases, publication_prefix
-from whatjobs.trial_policy import trial_advertiser_excluded
+from whatjobs.trial_policy import trial_advertiser_excluded, parse_publication_limit, within_publication_limit
 from scripts import report_jobg8_potential_duplicates as dup
 admin=cov.admin
 C=admin.COL
@@ -167,13 +168,15 @@ def main():
     parser.add_argument('--output-dir',required=True,type=Path)
     parser.add_argument('--rules-revision',required=True)
     mode=parser.add_mutually_exclusive_group(required=True)
-    mode.add_argument('--limit',type=int,choices=(250,500,750))
+    mode.add_argument('--limit',type=parse_publication_limit)
     mode.add_argument('--audit-only',action='store_true')
-    parser.add_argument('--shadow-limit',type=int,choices=(250,500,750))
+    parser.add_argument('--shadow-limit',type=parse_publication_limit)
+    parser.add_argument('--package-ready-marker',type=Path)
     parser.add_argument('--audit-feed-file',type=Path)
     parser.add_argument('--audit-as-of')
     parser.add_argument('--allow-prior-day-baseline',action='store_true')
     args=parser.parse_args()
+    if args.package_ready_marker and args.audit_only: parser.error('readiness marker is for staging only')
     if args.shadow_limit and not args.audit_only: parser.error('--shadow-limit is audit-only')
     if (args.audit_feed_file or args.audit_as_of or args.allow_prior_day_baseline) and (not args.audit_only or args.shadow_limit):
         parser.error('frozen feed/date/baseline options are audit-only and cannot create a staging package')
@@ -203,7 +206,8 @@ def main():
             size=0
             while chunk:=resp.read(1024*1024):
                 size+=len(chunk)
-                if size>500*1024*1024: raise RuntimeError('feed size limit')
+                if shutil.disk_usage(tempfile.gettempdir()).free < len(chunk) + 1024**3:
+                    raise RuntimeError('insufficient temporary disk headroom for feed')
                 raw.write(chunk)
         raw.seek(0)
         with gzip.GzipFile(fileobj=raw) as stream:
@@ -584,13 +588,16 @@ def main():
         # Full eligibility and duplicate evaluation is identical to diagnostic
         # mode. Only the final publication prefix is capped.
         additions=publication_prefix(combined[len(baseline):],args.limit)
-        assert 0<len({r['job_id'] for r in additions})<=args.limit
+        assert within_publication_limit(len({r['job_id'] for r in additions}),args.limit)
         assert compose_preview(baseline,None,active_scopes=scopes,as_of=now.date(),limit=args.limit,source_healthy=False)[0]==baseline
         print('FULL_SELECTION_BEFORE_CAP',len(unique),'SELECTED_FOR_TRIAL',len({r['job_id'] for r in additions}),flush=True)
         write_stage_package(args, now, rows, sampled, candidates, additions, list(audit), baseline, jobg8_baseline, files, primary, root, stable_id, receipt)
         return {r['job_id'] for r in additions}
     if not args.audit_only:
         capped_ids=prepare_capped_stage()
+        if args.package_ready_marker:
+            # The complete package is on disk; transfer can proceed independently.
+            args.package_ready_marker.touch(exist_ok=False)
         # Reporting must not prevent the already prepared publication package.
         try:
             export_daily_decision_report(capped_ids)
@@ -685,7 +692,7 @@ def write_stage_package(args, now, rows, sampled, candidates, additions, audit, 
         key=next(k for k,v in files.items() if (k[0],v[1])==scope)
         row={k:v for k,v in row.items() if k!='provider_id'}
         additions_by_scope[key].append(row)
-    assert 0<len({r['job_id'] for r in additions})<=args.limit
+    assert within_publication_limit(len({r['job_id'] for r in additions}),args.limit)
     expected={r['job_id']:r['apply_url'] for r in additions}
     unique_additions={r['job_id']:r for r in additions}
     print('FINAL_ADVERTISER_COUNTS',dict(collections.Counter(r['company'] for r in unique_additions.values()).most_common(15)),flush=True)

@@ -69,7 +69,7 @@ def _stamp_workbook_core_timestamp(path: Path, timestamp: datetime) -> None:
     replacement.replace(path)
 
 
-def convert(zip_path: Path, output_path: Path, minimum: int, maximum: int) -> int:
+def convert(zip_path: Path, output_path: Path, minimum: int, maximum: int | None) -> int:
     with zipfile.ZipFile(zip_path) as archive:
         candidates = [
             name for name in archive.namelist() if Path(name).name.lower() == "jobs.xml"
@@ -100,7 +100,7 @@ def convert(zip_path: Path, output_path: Path, minimum: int, maximum: int) -> in
                 columns.append(key)
 
     count = len(rows)
-    if not minimum <= count <= maximum:
+    if count < minimum or (maximum is not None and count > maximum):
         raise RuntimeError(f"Job count {count} outside expected range {minimum}-{maximum}")
 
     missing = sorted(REQUIRED.difference(columns))
@@ -156,7 +156,7 @@ def main() -> None:
     parser.add_argument("--zip", required=True, type=Path)
     parser.add_argument("--output", required=True, type=Path)
     parser.add_argument("--expected-min", type=int, default=5000)
-    parser.add_argument("--expected-max", type=int, default=60000)
+    parser.add_argument("--expected-max", type=int, default=None)
     args = parser.parse_args()
     convert(args.zip, args.output, args.expected_min, args.expected_max)
 

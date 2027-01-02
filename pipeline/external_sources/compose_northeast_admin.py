@@ -288,6 +288,33 @@ def write_json_atomic(path: Path, rows: list[dict[str, Any]]) -> None:
             os.unlink(temp_name)
 
 
+def load_isolated_approved(path: Path, validate, label: str) -> list[dict[str, Any]]:
+    """Malformed source snapshot or identity is withheld, not the other supplier."""
+    try:
+        rows = load_rows(path, required=False)
+    except (OSError, ValueError, TypeError):
+        print(f"::warning::{label} approved snapshot invalid; source withheld")
+        return []
+    bad_ids: set[str] = set()
+    seen: set[str] = set()
+    unidentified = 0
+    for row in rows:
+        job_id = text(row.get("job_id"))
+        if job_id in seen:
+            bad_ids.add(job_id)
+        seen.add(job_id)
+        try:
+            validate(row)
+        except (ValueError, TypeError):
+            if job_id:
+                bad_ids.add(job_id)
+            else:
+                unidentified += 1
+    if bad_ids or unidentified:
+        print(f"::warning::{label} withheld {len(bad_ids)} bad identities and {unidentified} unidentified rows")
+    return [row for row in rows if text(row.get("job_id")) and text(row.get("job_id")) not in bad_ids]
+
+
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--jobg8-output", type=Path, default=DEFAULT_JOBG8_OUTPUT)
@@ -295,14 +322,19 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--vonne-output", type=Path, default=DEFAULT_VONNE_OUTPUT)
     parser.add_argument("--today", type=date.fromisoformat, default=date.today())
     parser.add_argument("--write", action="store_true")
+    parser.add_argument("--isolate-sources", action="store_true")
     return parser.parse_args()
 
 
 def main() -> int:
     args = parse_args()
     current = load_rows(args.jobg8_output, required=True)
-    approved_nejobs = load_rows(args.nejobs_output, required=False)
-    approved_vonne = load_rows(args.vonne_output, required=False)
+    if args.isolate_sources:
+        approved_nejobs = load_isolated_approved(args.nejobs_output, validate_nejobs_row, NEJOBS_SOURCE)
+        approved_vonne = load_isolated_approved(args.vonne_output, validate_vonne_row, VONNE_SOURCE)
+    else:
+        approved_nejobs = load_rows(args.nejobs_output, required=False)
+        approved_vonne = load_rows(args.vonne_output, required=False)
     composed, counts = compose_rows(
         current,
         approved_nejobs,

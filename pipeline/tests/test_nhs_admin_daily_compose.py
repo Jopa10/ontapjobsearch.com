@@ -135,7 +135,7 @@ def test_jobg8_review_apply_recomposes_nhs_before_committing() -> None:
     ).read_text(encoding="utf-8")
 
     service_admin = workflow.index("python -m scripts.service_admin_pipeline_north_yorkshire")
-    nhs_compose = workflow.index("python -m external_sources.compose_nhs_admin_daily --write")
+    nhs_compose = workflow.index("python -m scripts.isolated_external_composition nhs")
     commit = workflow.index("- name: Commit applied review decisions")
 
     assert service_admin < nhs_compose < commit
@@ -175,5 +175,5 @@ def test_all_nhs_and_jobg8_writers_share_non_cancelling_queue() -> None:
         }, name
     for name in writers[:2]:
         workflow = (root / name).read_text(encoding="utf-8")
-        assert "compose_nhs_admin_daily --write" in workflow
+        assert "scripts.isolated_external_composition nhs" in workflow
         assert '--fallback-output-dir "$RUNNER_TEMP/approved-admin-service"' in workflow

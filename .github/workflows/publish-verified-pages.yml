@@ -2,6 +2,17 @@ name: Publish verified pages
 
 on:
   workflow_dispatch:
+    inputs:
+      whatjobs_stage_run_id:
+        description: Exact successfully verified late supplier run; ordinary mode leaves blank
+        required: false
+        type: string
+        default: ""
+      late_expected_sha:
+        description: Live source SHA independently verified before a late supplement
+        required: false
+        type: string
+        default: ""
 
 permissions:
   contents: write
@@ -17,11 +28,24 @@ jobs:
         uses: actions/checkout@v4
         with:
           ref: main
+          fetch-depth: 0
 
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+
+      - name: Recheck late publication against same live source before writing
+        if: inputs.whatjobs_stage_run_id != ''
+        env:
+          EXPECTED_LIVE: ${{ inputs.late_expected_sha }}
+        run: |
+          set -euo pipefail
+          [[ "$EXPECTED_LIVE" =~ ^[0-9a-f]{40}$ ]]
+          git fetch origin main
+          python pipeline/scripts/verify_overview_production.py --check-sha "$EXPECTED_LIVE"
+          diff="$(git diff --name-only "$EXPECTED_LIVE" HEAD | grep -vE '^pipeline/(reports(-daily)?/|reviews/daily/)' || true)"
+          test -z "$diff"
 
       - name: Require exact accepted supplier receipts for a recovery publication
         id: recovery
@@ -152,22 +176,32 @@ jobs:
       - name: Optionally stage verified WhatJobs rows before canonical reporting
         id: whatjobs
         if: github.ref == 'refs/heads/main' && vars.ONTAP_WHATJOBS_TRIAL_ENABLED == 'true' && vars.ONTAP_WHATJOBS_COMMERCIAL_APPROVED == 'true'
-        continue-on-error: ${{ steps.recovery.outputs.run_id == '' }}
+        continue-on-error: ${{ steps.recovery.outputs.run_id == '' && inputs.whatjobs_stage_run_id == '' }}
         env:
           GH_TOKEN: ${{ github.token }}
           RECOVERY_RUN_ID: ${{ steps.recovery.outputs.run_id }}
           WHATJOBS_LIMIT: ${{ vars.ONTAP_WHATJOBS_MAX_LIVE }}
+          LATE_STAGE_RUN_ID: ${{ inputs.whatjobs_stage_run_id }}
         run: |
           set -euo pipefail
-          case "$WHATJOBS_LIMIT" in 250|500|750) ;; *) exit 1 ;; esac
+          case "$WHATJOBS_LIMIT" in 250|500|750|FULL) ;; *) exit 1 ;; esac
           if [ -n "$RECOVERY_RUN_ID" ]; then
             PYTHONPATH=pipeline python pipeline/whatjobs/apply_trial.py --receipt "$RUNNER_TEMP/recovery-whatjobs-ready.json" --limit "$WHATJOBS_LIMIT"
             echo "applied=true" >> "$GITHUB_OUTPUT"
             echo "Recovery WhatJobs canonical staging and city derivation verified." >> "$GITHUB_STEP_SUMMARY"
             exit 0
           fi
+          if [ -n "$LATE_STAGE_RUN_ID" ]; then
+            [[ "$LATE_STAGE_RUN_ID" =~ ^[0-9]+$ ]]
+            gh run view "$LATE_STAGE_RUN_ID" --json workflowName,headBranch,conclusion --jq 'select(.workflowName == "Stage WhatJobs trial from current JobG8 master" and .headBranch == "main" and .conclusion == "success") | .conclusion' | grep -qx success
+            ready="$(mktemp -d)"
+            gh run download "$LATE_STAGE_RUN_ID" --name whatjobs-ready --dir "$ready"
+            PYTHONPATH=pipeline python pipeline/whatjobs/apply_trial.py --receipt "$ready/whatjobs-ready.json" --limit "$WHATJOBS_LIMIT"
+            echo "applied=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
           # Never wait for the supplier; if no ready run exists the normal publication continues.
-          run_id="$(gh run list --workflow whatjobs-stage.yml --branch main --status success --limit 1 --json databaseId --jq '.[0].databaseId // empty')"
+          run_id="$(gh run list --workflow whatjobs-stage.yml --branch main --limit 1 --json databaseId --jq '.[0].databaseId // empty')"
           if [ -z "$run_id" ]; then
             echo "::warning::No ready WhatJobs trial receipt; continuing ordinary publication." | tee -a "$GITHUB_STEP_SUMMARY"
             exit 0
@@ -180,6 +214,15 @@ jobs:
           PYTHONPATH=pipeline python pipeline/whatjobs/apply_trial.py --receipt "$ready/whatjobs-ready.json" --limit "$WHATJOBS_LIMIT"
           echo "applied=true" >> "$GITHUB_OUTPUT"
           echo "WhatJobs canonical staging and city derivation verified." >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Require late supplier receipt before committing
+        if: inputs.whatjobs_stage_run_id != ''
+        env:
+          APPLIED: ${{ steps.whatjobs.outputs.applied }}
+          RECOVERY_ID: ${{ steps.recovery.outputs.run_id }}
+        run: |
+          test "$APPLIED" = true
+          test -z "$RECOVERY_ID"
 
       - name: Commit complete verified publication package
         id: commit
