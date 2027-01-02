@@ -74,6 +74,9 @@ def capture(root: Path, archive: Path, date: str, target: Path) -> None:
         raise ValueError("first snapshot does not belong to the current completed cycle")
     rows = inventory(root)
     result = receipt(date, archive_hash(archive), os.environ["GITHUB_RUN_ID"], state(root), rows)
+    # This second fingerprint is valid only for archive-backed reuse, which
+    # strips external inventory and mandatorily recomposes it before commit.
+    result["recompose_tree_digest"] = state(root, recompose_external=True)
     target.parent.mkdir(parents=True, exist_ok=True)
     target.write_text(json.dumps(result, sort_keys=True) + "\n")
 
@@ -92,19 +95,20 @@ def audit(root: Path, archive: Path | None, date: str, policy: str) -> tuple[boo
         if {p.name for p in folder.iterdir()} != {"receipt.json"}:
             return False, "unexpected receipt artifact content"
         expected = json.loads((folder/"receipt.json").read_text())
+        recompose_digest = expected.pop("recompose_tree_digest", None)
+        recompose = archive is not None and recompose_digest is not None
+        if recompose:
+            expected["tree_digest"] = recompose_digest
         plan_path = folder/"plan.json"
         # Read the live master plan, not a caller-provided claim of zero edits.
-        args = []
-        if archive is None:
-            # Rebuild an ephemeral review from the same checkout. A failed
-            # report commit cannot erase real actions: existing master edits
-            # are copied and the normal fingerprint reconciliation is used.
-            master = folder / "review.md"
-            if (root / MASTER).is_file():
-                shutil.copy2(root / MASTER, master)
-            command("python", "-m", "review_hub.master_review", "build",
-                    "--output", str(master), cwd=root/"pipeline")
-            args = ["--input", str(master)]
+        # Both modes use current source reports, preserving existing human
+        # edits via the same fingerprint reconciliation as the orchestrator.
+        master = folder / "review.md"
+        if (root / MASTER).is_file():
+            shutil.copy2(root / MASTER, master)
+        command("python", "-m", "review_hub.master_review", "build",
+                "--output", str(master), cwd=root/"pipeline")
+        args = ["--input", str(master)]
         command("python", "-m", "review_hub.master_review", "apply",
                 *args, "--require-complete", "--unresolved-policy", "withhold",
                 "--plan", str(plan_path), cwd=root/"pipeline")
@@ -112,7 +116,8 @@ def audit(root: Path, archive: Path | None, date: str, policy: str) -> tuple[boo
         # The snapshot-only path trusts the checksum produced by the successful
         # exact latest first-pass run, not a new download or arbitrary caller.
         source_hash = archive_hash(archive) if archive is not None else expected["archive_sha"]
-        current = receipt(date, source_hash, run_id, state(root), rows)
+        current_tree = state(root, recompose_external=True) if recompose else state(root)
+        current = receipt(date, source_hash, run_id, current_tree, rows)
         return evaluate(expected, current, json.loads(plan_path.read_text()), rows)
 
 def prepare(root: Path, workbook: Path) -> tuple[bool, str]:
