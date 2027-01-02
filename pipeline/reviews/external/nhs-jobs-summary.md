@@ -3,10 +3,10 @@
 review_date: 2027-01-02
 
 - Open Administrative & Clerical rows reviewed: 1942
-- Auto/remembered selected: 306
+- Auto/remembered selected: 307
 - Selected HC Tier A: 157
-- Selected HC Tier B: 149
-- POSS awaiting decision: 1524
+- Selected HC Tier B: 150
+- POSS awaiting decision: 1523
 - Excluded: 0
 - HARD_PASS: 112
 
@@ -7594,18 +7594,6 @@ region:
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9434-26-00109
 factual_fingerprint: 967918c4b53fab17b57e685a54c4fe700ddf9c025b4fce909764beaa0eff1573
----
-
----
-action:
-POSS | NHS Jobs | Bedfordshire | Dunstable, LU6 3JA | £25760.00 to £27476.00 | Administrator - Specialist Nursing
-source_job_id: 5799948
-title: Administrator - Specialist Nursing
-employer: East London NHS Foundation Trust
-region: Bedfordshire
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9363-26-00179
-factual_fingerprint: 1d57a1ffab388cdd4902af9307aebb3a52822e15a62814e510c64494bcabc995
 ---
 
 ---
