@@ -4,9 +4,9 @@
 > Do not start reviewing yet. Rebuild this review after those source refreshes complete.
 
 review_date: 2027-01-02
-generated_at: 2027-01-02T08:09:38+00:00
+generated_at: 2027-01-02T10:44:56+00:00
 
-**174 job(s) await a human decision; 0 already answered (174 review rows).**
+**173 job(s) await a human decision; 0 already answered (173 review rows).**
 
 Edit only each `action:` line:
 - `action: sel` (or `action: select`) = include the vacancy.
@@ -21,7 +21,7 @@ Edit only each `action:` line:
 
 | Source | Status | Review date | Needs review | Note |
 |---|---|---|---:|---|
-| JobG8 | OK | 2027-01-02 | 174 | — |
+| JobG8 | OK | 2027-01-02 | 173 | — |
 | NEJobs | STALE | 2026-09-18 | 0 | — |
 | VONNE | STALE | 2027-01-01 | 0 | — |
 | Teaching Vacancies | STALE | 2027-01-01 | 0 | — |
@@ -29,7 +29,7 @@ Edit only each `action:` line:
 
 > **Attention:** one or more active source reviews are stale or missing. Those sources contribute no jobs to this file and must not be treated as zero inventory.
 
-## JobG8 — 174 to review
+## JobG8 — 173 to review
 
 ---
 action:
@@ -1937,24 +1937,6 @@ closing_date:
 reason: manual review required: title classification: HIGH_CONFIDENCE - explicit part-time finance role rule; manual review required: actual part-time annual earnings over £40k
 source_url: 
 hub_fingerprint: 7ccac4dd5faaa52b92917790d4c1a174fbebb65ec7e04d9417ea11f2ca25560e
----
-
----
-action:
-POSS | JobG8 | London | London | £38000 - £43000 per year | Personal Assistant to the Executive Team
-source_key: jobg8
-source: JobG8
-category: support_worker
-source_job_id: 23643_225937673
-title: Personal Assistant to the Executive Team
-employer: 
-location: London
-region: London
-salary: £38000 - £43000 per year
-closing_date: 
-reason: JobG8 selector marked this vacancy POSS
-source_url: 
-hub_fingerprint: b080dece0c9130300c4e25b56fca8ff71846904a8f422a5981aee54f089921a9
 ---
 
 ---
