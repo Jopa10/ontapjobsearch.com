@@ -490,31 +490,6 @@
     "posted_date_basis": ""
   },
   {
-    "job_id": "2745920",
-    "title": "Finance Assistant",
-    "company": "MacKenzie King - Agency - Permanent",
-    "location": "Suffolk",
-    "region": "Suffolk",
-    "country": "UK",
-    "category": "Admin/Service – Office Support",
-    "employment_type": "Permanent",
-    "salary_min": "",
-    "salary_max": "",
-    "salary_text": "",
-    "posted_date": "",
-    "description": "MacKenzie King are recruiting for a Temporary Finance Assistant to join a well-established business based in Hadleigh, Suffolk, for a minimum of one month. This is a great opportunity for an experienced Finance Assistant who is available at short notice and confident managing day-to-day transactional finance duties. Working as part of a finance team, you'll play an important role in keeping the accounts running smoothly.\n\nKey Responsibilities:\n- Managing the purchase and sales ledgers, ensuring transactions are processed accurately and efficiently.\n- Processing purchase invoices, sales invoices and credit notes.\n- Preparing supplier payment runs and processing customer receipts.\n- Completing daily bank reconciliations and assisting with cashflow forecasting.\n- Reconciling credit card transactions, expenses and nominal ledger accounts.\n- Monitoring outstanding customer balances and assisting with credit control.\n- Maintaining the accounts inbox and responding to finance-related queries.\n- Supporting monthly reporting and general finance administration.\n\nSkills & Experience:\n- Previous experience in a Finance Assistant, Accounts Assistant or similar role.\n- Confident working with purchase and sales ledgers.\n- Good Excel skills and experience using accounting software.\n- Strong attention to detail and good organisational skills.\n- Able to manage your own workload and work to deadlines.",
-    "apply_url": "https://www.jobg8.com/Traffic.aspx?5k%2b%2bCJQtvIXfGUxN4r7aKs5FppugoA34n",
-    "source": "JobG8",
-    "working_arrangement": "onsite_or_not_stated",
-    "working_arrangement_text": "",
-    "working_arrangement_evidence": "",
-    "advertiser_name": "MacKenzie King",
-    "advertiser_type": "Agency",
-    "work_pattern": "Not Specified",
-    "salary_period": "Annual",
-    "posted_date_basis": ""
-  },
-  {
     "job_id": "2744306",
     "title": "Accounts Administrator",
     "company": "TIME Appointments Ltd - Agency - Permanent",
@@ -940,6 +915,31 @@
     "posted_date_basis": ""
   },
   {
+    "job_id": "108493344",
+    "title": "Group Visits, Venue Hire & Filming Co-ordinator",
+    "company": "Perennial - Agency - Permanent",
+    "location": "Suffolk",
+    "region": "Suffolk",
+    "country": "UK",
+    "category": "Admin/Service – Office Support",
+    "employment_type": "Permanent",
+    "salary_min": "10800",
+    "salary_max": "10800",
+    "salary_text": "£10800 per year",
+    "posted_date": "",
+    "description": "Group Visits, Venue Hire & Filming Co-ordinator\nFullers Mill Garden, West Stow, Suffolk\nThe Organisation\nPerennial is the nation's only charity dedicated to helping people in horticulture. Together with our network of partners, we provide free support, information, advice, financial assistance and services for horticulturalists and their loved ones experiencing illness, disability, bereavement, famil click apply for full job details",
+    "apply_url": "https://www.jobg8.com/Traffic.aspx?7PhVxzLSGdFzTNOnZ0%2f7PcLHt81p22Rwv",
+    "source": "JobG8",
+    "working_arrangement": "onsite_or_not_stated",
+    "working_arrangement_text": "",
+    "working_arrangement_evidence": "",
+    "advertiser_name": "Perennial",
+    "advertiser_type": "Agency",
+    "work_pattern": "Part Time",
+    "salary_period": "Annual",
+    "posted_date_basis": ""
+  },
+  {
     "job_id": "nhs-5816030",
     "source": "NHS Jobs",
     "title": "Receptionist",
@@ -955,7 +955,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9179-26-00083",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9179-26-00083",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5805153",
@@ -973,7 +977,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/B0142-26-00004",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/B0142-26-00004",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5811313",
@@ -991,7 +999,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A2466-26-00003",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A2466-26-00003",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5806512",
@@ -1009,7 +1021,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/B9849-26-00016",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/B9849-26-00016",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5779669",
@@ -1027,24 +1043,10 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/M0038-26-00078",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/M0038-26-00078",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
-  },
-  {
-    "job_id": "nhs-5752144",
-    "source": "NHS Jobs",
-    "title": "Receptionist/Care Navigator",
-    "company": "Primary Care Careers",
-    "advertiser_name": "Primary Care Careers",
-    "location": "Ipswich, IP9 2QS",
-    "region": "Suffolk",
-    "salary": "Negotiable",
-    "employment_type": "Permanent",
-    "posted_date": "2026-12-03T11:38:32.352844556",
-    "closing_date": "2027-01-01",
-    "description": "Are you friendly, organised and someone who genuinely enjoys helping people? We are looking for an enthusiastic and caring Receptionist to join our team at The Holbrook and Shotley Practice, working across our Holbrook and Shotley surgeries. This position is offered on a part-time basis for 25 hours per week. Our reception team is at the heart of the practice. They are often the first people our patients speak to and play an important role in helping them access the right care and support. This is a busy and varied role where no two days are quite the same. You will work closely with our reception, administrative and clinical teams to provide a welcoming, efficient and professional service to our patients. Welcoming patients and visitors to the practice Answering telephone and online enquiries Booking and managing appointments Helping patients access the most appropriate service Responding to patient requests through Accurx Taking accurate messages and liaising with our clinical teams Completing a range of reception and administrative tasks Supporting the smooth running of clinics and practice services Working collaboratively with colleagues across both Holbrook and Shotley. If you would like to find out more information about this role, please see the attached job specification.",
-    "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/M0038-26-00033",
-    "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/M0038-26-00033",
-    "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   }
 ]

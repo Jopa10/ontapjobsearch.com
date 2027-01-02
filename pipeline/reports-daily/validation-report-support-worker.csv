@@ -1,12 +1,12 @@
 ﻿metric,value
-total rows input,33961
-total rows included,298
-total rows dropped,33587
-title classification count - HIGH_CONFIDENCE,783
-title classification count - ELASTIC_FIT,137
-title classification count - REVIEW_CONTEXT_DEPENDENT,146
-title classification count - HARD_PASS,17279
-title classification count - OUT_OF_SCOPE,15616
+total rows input,35538
+total rows included,339
+total rows dropped,35117
+title classification count - HIGH_CONFIDENCE,832
+title classification count - ELASTIC_FIT,254
+title classification count - REVIEW_CONTEXT_DEPENDENT,149
+title classification count - HARD_PASS,18185
+title classification count - OUT_OF_SCOPE,16118
 selection scenario - Yorkshire - West,SCENARIO_1_COMPLETE_HC_ONLY
 selection message - Yorkshire - West,Yorkshire - West selection complete: HIGH_CONFIDENCE roles selected.
 credible total - Yorkshire - West,7
@@ -23,22 +23,22 @@ anchor elastic count - Yorkshire - South,0
 other elastic count - Yorkshire - South,0
 total rows output - Yorkshire - South,4
 job_id included - Yorkshire - South,2706996; 2751458; 23643_225755003; 23643_225960342
-selection scenario - North East,SCENARIO_4_BELOW_PUBLISH_THRESHOLD
-selection message - North East,North East selection below publish threshold: 4/6 credible roles. Do not publish/refresh this slice from this run.
-credible total - North East,4
-high confidence count - North East,4
+selection scenario - North East,SCENARIO_3_COMPLETE_WITH_OTHER_ELASTIC
+selection message - North East,"North East selection complete: 15 selected after HIGH_CONFIDENCE, Newcastle Upon Tyne ELASTIC_FIT, and other ELASTIC_FIT roles."
+credible total - North East,15
+high confidence count - North East,8
 anchor elastic count - North East,0
-other elastic count - North East,0
-total rows output - North East,4
-job_id included - North East,23643_225943251; 2746842; 23643_225959302; 23643_225904093
+other elastic count - North East,7
+total rows output - North East,15
+job_id included - North East,23643_225943251; 2746842; 23643_225959302; 23643_225943924; 23643_225904093; 108489778; 23643_225952791; 23643_225941151; 23643_225968877; 23643_225960718; 23643_225968858; 23643_225957127; 23643_225957130; 23643_225801182; 23643_225957119
 selection scenario - Sussex,SCENARIO_3_COMPLETE_WITH_OTHER_ELASTIC
-selection message - Sussex,"Sussex selection complete: 22 selected after HIGH_CONFIDENCE, Brighton ELASTIC_FIT, and other ELASTIC_FIT roles."
-credible total - Sussex,22
-high confidence count - Sussex,17
+selection message - Sussex,"Sussex selection complete: 31 selected after HIGH_CONFIDENCE, Brighton ELASTIC_FIT, and other ELASTIC_FIT roles."
+credible total - Sussex,31
+high confidence count - Sussex,23
 anchor elastic count - Sussex,0
-other elastic count - Sussex,5
-total rows output - Sussex,22
-job_id included - Sussex,23643_222307132; 23643_225919290; 23643_225919607; 23643_225795181; 23643_225908094; 23643_225919699; 23643_225920378; 23643_225928163; 23643_225943315; 2719477; 23643_225920836; 23643_225938815; 23643_225943726; 23643_225959396; 2718866; 108502895; 23643_225967906; 23643_225908153; 23643_225908058; 23643_225911456; 23643_225467693; 2708183
+other elastic count - Sussex,8
+total rows output - Sussex,31
+job_id included - Sussex,23643_222307132; 23643_225969276; 23643_225919290; 23643_225919607; 23643_225795181; 23643_225919699; 23643_225920378; 23643_225928163; 23643_225943315; 2719477; 23643_225969275; 23643_225920836; 23643_225938815; 23643_225943726; 23643_225959396; 23643_225884536; 2718866; 108502895; 23643_225967906; 23643_225949776; 23643_225969280; 23643_225969281; 23643_225908094; 23643_225911456; 23643_225908058; 23643_225467693; 23643_225938103; 23643_225968922; 2708183; 23643_225962118; 23643_225908153
 selection scenario - Cumbria - South,SCENARIO_4_BELOW_PUBLISH_THRESHOLD
 selection message - Cumbria - South,Cumbria - South selection below publish threshold: 3/6 credible roles. Do not publish/refresh this slice from this run.
 credible total - Cumbria - South,3
@@ -48,29 +48,29 @@ other elastic count - Cumbria - South,3
 total rows output - Cumbria - South,3
 job_id included - Cumbria - South,108474143; 108474148; 108496337
 selection scenario - Hampshire,SCENARIO_3_COMPLETE_WITH_OTHER_ELASTIC
-selection message - Hampshire,"Hampshire selection complete: 32 selected after HIGH_CONFIDENCE, Southampton ELASTIC_FIT, and other ELASTIC_FIT roles."
-credible total - Hampshire,32
-high confidence count - Hampshire,31
+selection message - Hampshire,"Hampshire selection complete: 33 selected after HIGH_CONFIDENCE, Southampton ELASTIC_FIT, and other ELASTIC_FIT roles."
+credible total - Hampshire,33
+high confidence count - Hampshire,32
 anchor elastic count - Hampshire,0
 other elastic count - Hampshire,1
-total rows output - Hampshire,32
-job_id included - Hampshire,23643_225914861; 23643_225917664; 23643_225919023; 2751629; 2750414; 23643_225967878; 23643_225896545; 23643_225670771; 23643_225896972; 23643_225896902; 23643_225920255; 1401787358; 23643_225966515; 23643_225919955; 23643_225933738; 2658228; 2736664; 23643_225938565; 23643_225943120; 23643_225948161; 23643_225943668; 23643_225943648; 23643_225958411; 1401787317; 23643_225967904; 1401787262; 23643_225896963; 23643_225790173; 23643_223548398; 108454840; 108467809; 23643_225967905
+total rows output - Hampshire,33
+job_id included - Hampshire,23643_225914861; 23643_225917664; 23643_225919023; 2751629; 2750414; 23643_225967878; 23643_225896545; 23643_225670771; 23643_225896972; 23643_225896902; 23643_225920255; 1401787358; 23643_225966515; 23643_225953518; 23643_225919955; 23643_225933738; 2736664; 23643_225938565; 23643_225943120; 23643_225948161; 23643_225943668; 23643_225943648; 23643_225958411; 1401787317; 23643_225967904; 1401787262; 23643_225896963; 23643_225790173; 23643_223548398; 108454840; 108467809; 23643_225963221; 23643_225967905
 selection scenario - Berkshire,SCENARIO_3_COMPLETE_WITH_OTHER_ELASTIC
-selection message - Berkshire,"Berkshire selection complete: 25 selected after HIGH_CONFIDENCE, Reading ELASTIC_FIT, and other ELASTIC_FIT roles."
-credible total - Berkshire,25
-high confidence count - Berkshire,24
+selection message - Berkshire,"Berkshire selection complete: 28 selected after HIGH_CONFIDENCE, Reading ELASTIC_FIT, and other ELASTIC_FIT roles."
+credible total - Berkshire,28
+high confidence count - Berkshire,26
 anchor elastic count - Berkshire,0
-other elastic count - Berkshire,1
-total rows output - Berkshire,25
-job_id included - Berkshire,23643_225916718; 23643_225924043; 2725561; 23643_225962557; 23643_225907884; 23643_225916677; 23643_225928682; 23643_225945906; 23643_225951394; 2708306; 23643_225956335; 23643_225927412; 2718073; 23643_225907890; 23643_225765913; 23643_225928684; 23643_225928687; 23643_221686664; 23643_225924009; 23643_225963528; 23643_225943722; 23643_225948103; 23643_225962715; 23643_225197233; 23643_225897988
+other elastic count - Berkshire,2
+total rows output - Berkshire,28
+job_id included - Berkshire,23643_225916718; 23643_225924043; 2725561; 23643_225962557; 108515219; 23643_225916677; 23643_225928682; 23643_225945906; 23643_225951394; 2708306; 23643_225956335; 23643_225907884; 23643_225765913; 23643_225928684; 23643_225928687; 23643_221686664; 23643_225907890; 23643_225924009; 23643_225963528; 23643_225953522; 23643_225927412; 2718073; 23643_225943722; 23643_225948103; 23643_225962715; 23643_225197233; 23643_225935263; 23643_225897988
 selection scenario - Dorset,SCENARIO_3_COMPLETE_WITH_OTHER_ELASTIC
-selection message - Dorset,"Dorset selection complete: 13 selected after HIGH_CONFIDENCE, Bournemouth ELASTIC_FIT, and other ELASTIC_FIT roles."
-credible total - Dorset,13
-high confidence count - Dorset,10
+selection message - Dorset,"Dorset selection complete: 17 selected after HIGH_CONFIDENCE, Bournemouth ELASTIC_FIT, and other ELASTIC_FIT roles."
+credible total - Dorset,17
+high confidence count - Dorset,13
 anchor elastic count - Dorset,1
-other elastic count - Dorset,2
-total rows output - Dorset,13
-job_id included - Dorset,23643_225908613; 108473406; 23643_225911264; 108476043; 23643_225935936; 23643_225967865; 23643_225661054; 23643_225897357; 23643_225804461; 23643_225967864; 23643_225894056; 23643_225935907; 108481575
+other elastic count - Dorset,3
+total rows output - Dorset,17
+job_id included - Dorset,23643_225908613; 108473406; 23643_225911264; 108476043; 108458879; 23643_225935936; 23643_225967865; 23643_225661054; 23643_225897357; 23643_225804461; 23643_225968876; 23643_225967864; 23643_225894056; 23643_225953520; 23643_225935907; 108481575; 23643_225925170
 selection scenario - Essex,SCENARIO_3_COMPLETE_WITH_OTHER_ELASTIC
 selection message - Essex,"Essex selection complete: 18 selected after HIGH_CONFIDENCE, Chelmsford ELASTIC_FIT, and other ELASTIC_FIT roles."
 credible total - Essex,18
@@ -78,23 +78,23 @@ high confidence count - Essex,12
 anchor elastic count - Essex,0
 other elastic count - Essex,6
 total rows output - Essex,18
-job_id included - Essex,23643_225592962; 23643_225917205; 23643_225918364; 23643_225923416; 23643_225934002; 23643_225902289; 23643_225934038; 23643_225933633; 23643_225897207; 23643_225950635; 23643_225965207; 23643_225846662; 23643_225769389; 23643_225926421; 23643_225934137; 23643_225934260; 23643_224867152; 23643_225892656
-selection scenario - Greater Manchester - Manchester & Salford,SCENARIO_2_COMPLETE_HC_PLUS_ANCHOR_ELASTIC
-selection message - Greater Manchester - Manchester & Salford,Greater Manchester - Manchester & Salford selection complete: HIGH_CONFIDENCE plus Manchester ELASTIC_FIT selected.
-credible total - Greater Manchester - Manchester & Salford,8
-high confidence count - Greater Manchester - Manchester & Salford,7
+job_id included - Essex,23643_225917205; 23643_225918364; 23643_225923416; 23643_225934002; 23643_225902289; 23643_225934038; 23643_225933633; 23643_225897207; 23643_225950635; 23643_225965207; 23643_225846662; 23643_225592962; 23643_225769389; 23643_225926421; 23643_225934137; 23643_225934260; 23643_224867152; 23643_225892656
+selection scenario - Greater Manchester - Manchester & Salford,SCENARIO_3_COMPLETE_WITH_OTHER_ELASTIC
+selection message - Greater Manchester - Manchester & Salford,"Greater Manchester - Manchester & Salford selection complete: 12 selected after HIGH_CONFIDENCE, Manchester ELASTIC_FIT, and other ELASTIC_FIT roles."
+credible total - Greater Manchester - Manchester & Salford,12
+high confidence count - Greater Manchester - Manchester & Salford,8
 anchor elastic count - Greater Manchester - Manchester & Salford,1
-other elastic count - Greater Manchester - Manchester & Salford,0
-total rows output - Greater Manchester - Manchester & Salford,8
-job_id included - Greater Manchester - Manchester & Salford,23643_225917974; 23643_225893596; 23643_225963373; 23643_225751015; 23643_225892863; 23643_225923292; 23643_225942369; 23643_225889948
+other elastic count - Greater Manchester - Manchester & Salford,3
+total rows output - Greater Manchester - Manchester & Salford,12
+job_id included - Greater Manchester - Manchester & Salford,23643_225917974; 23643_225893596; 23643_225963373; 23643_225751015; 23643_225892863; 23643_225923292; 23643_225942369; 23643_225889948; 23643_225956369; 23643_225968892; 23643_225906002; 23643_225968898
 selection scenario - Kent,SCENARIO_3_COMPLETE_WITH_OTHER_ELASTIC
-selection message - Kent,"Kent selection complete: 15 selected after HIGH_CONFIDENCE, Maidstone ELASTIC_FIT, and other ELASTIC_FIT roles."
-credible total - Kent,15
-high confidence count - Kent,14
+selection message - Kent,"Kent selection complete: 18 selected after HIGH_CONFIDENCE, Maidstone ELASTIC_FIT, and other ELASTIC_FIT roles."
+credible total - Kent,18
+high confidence count - Kent,15
 anchor elastic count - Kent,0
-other elastic count - Kent,1
-total rows output - Kent,15
-job_id included - Kent,23643_225898501; 23643_225916755; 23643_225959447; 23643_225924617; 23643_225924613; 23643_225933343; 23643_225942657; 23643_225762090; 23643_225924622; 23643_225929526; 23643_225933334; 23643_225938593; 23643_225967839; 23643_225893046; 108490747
+other elastic count - Kent,3
+total rows output - Kent,18
+job_id included - Kent,23643_225898501; 23643_225916755; 23643_225959447; 23643_225924617; 23643_225924613; 23643_225933343; 23643_225942657; 23643_225762090; 23643_225924622; 23643_225929526; 23643_225933334; 23643_225938593; 23643_225967839; 23643_225962117; 23643_225893046; 23643_225968928; 108490747; 23643_225953527
 selection scenario - London,SCENARIO_3_COMPLETE_WITH_OTHER_ELASTIC
 selection message - London,"London selection complete: 102 selected after HIGH_CONFIDENCE, London ELASTIC_FIT, and other ELASTIC_FIT roles."
 credible total - London,102
@@ -102,36 +102,36 @@ high confidence count - London,84
 anchor elastic count - London,9
 other elastic count - London,9
 total rows output - London,102
-job_id included - London,23643_225906763; 23643_225905564; 23643_225912983; 23643_225919331; 23643_224892244; 23643_224664705; 23643_225797388; 23643_225923493; 23643_225926418; 23643_225927969; 23643_225931116; 23643_225478438; 23643_225942094; 23643_225945703; 23643_225930062; 23643_225948916; 23643_225951602; 2745611; 2752814; 23643_225968261; 23643_225903037; 23643_225903044; 23643_225967874; 23643_225967747; 23643_225897204; 23643_225967069; 23643_225894127; 23643_225894140; 23643_225894695; 23643_224596096; 23643_225893390; 23643_225962914; 23643_225959921; 23643_225956822; 23643_225965074; 23643_225923115; 23643_225924242; 23643_225932060; 23643_225934648; 23643_225936542; 23643_225942396; 23643_225968304; 23643_225894528; 23643_225962679; 23643_225913453; 23643_225913062; 23643_225913185; 23643_225913211; 23643_225913779; 23643_225915138; 23643_225764291; 23643_225917049; 23643_225921556; 23643_225921631; 23643_225926228; 23643_225728278; 23643_225930311; 23643_225933035; 23643_225933275; 23643_225842727; 23643_225842753; 23643_225928376; 23643_225939912; 23643_225944170; 23643_223958780; 23643_225467743; 23643_225211316; 23643_225680522; 23643_225900638; 23643_225967850; 23643_224855940; 23643_225898483; 23643_225694522; 23643_225891495; 23643_225966698; 23643_225769399; 23643_223446686; 23643_221101393; 23643_225936728; 23643_225936632; 23643_225893980; 23643_225929985; 23643_225927520; 23643_225729053; 23643_225961813; 23643_225337070; 23643_225709255; 23643_225943040; 23643_225761590; 23643_225949444; 23643_225890770; 23643_225118718; 23643_222608492; 23643_225914714; 23643_225917600; 23643_225920029; 23643_225831255; 23643_225924591; 23643_225936683; 23643_225938342; 2708673; 23643_225956480
+job_id included - London,23643_225912983; 23643_225919331; 23643_224892244; 23643_224664705; 23643_225797388; 23643_225923493; 23643_225926418; 23643_225927969; 23643_225931116; 23643_225478438; 23643_225942094; 23643_225945703; 23643_225930062; 23643_225948916; 23643_225951602; 2752814; 23643_225968261; 23643_225903037; 23643_225903044; 23643_225967874; 23643_225967747; 23643_225897204; 23643_225967069; 23643_225894127; 23643_225894140; 23643_225894695; 23643_224596096; 23643_225893390; 23643_225962914; 23643_225959921; 23643_225956822; 23643_225965074; 23643_225906763; 23643_225905564; 23643_225923115; 23643_225924242; 23643_225932060; 23643_225934648; 23643_225936542; 23643_225942396; 23643_225968304; 23643_225894528; 23643_225962679; 23643_225913453; 23643_225913062; 23643_225913185; 23643_225913211; 23643_225913779; 23643_225915138; 23643_225764291; 23643_225917049; 23643_225921556; 23643_225921631; 23643_225926228; 23643_225728278; 23643_225930311; 23643_225933035; 23643_225933275; 23643_225842727; 23643_225842753; 23643_225928376; 23643_225939912; 23643_225944170; 23643_223958780; 23643_225467743; 23643_225211316; 23643_225680522; 23643_225900638; 23643_225967850; 23643_224855940; 23643_225898483; 23643_225694522; 23643_225891495; 23643_225966698; 23643_225769399; 23643_223446686; 23643_221101393; 23643_225936728; 23643_225936632; 23643_225893980; 23643_225929985; 23643_225927520; 23643_225729053; 23643_225961813; 23643_225337070; 23643_225709255; 23643_225943040; 23643_225969324; 23643_225761590; 23643_225949444; 23643_225890770; 23643_225118718; 23643_222608492; 23643_225914714; 23643_225917600; 23643_225920029; 23643_225831255; 23643_225924591; 23643_225936683; 23643_225938342; 2708673; 23643_225956480
 selection scenario - Nottinghamshire,SCENARIO_2_COMPLETE_HC_PLUS_ANCHOR_ELASTIC
 selection message - Nottinghamshire,Nottinghamshire selection complete: HIGH_CONFIDENCE plus Nottingham ELASTIC_FIT selected.
-credible total - Nottinghamshire,13
-high confidence count - Nottinghamshire,12
+credible total - Nottinghamshire,12
+high confidence count - Nottinghamshire,11
 anchor elastic count - Nottinghamshire,1
 other elastic count - Nottinghamshire,0
-total rows output - Nottinghamshire,13
-job_id included - Nottinghamshire,23643_225917998; 23643_225720657; 23643_225911744; 23643_222544519; 23643_225967847; 23643_225967929; 23643_225967919; 23643_225918998; 23643_225941895; 23643_223285154; 23643_223246718; 2687464; 2746239
+total rows output - Nottinghamshire,12
+job_id included - Nottinghamshire,23643_225917998; 23643_225720657; 23643_225911744; 23643_222544519; 23643_225967847; 23643_225967929; 23643_225967919; 23643_225918998; 23643_225941895; 23643_223285154; 23643_223246718; 2687464
 selection scenario - Oxfordshire,SCENARIO_2_COMPLETE_HC_PLUS_ANCHOR_ELASTIC
 selection message - Oxfordshire,Oxfordshire selection complete: HIGH_CONFIDENCE plus Oxford ELASTIC_FIT selected.
-credible total - Oxfordshire,10
-high confidence count - Oxfordshire,9
+credible total - Oxfordshire,9
+high confidence count - Oxfordshire,8
 anchor elastic count - Oxfordshire,1
 other elastic count - Oxfordshire,0
-total rows output - Oxfordshire,10
-job_id included - Oxfordshire,23643_225907895; 23643_225728855; 23643_225967855; 23643_225897421; 23643_225906546; 23643_225921082; 23643_225928685; 23643_225928689; 2695925; 23643_225968406
+total rows output - Oxfordshire,9
+job_id included - Oxfordshire,23643_225728855; 23643_225967855; 23643_225897421; 23643_225907895; 23643_225906546; 23643_225921082; 23643_225928685; 23643_225928689; 2695925
 selection scenario - Surrey,SCENARIO_3_COMPLETE_WITH_OTHER_ELASTIC
-selection message - Surrey,"Surrey selection complete: 17 selected after HIGH_CONFIDENCE, Guildford ELASTIC_FIT, and other ELASTIC_FIT roles."
-credible total - Surrey,17
-high confidence count - Surrey,13
+selection message - Surrey,"Surrey selection complete: 21 selected after HIGH_CONFIDENCE, Guildford ELASTIC_FIT, and other ELASTIC_FIT roles."
+credible total - Surrey,21
+high confidence count - Surrey,14
 anchor elastic count - Surrey,0
-other elastic count - Surrey,4
-total rows output - Surrey,17
-job_id included - Surrey,23643_225923241; 23643_225923713; 23643_225722624; 23643_225762091; 23643_225923586; 23643_225923671; 23643_225922407; 23643_225952592; 23643_225923606; 23643_225645554; 23643_217540138; 23643_225967902; 23643_225967900; 23643_225907933; 23643_225942903; 23643_225851150; 23643_225962980
-selection scenario - Wiltshire,SCENARIO_4_BELOW_PUBLISH_THRESHOLD
-selection message - Wiltshire,Wiltshire selection below publish threshold: 5/6 credible roles. Do not publish/refresh this slice from this run.
-credible total - Wiltshire,5
-high confidence count - Wiltshire,5
+other elastic count - Surrey,7
+total rows output - Surrey,21
+job_id included - Surrey,23643_225923241; 23643_225722624; 23643_225762091; 23643_225923586; 23643_225923671; 23643_225922407; 23643_225952592; 23643_225968925; 23643_225923713; 23643_225923606; 23643_225645554; 23643_217540138; 23643_225967902; 23643_225967900; 23643_225968931; 23643_225907933; 23643_225968929; 23643_225942903; 23643_225851150; 23643_225962980; 108489969
+selection scenario - Wiltshire,SCENARIO_3_COMPLETE_WITH_OTHER_ELASTIC
+selection message - Wiltshire,"Wiltshire selection complete: 9 selected after HIGH_CONFIDENCE, Swindon ELASTIC_FIT, and other ELASTIC_FIT roles."
+credible total - Wiltshire,9
+high confidence count - Wiltshire,8
 anchor elastic count - Wiltshire,0
-other elastic count - Wiltshire,0
-total rows output - Wiltshire,5
-job_id included - Wiltshire,23643_222679858; 23643_225947541; 2701542; 23643_225894113; 23643_225895657
+other elastic count - Wiltshire,1
+total rows output - Wiltshire,9
+job_id included - Wiltshire,23643_222679858; 23643_225947541; 108515141; 108515166; 2701542; 23643_225894113; 23643_225895657; 108515122; 23643_225968946
