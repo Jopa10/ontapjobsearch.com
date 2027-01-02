@@ -1937,6 +1937,31 @@
     "posted_date_basis": ""
   },
   {
+    "job_id": "108401610",
+    "title": "Resource Planner",
+    "company": "Johnson Controls - Company - Permanent",
+    "location": "Manchester",
+    "region": "Greater Manchester - Manchester & Salford",
+    "country": "UK",
+    "category": "Admin/Service – Office Support",
+    "employment_type": "Permanent",
+    "salary_min": "",
+    "salary_max": "",
+    "salary_text": "",
+    "posted_date": "",
+    "description": "Manchester - Tyco Park Full-Time\n\nWe are looking for a Resource Planner to support operational teams across Front Office, Back Office, and Field Services. In this role, you'll help ensure the right resources are available at the right time, balancing customer demand, service levels, and operational efficiency click apply for full job details",
+    "apply_url": "https://www.jobg8.com/Traffic.aspx?gD3sUHW4yqtH%2ffsPw0XNGjnZSiSLaoAZy",
+    "source": "JobG8",
+    "working_arrangement": "onsite_or_not_stated",
+    "working_arrangement_text": "",
+    "working_arrangement_evidence": "",
+    "advertiser_name": "Johnson Controls",
+    "advertiser_type": "Company",
+    "work_pattern": "Full Time",
+    "salary_period": "Annual",
+    "posted_date_basis": ""
+  },
+  {
     "job_id": "23643_225953097",
     "title": "Part Time Receptionist",
     "company": "TeacherActive - Agency - Contract",
@@ -1977,7 +2002,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A5477-2027-00000",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A5477-2027-00000",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5805725",
@@ -1995,7 +2024,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0422-26-00000",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0422-26-00000",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5799018",
@@ -2013,7 +2046,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A4456-27-00000",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A4456-27-00000",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5813395",
@@ -2031,7 +2068,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A2366-26-00001",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A2366-26-00001",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5778100",
@@ -2049,6 +2090,10 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A4025-26-00001",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A4025-26-00001",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   }
 ]

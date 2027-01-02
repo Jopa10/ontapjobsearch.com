@@ -10,8 +10,8 @@ Dorset,,17,13,1,3,3,,17,Bournemouth,SCENARIO_3_COMPLETE_WITH_OTHER_ELASTIC,"Dors
 Essex,,18,12,0,6,10,,18,Chelmsford,SCENARIO_3_COMPLETE_WITH_OTHER_ELASTIC,"Essex selection complete: 18 selected after HIGH_CONFIDENCE, Chelmsford ELASTIC_FIT, and other ELASTIC_FIT roles."
 Greater Manchester - Manchester & Salford,,12,8,1,3,4,,12,Manchester,SCENARIO_3_COMPLETE_WITH_OTHER_ELASTIC,"Greater Manchester - Manchester & Salford selection complete: 12 selected after HIGH_CONFIDENCE, Manchester ELASTIC_FIT, and other ELASTIC_FIT roles."
 Kent,,18,15,0,3,3,,18,Maidstone,SCENARIO_3_COMPLETE_WITH_OTHER_ELASTIC,"Kent selection complete: 18 selected after HIGH_CONFIDENCE, Maidstone ELASTIC_FIT, and other ELASTIC_FIT roles."
-London,,102,84,9,9,36,,102,London,SCENARIO_3_COMPLETE_WITH_OTHER_ELASTIC,"London selection complete: 102 selected after HIGH_CONFIDENCE, London ELASTIC_FIT, and other ELASTIC_FIT roles."
+London,,102,84,9,9,35,,102,London,SCENARIO_3_COMPLETE_WITH_OTHER_ELASTIC,"London selection complete: 102 selected after HIGH_CONFIDENCE, London ELASTIC_FIT, and other ELASTIC_FIT roles."
 Nottinghamshire,,12,11,1,0,0,,12,Nottingham,SCENARIO_2_COMPLETE_HC_PLUS_ANCHOR_ELASTIC,Nottinghamshire selection complete: HIGH_CONFIDENCE plus Nottingham ELASTIC_FIT selected.
-Oxfordshire,,9,8,1,0,2,,9,Oxford,SCENARIO_2_COMPLETE_HC_PLUS_ANCHOR_ELASTIC,Oxfordshire selection complete: HIGH_CONFIDENCE plus Oxford ELASTIC_FIT selected.
-Surrey,,21,14,0,7,4,,21,Guildford,SCENARIO_3_COMPLETE_WITH_OTHER_ELASTIC,"Surrey selection complete: 21 selected after HIGH_CONFIDENCE, Guildford ELASTIC_FIT, and other ELASTIC_FIT roles."
+Oxfordshire,,11,10,1,0,2,,11,Oxford,SCENARIO_2_COMPLETE_HC_PLUS_ANCHOR_ELASTIC,Oxfordshire selection complete: HIGH_CONFIDENCE plus Oxford ELASTIC_FIT selected.
+Surrey,,20,14,0,6,4,,20,Guildford,SCENARIO_3_COMPLETE_WITH_OTHER_ELASTIC,"Surrey selection complete: 20 selected after HIGH_CONFIDENCE, Guildford ELASTIC_FIT, and other ELASTIC_FIT roles."
 Wiltshire,,9,8,0,1,1,,9,Swindon,SCENARIO_3_COMPLETE_WITH_OTHER_ELASTIC,"Wiltshire selection complete: 9 selected after HIGH_CONFIDENCE, Swindon ELASTIC_FIT, and other ELASTIC_FIT roles."

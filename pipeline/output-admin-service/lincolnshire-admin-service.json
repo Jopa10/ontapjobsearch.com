@@ -818,6 +818,31 @@
     "posted_date_basis": ""
   },
   {
+    "job_id": "108481151",
+    "title": "Product Development Coordinator",
+    "company": "Branston Potatoes - Agency - Permanent",
+    "location": "Lincolnshire",
+    "region": "Lincolnshire",
+    "country": "UK",
+    "category": "Admin/Service – Office Support",
+    "employment_type": "Permanent",
+    "salary_min": "35000",
+    "salary_max": "35000",
+    "salary_text": "Up to £35000 per year",
+    "posted_date": "",
+    "description": "Product Development Coordinator\nWhen registering to this job board you will be redirected to the online application form. Please ensure that this is completed in full in order that your application can be reviewed.\n\nOnsite, Full-Time\nMon - Fri 08:00 - 17:00\n\nBenefits\n- Up to £35,000 per annum\n- 33 days annual leave inclusive of bank holidays\n- Company bonus scheme\n- Enhanced pension contributions\n- Life Assurance & C click apply for full job details",
+    "apply_url": "https://www.jobg8.com/Traffic.aspx?FRrQRv47Zn2MgWG6muAeTC%2fEtELKJEPHz",
+    "source": "JobG8",
+    "working_arrangement": "onsite_or_not_stated",
+    "working_arrangement_text": "",
+    "working_arrangement_evidence": "",
+    "advertiser_name": "Branston Potatoes",
+    "advertiser_type": "Agency",
+    "work_pattern": "Full Time",
+    "salary_period": "Annual",
+    "posted_date_basis": ""
+  },
+  {
     "job_id": "nhs-5810487",
     "source": "NHS Jobs",
     "title": "Administrator",
@@ -833,7 +858,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/B9816-721",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/B9816-721",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5785123",
@@ -851,7 +880,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0050-26-00000",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0050-26-00000",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5814880",
@@ -869,7 +902,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9376-26-00086",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9376-26-00086",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5791750",
@@ -887,6 +924,10 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0517-26-00000",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0517-26-00000",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   }
 ]

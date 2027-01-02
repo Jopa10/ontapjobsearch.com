@@ -34,6 +34,13 @@
       "date": "2026-12-19",
       "reason": "Owner-authorised same-day republication after tested salary/seniority rule PR #419; reselect both suppliers, keeping existing geography corrections.",
       "run_id": "50499064072"
+    },
+    "53283693639": {
+      "actor": "Jopa10",
+      "completed_at": "2027-01-02T10:41:39.203673+00:00",
+      "date": "2027-01-02",
+      "reason": "Owner-authorised same-day refresh to apply merged WhatJobs salary parser correction PR #464. Retain all publication safeguards.",
+      "run_id": "53283693639"
     }
   },
   "schema_version": 1

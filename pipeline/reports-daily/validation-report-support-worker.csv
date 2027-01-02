@@ -1,12 +1,12 @@
 ﻿metric,value
-total rows input,35538
-total rows included,339
-total rows dropped,35117
-title classification count - HIGH_CONFIDENCE,832
-title classification count - ELASTIC_FIT,254
+total rows input,35533
+total rows included,340
+total rows dropped,35112
+title classification count - HIGH_CONFIDENCE,834
+title classification count - ELASTIC_FIT,253
 title classification count - REVIEW_CONTEXT_DEPENDENT,149
-title classification count - HARD_PASS,18185
-title classification count - OUT_OF_SCOPE,16118
+title classification count - HARD_PASS,18178
+title classification count - OUT_OF_SCOPE,16119
 selection scenario - Yorkshire - West,SCENARIO_1_COMPLETE_HC_ONLY
 selection message - Yorkshire - West,Yorkshire - West selection complete: HIGH_CONFIDENCE roles selected.
 credible total - Yorkshire - West,7
@@ -113,20 +113,20 @@ total rows output - Nottinghamshire,12
 job_id included - Nottinghamshire,23643_225917998; 23643_225720657; 23643_225911744; 23643_222544519; 23643_225967847; 23643_225967929; 23643_225967919; 23643_225918998; 23643_225941895; 23643_223285154; 23643_223246718; 2687464
 selection scenario - Oxfordshire,SCENARIO_2_COMPLETE_HC_PLUS_ANCHOR_ELASTIC
 selection message - Oxfordshire,Oxfordshire selection complete: HIGH_CONFIDENCE plus Oxford ELASTIC_FIT selected.
-credible total - Oxfordshire,9
-high confidence count - Oxfordshire,8
+credible total - Oxfordshire,11
+high confidence count - Oxfordshire,10
 anchor elastic count - Oxfordshire,1
 other elastic count - Oxfordshire,0
-total rows output - Oxfordshire,9
-job_id included - Oxfordshire,23643_225728855; 23643_225967855; 23643_225897421; 23643_225907895; 23643_225906546; 23643_225921082; 23643_225928685; 23643_225928689; 2695925
+total rows output - Oxfordshire,11
+job_id included - Oxfordshire,23643_225728855; 23643_225967855; 23643_225897421; 23643_225907895; 23643_225906546; 23643_225921082; 23643_225928685; 23643_225928689; 2695925; 108491946; 108494242
 selection scenario - Surrey,SCENARIO_3_COMPLETE_WITH_OTHER_ELASTIC
-selection message - Surrey,"Surrey selection complete: 21 selected after HIGH_CONFIDENCE, Guildford ELASTIC_FIT, and other ELASTIC_FIT roles."
-credible total - Surrey,21
+selection message - Surrey,"Surrey selection complete: 20 selected after HIGH_CONFIDENCE, Guildford ELASTIC_FIT, and other ELASTIC_FIT roles."
+credible total - Surrey,20
 high confidence count - Surrey,14
 anchor elastic count - Surrey,0
-other elastic count - Surrey,7
-total rows output - Surrey,21
-job_id included - Surrey,23643_225923241; 23643_225722624; 23643_225762091; 23643_225923586; 23643_225923671; 23643_225922407; 23643_225952592; 23643_225968925; 23643_225923713; 23643_225923606; 23643_225645554; 23643_217540138; 23643_225967902; 23643_225967900; 23643_225968931; 23643_225907933; 23643_225968929; 23643_225942903; 23643_225851150; 23643_225962980; 108489969
+other elastic count - Surrey,6
+total rows output - Surrey,20
+job_id included - Surrey,23643_225923241; 23643_225722624; 23643_225762091; 23643_225923586; 23643_225923671; 23643_225922407; 23643_225952592; 23643_225968925; 23643_225923713; 23643_225923606; 23643_225645554; 23643_217540138; 23643_225967902; 23643_225967900; 23643_225968931; 23643_225907933; 23643_225968929; 23643_225942903; 23643_225851150; 23643_225962980
 selection scenario - Wiltshire,SCENARIO_3_COMPLETE_WITH_OTHER_ELASTIC
 selection message - Wiltshire,"Wiltshire selection complete: 9 selected after HIGH_CONFIDENCE, Swindon ELASTIC_FIT, and other ELASTIC_FIT roles."
 credible total - Wiltshire,9

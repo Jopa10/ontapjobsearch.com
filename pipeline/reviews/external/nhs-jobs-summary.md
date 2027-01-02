@@ -2,11 +2,11 @@
 
 review_date: 2027-01-02
 
-- Open Administrative & Clerical rows reviewed: 1943
+- Open Administrative & Clerical rows reviewed: 1942
 - Auto/remembered selected: 306
 - Selected HC Tier A: 157
 - Selected HC Tier B: 149
-- POSS awaiting decision: 1525
+- POSS awaiting decision: 1524
 - Excluded: 0
 - HARD_PASS: 112
 
@@ -2734,18 +2734,6 @@ region: Essex
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9432-26-00121
 factual_fingerprint: 62a469ccd97f873c66f7610a5630d63a331788622ad4e5c83ad515978c923568
----
-
----
-action:
-POSS | NHS Jobs | West Midlands - Coventry & Warwickshire | Coventry, CV2 2DX | £28392.00 to £31157.00 | Finance Assistant
-source_job_id: 5814112
-title: Finance Assistant
-employer: University Hospitals Coventry and Warwickshire NHS Trust
-region: West Midlands - Coventry & Warwickshire
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9218-26-00151
-factual_fingerprint: 14d87d7532024b4845510c2734ab2923c9bea2a77e3426ea9524e8c7136025c8
 ---
 
 ---
