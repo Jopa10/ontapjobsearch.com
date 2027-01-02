@@ -152,3 +152,40 @@ def test_gbp_phrase_conflict_and_hard_ceiling(monkeypatch):
     assert salary_basis("13","13",{"hourly"},"Salary £13 per hour",verify_description_amount=True)[0]=="hourly"
     assert family_salary_ceiling_exceeded("","","£35 per hour","£35 per hour")
     assert not family_salary_ceiling_exceeded("","","£13 per hour","£13 per hour")
+
+
+@pytest.mark.parametrize("phrase,lo,hi,period", [
+    ("&pound;25000 - &pound;28000/annum", "25000", "28000", "annual"),
+    ("&pound;16.75/hour", "16.75", "16.75", "hourly"),
+    ("&#163;230 - &#163;250/day", "230", "250", "daily"),
+    ("£600 - £800/week", "600", "800", "weekly"),
+    ("&pound;2500/month", "2500", "2500", "monthly"),
+    ("Up to &pound;13.99/hour", "", "13.99", "hourly"),
+    ("&pound;13.50 - &pound;15.50/hour + Benefits", "13.50", "15.50", "hourly"),
+])
+def test_whatjobs_encoded_and_slash_pay(phrase,lo,hi,period):
+    from whatjobs.select_trial import whatjobs_salary_fields, salary_basis
+    assert whatjobs_salary_fields(phrase,phrase)==(lo,hi,period)
+    assert salary_basis(lo,hi,{period},"",verify_description_amount=True)==(period,"structured_confirmed")
+
+
+@pytest.mark.parametrize("phrase", [
+    "&pound;15/hour + commission", "&pound;15/hour + £500/week",
+    "&pound;20 - &pound;15/hour", "&pound;15/hour 12 hrs a day",
+    "&pound;30000 OTE", "USD 25000/year",
+])
+def test_whatjobs_slash_pay_retains_malformed_holds(phrase):
+    from whatjobs.select_trial import whatjobs_salary_fields, salary_basis
+    lo,hi,period=whatjobs_salary_fields(phrase,phrase)
+    assert period==""
+    assert salary_basis(lo,hi,set(),"")[0]==""
+
+
+def test_whatjobs_slash_pay_preserves_conflict_and_numeric_fields():
+    from whatjobs.select_trial import whatjobs_salary_fields, salary_basis
+    assert whatjobs_salary_fields("25000","30000")==("25000","30000","")
+    assert whatjobs_salary_fields("&pound;15/hour","&pound;20/hour")[2]==""
+    lo,hi,period=whatjobs_salary_fields("&pound;13/hour","&pound;13/hour")
+    assert salary_basis(lo,hi,{period},"Salary £20/hour",verify_description_amount=True)[0]==""
+    assert salary_basis(lo,hi,{period},"Salary £26000/annum",verify_description_amount=True)[0]==""
+    assert salary_basis(lo,hi,{period},"Salary £13/hour",verify_description_amount=True)==("hourly","structured_confirmed")
