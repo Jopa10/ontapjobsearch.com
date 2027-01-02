@@ -7,6 +7,8 @@ on:
       - 'pipeline/scripts/optional_reporting.py'
       - 'pipeline/tests/test_optional_reporting.py'
       - 'pipeline/scripts/service_admin_pipeline_core.py'
+      - 'pipeline/whatjobs/**'
+      - 'database/shadow/harness/whatjobs*'
       - 'pipeline/scripts/support_worker_pipeline.py'
       - 'pipeline/scripts/persistent_jobg8_review.py'
       - 'database/shadow/harness/publisher-guard-removals*'
@@ -28,8 +30,9 @@ jobs:
       - name: Test row isolation, review queues and WhatJobs quality safeguards
         env:
           PYTHONPATH: .:pipeline
-        run: python -m pytest -q pipeline/tests/test_jobg8_encoding_quarantine.py pipeline/tests/test_review_hub.py pipeline/whatjobs/test_quality_gate.py pipeline/tests/test_isolated_external_composition.py pipeline/tests/test_jobg8_fast_path_evidence.py
+        run: python -m pytest -q pipeline/tests/test_jobg8_encoding_quarantine.py pipeline/tests/test_review_hub.py pipeline/whatjobs/test_quality_gate.py pipeline/tests/test_isolated_external_composition.py pipeline/tests/test_jobg8_fast_path_evidence.py pipeline/whatjobs/test_full_publication.py pipeline/whatjobs/test_late_publication.py
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
-      - run: node --test database/shadow/harness/publisher-guard-removals.test.mjs
+      - run: npm ci --prefix database/shadow/harness --ignore-scripts --no-audit --no-fund
+      - run: node --test database/shadow/harness/publisher-guard-removals.test.mjs database/shadow/harness/whatjobs-full-limit.test.mjs

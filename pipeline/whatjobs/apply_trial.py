@@ -14,7 +14,7 @@ from zoneinfo import ZoneInfo
 from scripts import publish_verified_pages_live_config as configured
 from scripts.slice_catalog import category_meta
 from scripts.publication_guard_removals import reconcile_primary, verified_guard_removals
-from whatjobs.trial_policy import trial_advertiser_excluded
+from whatjobs.trial_policy import trial_advertiser_excluded, parse_publication_limit, within_publication_limit, APPROVED_LIMITS
 
 ROOT=Path(__file__).resolve().parents[2]
 FAMILIES={'admin_service','service_admin','finance_accounts','legal_assistant_paralegal','marketing'}
@@ -32,7 +32,7 @@ def write(path,value):
 
 def check_package(receipt,scope_rows,*,today,limit,verified_removals=None):
     assert receipt['date']==today.isoformat(), 'Stale supplier package'
-    assert receipt['limit']==limit and limit in (250,500,750), 'Unexpected trial limit'
+    assert receipt['limit']==limit and limit in APPROVED_LIMITS, 'Unexpected trial limit'
     assert re.fullmatch(r'[0-9a-f-]{36}',receipt['runId'])
     primary={s['scope']:s['jobg8_ids'] for s in receipt['primaryScopes']}
     actual={s:[r['job_id'] for r in rows if r['source']=='JobG8'] for s,rows in scope_rows.items()}
@@ -42,7 +42,7 @@ def check_package(receipt,scope_rows,*,today,limit,verified_removals=None):
     assert not any(r['source']=='WhatJobs' for rows in scope_rows.values() for r in rows), 'Unexpected incumbent WhatJobs data'
     existing={r['job_id'] for rows in scope_rows.values() for r in rows}
     seen=set(); added={s:[] for s in scope_rows}
-    assert len(receipt['records'])<=limit
+    assert within_publication_limit(len(receipt['records']),limit)
     for record in receipt['records']:
         jid=record['publicId']; display=record['display']; scopes=record['scopes']
         assert ID.fullmatch(jid) and jid not in existing and jid not in seen
@@ -107,7 +107,7 @@ def promote(root,stage,mappings):
 def main():
     p=argparse.ArgumentParser()
     p.add_argument('--receipt',required=True,type=Path)
-    p.add_argument('--limit',required=True,type=int,choices=(250,500,750))
+    p.add_argument('--limit',required=True,type=parse_publication_limit)
     args=p.parse_args()
     receipt=read(args.receipt)
     today=datetime.now(ZoneInfo('Europe/London')).date()

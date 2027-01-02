@@ -45,7 +45,7 @@ jobs:
       - name: Enforce separately approved trial ceiling
         run: |
           set -euo pipefail
-          case "$ONTAP_WHATJOBS_MAX_LIVE" in 250|500|750) ;; *) exit 1 ;; esac
+          case "$ONTAP_WHATJOBS_MAX_LIVE" in 250|500|750|FULL) ;; *) exit 1 ;; esac
           [[ "$(TZ=Europe/London date +%H%M)" > "0729" ]]
       - name: Install isolated selector dependencies
         run: |

@@ -15,12 +15,12 @@ const equal=(a,b)=>assert.deepEqual(canon(a),canon(b));
 export function commercialAdvertiserExcluded(name){
  return ['placements24','glinc','whatjobsdirect'].includes(name.toLowerCase().replace(/[^a-z0-9]+/g,''));
 }
-function validate(pkg, allowedScopes){
+export function validate(pkg, allowedScopes){
  assert.ok(day(pkg.date)&&typeof pkg.rulesRevision==='string'&&pkg.rulesRevision);
  assert.equal(pkg.sourceHealthy,true);
  assert.ok(Number.isSafeInteger(pkg.receivedCount)&&pkg.receivedCount>=0);
- assert.ok(Number.isSafeInteger(pkg.limit)&&pkg.limit>=0);
- assert.ok(Array.isArray(pkg.records)&&pkg.records.length<=pkg.limit&&pkg.records.length<=pkg.receivedCount);
+ assert.ok(pkg.limit==='FULL'||(Number.isSafeInteger(pkg.limit)&&pkg.limit>=0));
+ assert.ok(Array.isArray(pkg.records)&&(pkg.limit==='FULL'||pkg.records.length<=pkg.limit)&&pkg.records.length<=pkg.receivedCount);
  const ids=new Set(),refs=new Set(),positions=new Set();
  for(const r of pkg.records){
   assert.ok(typeof r.providerId==='string'&&r.providerId.trim()===r.providerId&&r.providerId);
@@ -97,7 +97,7 @@ export async function readWhatJobs(c,date){
 // Superseded receipt and duplicate decisions remain historical; absence is not expiry.
 export async function writeWhatJobs(c,pkg,allowedScopes,{production=false,expectedPrimaryHash=null,recoveryRunId=null}={}){
  await guard(c,production);validate(pkg,allowedScopes);
- if(production){assert.ok(expectedPrimaryHash);assert.ok([250,500,750].includes(pkg.limit));}
+ if(production){assert.ok(expectedPrimaryHash);assert.ok([250,500,750,'FULL'].includes(pkg.limit));}
  const records=[...pkg.records].sort((a,b)=>a.position-b.position);
  const duplicateDecisions=auditRows(pkg);
  const checksum=contentHash({...pkg,records,duplicateDecisions});

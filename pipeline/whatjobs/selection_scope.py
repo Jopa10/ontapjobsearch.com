@@ -36,6 +36,8 @@ def live_scope_entries(entries, registered, families):
 
 def publication_prefix(rows, limit):
     """Cap unique identities after complete eligibility/dedupe; preserve all placements."""
+    if limit == "FULL":
+        return list(rows)
     if not isinstance(limit,int) or isinstance(limit,bool) or limit<0:
         raise ValueError('invalid publication limit')
     selected=set()

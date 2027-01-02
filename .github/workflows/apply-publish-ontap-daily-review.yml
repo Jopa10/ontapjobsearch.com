@@ -7,6 +7,9 @@ on:
         description: PUBLISH after review; PUBLISH_AVAILABLE to withhold unanswered jobs and republish clean inventory; AUTOMATIC_FALLBACK for the safety net
         required: true
         type: string
+  workflow_run:
+    workflows: ["Stage WhatJobs trial from current JobG8 master"]
+    types: [completed]
   schedule:
     - cron: "45 11 * * *"
       timezone: "Europe/London"
@@ -14,6 +17,7 @@ on:
 concurrency:
   group: ontap-review-publish
   cancel-in-progress: false
+  queue: max
 
 permissions:
   contents: write
@@ -21,6 +25,12 @@ permissions:
 
 jobs:
   apply-and-publish:
+    if: >-
+      github.event_name != 'workflow_run' ||
+      (github.event.workflow_run.conclusion == 'success' &&
+       github.event.workflow_run.head_branch == 'main' &&
+       vars.ONTAP_WHATJOBS_TRIAL_ENABLED == 'true' &&
+       vars.ONTAP_WHATJOBS_COMMERCIAL_APPROVED == 'true')
     name: Fan out reviewed decisions and run guarded source publishers
     runs-on: ubuntu-latest
 
@@ -50,6 +60,12 @@ jobs:
           if [[ "$uk_hhmm" < "$earliest" ]]; then
             echo "skip=true" >> "$GITHUB_OUTPUT"
             echo "skip_reason=UK time safeguard: premature publication skipped ($uk_hhmm before $earliest)." >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          if [ "$EVENT_NAME" = "workflow_run" ]; then
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+            echo "late=true" >> "$GITHUB_OUTPUT"
+            echo "unresolved_policy=withhold" >> "$GITHUB_OUTPUT"
             exit 0
           fi
           if [ "$EVENT_NAME" = "workflow_dispatch" ] && [ "$APPROVAL" = "PUBLISH" ]; then
@@ -182,8 +198,39 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Verify late WhatJobs supplement against live primary
+        id: late-check
+        if: steps.mode.outputs.skip != 'true' && steps.mode.outputs.late == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          STAGE_ID: ${{ github.event.workflow_run.id }}
+          WHATJOBS_LIMIT: ${{ vars.ONTAP_WHATJOBS_MAX_LIVE }}
+        run: |
+          set -euo pipefail
+          python -m pip install pandas openpyxl
+          [[ "$STAGE_ID" =~ ^[0-9]+$ ]]
+          if ! gh run download "$STAGE_ID" --name whatjobs-ready --dir "$RUNNER_TEMP/late-stage"; then
+            echo "::warning::No verified WhatJobs receipt; no supplementary publication."
+            exit 0
+          fi
+          deployment="$(gh run list --workflow deploy-vercel-after-publish.yml --branch main --status success --limit 1 --json databaseId,createdAt --jq '.[0] // empty')"
+          if [ -z "$deployment" ]; then exit 0; fi
+          id="$(jq -r .databaseId <<< "$deployment")"
+          created="$(jq -r .createdAt <<< "$deployment")"
+          gh run download "$id" --name verified-production-sha --dir "$RUNNER_TEMP/late-production"
+          git fetch origin main
+          PYTHONPATH=pipeline python -m whatjobs.late_publication \
+            --receipt "$RUNNER_TEMP/late-stage/whatjobs-ready.json" \
+            --limit "$WHATJOBS_LIMIT" \
+            --deployment-receipt "$RUNNER_TEMP/late-production/verified-production-sha.txt" \
+            --deployment-created "$created"
+
+      - name: Prepare empty source queue for a verified late supplement
+        if: steps.late-check.outputs.eligible == 'true'
+        run: echo '{"publish":[]}' > "$RUNNER_TEMP/ontap-review-publish-plan.json"
+
       - name: Reconcile master review with latest source state
-        if: steps.mode.outputs.skip != 'true'
+        if: steps.mode.outputs.skip != 'true' && steps.mode.outputs.late != 'true'
         working-directory: pipeline
         run: |
           set -euo pipefail
@@ -197,7 +244,7 @@ jobs:
           python -m review_hub.master_review build --output "$review"
 
       - name: Validate review with job-level isolation and fan out decisions
-        if: steps.mode.outputs.skip != 'true'
+        if: steps.mode.outputs.skip != 'true' && steps.mode.outputs.late != 'true'
         working-directory: pipeline
         run: |
           python -m review_hub.master_review apply \
@@ -251,7 +298,7 @@ jobs:
           PY
 
       - name: Verify fanout changed only source review surfaces
-        if: steps.mode.outputs.skip != 'true'
+        if: steps.mode.outputs.skip != 'true' && steps.mode.outputs.late != 'true'
         run: |
           set -euo pipefail
           unexpected="$({ git diff --name-only | awk '
@@ -268,7 +315,7 @@ jobs:
           fi
 
       - name: Commit fanned-out review decisions
-        if: steps.mode.outputs.skip != 'true'
+        if: steps.mode.outputs.skip != 'true' && steps.mode.outputs.late != 'true'
         run: |
           set -euo pipefail
           git config user.name "github-actions[bot]"
@@ -298,12 +345,14 @@ jobs:
           exit 1
 
       - name: Dispatch current source publishers sequentially
-        if: steps.mode.outputs.skip != 'true'
+        if: steps.mode.outputs.skip != 'true' && (steps.mode.outputs.late != 'true' || steps.late-check.outputs.eligible == 'true')
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
           PLAN: ${{ runner.temp }}/ontap-review-publish-plan.json
           REVIEW_POLICY: ${{ steps.mode.outputs.unresolved_policy }}
+          LATE_STAGE_RUN_ID: ${{ steps.late-check.outputs.eligible == 'true' && github.event.workflow_run.id || '' }}
+          LATE_EXPECTED_SHA: ${{ steps.late-check.outputs.live_sha }}
         run: |
           set -euo pipefail
 
@@ -414,6 +463,10 @@ jobs:
                 if gh workflow run "$workflow" --ref main -f review_policy=withhold; then
                   dispatched=true
                 fi
+              elif [ "$workflow" = "publish-verified-pages.yml" ] && [ -n "$LATE_STAGE_RUN_ID" ]; then
+                if gh workflow run "$workflow" --ref main -f "whatjobs_stage_run_id=$LATE_STAGE_RUN_ID" -f "late_expected_sha=$LATE_EXPECTED_SHA"; then
+                  dispatched=true
+                fi
               elif [ "$workflow" = "deploy-vercel-after-publish.yml" ]; then
                 if gh workflow run "$workflow" --ref main -f "expected_sha=$verified_pages_sha"; then
                   dispatched=true
@@ -464,6 +517,7 @@ jobs:
           PY
 
           shared_publish=false
+          if [ -n "$LATE_STAGE_RUN_ID" ]; then shared_publish=true; fi
           while IFS=$'\t' read -r source workflow approval; do
             [ -n "$workflow" ] || continue
 
@@ -514,12 +568,14 @@ jobs:
               echo "::warning::Google Indexing API could not be dispatched; published jobs remain live and evening safety net remains available."
               echo "- Google Indexing API dispatch failed after deployment $deployment_run_id." >> "$GITHUB_STEP_SUMMARY"
             fi
+            if [ -z "$LATE_STAGE_RUN_ID" ]; then
             if gh workflow run send-private-cpc-job-alerts.yml --ref main -f "deployment_run_id=$deployment_run_id" -f mode=start_one_hour_window; then
               echo "Dispatched private one-hour alert window after verified Production deployment $deployment_run_id."
               echo "- Private alert window dispatched; delivery completes independently after the deadline." >> "$GITHUB_STEP_SUMMARY"
             else
               echo "::warning::Private alert window could not be dispatched; published jobs remain live."
               echo "- Private alert window dispatch failed after deployment $deployment_run_id." >> "$GITHUB_STEP_SUMMARY"
+            fi
             fi
             # Reporting is now downstream of verified deployment. Neither its
             # dispatch nor its completion can affect the live website.
@@ -531,6 +587,7 @@ jobs:
             else
               echo "::warning::Analytical reporting dispatch failed; site remains live."
             fi
+            if [ -z "$LATE_STAGE_RUN_ID" ]; then
             cpc_alert_started_epoch="$(date -u +%s)"
             if gh workflow run send-cpc-job-alerts.yml --ref main -f "report_date=$(TZ=Europe/London date +%Y-%m-%d)" -f "deployment_run_id=$deployment_run_id"; then
               if wait_for_dispatched_run "send-cpc-job-alerts.yml" "$cpc_alert_started_epoch"; then
@@ -542,6 +599,7 @@ jobs:
             else
               echo "::warning::CPC job-alert delivery workflow could not be dispatched; published jobs remain live."
               echo "- CPC job-alert delivery workflow could not be dispatched after deployment $deployment_run_id." >> "$GITHUB_STEP_SUMMARY"
+            fi
             fi
             report_started_epoch="$(date -u +%s)"
 
@@ -562,7 +620,7 @@ jobs:
           fi
 
       - name: Publish summary
-        if: ${{ always() && steps.mode.outputs.skip != 'true' }}
+        if: ${{ always() && steps.mode.outputs.skip != 'true' && steps.mode.outputs.late != 'true' }}
         run: |
           {
             echo "## Ontap Review Hub apply/publish"

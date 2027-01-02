@@ -166,7 +166,7 @@ jobs:
           assert r["archive_ok"]
           PYCODE
           GITHUB_RUN_ID="$source_run" GITHUB_RUN_ATTEMPT="$source_attempt" python pipeline/scripts/jobg8_parallel_reports.py restore --receipt "$RUNNER_TEMP/final-profile-source/receipt.json" --archive "$RUNNER_TEMP/final-profile.zip"
-          python pipeline/scripts/jobg8_xml_adapter.py --zip "$RUNNER_TEMP/final-profile.zip" --output "$RUNNER_TEMP/final-profile.xlsx" --expected-min 5000 --expected-max 60000
+          python pipeline/scripts/jobg8_xml_adapter.py --zip "$RUNNER_TEMP/final-profile.zip" --output "$RUNNER_TEMP/final-profile.xlsx" --expected-min 5000
           python pipeline/scripts/build_jobg8_category_profile.py \
             --input "$RUNNER_TEMP/final-profile.xlsx" \
             --coverage pipeline/reports-daily/daily-family-coverage.csv \

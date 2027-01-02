@@ -73,7 +73,7 @@ def compose_preview(baseline, selected, *, active_scopes, as_of, limit, source_h
     Same source ID may have multiple approved scope placements, not conflicting
     core payloads. Cap applies to unique new IDs; ordering deterministic.
     """
-    if not isinstance(limit, int) or isinstance(limit, bool) or limit < 0:
+    if limit != "FULL" and (not isinstance(limit, int) or isinstance(limit, bool) or limit < 0):
         raise ValueError("explicit nonnegative cap required")
     original = deepcopy(baseline)
     counts = Counter()
@@ -213,7 +213,7 @@ def compose_preview(baseline, selected, *, active_scopes, as_of, limit, source_h
             note(first, matched, "similarity", "review", reason, score)
             counts['similarity_review_held'] += 1
             continue
-        if len(accepted_ids) >= limit:
+        if limit != "FULL" and len(accepted_ids) >= limit:
             counts["over_trial_cap"] += 1
             continue
         accepted_ids.add(job_id)
