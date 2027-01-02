@@ -10362,13 +10362,13 @@
           "customer_service_contact_centre": 4
         },
         "Essex": {
-          "service_admin": 77,
+          "service_admin": 79,
           "support_worker": 18,
           "customer_sales": 14,
           "legal_assistant_paralegal": 30,
           "marketing": 9,
           "finance_accounts": 40,
-          "hr_recruitment": 4,
+          "hr_recruitment": 3,
           "customer_service_contact_centre": 5
         },
         "Gloucestershire": {
@@ -10866,7 +10866,7 @@
           "support_worker": 0,
           "customer_sales": 0,
           "legal_assistant_paralegal": 3,
-          "marketing": 3,
+          "marketing": 2,
           "finance_accounts": 2,
           "hr_recruitment": 0,
           "customer_service_contact_centre": 0
