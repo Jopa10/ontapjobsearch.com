@@ -1,7 +1,7 @@
 # VONNE ETL proof-of-concept review
 
-review_date: 2027-01-01
-review_fingerprint: 5306877df66db88228491c47c27d9a619855e1bcdea508ef3e1e8d24b87005b2
+review_date: 2027-01-02
+review_fingerprint: ed391fe6ce027425c466249e0aacc9c34d0b8457f18e302fc54df21046ad966f
 
 This implementation is review-only. It has no approved-JSON or publishing mode.
 
@@ -10,9 +10,9 @@ Edit only the `action:` line in editable blocks:
 - `action: exclude` rejects a POSS vacancy or removes an HC vacancy.
 - Actions are remembered while the same vacancy review facts remain unchanged; this review still does not publish anything.
 
-Run generated: 2027-01-01T15:16:35+00:00
+Run generated: 2027-01-02T13:59:00+00:00
 Listing input: https://www.vonne.org.uk/vonne-jobs
-JobG8 comparison rows: 1038
+JobG8 comparison rows: 1016
 Approved NEJobs comparison rows: 0
 
 ## Funnel
@@ -23,15 +23,15 @@ Approved NEJobs comparison rows: 0
 - Obvious hard passes not detail-fetched: 13
 - Tees Valley explicitly excluded: 0
 - Outside or unmapped geography excluded: 2
-- Generic/derived geography rows requiring review: 2
+- Generic/derived geography rows requiring review: 1
 - Retained target candidates: 13
 
 ## Outcomes
 - HC: 1
-- POSS: 4
-- HARD_PASS: 8
+- POSS: 3
+- HARD_PASS: 9
 - Final selected after remembered/manual actions: 1
-- Final POSS awaiting decision: 4
+- Final POSS awaiting decision: 3
 - Manually excluded: 0
 ## Detail diagnostics
 - No unresolved detail-page failures.
@@ -68,19 +68,6 @@ source_url: https://www.vonne.org.uk/vonne-jobs-details?cid=173879
 ---
 ---
 action:
-POSS | North East - County Durham & Darlington/Hartlepool | Flexible | £ Per Annum | Macmillan Welfare Benefits Adviser
-employer: Citizens Advice Darlington Redcar and Cleveland
-closing_date: 15 January 2027
-geography: DERIVED_REVIEW — employer-derived geography: area found in address: darlington
-reason: North East geography is generic or derived and requires review
-source: VONNE
-tracking_key: vonne-173857
-vacancy_fingerprint: 15954a7505bc78144a84e78d3f2212f3818b37ced3c6e4ae0ec79ffc3c418ec8
-source_job_id: 173857
-source_url: https://www.vonne.org.uk/vonne-jobs-details?cid=173857
----
----
-action:
 POSS | North East - Tyneside, Wearside & Northumberland | Hybrid | £34,434 Pro Rata | ISVA (Independent Sexual Violence Advisor)
 employer: Rape Crisis Tyneside and Northumberland
 closing_date: 22 January 2027
@@ -114,6 +101,7 @@ source_url: https://www.vonne.org.uk/vonne-jobs-details?cid=173876
 - [Delivery / Collections Driver (Part Time)](https://www.vonne.org.uk/vonne-jobs-details?cid=173874) — out-of-scope VONNE occupation.
 - [eBay Sales Assistant (Part Time)](https://www.vonne.org.uk/vonne-jobs-details?cid=173872) — insufficient service-admin evidence.
 - [English Functional Skills Tutor (Maternity Cover)](https://www.vonne.org.uk/vonne-jobs-details?cid=173859) — insufficient service-admin evidence.
+- [Governance and Executive Assistant to the Chief Operating Officer](https://www.vonne.org.uk/vonne-jobs-details?cid=173886) — insufficient service-admin evidence.
 - [Independent Advocate](https://www.vonne.org.uk/vonne-jobs-details?cid=173863) — insufficient service-admin evidence.
 - [Maths Functional Skills Tutor (Maternity Cover)](https://www.vonne.org.uk/vonne-jobs-details?cid=173858) — insufficient service-admin evidence.
 - [Outreach Worker (Part Time)](https://www.vonne.org.uk/vonne-jobs-details?cid=173881) — out-of-scope VONNE occupation.
