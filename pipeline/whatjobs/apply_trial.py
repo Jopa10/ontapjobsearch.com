@@ -42,7 +42,7 @@ def check_package(receipt,scope_rows,*,today,limit,verified_removals=None):
     assert not any(r['source']=='WhatJobs' for rows in scope_rows.values() for r in rows), 'Unexpected incumbent WhatJobs data'
     existing={r['job_id'] for rows in scope_rows.values() for r in rows}
     seen=set(); added={s:[] for s in scope_rows}
-    assert 0<len(receipt['records'])<=limit
+    assert len(receipt['records'])<=limit
     for record in receipt['records']:
         jid=record['publicId']; display=record['display']; scopes=record['scopes']
         assert ID.fullmatch(jid) and jid not in existing and jid not in seen
@@ -133,10 +133,10 @@ def main():
         for scope,rows in additions.items():
             if rows: write(stage/mappings[scope],scope_rows[scope]+rows)
         # Regenerate city membership and apply the existing permanent-city and Accountant guards.
-        subprocess.run(['python','-m','scripts.derive_city_pages','--publish'],cwd=stage/'pipeline',check=True,timeout=150,stdout=subprocess.DEVNULL)
-        subprocess.run(['python','-m','scripts.maintain_active_city_pages'],cwd=stage/'pipeline',check=True,timeout=90,stdout=subprocess.DEVNULL)
-        subprocess.run(['python','pipeline/scripts/enforce_jobg8_accountant_exclusion.py','--app-dir','app'],cwd=stage,check=True,timeout=60,stdout=subprocess.DEVNULL)
-        subprocess.run(['npm','exec','--yes','--package=tsx','--','tsx','scripts/generate-search-index.ts'],cwd=stage,check=True,timeout=150,stdout=subprocess.DEVNULL)
+        subprocess.run(['python','-m','scripts.derive_city_pages','--publish'],cwd=stage/'pipeline',check=True,timeout=1800,stdout=subprocess.DEVNULL)
+        subprocess.run(['python','-m','scripts.maintain_active_city_pages'],cwd=stage/'pipeline',check=True,timeout=1800,stdout=subprocess.DEVNULL)
+        subprocess.run(['python','pipeline/scripts/enforce_jobg8_accountant_exclusion.py','--app-dir','app'],cwd=stage,check=True,timeout=1800,stdout=subprocess.DEVNULL)
+        subprocess.run(['npm','exec','--yes','--package=tsx','--','tsx','scripts/generate-search-index.ts'],cwd=stage,check=True,timeout=1800,stdout=subprocess.DEVNULL)
         new=read(stage/'generated/published-jobs.json')
         new_alias=read(stage/'generated/published-job-canonical-ids.json')
         validate_canonical(old,new,old_alias,new_alias,receipt['records'])

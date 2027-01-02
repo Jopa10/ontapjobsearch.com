@@ -78,3 +78,24 @@ def test_trial_commercial_exclusions():
         assert trial_advertiser_excluded(name),name
     for name in ('GL Recruitment','Other advertiser','Example Ltd','WhatJobs','WhatJobs Direct Recruitment'):
         assert not trial_advertiser_excluded(name),name
+
+
+def test_one_bad_vacancy_withholds_every_placement_but_keeps_valid_inventory():
+    good = supplier("good", "Brighton", DESCRIPTION, "Different employer")
+    bad = supplier("bad", "Portsmouth", DESCRIPTION, "Different employer")
+    bad["company"] = ""
+    rows, counts = compose_preview([], [good, bad], active_scopes={("Test", "Finance")},
+        as_of=date(2026,12,16), limit=250, source_healthy=True)
+    assert len(rows) == 1
+    assert rows[0]["provider_id"] == "good"
+    assert counts["invalid_or_unapproved"] == 1
+    assert not counts.get("source_isolated")
+
+
+def test_systemic_invalid_rows_still_isolate_supplier():
+    bad = supplier("bad", "Portsmouth", DESCRIPTION, "")
+    rows, counts = compose_preview([], [bad, {**bad, "provider_id": "bad2"}],
+        active_scopes={("Test", "Finance")}, as_of=date(2026,12,16),
+        limit=250, source_healthy=True)
+    assert rows == []
+    assert counts["source_isolated"] == 1

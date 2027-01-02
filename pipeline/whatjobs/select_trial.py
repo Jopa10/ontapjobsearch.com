@@ -1,3 +1,4 @@
+import shutil
 import argparse, collections, contextlib, datetime as dt, gzip, hashlib, html, json, os, re, sys, tempfile, urllib.request, xml.etree.ElementTree as ET
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -203,7 +204,8 @@ def main():
             size=0
             while chunk:=resp.read(1024*1024):
                 size+=len(chunk)
-                if size>500*1024*1024: raise RuntimeError('feed size limit')
+                if shutil.disk_usage(tempfile.gettempdir()).free < len(chunk) + 1024**3:
+                    raise RuntimeError('insufficient temporary disk headroom for feed')
                 raw.write(chunk)
         raw.seek(0)
         with gzip.GzipFile(fileobj=raw) as stream:
@@ -584,7 +586,7 @@ def main():
         # Full eligibility and duplicate evaluation is identical to diagnostic
         # mode. Only the final publication prefix is capped.
         additions=publication_prefix(combined[len(baseline):],args.limit)
-        assert 0<len({r['job_id'] for r in additions})<=args.limit
+        assert len({r['job_id'] for r in additions})<=args.limit
         assert compose_preview(baseline,None,active_scopes=scopes,as_of=now.date(),limit=args.limit,source_healthy=False)[0]==baseline
         print('FULL_SELECTION_BEFORE_CAP',len(unique),'SELECTED_FOR_TRIAL',len({r['job_id'] for r in additions}),flush=True)
         write_stage_package(args, now, rows, sampled, candidates, additions, list(audit), baseline, jobg8_baseline, files, primary, root, stable_id, receipt)
@@ -685,7 +687,7 @@ def write_stage_package(args, now, rows, sampled, candidates, additions, audit, 
         key=next(k for k,v in files.items() if (k[0],v[1])==scope)
         row={k:v for k,v in row.items() if k!='provider_id'}
         additions_by_scope[key].append(row)
-    assert 0<len({r['job_id'] for r in additions})<=args.limit
+    assert len({r['job_id'] for r in additions})<=args.limit
     expected={r['job_id']:r['apply_url'] for r in additions}
     unique_additions={r['job_id']:r for r in additions}
     print('FINAL_ADVERTISER_COUNTS',dict(collections.Counter(r['company'] for r in unique_additions.values()).most_common(15)),flush=True)

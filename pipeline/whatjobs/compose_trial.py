@@ -17,7 +17,7 @@ from scripts.report_jobg8_potential_duplicates import _normalise_words, _normali
 from scripts.shared_selection_policy import LISTING_MAX_AGE_DAYS
 
 SOURCE = "WhatJobs"
-MAX_BAD_ROWS = 15
+MAX_BAD_ROW_PERCENT = 1
 
 
 def stable_id(provider_id):
@@ -83,25 +83,37 @@ def compose_preview(baseline, selected, *, active_scopes, as_of, limit, source_h
         if not isinstance(audit, list) or audit:
             raise ValueError('audit must be an empty list')
     by_id = defaultdict(list)
+    invalid_ids = set()
+    unidentified_bad = 0
     for row in selected:
         try:
             validate(row, active_scopes, as_of)
         except (ValueError, TypeError, AttributeError):
             counts["invalid_or_unapproved"] += 1
+            if isinstance(row, dict) and isinstance(row.get("provider_id"), str) and row["provider_id"].strip():
+                invalid_ids.add(stable_id(row["provider_id"]))
+            else:
+                unidentified_bad += 1
             continue
         by_id[stable_id(row["provider_id"])].append(row)
     eligible = {}
     for job_id, group in by_id.items():
+        if job_id in invalid_ids:
+            counts["invalid_or_unapproved"] += len(group)
+            continue
         # Every substantive field must agree across legitimate scope placements.
         core = lambda r: {k: v for k, v in r.items() if k not in ("region", "category")}
         if any(core(r) != core(group[0]) for r in group):
             counts["conflicting_source_id"] += len(group)
+            invalid_ids.add(job_id)
             continue
         unique = {}
         for row in group:
             unique[(row["region"], row["category"])] = row
         eligible[job_id] = list(unique.values())
-    if counts["invalid_or_unapproved"] + counts["conflicting_source_id"] > MAX_BAD_ROWS:
+    bad_identities = len(invalid_ids) + unidentified_bad
+    total_identities = len(set(by_id) | invalid_ids) + unidentified_bad
+    if bad_identities > 1 and bad_identities * 100 > total_identities * MAX_BAD_ROW_PERCENT:
         counts.update({"source_isolated": 1, "accepted_unique": 0})
         return original, dict(counts)
     occupied_ids = {r["job_id"] for r in original}

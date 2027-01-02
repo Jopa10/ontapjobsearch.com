@@ -53,6 +53,36 @@ class QuarantineTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 verify(audit,[outputs])
 
+    def test_final_output_isolates_identity_across_scopes(self):
+        from unittest.mock import patch
+        bad = {"job_id": "bad", "company": "Broken �"}
+        good = {"job_id": "good", "company": "Clean"}
+        duplicate = {"job_id": "bad", "company": "Clean"}
+        reports = [{"job_id": x, "decision": "INCLUDED"} for x in ("bad", "good")]
+        with patch.object(q.core, "clean_for_json", side_effect=lambda item: item):
+            result = q.core.quarantine_output_encoding(
+                {"a": [bad, good], "b": [duplicate, good]}, reports, 5000)
+            self.assertEqual(result, {"a": [good], "b": [good]})
+            self.assertEqual(reports[0]["decision"], "DROPPED")
+            self.assertEqual(reports[1]["decision"], "INCLUDED")
+            with self.assertRaisesRegex(ValueError, "Systemic"):
+                q.core.quarantine_output_encoding(
+                    {"a": [bad, {**bad, "job_id": "bad2"}]}, [], 100)
+
+    def test_more_than_100_bad_ids_below_one_percent(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            source = root / "jobg8.xlsx"
+            book = Workbook()
+            fields = ["job_id", *q.FIELDS]
+            book.active.append([q.core.COL[f] for f in fields])
+            for i in range(10200):
+                row = {"job_id": str(i), "title": "Office Administrator",
+                       "advertiser_name": "Broken �" if i < 101 else "Good"}
+                book.active.append([row.get(f, "") for f in fields])
+            book.save(source)
+            self.assertEqual(q.quarantine(source, root/"raw.xlsx", root/"audit.csv"), 101)
+
     def test_valid_and_repairable_text_not_quarantined(self):
         self.assertEqual(q.affected_fields({q.core.COL["advertiser_name"]:"Café 🏢 â€‹"}),[])
         self.assertEqual(q.affected_fields({q.core.COL["advertiser_name"]:"Company â€"}),["advertiser_name"])

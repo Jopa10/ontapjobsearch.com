@@ -73,7 +73,7 @@ def test_master_is_single_editable_surface_with_source_status(tmp_path: Path) ->
     assert "| Stale Source | STALE |" in text
     assert "| NHS Jobs | FUTURE |" in text
     assert "must not be treated as zero inventory" in text
-    assert "Up to 15 unresolved/bad action rows per source" in text
+    assert "Unresolved/bad action rows are fail-closed at job level" in text
 
 
 def test_master_ready_banner_ignores_future_sources(tmp_path: Path) -> None:
@@ -172,7 +172,7 @@ def test_up_to_15_blank_actions_are_quarantined_and_source_continues(
     assert plan["publish"][0]["source"] == "test"
 
 
-def test_more_than_15_blank_actions_isolates_source_not_whole_run(
+def test_more_than_15_blank_actions_quarantine_only_affected_jobs(
     tmp_path: Path,
     monkeypatch: pytest.MonkeyPatch,
 ) -> None:
@@ -194,10 +194,11 @@ def test_more_than_15_blank_actions_isolates_source_not_whole_run(
         require_complete=True,
     )
 
-    assert plan["quarantined"] == 0
-    assert plan["isolated_sources"] == ["test"]
-    assert plan["publish"] == []
-    assert routed == []
+    assert plan["quarantined"] == 16
+    assert plan["isolated_sources"] == []
+    assert plan["publish"][0]["source"] == "test"
+    assert len(routed) == 16
+    assert all(d.action == "exclude" for d in routed)
 
 
 def test_automatic_withhold_keeps_large_blank_queue_publishable(
