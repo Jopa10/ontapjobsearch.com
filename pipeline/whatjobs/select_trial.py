@@ -18,6 +18,18 @@ def period(s):
     s=s.strip().casefold()
     groups={'annual':{'annual','annually','annum','year','yearly','per year','per annum','pa','p.a.'},'hourly':{'hourly','hour','hr','per hour','per hr','ph','p/h','an hour'},'daily':{'daily','day','per day','pd','p/d'},'weekly':{'weekly','week','per week'},'monthly':{'monthly','month','per month'}}
     return next((k for k,v in groups.items() if s in v),'')
+def whatjobs_salary_fields(lo,hi):
+    """Decode XML/HTML salary text and canonicalise explicit slash pay periods.
+
+    The shared parser still validates complete amounts/ranges and permitted
+    suffixes; unknown wording, mixed rates and conflicting values remain held.
+    Preserve original fields separately in the daily decision report.
+    """
+    def canonical(raw):
+        value=html.unescape(raw)
+        return re.sub(r'(?<=\d)\s*/\s*(annum|year|hour|hr|day|week|month)\b',
+                      lambda m:' per '+m.group(1).casefold(),value,flags=re.I)
+    return explicit_salary_fields(canonical(lo),canonical(hi))
 def normalize_salary_field(raw):
     # Canonicalize only unambiguous GBP formatting and explicit missing-value sentinels.
     # Do not convert foreign currencies, OTE, ranges, or unknown pay text.
@@ -33,11 +45,11 @@ def amount(s):
     return v if v>0 else None
 # Diagnostic inference only; existing Ontap thresholds remain authoritative.
 PAY_AMOUNT=r'(?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?'
-PAY_PERIOD=r'(?:(?:per|an?|each)\s+(?:annum|year|hour|hr|day|week|month)|annually|yearly|hourly|daily|weekly|monthly|p\.?\s*a\.?|p\s*/?\s*[hdwm])'
+PAY_PERIOD=r'(?:(?:per|an?|each)\s+(?:annum|year|hour|hr|day|week|month)|/\s*(?:annum|year|hour|hr|day|week|month)|annually|yearly|hourly|daily|weekly|monthly|p\.?\s*a\.?|p\s*/?\s*[hdwm])'
 PAY=re.compile(r'(?:£\s*|GBP\s*)(?P<a>'+PAY_AMOUNT+r')\s*(?P<ak>[kK])?(?:\s*(?:-|–|—|to)\s*(?:£\s*|GBP\s*)?(?P<b>'+PAY_AMOUNT+r')\s*(?P<bk>[kK])?)?\s*(?P<p>'+PAY_PERIOD+r')\b',re.I)
 def canonical_period(s):
     s=re.sub(r'\s+',' ',s.strip().casefold())
-    s=re.sub(r'^(?:per|an?|each)\s+','',s)
+    s=re.sub(r'^(?:(?:per|an?|each)\s+|/\s*)','',s)
     return {'p.a.':'annual','p.a':'annual','pa':'annual','ph':'hourly','p/h':'hourly','pd':'daily','p/d':'daily','pw':'weekly','p/w':'weekly','pm':'monthly','p/m':'monthly'}.get(s) or period(s)
 def salary_basis(lo,hi,explicit,description,*,verify_description_amount=False):
     lo,hi=normalize_salary_field(lo),normalize_salary_field(hi)
@@ -236,7 +248,7 @@ def main():
                         lo=next(iter(leaves('salaryfrom')),''); hi=next(iter(leaves('salaryto')),'')
                         raw_lo,raw_hi=lo,hi
                         raw_pay_by_id[jid]=(raw_lo,raw_hi)
-                        lo,hi,field_period=explicit_salary_fields(lo,hi)
+                        lo,hi,field_period=whatjobs_salary_fields(lo,hi)
                         salary_is_ceiling=bool(field_period and not lo and hi)
                         lo,hi=normalize_salary_field(lo),normalize_salary_field(hi)
                         if (lo,hi)!=(raw_lo,raw_hi): stats['salary_fields_normalized']+=1
