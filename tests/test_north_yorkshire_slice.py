@@ -39,7 +39,7 @@ class NorthYorkshireSliceTests(unittest.TestCase):
         route = "north-yorkshire/service-administrator-jobs"
         for surface in (
             ROOT / "app" / "browse-jobs" / "page.tsx",
-            ROOT / "app" / "sitemap.ts",
+            ROOT / "lib" / "sitemap-inventory.ts",
         ):
             with self.subTest(surface=surface):
                 self.assertIn(route, surface.read_text(encoding="utf-8"))

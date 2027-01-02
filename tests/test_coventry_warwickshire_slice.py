@@ -50,7 +50,7 @@ class CoventryWarwickshireSliceTests(unittest.TestCase):
 
         for surface in (
             ROOT / "app" / "browse-jobs" / "page.tsx",
-            ROOT / "app" / "sitemap.ts",
+            ROOT / "lib" / "sitemap-inventory.ts",
         ):
             self.assertIn(ROUTE, surface.read_text(encoding="utf-8"))
 
