@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 6
-- automatic review: 21
+- automatic review: 23
 - automatic exclude: 0
 - effective include: 6
-- effective review: 21
+- effective review: 23
 - effective exclude: 0
 
 ## INCLUDE (6)
@@ -96,7 +96,7 @@ job_id: jobg8-23643_225950027
 reason: Exact approved Stockport workplace.
 ---
 
-## REVIEW (21)
+## REVIEW (23)
 
 ---
 action: 
@@ -210,18 +210,6 @@ reason: No approved Stockport employment-market rule matched the stated location
 action: 
 decision: review
 automatic_decision: review
-title: HR Administrator
-company: The Laurus Trust
-location: Cheadle
-source: Teaching Vacancies
-job_id: teaching-vacancies-hr-administrator-the-laurus-trust-cheadle-not-recorded
-reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Medical Receptionist
 company: Shay Lane Medical Centre
 location: Altrincham, WA15 8NZ
@@ -318,6 +306,18 @@ reason: No approved Stockport employment-market rule matched the stated location
 action: 
 decision: review
 automatic_decision: review
+title: Sales Ledger Administrator
+company: Forge Talent
+location: old trafford
+source: WhatJobs
+job_id: whatjobs-ee2dc18507f32c2b6a29283b02985f20810ca7e94c4ac6a93d1d3b3e9b094a69
+reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Scheduling Coordinator
 company: Halecroft Recruitment - Agency - Permanent
 location: Altrincham
@@ -342,11 +342,35 @@ reason: No approved Stockport employment-market rule matched the stated location
 action: 
 decision: review
 automatic_decision: review
+title: Senior Paid Social Executive
+company: Prospa
+location: trafford park
+source: WhatJobs
+job_id: whatjobs-f33e34d23990989a6e72b3caa132d880dbce1fb8bd30465f77cf281eda7b6780
+reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Trust Finance Administrator
 company: The Laurus Trust
 location: Cheadle
 source: Teaching Vacancies
 job_id: teaching-vacancies-trust-finance-administrator-the-laurus-trust
+reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Welding Coordinator
+company: Hyde Group Ltd
+location: dukinfield
+source: WhatJobs
+job_id: whatjobs-5f23c58f84e36744c5af1e1a1ef4e78d9c7b159505d55083154015642bc1ba75
 reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
 ---
 

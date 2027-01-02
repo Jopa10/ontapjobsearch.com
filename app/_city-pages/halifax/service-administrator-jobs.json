@@ -150,34 +150,6 @@
     "posted_date_basis": "ontap_first_published"
   },
   {
-    "job_id": "teaching-vacancies-receptionist-the-halifax-academy",
-    "title": "Receptionist",
-    "company": "The Halifax Academy",
-    "location": "Halifax",
-    "region": "Yorkshire - West",
-    "country": "UK",
-    "category": "Admin/Service – Office Support",
-    "employment_type": "['full time']",
-    "salary_min": "",
-    "salary_max": "",
-    "salary_text": "£23,479.00 - £23,852.00 Annually (FTE)",
-    "work_pattern": "",
-    "posted_date": "2026-12-18",
-    "closing_date": "2027-01-05",
-    "closing_datetime": "2027-01-05T12:00:00+00:00",
-    "summary": "Receptionist with The Halifax Academy in Halifax. ['full time']; £23,479.00 - £23,852.00 Annually (FTE).",
-    "description": "The Halifax Academy is recruiting for this vacancy in Halifax.\n\nThe advertised position is Receptionist.\n\nThe source lists the employment type as ['full time'].\n\nThe advertised salary or pay scale is £23,479.00 - £23,852.00 Annually (FTE).\n\nThe stated application deadline is 2027-01-05T12:00:00+00:00.\n\nUse the original Teaching Vacancies advert to check the complete duties, person specification and application requirements.",
-    "apply_url": "https://teaching-vacancies.service.gov.uk/jobs/receptionist-the-halifax-academy?utm_source=ontap&utm_medium=referral&utm_campaign=teaching_vacancies_external",
-    "source": "Teaching Vacancies",
-    "working_arrangement": "onsite_or_not_stated",
-    "working_arrangement_text": "",
-    "working_arrangement_evidence": "",
-    "advertiser_name": "The Halifax Academy",
-    "advertiser_type": "",
-    "salary_period": "",
-    "posted_date_basis": "source"
-  },
-  {
     "job_id": "teaching-vacancies-school-administrator-west-vale-academy",
     "title": "School Administrator",
     "company": "West Vale Academy",
@@ -200,9 +172,6 @@
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
     "working_arrangement_evidence": "",
-    "advertiser_name": "West Vale Academy",
-    "advertiser_type": "",
-    "salary_period": "",
     "posted_date_basis": "source"
   }
 ]

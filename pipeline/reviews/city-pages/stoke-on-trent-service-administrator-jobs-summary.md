@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 5
-- automatic review: 64
+- automatic review: 66
 - automatic exclude: 0
 - effective include: 5
-- effective review: 64
+- effective review: 66
 - effective exclude: 0
 
 ## INCLUDE (5)
@@ -84,7 +84,7 @@ job_id: nhs-5805870
 reason: Exact approved Stoke-on-trent workplace.
 ---
 
-## REVIEW (64)
+## REVIEW (66)
 
 ---
 action: 
@@ -475,6 +475,18 @@ action:
 decision: review
 automatic_decision: review
 title: Digital Marketing Executive
+company: Coburg Banks Limited
+location: stoke on trent
+source: WhatJobs
+job_id: whatjobs-a51d27f60b57caf5bfc9f6674c46232823f1ef2771b0bdc86834b8c7c6f7cbfd
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Digital Marketing Executive
 company: Coburg Banks Limited - Agency - Permanent
 location: Staffordshire
 source: JobG8
@@ -635,6 +647,18 @@ company: Jonathan Lee Recruitment Ltd - Agency - Contract
 location: Staffordshire
 source: JobG8
 job_id: jobg8-23643_225915947
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Payroll & Finance Administrator
+company: INSTARMAC GROUP
+location: kingsbury
+source: WhatJobs
+job_id: whatjobs-8d8ab8ce9ff0f16a23e820d161a3199ccc688803f29389a1db8a9d306e5eb2e7
 reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
 ---
 

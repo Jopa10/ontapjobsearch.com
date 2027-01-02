@@ -4,7 +4,7 @@
 - Live route: `/edinburgh/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 16
+- Effective included jobs: 17
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 16
-- automatic review: 2
+- automatic include: 17
+- automatic review: 4
 - automatic exclude: 0
-- effective include: 16
-- effective review: 2
+- effective include: 17
+- effective review: 4
 - effective exclude: 0
 
-## INCLUDE (16)
+## INCLUDE (17)
 
 ---
 action: 
@@ -105,6 +105,18 @@ company: Contract Scotland - Agency - Permanent
 location: Edinburgh
 source: JobG8
 job_id: jobg8-23643_225901036
+reason: Approved conservative Edinburgh launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Finance Manager
+company: Dynamic Earth
+location: edinburgh
+source: WhatJobs
+job_id: whatjobs-c82bf5d67a6431e5efe2c1e4e97ab7ec7d3d8da6019e700c07f2608e7a2308c8
 reason: Approved conservative Edinburgh launch catchment.
 ---
 
@@ -216,7 +228,7 @@ job_id: jobg8-23643_225917619
 reason: Approved conservative Edinburgh launch catchment.
 ---
 
-## REVIEW (2)
+## REVIEW (4)
 
 ---
 action: 
@@ -234,11 +246,35 @@ reason: No approved Edinburgh catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
+title: Facilities Coordinator
+company: Apleona
+location: tranent
+source: WhatJobs
+job_id: whatjobs-bbcb11a715191eb15ceb49eae6287c499ed922e3be9b24101247c246a62691cf
+reason: No approved Edinburgh catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: paralegal
 company: Kingsgate Recruitment Ltd - Agency - Permanent
 location: Midlothian
 source: JobG8
 job_id: jobg8-2717603
+reason: No approved Edinburgh catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Paralegal
+company: TC Young LLP
+location: livingston
+source: WhatJobs
+job_id: whatjobs-187fd8e798ba169ef49dc98493cb35e63842df0f4bb3d94e3265abe4d4956ec2
 reason: No approved Edinburgh catchment rule matched; local review required.
 ---
 

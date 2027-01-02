@@ -4,7 +4,7 @@
 - Live route: `/manchester/finance-accounts-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 20
+- Effective included jobs: 22
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 20
+- automatic include: 22
 - automatic review: 0
 - automatic exclude: 21
-- effective include: 20
+- effective include: 22
 - effective review: 0
 - effective exclude: 21
 
-## INCLUDE (20)
+## INCLUDE (22)
 
 ---
 action: 
@@ -160,6 +160,18 @@ reason: Exact approved Manchester workplace.
 action: 
 decision: include
 automatic_decision: include
+title: Finance Manager
+company: Headline Events
+location: manchester
+source: WhatJobs
+job_id: whatjobs-64c9603f77c84e7da0a329fda458ea61485b7909daa4ce8b7a62099a8864320a
+reason: Exact approved Manchester workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: National Account Administrator
 company: Box Recruitment Group - Agency - Permanent
 location: Manchester
@@ -261,6 +273,18 @@ company: Aspire Recruitment - Agency - Permanent
 location: Manchester
 source: JobG8
 job_id: jobg8-23643_225903649
+reason: Exact approved Manchester workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Solution Architect - HR & Payroll
+company: Hackajob Ltd
+location: manchester
+source: WhatJobs
+job_id: whatjobs-4a0f16771d078b9b0c21d3e65479c70bb11c5936fa97429e57db30acf9e040fe
 reason: Exact approved Manchester workplace.
 ---
 

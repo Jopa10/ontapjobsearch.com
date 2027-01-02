@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 16
-- automatic review: 9
+- automatic review: 10
 - automatic exclude: 0
 - effective include: 16
-- effective review: 9
+- effective review: 10
 - effective exclude: 0
 
 ## INCLUDE (16)
@@ -216,7 +216,7 @@ job_id: jobg8-23643_225918281
 reason: Approved conservative Hull launch catchment.
 ---
 
-## REVIEW (9)
+## REVIEW (10)
 
 ---
 action: 
@@ -324,6 +324,18 @@ location: North Humberside
 source: JobG8
 job_id: jobg8-23643_225967927
 reason: No approved Hull catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Planning Administrator
+company: Staffline Operations
+location: east yorkshire
+source: WhatJobs
+job_id: whatjobs-7c7658f983c81ddcf63cfdae04a8fa29f472a4d318b64e8d04c938b354d2fecc
+reason: Broad regional location; review before Hull inclusion.
 ---
 
 ## EXCLUDE (0)

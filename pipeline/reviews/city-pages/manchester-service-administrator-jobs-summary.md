@@ -4,7 +4,7 @@
 - Live route: `/manchester/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 114
+- Effective included jobs: 137
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 114
-- automatic review: 25
+- automatic include: 137
+- automatic review: 26
 - automatic exclude: 0
-- effective include: 114
-- effective review: 25
+- effective include: 137
+- effective review: 26
 - effective exclude: 0
 
-## INCLUDE (114)
+## INCLUDE (137)
 
 ---
 action: 
@@ -484,6 +484,18 @@ reason: Approved conservative Manchester launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: CRM & Lifecycle Executive
+company: Intentive
+location: manchester
+source: WhatJobs
+job_id: whatjobs-c14b8bc1afdd911b001f18c5fdd5393eb4902d9671975698ca61b0354b4767ce
+reason: Approved conservative Manchester launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Customer Service Advisor
 company: E&M Talent Partners Ltd - Agency - Permanent
 location: Manchester
@@ -604,11 +616,47 @@ reason: Approved conservative Manchester launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: DTC / Ecommerce Manager
+company: Spectrum Brands  Limited
+location: manchester
+source: WhatJobs
+job_id: whatjobs-f3fd6541d85749f85b99e4f8a0be8ab1ac1e674a6068baa4e363805acfc4a1da
+reason: Approved conservative Manchester launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: E-Commerce Executive
 company: Michael Page - Agency - Permanent
 location: Manchester
 source: JobG8
 job_id: jobg8-23643_225937795
+reason: Approved conservative Manchester launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Ecommerce Executive
+company: Fashion Career Consultancy
+location: manchester
+source: WhatJobs
+job_id: whatjobs-a334db1294d72cb71f76c0162fbd05636b68c4734c504258c945b8c9a9a1cd28
+reason: Approved conservative Manchester launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Ecommerce Executive
+company: Online Home Shop
+location: manchester
+source: WhatJobs
+job_id: whatjobs-44433133d82296c024a46f0eabb4c2aae8b4c384f3425eff5dcd674099ef4a3d
 reason: Approved conservative Manchester launch catchment.
 ---
 
@@ -705,6 +753,18 @@ company: The Portfolio Group - Agency - Permanent
 location: Manchester
 source: JobG8
 job_id: jobg8-2735107
+reason: Approved conservative Manchester launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Finance Manager
+company: Headline Events
+location: manchester
+source: WhatJobs
+job_id: whatjobs-64c9603f77c84e7da0a329fda458ea61485b7909daa4ce8b7a62099a8864320a
 reason: Approved conservative Manchester launch catchment.
 ---
 
@@ -928,11 +988,47 @@ reason: Approved conservative Manchester launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Operations Coordinator
+company: Johnson Controls
+location: manchester
+source: WhatJobs
+job_id: whatjobs-930a4546cf2352ccb7679e205bebc7253d7e39be8f5336653fb80c27b34f2b8e
+reason: Approved conservative Manchester launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Paid Media Lead
 company: Zachary Daniels - Agency - Permanent
 location: Manchester
 source: JobG8
 job_id: jobg8-2694250
+reason: Approved conservative Manchester launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Paid Media Manager
+company: P Louise
+location: manchester
+source: WhatJobs
+job_id: whatjobs-a90dbdc06cc72d2fb21ae7d0abd919e48b6a7221ae1f49e651bb0a142490c16b
+reason: Approved conservative Manchester launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Paid Social Account Manager
+company: Social Fitness
+location: manchester
+source: WhatJobs
+job_id: whatjobs-d56693ee722c479e5ded6f15b5577a28f11bf5b8a0fe9e2c207c6b1eae289db7
 reason: Approved conservative Manchester launch catchment.
 ---
 
@@ -957,6 +1053,30 @@ company: qed legal - Agency - Permanent
 location: Manchester
 source: JobG8
 job_id: jobg8-2716809
+reason: Approved conservative Manchester launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Paralegal - Corporate & Commercial
+company: Blackmont Legal
+location: manchester
+source: WhatJobs
+job_id: whatjobs-06abea49837a81ae2011a3482c4980c388275be2d359f7e8ae29785e4f7886cb
+reason: Approved conservative Manchester launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Paralegal - Product Liability
+company: KP Law
+location: manchester
+source: WhatJobs
+job_id: whatjobs-6299f18dfa7d2cec1849ec2a1659af5cd6cca14c620876721c80a3248826ae16
 reason: Approved conservative Manchester launch catchment.
 ---
 
@@ -1041,6 +1161,18 @@ company: Building Design Partnership - Agency - Contract
 location: Manchester
 source: JobG8
 job_id: jobg8-23643_225905891
+reason: Approved conservative Manchester launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Plant Administrator
+company: Network Plus
+location: manchester
+source: WhatJobs
+job_id: whatjobs-23578f20fa385a14431274474abc4530dcb1039c5f7b5e4117b1182d8761c143
 reason: Approved conservative Manchester launch catchment.
 ---
 
@@ -1180,6 +1312,30 @@ reason: Approved conservative Manchester launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Resource Planner
+company: Johnson Controls - Company - Permanent
+location: Manchester
+source: JobG8
+job_id: jobg8-108401610
+reason: Approved conservative Manchester launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: RTA Litigation Paralegal
+company: William James Recruitment
+location: manchester
+source: WhatJobs
+job_id: whatjobs-3272fa2d69eb54515241cddb0a715ed368dcbda62f40b21204dd31826ebc9b32
+reason: Approved conservative Manchester launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Sales Administrator (FTC)
 company: Office Angels - Agency - Contract
 location: Manchester
@@ -1288,11 +1444,47 @@ reason: Approved conservative Manchester launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Senior CRM Executive
+company: J.Parker’s
+location: manchester
+source: WhatJobs
+job_id: whatjobs-031a6c1ead1b6227ebe759f6e5646da77c59c7e5845ab3c9e5c2a831600fc662
+reason: Approved conservative Manchester launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Senior Customer Service Advisor
 company: The Portfolio Group - Agency - Permanent
 location: Manchester
 source: JobG8
 job_id: jobg8-23643_225967621
+reason: Approved conservative Manchester launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Senior Marketing Manager
+company: COREcruitment Ltd
+location: manchester
+source: WhatJobs
+job_id: whatjobs-a825b2fc7cf7def703ba1ed0e7f735d15b63137f2686b32ebe08f24e079fa170
+reason: Approved conservative Manchester launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Senior Paid Media Marketing Manager
+company: LANDERS RECRUITMENT
+location: manchester
+source: WhatJobs
+job_id: whatjobs-64069824531126b8d0bab8f05e9d4738695d06caddda10d04f64e2055f8f1063
 reason: Approved conservative Manchester launch catchment.
 ---
 
@@ -1312,11 +1504,83 @@ reason: Approved conservative Manchester launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Senior Planner (brand)
+company: Havas Lynx
+location: manchester
+source: WhatJobs
+job_id: whatjobs-05e4733c20f33523cb0af893dad31830118f1587566baf8229d9b0d668f1d9fc
+reason: Approved conservative Manchester launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Senior PPC Specialist
+company: Forward Role
+location: manchester
+source: WhatJobs
+job_id: whatjobs-66eb011746314b616dad01519989e8b271aa694aef79d789f075bcdc736592de
+reason: Approved conservative Manchester launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Senior SEO Account Manager
+company: Searchability®
+location: manchester
+source: WhatJobs
+job_id: whatjobs-69c1ad00a0f68d20d4387a11039edeecc52a82fd10fe6a9df8f560156e739303
+reason: Approved conservative Manchester launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: SEO Manager
+company: Robert Walters
+location: manchester
+source: WhatJobs
+job_id: whatjobs-84824c058c0fde98df1ffa2860881b5daf91b4208672d9e5353cb7b4d3db0539
+reason: Approved conservative Manchester launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Service Coordinator
 company: Johnson Controls - Company - Permanent
 location: Manchester
 source: JobG8
 job_id: jobg8-108432211
+reason: Approved conservative Manchester launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Social and Content Executive
+company: PRENTA
+location: manchester
+source: WhatJobs
+job_id: whatjobs-0365ed03330e640399708dfb8e6d896a954d3ae1d3fe4df77eecca5e63ec70b3
+reason: Approved conservative Manchester launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Solution Architect - HR & Payroll
+company: Hackajob Ltd
+location: manchester
+source: WhatJobs
+job_id: whatjobs-4a0f16771d078b9b0c21d3e65479c70bb11c5936fa97429e57db30acf9e040fe
 reason: Approved conservative Manchester launch catchment.
 ---
 
@@ -1384,6 +1648,18 @@ reason: Approved conservative Manchester launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Utilities Administrator
+company: Network Plus
+location: manchester
+source: WhatJobs
+job_id: whatjobs-7dcbf9f736b19846beb44a3826422a95580a867cfc58d2f34d84c51a2d1c1216
+reason: Approved conservative Manchester launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Workplace Assistant
 company: HF - Agency - Permanent
 location: Manchester
@@ -1392,7 +1668,7 @@ job_id: jobg8-2701195
 reason: Approved conservative Manchester launch catchment.
 ---
 
-## REVIEW (25)
+## REVIEW (26)
 
 ---
 action: 
@@ -1631,6 +1907,18 @@ company: DCS Recruitment - Agency - Permanent
 location: Lancashire
 source: JobG8
 job_id: jobg8-2691995
+reason: No approved Manchester catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Performance Marketing Manager
+company: Crystal Ball Ltd
+location: stretford
+source: WhatJobs
+job_id: whatjobs-2b151899605773845e38cdfee03345d269793043746490793b515006553dd40b
 reason: No approved Manchester catchment rule matched; local review required.
 ---
 

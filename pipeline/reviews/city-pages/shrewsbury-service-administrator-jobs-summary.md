@@ -4,7 +4,7 @@
 - Live route: `/shrewsbury/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 8
+- Effective included jobs: 9
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,26 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 8
-- automatic review: 39
+- automatic include: 9
+- automatic review: 46
 - automatic exclude: 0
-- effective include: 8
-- effective review: 39
+- effective include: 9
+- effective review: 46
 - effective exclude: 0
 
-## INCLUDE (8)
+## INCLUDE (9)
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Accounts and Administration Manager
+company: Prince Personnel Limited
+location: shrewsbury
+source: WhatJobs
+job_id: whatjobs-16ba33b22198023aa9467c7d143a59b927d04cf64453957e8582ae73c571b242
+reason: Exact approved Shrewsbury workplace.
+---
 
 ---
 action: 
@@ -120,7 +132,7 @@ job_id: jobg8-23643_225967402
 reason: Exact approved Shrewsbury workplace.
 ---
 
-## REVIEW (39)
+## REVIEW (46)
 
 ---
 action: 
@@ -235,6 +247,18 @@ action:
 decision: review
 automatic_decision: review
 title: Administrator
+company: Prince Personnel Limited
+location: market drayton
+source: WhatJobs
+job_id: whatjobs-7eccb294487638609ce58bbc70e011706f7b0ea81cf8c93415ddecda304e8ffa
+reason: No exact Shrewsbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrator
 company: Prince Personnel Limited - Agency - Temporary
 location: Shropshire
 source: JobG8
@@ -263,6 +287,18 @@ company: Gleeson Recruitment Group - Agency - Permanent
 location: Shropshire
 source: JobG8
 job_id: jobg8-23643_225893515
+reason: No exact Shrewsbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Assistant Management Accountant
+company: Prince Personnel Limited
+location: telford
+source: WhatJobs
+job_id: whatjobs-123248e80595cf831bdfc8a4e90f61417dd02297b9206f069d568ca2310b5ff9
 reason: No exact Shrewsbury workplace matched; local geographic review is required.
 ---
 
@@ -319,6 +355,18 @@ action:
 decision: review
 automatic_decision: review
 title: Credit Controller
+company: Prince Personnel Limited
+location: telford
+source: WhatJobs
+job_id: whatjobs-561187b5bf98c5d5386c6469c7de9d9672d67413b8208f58dbebc06e1e4a8dab
+reason: No exact Shrewsbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Credit Controller
 company: Prince Personnel Limited - Agency - Temporary
 location: Shropshire
 source: JobG8
@@ -366,6 +414,18 @@ reason: No exact Shrewsbury workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
+title: Digital Marketing Specialist
+company: Kensa Creative Limited
+location: arleston
+source: WhatJobs
+job_id: whatjobs-3301f0e18f5c510b835de268b6b1cbc23447ad88a4278d1e5293e7b4304367b7
+reason: No exact Shrewsbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Facilities Coordinator
 company: Ansaldo Nuclear Limited - Agency - Permanent
 location: Shropshire
@@ -383,6 +443,18 @@ company: Executive Network Group - Agency - Permanent
 location: Telford
 source: JobG8
 job_id: jobg8-23643_225919751
+reason: No exact Shrewsbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: HR and Payroll Coordinator
+company: Instaloft Ltd
+location: telford
+source: WhatJobs
+job_id: whatjobs-d343cd6dabca462d9ba7e2fbd81195c23fc7bef52973b59bfb8bfb7f087769fe
 reason: No exact Shrewsbury workplace matched; local geographic review is required.
 ---
 
@@ -414,11 +486,35 @@ reason: No exact Shrewsbury workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
+title: Marketing Project Manager
+company: Kensa Creative Limited
+location: arleston
+source: WhatJobs
+job_id: whatjobs-6b06028defacaa7080c002f329bf2f839584f72b3b6f060d2066b335197a76c2
+reason: No exact Shrewsbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Neighbourhood Administrator
 company: Shropshire Community Health NHS Trust
 location: Ludlow, SY8 1QX
 source: NHS Jobs
 job_id: nhs-5794751
+reason: No exact Shrewsbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Onsite Coordinator
+company: job&talent
+location: telford
+source: WhatJobs
+job_id: whatjobs-027acc0c9cd1f7b1f759091f9649c2968b551259698c2b24b2735b057dc6d88e
 reason: No exact Shrewsbury workplace matched; local geographic review is required.
 ---
 

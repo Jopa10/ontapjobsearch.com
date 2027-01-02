@@ -4,7 +4,7 @@
 - Live route: `/bradford/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 21
+- Effective included jobs: 24
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 21
-- automatic review: 51
-- automatic exclude: 116
-- effective include: 21
-- effective review: 51
-- effective exclude: 116
+- automatic include: 24
+- automatic review: 55
+- automatic exclude: 120
+- effective include: 24
+- effective review: 55
+- effective exclude: 120
 
-## INCLUDE (21)
+## INCLUDE (24)
 
 ---
 action: 
@@ -65,18 +65,6 @@ action:
 decision: include
 automatic_decision: include
 title: Business Support Officer
-company: Eden Boys' Leadership Academy, Bradford
-location: Bradford
-source: Teaching Vacancies
-job_id: teaching-vacancies-business-support-officer-eden-boys-leadership-academy-bradford
-reason: Approved Bradford catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Business Support Officer
 company: NHS West Yorkshire Integrated Care Board
 location: BRADFORD, BD1 4AS
 source: NHS Jobs
@@ -105,6 +93,18 @@ company: Michael Page Finance - Agency - Permanent
 location: Bradford
 source: JobG8
 job_id: jobg8-2692371
+reason: Approved Bradford catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Events Coordinator, Experience
+company: Jane Tomlinson's Run For All
+location: bradford
+source: WhatJobs
+job_id: whatjobs-003c80d0faf35f9bcffae6f2a2a083d40dc1d21c1343a7b3ea3bff4d1bcf9259
 reason: Approved Bradford catchment.
 ---
 
@@ -196,6 +196,18 @@ reason: Approved Bradford catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Part Qualified Management Accountant
+company: Marks Sattin (UK) Ltd
+location: bradford
+source: WhatJobs
+job_id: whatjobs-ae9f41d4313fdfee8e202c41aeaf2a30f9651595ed57cc007e083e5c6dd6283e
+reason: Approved Bradford catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Part Time Sales & Finance Assistant
 company: Kingdom People - Agency - Permanent
 location: Bradford
@@ -276,7 +288,31 @@ job_id: jobg8-23643_225605406
 reason: Approved Bradford catchment.
 ---
 
-## REVIEW (51)
+---
+action: 
+decision: include
+automatic_decision: include
+title: Senior PPC Manager
+company: ThePlaceToBe
+location: bradford
+source: WhatJobs
+job_id: whatjobs-5ab97da470cbbb86f307715101d27acc134c8ff8da6a96fcf4e53f1c47b9c088
+reason: Approved Bradford catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Senior Technical SEO Manager
+company: ThePlaceToBe
+location: bradford
+source: WhatJobs
+job_id: whatjobs-92ae1aa2408341bf3e96e9107cfaea725209ee290f905d450db59f52c8061c27
+reason: Approved Bradford catchment.
+---
+
+## REVIEW (55)
 
 ---
 action: 
@@ -311,6 +347,18 @@ company: pyramid8 - Agency - Permanent
 location: Pontefract
 source: JobG8
 job_id: jobg8-2718510
+reason: No approved Bradford catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Activities Coordinator
+company: Exemplar Health Care
+location: castleford
+source: WhatJobs
+job_id: whatjobs-7523847b638b6b4a96f58bb9c50001815b259a4f1410e960ca5d37cda25805dd
 reason: No approved Bradford catchment rule matched; local review required.
 ---
 
@@ -463,6 +511,18 @@ action:
 decision: review
 automatic_decision: review
 title: Credit Controller
+company: JLA Limited
+location: sowerby bridge
+source: WhatJobs
+job_id: whatjobs-9231b1886636fa126e73f3ce853b30d5f605c0310c8264b5b9e3e5935a522708
+reason: No approved Bradford catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Credit Controller
 company: Ramsay Health Care - Company - Permanent
 location: Bingley
 source: JobG8
@@ -492,6 +552,18 @@ location: Yorkshire
 source: JobG8
 job_id: jobg8-23643_225937863
 reason: No approved Bradford catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: E-commerce Lead
+company: Better Placed
+location: west yorkshire
+source: WhatJobs
+job_id: whatjobs-dd2f7fc295b171b13c6173c4d966905e80238c943f25822a701c04f8d9121730
+reason: Broad location; review before city inclusion.
 ---
 
 ---
@@ -750,12 +822,12 @@ reason: No approved Bradford catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Operations Administrator
-company: Great Heights Academy Trust
-location: Elland
-source: Teaching Vacancies
-job_id: teaching-vacancies-operations-administrator-great-heights-academy-trust
-reason: No approved Bradford catchment rule matched; local review required.
+title: Operations Coordinator
+company: Total Spectrum
+location: west yorkshire
+source: WhatJobs
+job_id: whatjobs-0fa8bcc77c5c55bb594deab9b18cc906c65d31524e0c1ada3c88a2716a1c7891
+reason: Broad location; review before city inclusion.
 ---
 
 ---
@@ -882,6 +954,18 @@ reason: No approved Bradford catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
+title: Social Commerce Content Creator & Live Presenter
+company: EVO Group
+location: west yorkshire
+source: WhatJobs
+job_id: whatjobs-a22b958777b2336543068a16feb249026dbd188d55ba385347f4a1505cee1af8
+reason: Broad location; review before city inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Social Media Manager
 company: Elevation Recruitment Group - Agency - Permanent
 location: Yorkshire
@@ -890,7 +974,7 @@ job_id: jobg8-2740400
 reason: No approved Bradford catchment rule matched; local review required.
 ---
 
-## EXCLUDE (116)
+## EXCLUDE (120)
 
 ---
 action: 
@@ -956,11 +1040,11 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Admin assistant
-company: CJ Facilities Management LTD - Agency - Temporary
-location: Leeds
-source: JobG8
-job_id: jobg8-23643_225938996
+title: Activities Coordinator
+company: The Priory Group
+location: wakefield
+source: WhatJobs
+job_id: whatjobs-4c64d9162da78845dd98c9384e3eea184502af86ddf652f82a72a778f03928c8
 reason: Separate employment market.
 ---
 
@@ -968,11 +1052,11 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Admin Assistant
-company: Thornhill Community Academy, A Share Academy
-location: Dewsbury
-source: Teaching Vacancies
-job_id: teaching-vacancies-admin-assistant-thornhill-community-academy-a-share-academy-dewsbury
+title: Admin assistant
+company: CJ Facilities Management LTD - Agency - Temporary
+location: Leeds
+source: JobG8
+job_id: jobg8-23643_225938996
 reason: Separate employment market.
 ---
 
@@ -1124,6 +1208,18 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Affiliate Marketing Lead
+company: Hackajob Ltd
+location: leeds
+source: WhatJobs
+job_id: whatjobs-07b016791f1fe9d72ee4a32c69708ac2c49613a4f5121edb3e01f9484b4b612f
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Apprentice - Finance Assistant (Level 2)
 company: Luminate Education Group
 location: Leeds
@@ -1201,18 +1297,6 @@ company: Hays Accounts and Finance - Agency - Temporary
 location: Leeds
 source: JobG8
 job_id: jobg8-23643_225899888
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Business Support Officer
-company: All Saints Catholic College
-location: Huddersfield
-source: Teaching Vacancies
-job_id: teaching-vacancies-business-support-officer-730515fe-0008-4a73-995a-3143228a533f
 reason: Separate employment market.
 ---
 
@@ -1520,6 +1604,18 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Ecommerce Manager
+company: MET Marketing Recruitment
+location: wakefield
+source: WhatJobs
+job_id: whatjobs-b1d247c031da89530f5665f668977fe6e09616e500fd64826c20a0fdf08fc697
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Examinations Officer
 company: Greenhead College
 location: Huddersfield
@@ -1537,6 +1633,18 @@ company: Benton Park School
 location: Leeds
 source: Teaching Vacancies
 job_id: teaching-vacancies-exams-officer-benton-park-school-leeds-west-yorkshire
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Finance & Operations Assistant
+company: TSA Surveying Ltd
+location: leeds
+source: WhatJobs
+job_id: whatjobs-3cd4c7bddfd9447592c9a4035d4f891e5e3db9c9b30686c86c2c2702134a25fe
 reason: Separate employment market.
 ---
 
@@ -1760,6 +1868,18 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Marketing & Events Assistant
+company: STERLING
+location: leeds
+source: WhatJobs
+job_id: whatjobs-334ea13b7b6406865cedb475c8305d44a238562db0a5c3160673924ccf3bdc73
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Marketing and Sales Administrator
 company: Get Recruited (UK) Ltd - Agency - Permanent
 location: Halifax
@@ -1861,6 +1981,30 @@ company: Heart of Yorkshire Education Group
 location: Wakefield
 source: Teaching Vacancies
 job_id: teaching-vacancies-pa-to-the-executive-team-heart-of-yorkshire-education-group
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Paid Media Manager
+company: Zealous Agency
+location: leeds
+source: WhatJobs
+job_id: whatjobs-3659a07f93dcbca2298ec7145df61390f84dd3dae7ffc190a996d839a5aa7184
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Part Qualified Management Accountant
+company: Marks Sattin (UK) Ltd
+location: leeds
+source: WhatJobs
+job_id: whatjobs-5eb58422bebc70a23d7784cd109e4b1ebce13fe5c839c40415742441e19f4173
 reason: Separate employment market.
 ---
 
@@ -2000,6 +2144,18 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Personalisation Coordinator
+company: Hackajob Ltd
+location: leeds
+source: WhatJobs
+job_id: whatjobs-5399bb53dec7d6f84d8d5af46c7425dbaa5201d93d5d317bf87d2d041d27cc8d
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Purchase Ledger
 company: Axon Moore Group Ltd - Agency - Permanent
 location: Leeds
@@ -2025,30 +2181,6 @@ action:
 decision: exclude
 automatic_decision: exclude
 title: Receptionist
-company: Heart of Yorkshire Education Group
-location: Wakefield
-source: Teaching Vacancies
-job_id: teaching-vacancies-receptionist-heart-of-yorkshire-education-group
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Receptionist
-company: Leeds City Academy
-location: Leeds
-source: Teaching Vacancies
-job_id: teaching-vacancies-receptionist-leeds-city-academy
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Receptionist
 company: RG Setsquare - Agency - Temporary
 location: Leeds
 source: JobG8
@@ -2065,18 +2197,6 @@ company: Search Consultancy Ltd - Agency - Temporary
 location: Leeds
 source: JobG8
 job_id: jobg8-23643_225915672
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Receptionist
-company: The Halifax Academy
-location: Halifax
-source: Teaching Vacancies
-job_id: teaching-vacancies-receptionist-the-halifax-academy
 reason: Separate employment market.
 ---
 
@@ -2233,6 +2353,18 @@ company: IMPRESSION RECRUITMENT LIMITED - Agency - Permanent
 location: Leeds
 source: JobG8
 job_id: jobg8-2706990
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Senior Financial Service Administrator
+company: Berry & Oak
+location: leeds
+source: WhatJobs
+job_id: whatjobs-7de7735c8774d680ac338de36c277626a942f013d9d65bc4a7ce7ba9711ea306
 reason: Separate employment market.
 ---
 

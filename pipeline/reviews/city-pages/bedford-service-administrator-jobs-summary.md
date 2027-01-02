@@ -4,7 +4,7 @@
 - Live route: `/bedford/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 8
+- Effective included jobs: 9
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 8
+- automatic include: 9
 - automatic review: 29
 - automatic exclude: 0
-- effective include: 8
+- effective include: 9
 - effective review: 29
 - effective exclude: 0
 
-## INCLUDE (8)
+## INCLUDE (9)
 
 ---
 action: 
@@ -93,6 +93,18 @@ company: Redline Group Ltd - Agency - Permanent
 location: Bedford
 source: JobG8
 job_id: jobg8-23643_225920017
+reason: Exact approved Bedford workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Planner - Scheduler - Data Centers
+company: Metric DCX
+location: bedford
+source: WhatJobs
+job_id: whatjobs-002a939ba5b97e0c5181620dd1e28fb4b70612fa38a6e646a3fe70d346e7f674
 reason: Exact approved Bedford workplace.
 ---
 

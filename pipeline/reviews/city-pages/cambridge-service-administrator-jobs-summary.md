@@ -4,7 +4,7 @@
 - Live route: `/cambridge/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 29
+- Effective included jobs: 33
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 29
+- automatic include: 33
 - automatic review: 8
-- automatic exclude: 24
-- effective include: 29
+- automatic exclude: 25
+- effective include: 33
 - effective review: 8
-- effective exclude: 24
+- effective exclude: 25
 
-## INCLUDE (29)
+## INCLUDE (33)
 
 ---
 action: 
@@ -112,6 +112,30 @@ reason: Approved conservative Cambridge launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Client Lead - Marketing Services
+company: Vertical Advantage
+location: cambridge
+source: WhatJobs
+job_id: whatjobs-31a7f54fd74c63957781f0e682b29ac778d67d267f1f48b52fc45a35dd6d21b1
+reason: Approved conservative Cambridge launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Creative & Visual Marketing Lead
+company: Quell
+location: cambridge
+source: WhatJobs
+job_id: whatjobs-9569d0322626b78ce66e284f1cf652be466bfd00a54b053382cf1084b811d09a
+reason: Approved conservative Cambridge launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Finance Assistant
 company: Fawkes & Reece London - Agency - Permanent
 location: Cambridge
@@ -141,6 +165,18 @@ company: Pure Resourcing Solutions Limited - Agency - Contract
 location: Cambridge
 source: JobG8
 job_id: jobg8-23643_225906460
+reason: Approved conservative Cambridge launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Fundraising Data and Finance Administrator
+company: Enham Trust
+location: cambridge
+source: WhatJobs
+job_id: whatjobs-16f8bbdb534fdcbb4a6acc4e8ccb4fb09bbe64d6005376a0cad4b92743141162
 reason: Approved conservative Cambridge launch catchment.
 ---
 
@@ -297,6 +333,18 @@ company: Parkside Community College
 location: Cambridge
 source: Teaching Vacancies
 job_id: teaching-vacancies-receptionist-administrator-parkside-community-college
+reason: Approved conservative Cambridge launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Residential Property Paralegal
+company: TSR Legal
+location: cambridge
+source: WhatJobs
+job_id: whatjobs-0d440b967bec189c3f0a19325ee9cd49725233902dce38e47f4bd831b570fccc
 reason: Approved conservative Cambridge launch catchment.
 ---
 
@@ -470,7 +518,7 @@ job_id: jobg8-23643_225953036
 reason: No approved Cambridge catchment rule matched; local review required.
 ---
 
-## EXCLUDE (24)
+## EXCLUDE (25)
 
 ---
 action: 
@@ -620,6 +668,18 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Ecommerce Content Assistant
+company: Yours Clothing
+location: peterborough
+source: WhatJobs
+job_id: whatjobs-0e4671029847ca49b57f7d9d7793239d184ac8c74e23814adab17d6a4b00c10c
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Financial Planning Administrator
 company: Vero Hr - Agency - Permanent
 location: Peterborough
@@ -649,6 +709,18 @@ company: hireful - Company - Permanent
 location: Peterborough
 source: JobG8
 job_id: jobg8-23643_225933953
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Marketing Executive
+company: Inspire Education Group
+location: peterborough
+source: WhatJobs
+job_id: whatjobs-6e58955a9cf09faf9965afcfdcb342218e55948cc7db3ccec4619d6092af7296
 reason: Separate employment market.
 ---
 
@@ -709,18 +781,6 @@ company: Diligenta - Agency - Permanent
 location: Peterborough
 source: JobG8
 job_id: jobg8-2721231
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Receptionist
-company: Greater Peterborough UTC
-location: Peterborough
-source: Teaching Vacancies
-job_id: teaching-vacancies-receptionist-greater-peterborough-utc
 reason: Separate employment market.
 ---
 

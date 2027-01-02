@@ -4,7 +4,7 @@
 - Live route: `/york/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 17
+- Effective included jobs: 22
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 17
-- automatic review: 21
-- automatic exclude: 28
-- effective include: 17
-- effective review: 21
-- effective exclude: 28
+- automatic include: 22
+- automatic review: 23
+- automatic exclude: 39
+- effective include: 22
+- effective review: 23
+- effective exclude: 39
 
-## INCLUDE (17)
+## INCLUDE (22)
 
 ---
 action: 
@@ -64,6 +64,18 @@ reason: Approved York catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Accounts Assistant
+company: Persimmon Homes
+location: york
+source: WhatJobs
+job_id: whatjobs-5bab19380cc0a2a2f3e2c75ead8eb081b3ec152b5f33999448a175f9df875deb
+reason: Approved York catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Business Support Officer
 company: Our Lady Queen of Martyrs Catholic Primary School - a Catholic Voluntary Academy
 location: York
@@ -93,6 +105,18 @@ company: Barchester Healthcare
 location: York, YO10 3SJ
 source: NHS Jobs
 job_id: nhs-5816959
+reason: Approved York catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Client Services Administrator (Maternity Cover)
+company: Synergy Car Leasing Limited
+location: york
+source: WhatJobs
+job_id: whatjobs-48ce500592b1641b34eeacf620a51d356ae7b06adcc6da960885ef475dc86453
 reason: Approved York catchment.
 ---
 
@@ -148,6 +172,18 @@ reason: Approved York catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Legal Secretary
+company: KD Recruitment Limited
+location: york
+source: WhatJobs
+job_id: whatjobs-58aa987fdef7be0f12db0df08a8fb1f830845c178e1cb9f1c0fffedfe8b86258
+reason: Approved York catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Office Administrator
 company: Unity Resourcing Ltd - Agency - Permanent
 location: York
@@ -165,6 +201,18 @@ company: Butler Rose - Agency - Permanent
 location: York
 source: JobG8
 job_id: jobg8-2749966
+reason: Approved York catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Purchase Ledger Administrator
+company: Optimum Recruitment Group Limited
+location: york
+source: WhatJobs
+job_id: whatjobs-0a3b73b7d1cb3db81c11b167b9988c3070831add75e5e02787a245aa3784b4e0
 reason: Approved York catchment.
 ---
 
@@ -228,7 +276,19 @@ job_id: jobg8-23643_225940821
 reason: Approved York catchment.
 ---
 
-## REVIEW (21)
+---
+action: 
+decision: include
+automatic_decision: include
+title: Service Co-ordinator
+company: KD Recruitment Limited
+location: york
+source: WhatJobs
+job_id: whatjobs-58d4727f8012fe55a2ba74f8101b4e454be1b41dbb1277f675e7e525bd158df8
+reason: Approved York catchment.
+---
+
+## REVIEW (23)
 
 ---
 action: 
@@ -330,6 +390,18 @@ reason: No approved York catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
+title: E-commerce & Shopify Development Manager
+company: Castle Employment Solutions
+location: pickering
+source: WhatJobs
+job_id: whatjobs-9b2608b8fdce6b41e5d924f1da96517e7379e0c161b474dd83cbebad56200a15
+reason: No approved York catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Office Administrator
 company: Complii - Agency - Permanent
 location: Knaresborough
@@ -371,6 +443,18 @@ company: JHE & Partners - Agency - Permanent
 location: Skipton
 source: JobG8
 job_id: jobg8-2751185
+reason: No approved York catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Purchase Ledger Clerk
+company: SI RECRUITMENT LIMITED
+location: ripon
+source: WhatJobs
+job_id: whatjobs-a11219e86b26be64ead24a8ee8378d7e60e3b0ef15356d416a4968d7bf465f40
 reason: No approved York catchment rule matched; local review required.
 ---
 
@@ -482,7 +566,7 @@ job_id: jobg8-108473362
 reason: No approved York catchment rule matched; local review required.
 ---
 
-## EXCLUDE (28)
+## EXCLUDE (39)
 
 ---
 action: 
@@ -500,11 +584,59 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Accounts Semi-Senior
+company: SI RECRUITMENT LIMITED
+location: harrogate
+source: WhatJobs
+job_id: whatjobs-4b6b4579d128a375aaff462266e93efbff636e7e5f72120fd48b7df48f4190bc
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: ArrowSphere Onboarding Coordinator
+company: Arrow Electronics, Inc.
+location: harrogate
+source: WhatJobs
+job_id: whatjobs-1fea189ae96fec82fa91046771bb38cbdb3cea8c926029dc91215cef1c15c983
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: ArrowSphere Onboarding Coordinator
 company: Arrow Electronics, Inc. - Company - Permanent
 location: Harrogate
 source: JobG8
 job_id: jobg8-108401175
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Assistant Management Accountant
+company: Inicio Funding Solutions Ltd_2026-10-19-08:21:16.112
+location: harrogate
+source: WhatJobs
+job_id: whatjobs-3f83b5fe3b4969410d100c0a134c2504883e3022a47c9774c1e111dc0889d865
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: B2B Marketing Executive
+company: Get Recruited (UK) Ltd
+location: northallerton
+source: WhatJobs
+job_id: whatjobs-07dbf14f0041a54c6720f55f425f1a581706254d254a0fdd51db93589b21585c
 reason: Separate employment market.
 ---
 
@@ -584,6 +716,18 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Client Services Administrator (Maternity Cover)
+company: Synergy Car Leasing Limited
+location: harrogate
+source: WhatJobs
+job_id: whatjobs-20f4188510b1025d4fc9471d47158240fe3f877854cd6bb638c627bb13ef9f3e
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Contact Centre Agent - Uncapped Commission
 company: EE - Company - Permanent
 location: Northallerton
@@ -644,6 +788,30 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Internal Communication Business Partner
+company: McCain Foods (GB) Ltd
+location: scarborough
+source: WhatJobs
+job_id: whatjobs-a6a6beeca0c0ce5d11cabf969f63a2066e5efce3fdac243315c95fc6928998b9
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Internal Communication Business Partner
+company: McCain Foods (GB) Ltd
+location: scarborough, north yorkshire
+source: WhatJobs
+job_id: whatjobs-dec4feaf6432b735c1b42f9b46132bde9efd8cc9e7382561db4014782a0916c4
+reason: Broad county/region label; not York-city evidence.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Legal Assistant (Private Client)
 company: IMPRESSION RECRUITMENT LIMITED - Agency - Permanent
 location: Harrogate
@@ -680,6 +848,18 @@ reason: Broad regional label; not York-city evidence.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Legal Secretary
+company: KD Recruitment Limited
+location: malton, north yorkshire
+source: WhatJobs
+job_id: whatjobs-904d711d653ffc98152d0e29c0c63c524b1371abec54a7aa6ae0da1db53eaa72
+reason: Broad county/region label; not York-city evidence.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Marketing Manager
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Yorkshire
@@ -697,6 +877,18 @@ company: Oliver Belle - Agency - Permanent
 location: Harrogate
 source: JobG8
 job_id: jobg8-23643_225918438
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Payroll Administrator
+company: Adler & Allan Ltd
+location: harrogate
+source: WhatJobs
+job_id: whatjobs-478c300402c96c4cd83cf1f645b029b60a3aa17c893172b70248078a84713091
 reason: Separate employment market.
 ---
 
@@ -800,6 +992,18 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Secretary
+company: Capital Outsourcing Group Limited
+location: malton, north yorkshire
+source: WhatJobs
+job_id: whatjobs-5045039310e676af171cf569cc90d7c4ad76599163fc08f0427c43ef5231fc2a
+reason: Broad county/region label; not York-city evidence.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Service Advisor
 company: Perfect Placement Uk Ltd - Agency - Permanent
 location: Selby
@@ -817,5 +1021,17 @@ company: Decidebloom Limited t/a Stoneacre - Agency - Permanent
 location: Scarborough
 source: JobG8
 job_id: jobg8-108489000
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Temporary Part Time Bookkeeper
+company: Pratap Partnership Ltd
+location: selby
+source: WhatJobs
+job_id: whatjobs-18c07c622bf244584f2a09f6d366eb052a3c2f7cdd92ddbbb77c532b50b700c3
 reason: Separate employment market.
 ---

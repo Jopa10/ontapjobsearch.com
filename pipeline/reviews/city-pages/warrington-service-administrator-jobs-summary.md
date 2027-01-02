@@ -4,7 +4,7 @@
 - Live route: `/warrington/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 31
+- Effective included jobs: 38
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 31
+- automatic include: 38
 - automatic review: 15
-- automatic exclude: 6
-- effective include: 31
+- automatic exclude: 7
+- effective include: 38
 - effective review: 15
-- effective exclude: 6
+- effective exclude: 7
 
-## INCLUDE (31)
+## INCLUDE (38)
 
 ---
 action: 
@@ -196,11 +196,35 @@ reason: Approved conservative Warrington launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Design Coordinator
+company: United Infrastructure Ltd
+location: warrington, cheshire
+source: WhatJobs
+job_id: whatjobs-7e6f513a3ca27d9b6e92487089f71d5cfc9ec5994cb505a2ba61d18920ea3ee5
+reason: Approved conservative Warrington launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Document Controller
 company: Building Careers UK - Agency - Permanent
 location: Warrington
 source: JobG8
 job_id: jobg8-23643_225906962
+reason: Approved conservative Warrington launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Document Controller
+company: United Infrastructure Ltd
+location: warrington
+source: WhatJobs
+job_id: whatjobs-7b6b4a546760ff9eac37327aa23a244cd4c93f05a7a196b96c4cea6ad2696d10
 reason: Approved conservative Warrington launch catchment.
 ---
 
@@ -237,6 +261,30 @@ company: Adecco - Agency - Temporary
 location: Warrington
 source: JobG8
 job_id: jobg8-23643_225945132
+reason: Approved conservative Warrington launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Maintenance Administrator
+company: Dams Furniture Limited
+location: warrington
+source: WhatJobs
+job_id: whatjobs-22802ac899916a5d9d3630ec38d55399e43532b6ceffdefe0c2587720f78ccd3
+reason: Approved conservative Warrington launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Marketing Analyst
+company: Hackajob Ltd
+location: warrington
+source: WhatJobs
+job_id: whatjobs-760777cd05e6327666b6b4b3c431b16b63a4293c4121e9fae9590a8e86de0e95
 reason: Approved conservative Warrington launch catchment.
 ---
 
@@ -297,6 +345,30 @@ company: JGA Recruitment - Agency - Permanent
 location: Warrington
 source: JobG8
 job_id: jobg8-23643_225824091
+reason: Approved conservative Warrington launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: People & Culture Coordinator
+company: ADAPTABLE RECRUITMENT LTD
+location: warrington
+source: WhatJobs
+job_id: whatjobs-8862752431ed328291ada6cba49e53f8ee1ac823cc1ad0cd8c1fad32c5596bc3
+reason: Approved conservative Warrington launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Permitting Administrator
+company: Network Plus
+location: warrington
+source: WhatJobs
+job_id: whatjobs-e00eb4403e44e639c6afde88e19a171239ea2d24607e4bc38acd88b82c19b1b2
 reason: Approved conservative Warrington launch catchment.
 ---
 
@@ -393,6 +465,18 @@ company: Freight Personnel - Agency - Permanent
 location: Warrington
 source: JobG8
 job_id: jobg8-23643_225963189
+reason: Approved conservative Warrington launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Service Planner
+company: MURVILLE CONSULTANCY LIMITED
+location: warrington
+source: WhatJobs
+job_id: whatjobs-863c7753b4b8ae6e41f7c865cb51acef28cdf9122d8ee2e5f4ee1cc8efa7bca6
 reason: Approved conservative Warrington launch catchment.
 ---
 
@@ -578,7 +662,7 @@ job_id: jobg8-23643_225917470
 reason: No approved Warrington catchment rule matched; local review required.
 ---
 
-## EXCLUDE (6)
+## EXCLUDE (7)
 
 ---
 action: 
@@ -637,6 +721,18 @@ company: Hamilton Jones Consulting - Agency - Permanent
 location: Runcorn
 source: JobG8
 job_id: jobg8-2745903
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Health, Safety and Environmental Coordinator
+company: AWD online
+location: runcorn
+source: WhatJobs
+job_id: whatjobs-61fc7f9e8a7711582585122644ebdb3e0b33b20d6fb079a4c2f958ac099f552b
 reason: Separate employment market.
 ---
 

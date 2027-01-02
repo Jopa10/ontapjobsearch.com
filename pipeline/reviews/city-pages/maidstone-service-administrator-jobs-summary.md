@@ -4,7 +4,7 @@
 - Live route: `/maidstone/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 6
+- Effective included jobs: 9
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,26 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 6
-- automatic review: 128
+- automatic include: 9
+- automatic review: 131
 - automatic exclude: 0
-- effective include: 6
-- effective review: 128
+- effective include: 9
+- effective review: 131
 - effective exclude: 0
 
-## INCLUDE (6)
+## INCLUDE (9)
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Court of Protection Paralegal
+company: Oculus Legal Group
+location: maidstone
+source: WhatJobs
+job_id: whatjobs-072888e5573cf65df3814d594b68c96feab11173281c5d2d118b2fd6b6c725cd
+reason: Exact approved Maidstone workplace.
+---
 
 ---
 action: 
@@ -45,6 +57,30 @@ company: Hiringpeople.co.uk - Agency - Permanent
 location: Maidstone
 source: JobG8
 job_id: jobg8-23643_225932713
+reason: Exact approved Maidstone workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Learning & Development Coordinator (9 month contract)
+company: Superior Healthcare
+location: maidstone
+source: WhatJobs
+job_id: whatjobs-598a359017dd2f5faa9cfe53ff5a4f688bdc7dffb26eb7de443057b80ca07cf6
+reason: Exact approved Maidstone workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Marketing & Campaigns Coordinator
+company: Fresh People Ltd
+location: maidstone
+source: WhatJobs
+job_id: whatjobs-5d4fe803a5c5c26d26af164ffcae91c95d5b58dbabd1d2f8f32ba87eea5546fd
 reason: Exact approved Maidstone workplace.
 ---
 
@@ -96,7 +132,7 @@ job_id: jobg8-23643_225961317
 reason: Exact approved Maidstone workplace.
 ---
 
-## REVIEW (128)
+## REVIEW (131)
 
 ---
 action: 
@@ -691,6 +727,18 @@ action:
 decision: review
 automatic_decision: review
 title: Finance & Operations Coordinator
+company: Consortium Professional Recruitment
+location: tonbridge
+source: WhatJobs
+job_id: whatjobs-9149da1a31f0623090c0f4e560d0942bfb385fe3df192487c09635e5aba57130
+reason: No exact Maidstone workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Finance & Operations Coordinator
 company: Consortium Professional Recruitment - Agency - Permanent
 location: Kent
 source: JobG8
@@ -846,6 +894,18 @@ reason: No exact Maidstone workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
+title: Head of CRM
+company: Blue Pelican Consulting Limited
+location: kent
+source: WhatJobs
+job_id: whatjobs-1f516fe1e4b1cb1422b61d060535f745c70ca02d403f5d035959ace054bb0fe5
+reason: No exact Maidstone workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: HR Administrator
 company: Connect With Limited - Agency - Permanent
 location: Kent
@@ -894,6 +954,18 @@ reason: No exact Maidstone workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
+title: Learning & Development Coordinator (9 month contract)
+company: Superior Healthcare
+location: whitstable
+source: WhatJobs
+job_id: whatjobs-a079fbf9b8cea37c93509d1fe4598b114033b37e215ebcfbafdfc73a8bce3b69
+reason: No exact Maidstone workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Legal Secretary
 company: Clayton Legal - Agency - Permanent
 location: Kent
@@ -935,6 +1007,18 @@ company: MidKent College - Agency - Permanent
 location: Kent
 source: JobG8
 job_id: jobg8-23643_225945349
+reason: No exact Maidstone workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Marketing & Campaigns Coordinator
+company: Fresh People Ltd
+location: canterbury
+source: WhatJobs
+job_id: whatjobs-247205d8698546a07ad1a2fe8f97711e55e3e7d864a5a75110f49be5154f11a1
 reason: No exact Maidstone workplace matched; local geographic review is required.
 ---
 
@@ -1259,18 +1343,6 @@ company: New Appointments Group - Agency - Permanent
 location: Dover
 source: JobG8
 job_id: jobg8-23643_225917682
-reason: No exact Maidstone workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Receptionist & Administrator
-company: Northfleet School for Girls
-location: Gravesend
-source: Teaching Vacancies
-job_id: teaching-vacancies-receptionist-administrator-northfleet-school-for-girls
 reason: No exact Maidstone workplace matched; local geographic review is required.
 ---
 

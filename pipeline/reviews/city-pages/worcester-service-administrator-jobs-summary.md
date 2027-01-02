@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 4
-- automatic review: 27
+- automatic review: 29
 - automatic exclude: 0
 - effective include: 4
-- effective review: 27
+- effective review: 29
 - effective exclude: 0
 
 ## INCLUDE (4)
@@ -72,7 +72,7 @@ job_id: jobg8-23643_225967651
 reason: Exact approved Worcester workplace.
 ---
 
-## REVIEW (27)
+## REVIEW (29)
 
 ---
 action: 
@@ -198,6 +198,18 @@ reason: No exact Worcester workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
+title: Care Coordinator
+company: Agincare Group - Agency - Permanent
+location: Worcestershire
+source: JobG8
+job_id: jobg8-108517053
+reason: No exact Worcester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Contact Centre Team Leader
 company: Workforce Staffing Ltd - Agency - Permanent
 location: Worcestershire
@@ -287,6 +299,18 @@ company: Jonathan Lee Recruitment Ltd - Agency - Permanent
 location: Worcestershire
 source: JobG8
 job_id: jobg8-23643_225911763
+reason: No exact Worcester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Mental Health Act Administrator
+company: Elysium Healthcare
+location: Redditch, B975PD
+source: NHS Jobs
+job_id: nhs-5806494
 reason: No exact Worcester workplace matched; local geographic review is required.
 ---
 

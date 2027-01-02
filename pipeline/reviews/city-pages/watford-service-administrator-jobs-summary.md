@@ -4,8 +4,8 @@
 - Live route: `/watford/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 3
-- Threshold currently met: no
+- Effective included jobs: 7
+- Threshold currently met: yes
 
 ## How to review
 Edit only the `action:` line inside a job block.
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 3
-- automatic review: 90
+- automatic include: 7
+- automatic review: 97
 - automatic exclude: 0
-- effective include: 3
-- effective review: 90
+- effective include: 7
+- effective review: 97
 - effective exclude: 0
 
-## INCLUDE (3)
+## INCLUDE (7)
 
 ---
 action: 
@@ -33,6 +33,18 @@ company: Berry Recruitment - Agency - Permanent
 location: Watford
 source: JobG8
 job_id: jobg8-23643_225961242
+reason: Exact approved Watford workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: BIM Coordinator
+company: Ernest Gordon Recruitment
+location: watford
+source: WhatJobs
+job_id: whatjobs-2aed86ede5b29e91a3307a226a350bbe2d33b040328f36364df3d4f7e7e3b288
 reason: Exact approved Watford workplace.
 ---
 
@@ -52,6 +64,30 @@ reason: Exact approved Watford workplace.
 action: 
 decision: include
 automatic_decision: include
+title: Media Planning Executive
+company: Allwyn UK
+location: watford
+source: WhatJobs
+job_id: whatjobs-1fde57ea19bbf12156acbd7a24eb0f89bb0e98e554d99fb68ef8a9812a1546c5
+reason: Exact approved Watford workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Payroll Administrator
+company: European Tyre Enterprise Limited
+location: watford
+source: WhatJobs
+job_id: whatjobs-15a804d43697d4e5d2f5a7b1df94d349b9ff8ba465f8f2be2a9229120ebfecb8
+reason: Exact approved Watford workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Photoshop Retoucher Digital Image Editor
 company: Reed - Agency - Permanent
 location: Watford
@@ -60,7 +96,19 @@ job_id: jobg8-2712528
 reason: Exact approved Watford workplace.
 ---
 
-## REVIEW (90)
+---
+action: 
+decision: include
+automatic_decision: include
+title: Streetworks Coordinator
+company: Adler & Allan Ltd
+location: watford
+source: WhatJobs
+job_id: whatjobs-3dc4125d7416623e37b040655f3ef8c0eaa9faa6f99a265e738cef3feee27af5
+reason: Exact approved Watford workplace.
+---
+
+## REVIEW (97)
 
 ---
 action: 
@@ -294,6 +342,18 @@ reason: The stated location is broader or less specific than the approved Watfor
 action: 
 decision: review
 automatic_decision: review
+title: BIM Coordinator
+company: Ernest Gordon Recruitment
+location: st albans
+source: WhatJobs
+job_id: whatjobs-8dd7cf756aeb5c991ce6298c1d02312b0a13a87f8cbb0a4aae9026ff468ecb8a
+reason: No approved Watford employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Board Secretary
 company: Osborne Appointments - Agency - Temporary
 location: Welwyn
@@ -324,6 +384,18 @@ location: Hertfordshire
 source: JobG8
 job_id: jobg8-2713469
 reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Brand Marketing Executive
+company: Stapletons Tyre Service
+location: letchworth
+source: WhatJobs
+job_id: whatjobs-6671ca4767a19e87e977131932b94126092130a1af3b0ee7f59ec89739409e9c
+reason: No approved Watford employment-market rule matched the stated location; local geographic review is required.
 ---
 
 ---
@@ -558,6 +630,18 @@ reason: No approved Watford employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
+title: Ecommerce Manager
+company: Time to Change Recruitment Services
+location: hemel hempstead
+source: WhatJobs
+job_id: whatjobs-1c103ef7db8af3ac789b079b7b7678db435aa9aa80a262bacb6fc9514937344b
+reason: No approved Watford employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Education Apprenticeships Coordinator - Onboarding & Funding
 company: RecruitmentRevolution.com - Agency - Permanent
 location: Hertfordshire
@@ -636,6 +720,18 @@ location: Hertfordshire
 source: JobG8
 job_id: jobg8-23643_225968015
 reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Finance Officer
+company: Hunterlodge Advertising
+location: rickmansworth
+source: WhatJobs
+job_id: whatjobs-8790fc2198dd796aca7011c2e892a274e78243e9ea0ab7543aa6c67be3df92be
+reason: No approved Watford employment-market rule matched the stated location; local geographic review is required.
 ---
 
 ---
@@ -894,6 +990,18 @@ reason: The stated location is broader or less specific than the approved Watfor
 action: 
 decision: review
 automatic_decision: review
+title: Payroll Administrator
+company: European Tyre Enterprise Limited
+location: letchworth
+source: WhatJobs
+job_id: whatjobs-ee036045c5409d212f5a8a72fb8d5a7cff1e69b28157ca1672dbe338e132062c
+reason: No approved Watford employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Personal Injury Paralegal
 company: Reed - Agency - Permanent
 location: Hertfordshire
@@ -1098,6 +1206,18 @@ reason: No approved Watford employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
+title: Senior eCommerce Google Ads Specialist for 7-9 Figure eCommerce Brands (Remote Agency)
+company: Profit Off Ads
+location: hemel hempstead
+source: WhatJobs
+job_id: whatjobs-0006971c8e9433260aa42fa2509e78c63950f2db5e97a20c8a937343f0cd7d3d
+reason: No approved Watford employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Senior Office Administrator
 company: Berry Recruitment - Agency - Permanent
 location: Hemel Hempstead
@@ -1116,6 +1236,18 @@ location: Hertfordshire
 source: JobG8
 job_id: jobg8-23643_225329377
 reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Streetworks Coordinator
+company: Project Partners
+location: hemel hempstead
+source: WhatJobs
+job_id: whatjobs-3fb3b7c5918d3e323e5d9b0bc9a131d7bc1a1ebd8cbc6c20dff5eb9469f4ede9
+reason: No approved Watford employment-market rule matched the stated location; local geographic review is required.
 ---
 
 ---

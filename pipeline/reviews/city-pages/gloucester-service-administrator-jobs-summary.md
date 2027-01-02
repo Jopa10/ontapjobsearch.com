@@ -4,7 +4,7 @@
 - Live route: `/gloucester/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 10
+- Effective included jobs: 11
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 10
-- automatic review: 54
+- automatic include: 11
+- automatic review: 60
 - automatic exclude: 0
-- effective include: 10
-- effective review: 54
+- effective include: 11
+- effective review: 60
 - effective exclude: 0
 
-## INCLUDE (10)
+## INCLUDE (11)
 
 ---
 action: 
@@ -57,6 +57,18 @@ company: Morson Edge - Agency - Contract
 location: Gloucester
 source: JobG8
 job_id: jobg8-23643_225899879
+reason: Exact approved Gloucester workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Credit Controller (Automotive/Agricultural)
+company: Ernest Gordon Recruitment
+location: gloucester
+source: WhatJobs
+job_id: whatjobs-54121b4aafd895cbdef9ea5d9eb849d62c068c4fb2f86ae385f104e5a8b80e5e
 reason: Exact approved Gloucester workplace.
 ---
 
@@ -144,7 +156,19 @@ job_id: jobg8-23643_225941230
 reason: Exact approved Gloucester workplace.
 ---
 
-## REVIEW (54)
+## REVIEW (60)
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Access Arrangement Coordinator (PT, 13hrs)
+company: Lift Schools
+location: stroud, gloucestershire
+source: WhatJobs
+job_id: whatjobs-7867d6ab1d50c5a46602100452b06ca530f844b2fbb5414948e63a99b1980aeb
+reason: No exact Gloucester workplace matched; local geographic review is required.
+---
 
 ---
 action: 
@@ -227,6 +251,18 @@ company: IMT Resourcing Solutions - Agency - Temporary
 location: Gloucestershire
 source: JobG8
 job_id: jobg8-23643_225924265
+reason: No exact Gloucester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant
+company: Gullivers Sports Travel a Lyvera Travel Brand
+location: london
+source: WhatJobs
+job_id: whatjobs-13d2ffa58dff444dfd10b10abf309aa31118350dea2bbc0d362140c0f5ab831d
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 
@@ -438,6 +474,18 @@ reason: No exact Gloucester workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
+title: Collections Coordinator
+company: Anderson Recruitment
+location: mitcheldean
+source: WhatJobs
+job_id: whatjobs-2bfddddfa1edc157f50c50c2a66213b1434fca523413daf936244d294d5e0cf8
+reason: No exact Gloucester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Contracts Administrator
 company: Noriker Power Ltd - Agency - Permanent
 location: Cheltenham
@@ -515,6 +563,18 @@ company: Travail Employment Group - Agency - Temporary
 location: Gloucestershire
 source: JobG8
 job_id: jobg8-23643_225962474
+reason: No exact Gloucester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Fleet Administrator
+company: Anderson Recruitment
+location: stroud
+source: WhatJobs
+job_id: whatjobs-433ae81f268a681a4e7ec09a8d05856be1c2232be63e9d16dd6d7e0cbd62656c
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 
@@ -606,6 +666,18 @@ reason: No exact Gloucester workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
+title: Operations Assistant
+company: Gullivers Sports Travel a Lyvera Travel Brand
+location: tewkesbury
+source: WhatJobs
+job_id: whatjobs-7efeaba9104f634401fe2eed37c4a18f0ac8ea7ecbfef32ad2c0f936f5c103c5
+reason: No exact Gloucester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Order Processing Specialist
 company: Expert Employment - Agency - Contract
 location: Gloucestershire
@@ -659,6 +731,18 @@ company: Anderson Recruitment Ltd - Agency - Permanent
 location: Gloucestershire
 source: JobG8
 job_id: jobg8-2749773
+reason: No exact Gloucester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: PPC Manager
+company: Henderson Design Group
+location: cheltenham
+source: WhatJobs
+job_id: whatjobs-00c9d0812a5858b5162ae5bcc3f2c0aba34e530ff66d3bb8958238fa313a474e
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 

@@ -4,7 +4,7 @@
 - Live route: `/chelmsford/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 6
+- Effective included jobs: 7
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 6
-- automatic review: 133
+- automatic include: 7
+- automatic review: 139
 - automatic exclude: 0
-- effective include: 6
-- effective review: 133
+- effective include: 7
+- effective review: 139
 - effective exclude: 0
 
-## INCLUDE (6)
+## INCLUDE (7)
 
 ---
 action: 
@@ -96,7 +96,19 @@ job_id: nhs-5772715
 reason: Exact approved Chelmsford workplace.
 ---
 
-## REVIEW (133)
+---
+action: 
+decision: include
+automatic_decision: include
+title: Resourcing Coordinator
+company: Newrest-All  Limited
+location: chelmsford
+source: WhatJobs
+job_id: whatjobs-930fea2fa07ccc79ebc0ce974d6a6419c20ce8bd18cf9b5ca146b7ebca854c37
+reason: Exact approved Chelmsford workplace.
+---
+
+## REVIEW (139)
 
 ---
 action: 
@@ -223,18 +235,6 @@ action:
 decision: review
 automatic_decision: review
 title: Administration Assistant
-company: Deneholm Primary School
-location: Grays
-source: Teaching Vacancies
-job_id: teaching-vacancies-administration-assistant-deneholm-primary-school
-reason: No exact Chelmsford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administration Assistant
 company: Focus Resourcing - Agency - Permanent
 location: Brentwood
 source: JobG8
@@ -311,6 +311,18 @@ company: Shaw Trust - Company - Permanent
 location: Essex
 source: JobG8
 job_id: jobg8-23643_225946076
+reason: No exact Chelmsford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Apprenticeship Coordinator - Recruitment
+company: Colchester Institute
+location: colchester
+source: WhatJobs
+job_id: whatjobs-566566ec0d444a4fc4a0112cb90551966df022a4ff677f51cc64328488b64d41
 reason: No exact Chelmsford workplace matched; local geographic review is required.
 ---
 
@@ -419,6 +431,30 @@ company: Reed - Agency - Permanent
 location: Essex
 source: JobG8
 job_id: jobg8-2715817
+reason: No exact Chelmsford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: BTCC PR Executive (inc. Social Media Manager)
+company: SM Sports Media / Reload Agency
+location: southend on sea
+source: WhatJobs
+job_id: whatjobs-2a6a0dd376920d2aec956ac1ab167d1239a4649953d7009bc2c5090f6f69297e
+reason: No exact Chelmsford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Business Partnerships Coordinator
+company: Lennox Children's Cancer Fund - Agency - Permanent
+location: Essex
+source: JobG8
+job_id: jobg8-2766355
 reason: No exact Chelmsford workplace matched; local geographic review is required.
 ---
 
@@ -631,6 +667,18 @@ action:
 decision: review
 automatic_decision: review
 title: Conveyancing Paralegal
+company: A1 Personnel
+location: basildon
+source: WhatJobs
+job_id: whatjobs-19685ef1a6d6bba790657cecefda5790aa978cdba7913ed4aad92386c4a1b215
+reason: No exact Chelmsford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Conveyancing Paralegal
 company: Reed - Agency - Permanent
 location: Essex
 source: JobG8
@@ -767,6 +815,18 @@ company: Reed - Agency - Permanent
 location: Essex
 source: JobG8
 job_id: jobg8-2702623
+reason: No exact Chelmsford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Events and Campaigns Coordinator
+company: Lennox Children's Cancer Fund - Agency - Permanent
+location: Essex
+source: JobG8
+job_id: jobg8-2766354
 reason: No exact Chelmsford workplace matched; local geographic review is required.
 ---
 
@@ -1067,6 +1127,18 @@ company: Adecco - Agency - Permanent
 location: Essex
 source: JobG8
 job_id: jobg8-2741298
+reason: No exact Chelmsford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Marketing Manager
+company: Ashdown Group
+location: grays
+source: WhatJobs
+job_id: whatjobs-5252c7e25033a63a228de55312079aa8e50447dbe7fbbc1429ae843304119250
 reason: No exact Chelmsford workplace matched; local geographic review is required.
 ---
 
@@ -1470,6 +1542,18 @@ reason: No exact Chelmsford workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
+title: Resourcing Coordinator
+company: Newrest-All  Limited
+location: essex
+source: WhatJobs
+job_id: whatjobs-8a77ab1a85c3193e880af03320414eec1015aa4ef43ec9e3e36d56e738cdd7fa
+reason: No exact Chelmsford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Sales / Logistics Administrator
 company: Latcom plc - Agency - Permanent
 location: Essex
@@ -1554,18 +1638,6 @@ reason: No exact Chelmsford workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Senior Apprenticeships Learning and Development Coordinator
-company: Harris Federation - Company - Permanent
-location: Essex
-source: JobG8
-job_id: jobg8-2646230
-reason: No exact Chelmsford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Senior Customer Service Advisor
 company: HR GO Recruitment - Agency - Temporary
 location: Essex
@@ -1583,6 +1655,18 @@ company: Searley Owen - Agency - Permanent
 location: Rochford
 source: JobG8
 job_id: jobg8-23643_225955131
+reason: No exact Chelmsford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Senior Social Media Executive
+company: Zachary Daniels Ltd
+location: colchester
+source: WhatJobs
+job_id: whatjobs-01e64a7d5d8b9af58283a43219baec421322587a720153c727e23ba7fe587ef6
 reason: No exact Chelmsford workplace matched; local geographic review is required.
 ---
 

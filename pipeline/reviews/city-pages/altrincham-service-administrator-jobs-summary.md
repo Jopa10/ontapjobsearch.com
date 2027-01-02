@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 10
-- automatic review: 17
+- automatic review: 19
 - automatic exclude: 0
 - effective include: 10
-- effective review: 17
+- effective review: 19
 - effective exclude: 0
 
 ## INCLUDE (10)
@@ -144,7 +144,7 @@ job_id: jobg8-23643_225955997
 reason: Exact approved Altrincham workplace.
 ---
 
-## REVIEW (17)
+## REVIEW (19)
 
 ---
 action: 
@@ -215,18 +215,6 @@ company: Jobwise Ltd - Agency - Temporary
 location: Hyde
 source: JobG8
 job_id: jobg8-23643_225917558
-reason: No exact Altrincham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: HR Administrator
-company: The Laurus Trust
-location: Cheadle
-source: Teaching Vacancies
-job_id: teaching-vacancies-hr-administrator-the-laurus-trust-cheadle-not-recorded
 reason: No exact Altrincham workplace matched; local geographic review is required.
 ---
 
@@ -330,6 +318,18 @@ reason: No exact Altrincham workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
+title: Sales Ledger Administrator
+company: Forge Talent
+location: old trafford
+source: WhatJobs
+job_id: whatjobs-ee2dc18507f32c2b6a29283b02985f20810ca7e94c4ac6a93d1d3b3e9b094a69
+reason: No exact Altrincham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: School Administrator
 company: Tradewind Recruitment - Agency - Temporary
 location: Tameside
@@ -342,11 +342,35 @@ reason: No exact Altrincham workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
+title: Senior Paid Social Executive
+company: Prospa
+location: trafford park
+source: WhatJobs
+job_id: whatjobs-f33e34d23990989a6e72b3caa132d880dbce1fb8bd30465f77cf281eda7b6780
+reason: No exact Altrincham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Trust Finance Administrator
 company: The Laurus Trust
 location: Cheadle
 source: Teaching Vacancies
 job_id: teaching-vacancies-trust-finance-administrator-the-laurus-trust
+reason: No exact Altrincham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Welding Coordinator
+company: Hyde Group Ltd
+location: dukinfield
+source: WhatJobs
+job_id: whatjobs-5f23c58f84e36744c5af1e1a1ef4e78d9c7b159505d55083154015642bc1ba75
 reason: No exact Altrincham workplace matched; local geographic review is required.
 ---
 

@@ -4,7 +4,7 @@
 - Live route: `/walsall/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 8
+- Effective included jobs: 7
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 8
-- automatic review: 63
+- automatic include: 7
+- automatic review: 62
 - automatic exclude: 0
-- effective include: 8
-- effective review: 63
+- effective include: 7
+- effective review: 62
 - effective exclude: 0
 
-## INCLUDE (8)
+## INCLUDE (7)
 
 ---
 action: 
@@ -100,18 +100,6 @@ reason: Exact approved Walsall workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Receptionist
-company: Cheslyn Hay Academy
-location: Walsall
-source: Teaching Vacancies
-job_id: teaching-vacancies-receptionist-cheslyn-hay-academy
-reason: Exact approved Walsall workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: School Administrator
 company: Smile Education Recruitment - Agency - Temporary
 location: Walsall
@@ -120,7 +108,7 @@ job_id: jobg8-23643_225919221
 reason: Exact approved Walsall workplace.
 ---
 
-## REVIEW (63)
+## REVIEW (62)
 
 ---
 action: 
@@ -407,18 +395,6 @@ company: Adecco - Agency - Temporary
 location: Wolverhampton
 source: JobG8
 job_id: jobg8-23643_225924765
-reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Finance Assistant
-company: Dudley College of Technology
-location: Dudley
-source: Teaching Vacancies
-job_id: teaching-vacancies-finance-assistant-dudley-college-of-technology
 reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
 

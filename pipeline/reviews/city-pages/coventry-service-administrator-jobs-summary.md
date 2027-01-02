@@ -308,6 +308,18 @@ reason: No approved Coventry catchment rule matched; local review required.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Access Coordinator
+company: COM Group Telecom
+location: royal leamington spa
+source: WhatJobs
+job_id: whatjobs-8bfcad0d2e90a42bafa6a523c619e6d7f8d5f5ecb1e233ab8674861abeab8d79
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Accounts & Finance Manager
 company: Four Squared - Agency - Permanent
 location: Warwick
@@ -373,6 +385,18 @@ company: SF Partners - Agency - Temporary
 location: Nuneaton
 source: JobG8
 job_id: jobg8-23643_225897875
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Accounts Assistant
+company: Shearer Associates
+location: royal leamington spa
+source: WhatJobs
+job_id: whatjobs-0f3b72b0ef22b4210e10b7254a807aadca4dce17c37ef30532705ae9c3595cc2
 reason: Separate employment market.
 ---
 
@@ -824,42 +848,6 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Office Administrator
-company: St Anthony's Catholic Primary Academy
-location: Leamington Spa
-source: Teaching Vacancies
-job_id: teaching-vacancies-office-administrator-st-anthony-s-catholic-primary-academy-leamington-spa-warwickshire
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Office Administrator
-company: St Joseph's Catholic Primary Academy
-location: Leamington Spa
-source: Teaching Vacancies
-job_id: teaching-vacancies-office-administrator-st-joseph-s-catholic-primary-academy-leamington-spa-warwickshire
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Office Administrator
-company: Tudor Grange Primary Academy Meon Vale
-location: Stratford-upon-Avon
-source: Teaching Vacancies
-job_id: teaching-vacancies-office-administrator-tudor-grange-primary-academy-meon-vale-stratford-upon-avon
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Office Support Coordinator
 company: Auctoro Recruitment - Agency - Permanent
 location: Warwickshire
@@ -925,6 +913,18 @@ company: Portfolio Payroll Limited - Agency - Permanent
 location: Warwickshire
 source: JobG8
 job_id: jobg8-23643_225917545
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Payroll Officer
+company: RECfinancial
+location: warwick
+source: WhatJobs
+job_id: whatjobs-0dd043c821c1e3d7168a386663bb519ba7f4fb702b61107eaa0c3bccf9b7c8cf
 reason: Separate employment market.
 ---
 

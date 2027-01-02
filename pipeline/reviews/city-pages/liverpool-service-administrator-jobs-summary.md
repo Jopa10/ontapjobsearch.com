@@ -4,7 +4,7 @@
 - Live route: `/liverpool/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 30
+- Effective included jobs: 35
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 30
-- automatic review: 7
+- automatic include: 35
+- automatic review: 9
 - automatic exclude: 0
-- effective include: 30
-- effective review: 7
+- effective include: 35
+- effective review: 9
 - effective exclude: 0
 
-## INCLUDE (30)
+## INCLUDE (35)
 
 ---
 action: 
@@ -117,6 +117,18 @@ company: Premier Recruitment Solutions Ltd - Agency - Permanent
 location: Liverpool
 source: JobG8
 job_id: jobg8-23643_225901296
+reason: Approved conservative Liverpool launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Construction Project Planner
+company: MJ Quinn
+location: liverpool
+source: WhatJobs
+job_id: whatjobs-07f6a8b4a99a6d7b5d756d0034d21bcddd6027c2e700b857886c3caee02be687
 reason: Approved conservative Liverpool launch catchment.
 ---
 
@@ -232,11 +244,47 @@ reason: Approved conservative Liverpool launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Marketing Manager
+company: Four Recruitment
+location: liverpool
+source: WhatJobs
+job_id: whatjobs-68fae8d6b9e6cdb1aaf44afb30915dc813acfb7077e46a9522a03620ea736e06
+reason: Approved conservative Liverpool launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Medical Receptionist
 company: Bigham Road Medical Centre
 location: Liverpool, L6 6DW
 source: NHS Jobs
 job_id: nhs-5087192
+reason: Approved conservative Liverpool launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Paid Media Manager
+company: Forward Role
+location: liverpool
+source: WhatJobs
+job_id: whatjobs-57ec89f409fb32845cff98db1e2dfb2796fd30f063ce91549ed0029d6e63a9c6
+reason: Approved conservative Liverpool launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Paid Media Specialist
+company: Zachary Daniels Ltd
+location: liverpool
+source: WhatJobs
+job_id: whatjobs-fcfbcfe2b600be9b42f9f1c22561102483757cb1249043e522c7b6fadf1d8a2c
 reason: Approved conservative Liverpool launch catchment.
 ---
 
@@ -261,6 +309,18 @@ company: JGA Recruitment - Agency - Permanent
 location: Liverpool
 source: JobG8
 job_id: jobg8-23643_225896332
+reason: Approved conservative Liverpool launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Payroll Advisor
+company: ADAPTABLE RECRUITMENT LTD
+location: liverpool
+source: WhatJobs
+job_id: whatjobs-bb5e24f97c7c919bdc7655eaf33f2d373b54838525e92f9257f67588d95694bb
 reason: Approved conservative Liverpool launch catchment.
 ---
 
@@ -364,6 +424,18 @@ reason: Approved conservative Liverpool launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Senior PPC Executive
+company: Aspire Recruitment
+location: liverpool
+source: WhatJobs
+job_id: whatjobs-2b04686ef0d9453d1b586754c1c03862713c487c292f37580a5df62ff68f42f4
+reason: Approved conservative Liverpool launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Service Delivery Coordinator - HMRC Liverpool
 company: Sodexo - Company - Permanent
 location: Liverpool
@@ -372,19 +444,7 @@ job_id: jobg8-23643_225963535
 reason: Approved conservative Liverpool launch catchment.
 ---
 
----
-action: 
-decision: include
-automatic_decision: include
-title: Welfare Benefits Administrator
-company: New Start - Agency - Permanent
-location: Liverpool
-source: JobG8
-job_id: jobg8-23643_225905807
-reason: Approved conservative Liverpool launch catchment.
----
-
-## REVIEW (7)
+## REVIEW (9)
 
 ---
 action: 
@@ -456,6 +516,30 @@ location: Merseyside
 source: JobG8
 job_id: jobg8-2746916
 reason: Broad county location; review before Liverpool inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Senior CRM Executive
+company: Zachary Daniels Ltd
+location: london
+source: WhatJobs
+job_id: whatjobs-05317d04ac209981ab2e70cc0434571ff8c7392cbc888593662b082a37e6bae8
+reason: No approved Liverpool catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Senior PPC Executive
+company: Aspire Recruitment
+location: old swan
+source: WhatJobs
+job_id: whatjobs-8e21d953a50e32fc15bef51352c5a0195c4fe9981fc1ef28d9322c1d08d87391
+reason: No approved Liverpool catchment rule matched; local review required.
 ---
 
 ---

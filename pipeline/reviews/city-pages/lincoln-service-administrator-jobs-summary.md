@@ -4,7 +4,7 @@
 - Live route: `/lincoln/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 25
+- Effective included jobs: 31
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 25
-- automatic review: 15
+- automatic include: 31
+- automatic review: 20
 - automatic exclude: 0
-- effective include: 25
-- effective review: 15
+- effective include: 31
+- effective review: 20
 - effective exclude: 0
 
-## INCLUDE (25)
+## INCLUDE (31)
 
 ---
 action: 
@@ -34,6 +34,30 @@ location: Lincolnshire
 source: JobG8
 job_id: jobg8-2691891
 reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Accounts Senior
+company: Accomplish Today Limited
+location: lincolnshire
+source: WhatJobs
+job_id: whatjobs-4c880c9a4217acbab2fd8ce55393c14f7f0a08776c29ad3fd08a9a576caa8356
+reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Accounts Senior
+company: Accomplish Today Limited
+location: lincoln
+source: WhatJobs
+job_id: whatjobs-699a930cd7fe9a0d7b558c93823e39961ddb4fcaff801e40603c23eccf0ffa5f
+reason: Exact approved Lincoln workplace.
 ---
 
 ---
@@ -220,11 +244,47 @@ reason: The stated workplace matches the approved Lincoln employment-market patt
 action: 
 decision: include
 automatic_decision: include
+title: Product Development Coordinator
+company: Branston Potatoes
+location: lincoln
+source: WhatJobs
+job_id: whatjobs-1fc448c7a95f7a86726e0f057727b3544ffc827b9ec2f0e969f7ece07688018b
+reason: Exact approved Lincoln workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Product Development Coordinator
+company: Branston Potatoes - Agency - Permanent
+location: Lincolnshire
+source: JobG8
+job_id: jobg8-108481151
+reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Production Planning Administrator
 company: Line Up Aviation - Agency - Permanent
 location: Lincoln
 source: JobG8
 job_id: jobg8-23643_225962634
+reason: Exact approved Lincoln workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Production Planning Administrator
+company: Round Peg Solutions
+location: lincoln
+source: WhatJobs
+job_id: whatjobs-0d026e2ce421d9600efffe97e4e424593d1a8c23c78537cc20998b12e42a39d5
 reason: Exact approved Lincoln workplace.
 ---
 
@@ -280,6 +340,18 @@ reason: The stated workplace matches the approved Lincoln employment-market patt
 action: 
 decision: include
 automatic_decision: include
+title: Service Coordinator (Forklift/Plant Hire)
+company: Interaction - Northampton
+location: lincoln
+source: WhatJobs
+job_id: whatjobs-152b2e27df34c826db5e0345702ed3893c3ca4844d15054ef013ac178569e4e0
+reason: Exact approved Lincoln workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Supply Chain Administrator
 company: Round Peg Solutions - Agency - Permanent
 location: Lincolnshire
@@ -324,7 +396,7 @@ job_id: jobg8-23643_225935661
 reason: Exact approved Lincoln workplace.
 ---
 
-## REVIEW (15)
+## REVIEW (20)
 
 ---
 action: 
@@ -402,6 +474,18 @@ reason: No approved Lincoln employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
+title: Bookkeeper
+company: Blusource Professional Services Ltd
+location: boston
+source: WhatJobs
+job_id: whatjobs-2939db79280df88e16050197bd9a18b6395ca9ee0e49c9af4de61047bc08f875
+reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Bookkeeper and Office Administrator
 company: Blusource Professional Services Ltd - Agency - Permanent
 location: Louth
@@ -438,11 +522,35 @@ reason: No approved Lincoln employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
+title: PA to the Executive Team
+company: Inspire Education Group
+location: stamford
+source: WhatJobs
+job_id: whatjobs-c4e400fbe72d3e20eaabacc00856e693cc3a780c4cabd877d242747793b600ce
+reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Primary School Receptionist/ Administrator
 company: Academics - Agency - Contract
 location: Waltham
 source: JobG8
 job_id: jobg8-23643_225946980
+reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Product Development Coordinator
+company: Branston Potatoes
+location: grantham
+source: WhatJobs
+job_id: whatjobs-21cca65a66da6363674d2b34877dbbaea5949448410dfb5f4c7fa7f4bd0075d5
 reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -486,11 +594,35 @@ reason: No approved Lincoln employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
+title: Senior Administrator
+company: Colten Care Limited
+location: branksome
+source: WhatJobs
+job_id: whatjobs-448c35b34e39d975bc64935a84b7f1c4a50b57d6dbc3823a946b4fec736b0fbc
+reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Service Controller
 company: SER Limited - Agency - Permanent
 location: Grantham
 source: JobG8
 job_id: jobg8-23643_225898603
+reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Service Coordinator (Forklift/Plant Hire)
+company: Interaction - Northampton
+location: grantham
+source: WhatJobs
+job_id: whatjobs-70868b7f9e6ebf9c44118113a061b800f287b7a2c9ef3fbf3808bd0cee2da40d
 reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
 ---
 

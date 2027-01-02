@@ -4,7 +4,7 @@
 - Live route: `/exeter/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 15
+- Effective included jobs: 20
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 15
-- automatic review: 48
+- automatic include: 20
+- automatic review: 58
 - automatic exclude: 0
-- effective include: 15
-- effective review: 48
+- effective include: 20
+- effective review: 58
 - effective exclude: 0
 
-## INCLUDE (15)
+## INCLUDE (20)
 
 ---
 action: 
@@ -45,6 +45,18 @@ company: Devon Partnership NHS Trust
 location: Exeter, EX1 3PQ
 source: NHS Jobs
 job_id: nhs-5771975
+reason: Exact approved Exeter workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Collections Administrator
+company: Pennon Water Services
+location: exeter
+source: WhatJobs
+job_id: whatjobs-89e168665a44281301a6efcfca612db4190e7abb3e8372c3e251e07effe1aafe
 reason: Exact approved Exeter workplace.
 ---
 
@@ -148,11 +160,35 @@ reason: Exact approved Exeter workplace.
 action: 
 decision: include
 automatic_decision: include
+title: Part Time Credit Controller – 20 hours per week
+company: TQR
+location: exeter
+source: WhatJobs
+job_id: whatjobs-4f61f92c670045a0fef1adf684f61f5dbd84d735e9db285f249714f2da55056a
+reason: Exact approved Exeter workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Reception administrator
 company: Exeter Paediatric Integrated Care Solutions Ltd
 location: EXETER, EX2 8NL
 source: NHS Jobs
 job_id: nhs-5798787
+reason: Exact approved Exeter workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Receptionist - Bank - Care Home
+company: Barchester Healthcare
+location: exeter
+source: WhatJobs
+job_id: whatjobs-a1a8e8a5f1fd65ff5f17577b10a3fb5cc09451b5ffc024a530a576ecaf487199
 reason: Exact approved Exeter workplace.
 ---
 
@@ -204,7 +240,31 @@ job_id: jobg8-23643_225925937
 reason: Exact approved Exeter workplace.
 ---
 
-## REVIEW (48)
+---
+action: 
+decision: include
+automatic_decision: include
+title: Temporary Works Coordinator
+company: Hays
+location: exeter
+source: WhatJobs
+job_id: whatjobs-5b091aae3deb8c0b77d49224997a2d62abc265d7efc8055a74a5e620851113f2
+reason: Exact approved Exeter workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Works Coordinator
+company: NORTH DEVON HOMES LTD
+location: exeter
+source: WhatJobs
+job_id: whatjobs-09bdd0e3b512097af5f7279b64f551608136649ddb61a8e65ab94aecb808c64c
+reason: Exact approved Exeter workplace.
+---
+
+## REVIEW (58)
 
 ---
 action: 
@@ -311,6 +371,18 @@ company: Trial Balance Consulting - Agency - Permanent
 location: Devon
 source: JobG8
 job_id: jobg8-2749780
+reason: No exact Exeter workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Admin Assistant
+company: Vale View Heights Care Home
+location: sidmouth
+source: WhatJobs
+job_id: whatjobs-2eb77fd427e807d19c422bd796d8803b5cffbca2c3970eb2f6da36e5ed3a1eb6
 reason: No exact Exeter workplace matched; local geographic review is required.
 ---
 
@@ -451,10 +523,34 @@ action:
 decision: review
 automatic_decision: review
 title: Credit Controller
+company: DK Recruitment Ltd
+location: plymouth
+source: WhatJobs
+job_id: whatjobs-8cbf8d95d6e8a6b70169996d4e187db1ac88c3301e398294f25a665331559a69
+reason: No exact Exeter workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Credit Controller
 company: DK Recruitment Ltd - Agency - Permanent
 location: Devon
 source: JobG8
 job_id: jobg8-108375734
+reason: No exact Exeter workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Credit Controller
+company: Mego Employment Limited
+location: newton abbot
+source: WhatJobs
+job_id: whatjobs-3784394c7e8152f4bedbfbd62ec62a0aa29613ef2203c0a241c04019c590040e
 reason: No exact Exeter workplace matched; local geographic review is required.
 ---
 
@@ -558,6 +654,18 @@ reason: No exact Exeter workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Executive Assistant
+company: Gregory Distribution Limited
+location: cullompton
+source: WhatJobs
+job_id: whatjobs-bd93b768a366e5dce9e7ff08f4edf4be81f907d407bf9b7d79a67da98854315b
+reason: No exact Exeter workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Finance Administrator
 company: Pontoon - Agency - Temporary
 location: Plymouth
@@ -599,6 +707,18 @@ company: City College Plymouth
 location: Plymouth
 source: Teaching Vacancies
 job_id: teaching-vacancies-learning-support-administrator-city-college-plymouth
+reason: No exact Exeter workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Legal Secretary Private Client
+company: HARBRON RECRUIT Ltd
+location: cullompton
+source: WhatJobs
+job_id: whatjobs-56a2220b8027bd4575614cbe2375a06a1c30d7d8945bda56bbc18797ac22be9a
 reason: No exact Exeter workplace matched; local geographic review is required.
 ---
 
@@ -683,6 +803,30 @@ company: Elite Staffing Solutions - Agency - Permanent
 location: Tiverton
 source: JobG8
 job_id: jobg8-23643_225893289
+reason: No exact Exeter workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Operations Assistant
+company: Wolseley
+location: plymouth
+source: WhatJobs
+job_id: whatjobs-08e546915b726eda737b892f2770cd9f81e93a80a79080c45472bbfc2fa66ea1
+reason: No exact Exeter workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Part Time Credit Controller – 20 hours per week
+company: TQR
+location: plymouth
+source: WhatJobs
+job_id: whatjobs-f4c3a5e1a460810fa391c77189c36e7c0eee362a6c3a6572fea9e03e2a62a0af
 reason: No exact Exeter workplace matched; local geographic review is required.
 ---
 
@@ -779,6 +923,42 @@ company: Auto Skills UK - Agency - Permanent
 location: Devon
 source: JobG8
 job_id: jobg8-23643_225893609
+reason: No exact Exeter workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Temporary Works Coordinator
+company: Hays
+location: plymouth
+source: WhatJobs
+job_id: whatjobs-c0f5c0554eebbc5e605f5236e14a20bf628996e4f14a883ca47e594a70ce9a8e
+reason: No exact Exeter workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Temporary Works Coordinator
+company: VGC Group
+location: plymouth
+source: WhatJobs
+job_id: whatjobs-ab721031e947d7c0646427c5f8b2270ab00ba6b50d5b0385ad9575fdaca1f99c
+reason: No exact Exeter workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Works Coordinator
+company: NORTH DEVON HOMES LTD
+location: barnstaple
+source: WhatJobs
+job_id: whatjobs-1750517d99db9716fc2921ca464d0f97ca71896b30ec8ccc525fcb743281e971
 reason: No exact Exeter workplace matched; local geographic review is required.
 ---
 

@@ -4,7 +4,7 @@
 - Live route: `/birmingham/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 115
+- Effective included jobs: 116
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 115
-- automatic review: 18
-- automatic exclude: 16
-- effective include: 115
-- effective review: 18
-- effective exclude: 16
+- automatic include: 116
+- automatic review: 20
+- automatic exclude: 15
+- effective include: 116
+- effective review: 20
+- effective exclude: 15
 
-## INCLUDE (115)
+## INCLUDE (116)
 
 ---
 action: 
@@ -785,18 +785,6 @@ action:
 decision: include
 automatic_decision: include
 title: Office Administrator
-company: Abbey Catholic Primary School
-location: Birmingham
-source: Teaching Vacancies
-job_id: teaching-vacancies-office-administrator-abbey-catholic-primary-school
-reason: Approved conservative Birmingham launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Office Administrator
 company: Four Squared Recruitment Ltd - Agency - Permanent
 location: Birmingham
 source: JobG8
@@ -861,6 +849,18 @@ company: Gleeson Recruitment Group - Agency - Permanent
 location: Birmingham
 source: JobG8
 job_id: jobg8-23643_225915463
+reason: Approved conservative Birmingham launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Paid Media Specialist
+company: Nextech Group Limited
+location: birmingham
+source: WhatJobs
+job_id: whatjobs-a13510765b4f76b54f5e6c094107422ed6f01db8ae338cef592e04564821d316
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -1084,6 +1084,30 @@ reason: Approved conservative Birmingham launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Regional Marketing Manager
+company: Safestyle
+location: birmingham
+source: WhatJobs
+job_id: whatjobs-9234e382cf1befee02f27a82361501ac52737520f2b200c50e6682c1494a08f9
+reason: Approved conservative Birmingham launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Resource Planner and Recruitment Officer
+company: Absolute Interpreting and Translations
+location: birmingham
+source: WhatJobs
+job_id: whatjobs-237ffc723f1b32e7f566972d61df0a3e6841a34bec15ac52996771d6ec91c697
+reason: Approved conservative Birmingham launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Sales and Purchase Ledger Administrator
 company: Hawk 3 Talent Solutions - Agency - Permanent
 location: Birmingham
@@ -1137,30 +1161,6 @@ company: Kings Norton Girls' School
 location: Birmingham
 source: Teaching Vacancies
 job_id: teaching-vacancies-school-administrative-assistant-kings-norton-girls-school
-reason: Approved conservative Birmingham launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: School Administrator
-company: Holy Name Catholic Primary School
-location: Birmingham
-source: Teaching Vacancies
-job_id: teaching-vacancies-school-administrator-holy-name-catholic-primary-school-birmingham-west-midlands
-reason: Approved conservative Birmingham launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: School Administrator
-company: Lakey Lane Primary School
-location: Birmingham
-source: Teaching Vacancies
-job_id: teaching-vacancies-school-administrator-lakey-lane-primary-school-birmingham-west-midlands
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -1228,11 +1228,11 @@ reason: Approved conservative Birmingham launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: School Receptionist
-company: St Laurence Church Junior School
+title: SEND Administrator
+company: Holyhead School
 location: Birmingham
 source: Teaching Vacancies
-job_id: teaching-vacancies-school-receptionist-st-laurence-church-junior-school
+job_id: teaching-vacancies-send-administrator-holyhead-school
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -1240,11 +1240,11 @@ reason: Approved conservative Birmingham launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: SEND Administrator
-company: Holyhead School
-location: Birmingham
-source: Teaching Vacancies
-job_id: teaching-vacancies-send-administrator-holyhead-school
+title: Senior Account Manager / Marketing Manager
+company: Catalyst Marketing Agency
+location: birmingham
+source: WhatJobs
+job_id: whatjobs-a4b14329948977fcfbe3e96e515219d2d44e2c0a34f30e0ac9d3c19410e54300
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -1360,6 +1360,18 @@ reason: Approved conservative Birmingham launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Talent Acquisition & Engagement Specialist– Healthcare
+company: Atrom Mindcare
+location: birmingham
+source: WhatJobs
+job_id: whatjobs-0554a70d8c37f7b4ca196a8714de4fb701f62e7cc640ec828676a9f07903ad54
+reason: Approved conservative Birmingham launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Talent and Resourcing
 company: Michael Page - Agency - Temporary
 location: Birmingham
@@ -1404,7 +1416,7 @@ job_id: jobg8-2747890
 reason: Approved conservative Birmingham launch catchment.
 ---
 
-## REVIEW (18)
+## REVIEW (20)
 
 ---
 action: 
@@ -1542,6 +1554,18 @@ reason: Broad regional location; review before Birmingham inclusion.
 action: 
 decision: review
 automatic_decision: review
+title: Marketing Project Manager
+company: Keystream Group Limited
+location: london
+source: WhatJobs
+job_id: whatjobs-409f5554d2c7a4dbb623db1a1bb1d693b55ec826a2bd4039fcbb3e9737800f01
+reason: No approved Birmingham catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Part Qualified Accountant
 company: Gleeson Recruitment Group - Agency - Permanent
 location: West Midlands
@@ -1614,6 +1638,18 @@ reason: No approved Birmingham catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
+title: Senior Marketing Officer
+company: University College Birmingham
+location: london
+source: WhatJobs
+job_id: whatjobs-322e87a9b318c91d436c73af6b1064adb3109e4a7e68593cca189cedd916c794
+reason: No approved Birmingham catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Team Leader - Contact Centre
 company: Adecco - Agency - Contract
 location: Shirley
@@ -1622,7 +1658,7 @@ job_id: jobg8-23643_225959426
 reason: No approved Birmingham catchment rule matched; local review required.
 ---
 
-## EXCLUDE (16)
+## EXCLUDE (15)
 
 ---
 action: 
@@ -1741,18 +1777,6 @@ company: Morgan Parkes Recruitment Limited - Agency - Permanent
 location: Solihull
 source: JobG8
 job_id: jobg8-2744757
-reason: Separate exact-city market at launch.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Office Administrator
-company: St Augustine's Catholic Primary School
-location: Solihull
-source: Teaching Vacancies
-job_id: teaching-vacancies-office-administrator-st-augustine-s-catholic-primary-school-solihull-west-midlands
 reason: Separate exact-city market at launch.
 ---
 

@@ -4,7 +4,7 @@
 - Live route: `/bournemouth/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 12
+- Effective included jobs: 15
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 12
-- automatic review: 54
+- automatic include: 15
+- automatic review: 58
 - automatic exclude: 0
-- effective include: 12
-- effective review: 54
+- effective include: 15
+- effective review: 58
 - effective exclude: 0
 
-## INCLUDE (12)
+## INCLUDE (15)
 
 ---
 action: 
@@ -124,6 +124,30 @@ reason: Exact approved Bournemouth workplace.
 action: 
 decision: include
 automatic_decision: include
+title: Ecommerce Content Executive
+company: Zachary Daniels Ltd
+location: bournemouth
+source: WhatJobs
+job_id: whatjobs-02d7555b81269a22214838885ec1e6107c10c81983617fb9fb5a806e9097361c
+reason: Exact approved Bournemouth workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Ecommerce Manager
+company: CV SCREEN LTD.
+location: bournemouth
+source: WhatJobs
+job_id: whatjobs-b3ea69ee89927d3ab2bda9d77926e8e641edec2762cb970c2c2d83f8b2623a70
+reason: Exact approved Bournemouth workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: HR Coordinator
 company: CMA Recruitment Group - Agency - Temporary
 location: Bournemouth
@@ -136,11 +160,23 @@ reason: Exact approved Bournemouth workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Receptionist
-company: Oak Academy
-location: Bournemouth
-source: Teaching Vacancies
-job_id: teaching-vacancies-receptionist-oak-academy
+title: Internal Communications and Channels Specialist
+company: Hackajob Ltd
+location: bournemouth
+source: WhatJobs
+job_id: whatjobs-c1f77bf3e91882d02cc1685ac58fa5d07aa1ca5c5fdba26d332b2a64f541938a
+reason: Exact approved Bournemouth workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Internal Communications and Channels Specialist
+company: Vitality Corporate Services Limited
+location: bournemouth
+source: WhatJobs
+job_id: whatjobs-05c29b74c200db3bb8f009bd7752a132ec8d4438b3cbf1ca8f45cdcc974e1260
 reason: Exact approved Bournemouth workplace.
 ---
 
@@ -168,7 +204,7 @@ job_id: jobg8-23643_225915324
 reason: Exact approved Bournemouth workplace.
 ---
 
-## REVIEW (54)
+## REVIEW (58)
 
 ---
 action: 
@@ -251,6 +287,18 @@ company: CMA Recruitment Group - Agency - Permanent
 location: Poole
 source: JobG8
 job_id: jobg8-2751251
+reason: No exact Bournemouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant - Poole - up to £28,000 + good bens
+company: Bond Williams Limited
+location: branksome
+source: WhatJobs
+job_id: whatjobs-684c0eb7fb8c27d0fa2aa4a6e8a91e11f914413c7db9094633fc4f64ca562686
 reason: No exact Bournemouth workplace matched; local geographic review is required.
 ---
 
@@ -534,6 +582,18 @@ reason: No exact Bournemouth workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
+title: Junior Accountant
+company: Talent Finder
+location: branksome
+source: WhatJobs
+job_id: whatjobs-a2e44c11bb7380dc6982d887e461298c550a214271af2ada95a0b5ce59ed6763
+reason: No exact Bournemouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Junior Accountant - Payroll & Finance - REMOTE - up to &;42,000
 company: Bond Williams - Agency - Permanent
 location: Dorset
@@ -582,6 +642,18 @@ reason: No exact Bournemouth workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
+title: Medical Lead and Office Administrator
+company: ASPIRE JOBS LIMITED
+location: broadstone
+source: WhatJobs
+job_id: whatjobs-ac52cd129b21996e0fd4c18ab685a24e348843e5e14f890621621008f807ca8e
+reason: No exact Bournemouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Office Administrator
 company: Longspee Academy
 location: Poole
@@ -599,6 +671,30 @@ company: RGB Recruitment - Agency - Permanent
 location: Poole
 source: JobG8
 job_id: jobg8-23643_225933411
+reason: No exact Bournemouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Operations Coordinator
+company: Adler & Allan Ltd
+location: blandford forum
+source: WhatJobs
+job_id: whatjobs-2bfb580c281fffa1bc851c514fb17ad29bafba688e8504deda307712aed78678
+reason: No exact Bournemouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Operations Coordinator
+company: Adler & Allan Ltd
+location: shaftesbury
+source: WhatJobs
+job_id: whatjobs-33f35d326ac300e145d5e9ad7a233df558b4d5ec76a946ce464a4e034c3662c8
 reason: No exact Bournemouth workplace matched; local geographic review is required.
 ---
 
@@ -743,18 +839,6 @@ company: Streamline Search - Agency - Permanent
 location: Poole
 source: JobG8
 job_id: jobg8-23643_225925987
-reason: No exact Bournemouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: School Administrator
-company: Shaftesbury School
-location: Shaftesbury
-source: Teaching Vacancies
-job_id: teaching-vacancies-school-administrator-shaftesbury-school-shaftesbury-dorset
 reason: No exact Bournemouth workplace matched; local geographic review is required.
 ---
 

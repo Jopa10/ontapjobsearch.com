@@ -4,7 +4,7 @@
 - Live route: `/manchester/marketing-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 13
+- Effective included jobs: 27
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 13
+- automatic include: 27
 - automatic review: 0
-- automatic exclude: 6
-- effective include: 13
+- automatic exclude: 7
+- effective include: 27
 - effective review: 0
-- effective exclude: 6
+- effective exclude: 7
 
-## INCLUDE (13)
+## INCLUDE (27)
 
 ---
 action: 
@@ -76,6 +76,18 @@ reason: Exact approved Manchester workplace.
 action: 
 decision: include
 automatic_decision: include
+title: CRM & Lifecycle Executive
+company: Intentive
+location: manchester
+source: WhatJobs
+job_id: whatjobs-c14b8bc1afdd911b001f18c5fdd5393eb4902d9671975698ca61b0354b4767ce
+reason: Exact approved Manchester workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Digital Content Officer
 company: Belmont Recruitment - Agency - Contract
 location: Manchester
@@ -88,11 +100,47 @@ reason: Exact approved Manchester workplace.
 action: 
 decision: include
 automatic_decision: include
+title: DTC / Ecommerce Manager
+company: Spectrum Brands  Limited
+location: manchester
+source: WhatJobs
+job_id: whatjobs-f3fd6541d85749f85b99e4f8a0be8ab1ac1e674a6068baa4e363805acfc4a1da
+reason: Exact approved Manchester workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: E-Commerce Executive
 company: Michael Page - Agency - Permanent
 location: Manchester
 source: JobG8
 job_id: jobg8-23643_225937795
+reason: Exact approved Manchester workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Ecommerce Executive
+company: Fashion Career Consultancy
+location: manchester
+source: WhatJobs
+job_id: whatjobs-a334db1294d72cb71f76c0162fbd05636b68c4734c504258c945b8c9a9a1cd28
+reason: Exact approved Manchester workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Ecommerce Executive
+company: Online Home Shop
+location: manchester
+source: WhatJobs
+job_id: whatjobs-44433133d82296c024a46f0eabb4c2aae8b4c384f3425eff5dcd674099ef4a3d
 reason: Exact approved Manchester workplace.
 ---
 
@@ -160,6 +208,30 @@ reason: Exact approved Manchester workplace.
 action: 
 decision: include
 automatic_decision: include
+title: Paid Media Manager
+company: P Louise
+location: manchester
+source: WhatJobs
+job_id: whatjobs-a90dbdc06cc72d2fb21ae7d0abd919e48b6a7221ae1f49e651bb0a142490c16b
+reason: Exact approved Manchester workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Paid Social Account Manager
+company: Social Fitness
+location: manchester
+source: WhatJobs
+job_id: whatjobs-d56693ee722c479e5ded6f15b5577a28f11bf5b8a0fe9e2c207c6b1eae289db7
+reason: Exact approved Manchester workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: PPC Manager
 company: The Portfolio Group - Agency - Permanent
 location: Manchester
@@ -180,9 +252,105 @@ job_id: jobg8-23643_225926176
 reason: Exact approved Manchester workplace.
 ---
 
+---
+action: 
+decision: include
+automatic_decision: include
+title: Senior CRM Executive
+company: J.Parker’s
+location: manchester
+source: WhatJobs
+job_id: whatjobs-031a6c1ead1b6227ebe759f6e5646da77c59c7e5845ab3c9e5c2a831600fc662
+reason: Exact approved Manchester workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Senior Marketing Manager
+company: COREcruitment Ltd
+location: manchester
+source: WhatJobs
+job_id: whatjobs-a825b2fc7cf7def703ba1ed0e7f735d15b63137f2686b32ebe08f24e079fa170
+reason: Exact approved Manchester workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Senior Paid Media Marketing Manager
+company: LANDERS RECRUITMENT
+location: manchester
+source: WhatJobs
+job_id: whatjobs-64069824531126b8d0bab8f05e9d4738695d06caddda10d04f64e2055f8f1063
+reason: Exact approved Manchester workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Senior Planner (brand)
+company: Havas Lynx
+location: manchester
+source: WhatJobs
+job_id: whatjobs-05e4733c20f33523cb0af893dad31830118f1587566baf8229d9b0d668f1d9fc
+reason: Exact approved Manchester workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Senior PPC Specialist
+company: Forward Role
+location: manchester
+source: WhatJobs
+job_id: whatjobs-66eb011746314b616dad01519989e8b271aa694aef79d789f075bcdc736592de
+reason: Exact approved Manchester workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Senior SEO Account Manager
+company: Searchability®
+location: manchester
+source: WhatJobs
+job_id: whatjobs-69c1ad00a0f68d20d4387a11039edeecc52a82fd10fe6a9df8f560156e739303
+reason: Exact approved Manchester workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: SEO Manager
+company: Robert Walters
+location: manchester
+source: WhatJobs
+job_id: whatjobs-84824c058c0fde98df1ffa2860881b5daf91b4208672d9e5353cb7b4d3db0539
+reason: Exact approved Manchester workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Social and Content Executive
+company: PRENTA
+location: manchester
+source: WhatJobs
+job_id: whatjobs-0365ed03330e640399708dfb8e6d896a954d3ae1d3fe4df77eecca5e63ec70b3
+reason: Exact approved Manchester workplace.
+---
+
 ## REVIEW (0)
 
-## EXCLUDE (6)
+## EXCLUDE (7)
 
 ---
 action: 
@@ -217,6 +385,18 @@ company: Zachary Daniels - Agency - Permanent
 location: Lancashire
 source: JobG8
 job_id: jobg8-2694248
+reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Performance Marketing Manager
+company: Crystal Ball Ltd
+location: stretford
+source: WhatJobs
+job_id: whatjobs-2b151899605773845e38cdfee03345d269793043746490793b515006553dd40b
 reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
 ---
 

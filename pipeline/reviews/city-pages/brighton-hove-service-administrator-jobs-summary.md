@@ -16,13 +16,25 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 17
-- automatic review: 71
-- automatic exclude: 25
+- automatic review: 72
+- automatic exclude: 28
 - effective include: 17
-- effective review: 71
-- effective exclude: 25
+- effective review: 72
+- effective exclude: 28
 
 ## INCLUDE (17)
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Accounts Assistant
+company: Family Law Partners
+location: brighton
+source: WhatJobs
+job_id: whatjobs-58611ffaa0a41a9adfee7d331e7d88a383fae57bed008be1b414f5b8294d3467
+reason: Approved Brighton & Hove catchment.
+---
 
 ---
 action: 
@@ -172,18 +184,6 @@ reason: Approved Brighton & Hove catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Safeguarding Support Administrator
-company: Varndean College
-location: Brighton
-source: Teaching Vacancies
-job_id: teaching-vacancies-safeguarding-support-administrator-varndean-college
-reason: Approved Brighton & Hove catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Sales Executive
 company: First Recruitment Services - Agency - Permanent
 location: Brighton
@@ -228,7 +228,7 @@ job_id: jobg8-2712396
 reason: Approved Brighton & Hove catchment.
 ---
 
-## REVIEW (71)
+## REVIEW (72)
 
 ---
 action: 
@@ -1062,6 +1062,18 @@ reason: Broad location; review before city inclusion.
 action: 
 decision: review
 automatic_decision: review
+title: Veterinary Receptionist (Maternity Cover)
+company: The Curve Group
+location: heathfield
+source: WhatJobs
+job_id: whatjobs-3287597f398f185c2eb3764802d5fcec8b4c58577efb18ede55ba1b926bbceb8
+reason: No approved Brighton & Hove catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Weekend Activities Coordinator
 company: Caring Homes Group - Agency - Permanent
 location: Sussex
@@ -1082,7 +1094,7 @@ job_id: jobg8-2695444
 reason: Broad location; review before city inclusion.
 ---
 
-## EXCLUDE (25)
+## EXCLUDE (28)
 
 ---
 action: 
@@ -1141,6 +1153,30 @@ company: South Downs Health and Care Ltd (SDHC)
 location: Eastbourne, BN20 7SS
 source: NHS Jobs
 job_id: nhs-5790365
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Bank Activities Coordinator
+company: Agincare Group
+location: crawley
+source: WhatJobs
+job_id: whatjobs-482d8ce4126f3fc678dee0be5343753340e4afd0c68a85aee6bb5c5d169e5a43
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Bank Activities Coordinator
+company: Agincare Group
+location: littlehampton
+source: WhatJobs
+job_id: whatjobs-ae5eb9b5f0fb16bf5fc5bfcb3cfa978a10b09d0cbfdbd33a7935f733f3b73106
 reason: Separate employment market.
 ---
 
@@ -1333,6 +1369,18 @@ company: Southgate Primary
 location: Crawley
 source: Teaching Vacancies
 job_id: teaching-vacancies-people-administrator-southgate-primary
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: QMS Coordinator
+company: Redline Group Ltd
+location: eastbourne, east sussex
+source: WhatJobs
+job_id: whatjobs-0c93cd38c3294a1a657277ce1b910ca7d5a7a0369e24b209bcf490656c8a3996
 reason: Separate employment market.
 ---
 

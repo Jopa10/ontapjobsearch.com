@@ -4,8 +4,8 @@
 - Live route: `/eastbourne/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 5
-- Threshold currently met: no
+- Effective included jobs: 6
+- Threshold currently met: yes
 
 ## How to review
 Edit only the `action:` line inside a job block.
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 5
-- automatic review: 71
-- automatic exclude: 37
-- effective include: 5
-- effective review: 71
-- effective exclude: 37
+- automatic include: 6
+- automatic review: 72
+- automatic exclude: 39
+- effective include: 6
+- effective review: 72
+- effective exclude: 39
 
-## INCLUDE (5)
+## INCLUDE (6)
 
 ---
 action: 
@@ -64,6 +64,18 @@ reason: Exact approved Eastbourne workplace.
 action: 
 decision: include
 automatic_decision: include
+title: QMS Coordinator
+company: Redline Group Ltd
+location: eastbourne, east sussex
+source: WhatJobs
+job_id: whatjobs-0c93cd38c3294a1a657277ce1b910ca7d5a7a0369e24b209bcf490656c8a3996
+reason: Exact approved Eastbourne workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Receptionist and Administrative Assistant
 company: Oakwood Primary Academy
 location: Eastbourne
@@ -84,7 +96,7 @@ job_id: teaching-vacancies-trust-receptionist-admin-assistant
 reason: Exact approved Eastbourne workplace.
 ---
 
-## REVIEW (71)
+## REVIEW (72)
 
 ---
 action: 
@@ -918,6 +930,18 @@ reason: The stated location is broader or less specific than the approved Eastbo
 action: 
 decision: review
 automatic_decision: review
+title: Veterinary Receptionist (Maternity Cover)
+company: The Curve Group
+location: heathfield
+source: WhatJobs
+job_id: whatjobs-3287597f398f185c2eb3764802d5fcec8b4c58577efb18ede55ba1b926bbceb8
+reason: No approved Eastbourne employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Weekend Activities Coordinator
 company: Caring Homes Group - Agency - Permanent
 location: Sussex
@@ -938,7 +962,7 @@ job_id: jobg8-2695444
 reason: The stated location is broader or less specific than the approved Eastbourne employment market and needs review.
 ---
 
-## EXCLUDE (37)
+## EXCLUDE (39)
 
 ---
 action: 
@@ -949,6 +973,18 @@ company: Alexander Lloyd - Agency - Permanent
 location: Crawley
 source: JobG8
 job_id: jobg8-23643_225962916
+reason: The stated workplace belongs outside the approved Eastbourne employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Accounts Assistant
+company: Family Law Partners
+location: brighton
+source: WhatJobs
+job_id: whatjobs-58611ffaa0a41a9adfee7d331e7d88a383fae57bed008be1b414f5b8294d3467
 reason: The stated workplace belongs outside the approved Eastbourne employment market.
 ---
 
@@ -1021,6 +1057,30 @@ company: Hatched Recruitment Group - Agency - Temporary
 location: Brighton
 source: JobG8
 job_id: jobg8-23643_225939333
+reason: The stated workplace belongs outside the approved Eastbourne employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Bank Activities Coordinator
+company: Agincare Group
+location: crawley
+source: WhatJobs
+job_id: whatjobs-482d8ce4126f3fc678dee0be5343753340e4afd0c68a85aee6bb5c5d169e5a43
+reason: The stated workplace belongs outside the approved Eastbourne employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Bank Activities Coordinator
+company: Agincare Group
+location: littlehampton
+source: WhatJobs
+job_id: whatjobs-ae5eb9b5f0fb16bf5fc5bfcb3cfa978a10b09d0cbfdbd33a7935f733f3b73106
 reason: The stated workplace belongs outside the approved Eastbourne employment market.
 ---
 
@@ -1321,18 +1381,6 @@ company: Morgan Mckinley (Crawley) - Agency - Permanent
 location: East Grinstead
 source: JobG8
 job_id: jobg8-23643_225912354
-reason: The stated workplace belongs outside the approved Eastbourne employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Safeguarding Support Administrator
-company: Varndean College
-location: Brighton
-source: Teaching Vacancies
-job_id: teaching-vacancies-safeguarding-support-administrator-varndean-college
 reason: The stated workplace belongs outside the approved Eastbourne employment market.
 ---
 

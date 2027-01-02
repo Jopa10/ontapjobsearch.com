@@ -4,7 +4,7 @@
 - Live route: `/doncaster/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 14
+- Effective included jobs: 16
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 14
+- automatic include: 16
 - automatic review: 16
 - automatic exclude: 48
-- effective include: 14
+- effective include: 16
 - effective review: 16
 - effective exclude: 48
 
-## INCLUDE (14)
+## INCLUDE (16)
 
 ---
 action: 
@@ -45,6 +45,18 @@ company: Kingfisher Primary Academy
 location: Doncaster
 source: Teaching Vacancies
 job_id: teaching-vacancies-administration-assistant-6f6163cf-9767-477a-86df-bba876aba53a
+reason: Approved Doncaster catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Administrator
+company: Hays
+location: doncaster
+source: WhatJobs
+job_id: whatjobs-978b500c0f7d43a55c1f0bf2a839adb057c13d92d542c70e747ae4db85588f27
 reason: Approved Doncaster catchment.
 ---
 
@@ -177,6 +189,18 @@ company: Portfolio Payroll - Agency - Permanent
 location: Doncaster
 source: JobG8
 job_id: jobg8-2692514
+reason: Approved Doncaster catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Recruitment Account Coordinator - FTC
+company: Staffline Operations
+location: doncaster
+source: WhatJobs
+job_id: whatjobs-d9403a8e712877f64e97a2f2ae4c2dc1179d057871c70bcc3db804aa4d91c1b5
 reason: Approved Doncaster catchment.
 ---
 
@@ -705,18 +729,6 @@ action:
 decision: exclude
 automatic_decision: exclude
 title: HR Administrator
-company: Chorus Education Trust
-location: Sheffield
-source: Teaching Vacancies
-job_id: teaching-vacancies-hr-administrator-76734f7c-3279-40cc-a668-2ae6ecd2f9a1
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: HR Administrator
 company: Sheffield Park Academy
 location: Sheffield
 source: Teaching Vacancies
@@ -769,18 +781,6 @@ company: Bennett and Game Recruitment LTD - Agency - Permanent
 location: Sheffield
 source: JobG8
 job_id: jobg8-23643_225954285
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Office Administrator
-company: Birley Primary Academy
-location: Sheffield
-source: Teaching Vacancies
-job_id: teaching-vacancies-office-administrator-birley-primary-academy
 reason: Separate employment market.
 ---
 
@@ -860,6 +860,18 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Project Support Administrator
+company: Ask4.com
+location: sheffield
+source: WhatJobs
+job_id: whatjobs-411734a9f079ecf215398c95a8676c1ffd7c01d648a3eb8e6ebaeaa10e51c414
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Receptionist
 company: Westfield School
 location: Sheffield
@@ -889,6 +901,18 @@ company: Sheffield Park Academy
 location: Sheffield
 source: Teaching Vacancies
 job_id: teaching-vacancies-receptionist-administrator-679cebdf-3983-4e98-9e3a-07a18c3f430a
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Recruitment Account Coordinator - FTC
+company: Staffline Operations
+location: sheffield
+source: WhatJobs
+job_id: whatjobs-7e165e05e5b58151ff04173217cf00edc1b0c4cae41e6ad61ec0d3b9357ad647
 reason: Separate employment market.
 ---
 
@@ -944,11 +968,11 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: SEND Administrator
-company: Aston Academy
-location: Sheffield
-source: Teaching Vacancies
-job_id: teaching-vacancies-send-administrator-aa7fd2ca-797a-49b8-881c-a28b286209de
+title: Search Strategist (SEO & AI Search)
+company: Circulate Digital
+location: sheffield
+source: WhatJobs
+job_id: whatjobs-fec89026d4eabc1b4f13be8a035e2968ce8ec0801ca479c5bbdfe8acc5df12fb
 reason: Separate employment market.
 ---
 

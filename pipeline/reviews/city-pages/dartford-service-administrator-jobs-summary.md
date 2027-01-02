@@ -16,11 +16,11 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 10
-- automatic review: 93
-- automatic exclude: 31
+- automatic review: 95
+- automatic exclude: 35
 - effective include: 10
-- effective review: 93
-- effective exclude: 31
+- effective review: 95
+- effective exclude: 35
 
 ## INCLUDE (10)
 
@@ -144,7 +144,7 @@ job_id: jobg8-23643_225950078
 reason: Exact approved Dartford workplace.
 ---
 
-## REVIEW (93)
+## REVIEW (95)
 
 ---
 action: 
@@ -595,6 +595,18 @@ action:
 decision: review
 automatic_decision: review
 title: Finance & Operations Coordinator
+company: Consortium Professional Recruitment
+location: tonbridge
+source: WhatJobs
+job_id: whatjobs-9149da1a31f0623090c0f4e560d0942bfb385fe3df192487c09635e5aba57130
+reason: No approved Dartford employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Finance & Operations Coordinator
 company: Consortium Professional Recruitment - Agency - Permanent
 location: Kent
 source: JobG8
@@ -714,6 +726,18 @@ reason: The stated location is broader or less specific than the approved Dartfo
 action: 
 decision: review
 automatic_decision: review
+title: Head of CRM
+company: Blue Pelican Consulting Limited
+location: kent
+source: WhatJobs
+job_id: whatjobs-1f516fe1e4b1cb1422b61d060535f745c70ca02d403f5d035959ace054bb0fe5
+reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: HR Administrator
 company: Connect With Limited - Agency - Permanent
 location: Kent
@@ -744,6 +768,18 @@ location: Kent
 source: JobG8
 job_id: jobg8-2686597
 reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Learning & Development Coordinator (9 month contract)
+company: Superior Healthcare
+location: whitstable
+source: WhatJobs
+job_id: whatjobs-a079fbf9b8cea37c93509d1fe4598b114033b37e215ebcfbafdfc73a8bce3b69
+reason: No approved Dartford employment-market rule matched the stated location; local geographic review is required.
 ---
 
 ---
@@ -984,18 +1020,6 @@ location: Dover
 source: JobG8
 job_id: jobg8-23643_225917682
 reason: No approved Dartford employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Receptionist & Administrator
-company: Northfleet School for Girls
-location: Gravesend
-source: Teaching Vacancies
-job_id: teaching-vacancies-receptionist-administrator-northfleet-school-for-girls
-reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
 ---
 
 ---
@@ -1262,7 +1286,7 @@ job_id: nhs-5799205
 reason: No approved Dartford employment-market rule matched the stated location; local geographic review is required.
 ---
 
-## EXCLUDE (31)
+## EXCLUDE (35)
 
 ---
 action: 
@@ -1340,6 +1364,18 @@ reason: The stated workplace belongs outside the approved Dartford employment ma
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Court of Protection Paralegal
+company: Oculus Legal Group
+location: maidstone
+source: WhatJobs
+job_id: whatjobs-072888e5573cf65df3814d594b68c96feab11173281c5d2d118b2fd6b6c725cd
+reason: The stated workplace belongs outside the approved Dartford employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Customer Service Representative
 company: Hiringpeople.co.uk - Agency - Permanent
 location: Sevenoaks
@@ -1405,6 +1441,42 @@ company: Hawke Search - Agency - Permanent
 location: Canterbury
 source: JobG8
 job_id: jobg8-2753660
+reason: The stated workplace belongs outside the approved Dartford employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Learning & Development Coordinator (9 month contract)
+company: Superior Healthcare
+location: maidstone
+source: WhatJobs
+job_id: whatjobs-598a359017dd2f5faa9cfe53ff5a4f688bdc7dffb26eb7de443057b80ca07cf6
+reason: The stated workplace belongs outside the approved Dartford employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Marketing & Campaigns Coordinator
+company: Fresh People Ltd
+location: canterbury
+source: WhatJobs
+job_id: whatjobs-247205d8698546a07ad1a2fe8f97711e55e3e7d864a5a75110f49be5154f11a1
+reason: The stated workplace belongs outside the approved Dartford employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Marketing & Campaigns Coordinator
+company: Fresh People Ltd
+location: maidstone
+source: WhatJobs
+job_id: whatjobs-5d4fe803a5c5c26d26af164ffcae91c95d5b58dbabd1d2f8f32ba87eea5546fd
 reason: The stated workplace belongs outside the approved Dartford employment market.
 ---
 

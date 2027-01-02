@@ -4,7 +4,7 @@
 - Live route: `/glasgow/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 47
+- Effective included jobs: 53
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 47
+- automatic include: 53
 - automatic review: 8
 - automatic exclude: 0
-- effective include: 47
+- effective include: 53
 - effective review: 8
 - effective exclude: 0
 
-## INCLUDE (47)
+## INCLUDE (53)
 
 ---
 action: 
@@ -69,6 +69,18 @@ company: Reed - Agency - Permanent
 location: Glasgow
 source: JobG8
 job_id: jobg8-2748694
+reason: Approved conservative Glasgow launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Activities Coordinator
+company: Lowry Recruitment Ltd
+location: glasgow
+source: WhatJobs
+job_id: whatjobs-f0cb2771e8cd84b911b2f1c190470f27c4cddae354749a418ded3fab05ac66e9
 reason: Approved conservative Glasgow launch catchment.
 ---
 
@@ -213,6 +225,18 @@ company: EE - Company - Permanent
 location: Glasgow
 source: JobG8
 job_id: jobg8-20279_65372-d24d3d6916a209e15b1680693740da2f
+reason: Approved conservative Glasgow launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Content & Social Media Executive
+company: POTR
+location: glasgow
+source: WhatJobs
+job_id: whatjobs-9f117280b88c9eb760dc3ae89b7e67ab0a01ad44300d120c39ffcaab746b0299
 reason: Approved conservative Glasgow launch catchment.
 ---
 
@@ -412,6 +436,18 @@ reason: Approved conservative Glasgow launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Marketplace Administrator
+company: Trespass
+location: glasgow
+source: WhatJobs
+job_id: whatjobs-9dd1b411764e658af12df441726d2ba9269f0826cb1d5d33d335a94e7fd880c5
+reason: Approved conservative Glasgow launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Office Coordinator
 company: Reed - Agency - Permanent
 location: Glasgow
@@ -429,6 +465,30 @@ company: Adecco - Agency - Permanent
 location: Glasgow
 source: JobG8
 job_id: jobg8-23643_225957782
+reason: Approved conservative Glasgow launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Payroll Executive
+company: SD Worx UK Ltd
+location: glasgow
+source: WhatJobs
+job_id: whatjobs-6668aebf3db41a22f8b9c257ddc7103e749e7518fbc8e65b1796588b386cb812
+reason: Approved conservative Glasgow launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: PPC Executive
+company: The Munro Agency
+location: glasgow
+source: WhatJobs
+job_id: whatjobs-c1e8b99e92432d878f5a2f81c4fe7a8dde80a1b5722a352adbb80ec53ce54e12
 reason: Approved conservative Glasgow launch catchment.
 ---
 
@@ -537,6 +597,18 @@ company: Reed - Agency - Permanent
 location: Glasgow
 source: JobG8
 job_id: jobg8-2720535
+reason: Approved conservative Glasgow launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Technical Marketing Account Manager
+company: Consultico
+location: glasgow
+source: WhatJobs
+job_id: whatjobs-c7dbb34d3c3dbdcce246f9a2e758ef06867ad881a92487b91304964788c8188d
 reason: Approved conservative Glasgow launch catchment.
 ---
 

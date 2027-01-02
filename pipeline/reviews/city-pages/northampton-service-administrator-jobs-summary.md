@@ -4,7 +4,7 @@
 - Live route: `/northampton/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 10
+- Effective included jobs: 11
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 10
-- automatic review: 52
+- automatic include: 11
+- automatic review: 54
 - automatic exclude: 0
-- effective include: 10
-- effective review: 52
+- effective include: 11
+- effective review: 54
 - effective exclude: 0
 
-## INCLUDE (10)
+## INCLUDE (11)
 
 ---
 action: 
@@ -88,6 +88,18 @@ reason: Exact approved Northampton workplace.
 action: 
 decision: include
 automatic_decision: include
+title: Marketing Account Executive
+company: Commercial
+location: northampton
+source: WhatJobs
+job_id: whatjobs-56e0ebb2ced03ffeca92c5c0a173e45a78bf7c454cf9b1592df0690c9297466c
+reason: Exact approved Northampton workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: On Site Co-Ordinator
 company: Interaction Recruitment - Agency - Permanent
 location: Northampton
@@ -144,7 +156,7 @@ job_id: teaching-vacancies-send-administrator-moulton-primary-school-northampton
 reason: Exact approved Northampton workplace.
 ---
 
-## REVIEW (52)
+## REVIEW (54)
 
 ---
 action: 
@@ -155,18 +167,6 @@ company: Michael Page Finance - Agency - Permanent
 location: Corby
 source: JobG8
 job_id: jobg8-2695910
-reason: No exact Northampton workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administrator
-company: Isham Church of England Primary School
-location: Kettering
-source: Teaching Vacancies
-job_id: teaching-vacancies-administrator-isham-church-of-england-primary-school
 reason: No exact Northampton workplace matched; local geographic review is required.
 ---
 
@@ -270,6 +270,18 @@ reason: No exact Northampton workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
+title: Care Home Administrator
+company: Barchester Healthcare
+location: kettering
+source: WhatJobs
+job_id: whatjobs-150f97c0cc6bdadbb07ac3a6131453e8f64d69614c5044874ed4b761ba0db308
+reason: No exact Northampton workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Commercial Administrator
 company: PSR Solutions - Agency - Contract
 location: Northamptonshire
@@ -323,6 +335,18 @@ company: Adecco - Agency - Permanent
 location: Northamptonshire
 source: JobG8
 job_id: jobg8-23643_225930624
+reason: No exact Northampton workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: E-Commerce Manager - Leisure
+company: Blank Space Recruitment
+location: northamptonshire
+source: WhatJobs
+job_id: whatjobs-78742cfdbfb19652e9ee3be3b9955e27c15a4b8098600c4cd004a7d5ad290203
 reason: No exact Northampton workplace matched; local geographic review is required.
 ---
 
@@ -503,6 +527,18 @@ company: Barker Ross - Agency - Contract
 location: Corby
 source: JobG8
 job_id: jobg8-23643_225940143
+reason: No exact Northampton workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Marketing Account Executive
+company: Commercial
+location: daventry
+source: WhatJobs
+job_id: whatjobs-3170860b444a8ecb96c97fc23f2a40aefc159017913e348eb9378adf08461d8d
 reason: No exact Northampton workplace matched; local geographic review is required.
 ---
 

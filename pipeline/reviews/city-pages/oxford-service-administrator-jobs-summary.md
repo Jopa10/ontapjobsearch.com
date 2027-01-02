@@ -4,7 +4,7 @@
 - Live route: `/oxford/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 9
+- Effective included jobs: 12
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 9
-- automatic review: 27
-- automatic exclude: 38
-- effective include: 9
-- effective review: 27
-- effective exclude: 38
+- automatic include: 12
+- automatic review: 31
+- automatic exclude: 39
+- effective include: 12
+- effective review: 31
+- effective exclude: 39
 
-## INCLUDE (9)
+## INCLUDE (12)
 
 ---
 action: 
@@ -69,6 +69,18 @@ company: Ritz Recruitment - Agency - Temporary
 location: Oxford
 source: JobG8
 job_id: jobg8-23643_225941007
+reason: Approved conservative Oxford launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Digital Construction Coordinator
+company: Sir Robert McAlpine
+location: oxford
+source: WhatJobs
+job_id: whatjobs-0c66ea4a0b1530c73d28b05ec05b46a4398b8ccf36c22d2b2bb14332c150d4dd
 reason: Approved conservative Oxford launch catchment.
 ---
 
@@ -132,7 +144,31 @@ job_id: nhs-5796563
 reason: Approved conservative Oxford launch catchment.
 ---
 
-## REVIEW (27)
+---
+action: 
+decision: include
+automatic_decision: include
+title: Support Coordinator
+company: Creative Support
+location: oxford
+source: WhatJobs
+job_id: whatjobs-4ee4d3384d500f5d8904e14bd29dc87b1d0d5a7c6ca568f939a3f42f86073d90
+reason: Approved conservative Oxford launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Web and Communications Manager
+company: Merton College
+location: oxford
+source: WhatJobs
+job_id: whatjobs-06f75d8785464bccd0b9153016a2f966d88a4de5b827e82c97dd02980c6ac6f1
+reason: Approved conservative Oxford launch catchment.
+---
+
+## REVIEW (31)
 
 ---
 action: 
@@ -294,6 +330,30 @@ reason: No approved Oxford catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
+title: H&S Administrator (ISO 9001)
+company: Ernest Gordon Recruitment
+location: abingdon
+source: WhatJobs
+job_id: whatjobs-1a9b0ed20c63296dbdaf4a99b242e6e945ec50efef1dfcdfe9795b55f9a9a831
+reason: No approved Oxford catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: HR Administrator
+company: Sagoss Group
+location: henley on thames
+source: WhatJobs
+job_id: whatjobs-3ae54b9009bba3b992873a0b36190c32e11b971800771d3b1109e8b86ae5a9d4
+reason: No approved Oxford catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Inclusion Administrator
 company: Faringdon Community College
 location: Faringdon
@@ -311,6 +371,18 @@ company: Reed Specialist Recruitment - Agency - Permanent
 location: Kidlington
 source: JobG8
 job_id: jobg8-23643_225915717
+reason: No approved Oxford catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Motorsport Planning Coordinator
+company: Pirelli Motorsport
+location: didcot
+source: WhatJobs
+job_id: whatjobs-6d44f60e654c6c92c2b15834511a88572ef12c503e54827961a4e51808d1a75c
 reason: No approved Oxford catchment rule matched; local review required.
 ---
 
@@ -354,11 +426,11 @@ reason: No approved Oxford catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Receptionist
-company: St Johns CofE Academy
-location: Wantage
-source: Teaching Vacancies
-job_id: teaching-vacancies-receptionist-st-johns-cofe-academy
+title: QHSF Administrator
+company: Pertemps Reading
+location: wallingford
+source: WhatJobs
+job_id: whatjobs-8556fd0ab03bc23d47ccb1c6863cef6ecd3c7f1f261c47414ec36d531aace915
 reason: No approved Oxford catchment rule matched; local review required.
 ---
 
@@ -426,6 +498,18 @@ reason: No approved Oxford catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
+title: Support Coordinator
+company: Home Group Limited
+location: didcot
+source: WhatJobs
+job_id: whatjobs-84d6811c191171ec3e9c81603bcab42a4047a49983c63074073a9d83b17b83c6
+reason: No approved Oxford catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Ward Clerk
 company: Oxford Health NHS Trust
 location: Witney, OX28 1HL
@@ -458,7 +542,7 @@ job_id: jobg8-23643_225934698
 reason: No approved Oxford catchment rule matched; local review required.
 ---
 
-## EXCLUDE (38)
+## EXCLUDE (39)
 
 ---
 action: 
@@ -853,6 +937,18 @@ company: iO Associates - Agency - Contract
 location: Oxfordshire
 source: JobG8
 job_id: jobg8-108472948
+reason: Broad county location; not Oxford-city evidence.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Sales Ledger Credit Controller
+company: The Recruitment Group
+location: burford, oxfordshire
+source: WhatJobs
+job_id: whatjobs-24c08e1e4895446518201e6055e8b2422595736a8c817a82a7b5242f6ea0a601
 reason: Broad county location; not Oxford-city evidence.
 ---
 

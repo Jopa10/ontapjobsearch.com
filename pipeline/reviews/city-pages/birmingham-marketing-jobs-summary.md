@@ -4,7 +4,7 @@
 - Live route: `/birmingham/marketing-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 12
+- Effective included jobs: 16
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 12
+- automatic include: 16
 - automatic review: 0
-- automatic exclude: 2
-- effective include: 12
+- automatic exclude: 4
+- effective include: 16
 - effective review: 0
-- effective exclude: 2
+- effective exclude: 4
 
-## INCLUDE (12)
+## INCLUDE (16)
 
 ---
 action: 
@@ -101,6 +101,18 @@ action:
 decision: include
 automatic_decision: include
 title: Paid Media Specialist
+company: Nextech Group Limited
+location: birmingham
+source: WhatJobs
+job_id: whatjobs-a13510765b4f76b54f5e6c094107422ed6f01db8ae338cef592e04564821d316
+reason: Exact approved Birmingham workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Paid Media Specialist
 company: Rise Technical Recruitment - Agency - Permanent
 location: Birmingham
 source: JobG8
@@ -117,6 +129,30 @@ company: Rise Technical Recruitment - Agency - Permanent
 location: Birmingham
 source: JobG8
 job_id: jobg8-23643_225925697
+reason: Exact approved Birmingham workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Regional Marketing Manager
+company: Safestyle
+location: birmingham
+source: WhatJobs
+job_id: whatjobs-9234e382cf1befee02f27a82361501ac52737520f2b200c50e6682c1494a08f9
+reason: Exact approved Birmingham workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Senior Account Manager / Marketing Manager
+company: Catalyst Marketing Agency
+location: birmingham
+source: WhatJobs
+job_id: whatjobs-a4b14329948977fcfbe3e96e515219d2d44e2c0a34f30e0ac9d3c19410e54300
 reason: Exact approved Birmingham workplace.
 ---
 
@@ -160,6 +196,18 @@ reason: Exact approved Birmingham workplace.
 action: 
 decision: include
 automatic_decision: include
+title: Talent Acquisition & Engagement Specialist– Healthcare
+company: Atrom Mindcare
+location: birmingham
+source: WhatJobs
+job_id: whatjobs-0554a70d8c37f7b4ca196a8714de4fb701f62e7cc640ec828676a9f07903ad54
+reason: Exact approved Birmingham workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
 company: Qualify Nation Recruitment - Agency - Permanent
 location: Birmingham
@@ -170,7 +218,7 @@ reason: Exact approved Birmingham workplace.
 
 ## REVIEW (0)
 
-## EXCLUDE (2)
+## EXCLUDE (4)
 
 ---
 action: 
@@ -193,5 +241,29 @@ company: Morgan Parkes Recruitment Limited - Agency - Permanent
 location: Solihull
 source: JobG8
 job_id: jobg8-2744757
+reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Marketing Project Manager
+company: Keystream Group Limited
+location: london
+source: WhatJobs
+job_id: whatjobs-409f5554d2c7a4dbb623db1a1bb1d693b55ec826a2bd4039fcbb3e9737800f01
+reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Senior Marketing Officer
+company: University College Birmingham
+location: london
+source: WhatJobs
+job_id: whatjobs-322e87a9b318c91d436c73af6b1064adb3109e4a7e68593cca189cedd916c794
 reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
 ---

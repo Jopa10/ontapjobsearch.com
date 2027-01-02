@@ -4,7 +4,7 @@
 - Live route: `/hemel-hempstead/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 11
+- Effective included jobs: 14
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 11
-- automatic review: 82
+- automatic include: 14
+- automatic review: 90
 - automatic exclude: 0
-- effective include: 11
-- effective review: 82
+- effective include: 14
+- effective review: 90
 - effective exclude: 0
 
-## INCLUDE (11)
+## INCLUDE (14)
 
 ---
 action: 
@@ -100,6 +100,18 @@ reason: Exact approved Hemel Hempstead workplace.
 action: 
 decision: include
 automatic_decision: include
+title: Ecommerce Manager
+company: Time to Change Recruitment Services
+location: hemel hempstead
+source: WhatJobs
+job_id: whatjobs-1c103ef7db8af3ac789b079b7b7678db435aa9aa80a262bacb6fc9514937344b
+reason: Exact approved Hemel Hempstead workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: HR and Recruitment Coordinator
 company: Think Specialist Recruitment - Agency - Contract
 location: Hemel Hempstead
@@ -148,6 +160,18 @@ reason: Exact approved Hemel Hempstead workplace.
 action: 
 decision: include
 automatic_decision: include
+title: Senior eCommerce Google Ads Specialist for 7-9 Figure eCommerce Brands (Remote Agency)
+company: Profit Off Ads
+location: hemel hempstead
+source: WhatJobs
+job_id: whatjobs-0006971c8e9433260aa42fa2509e78c63950f2db5e97a20c8a937343f0cd7d3d
+reason: Exact approved Hemel Hempstead workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Senior Office Administrator
 company: Berry Recruitment - Agency - Permanent
 location: Hemel Hempstead
@@ -156,7 +180,19 @@ job_id: jobg8-23643_225941935
 reason: Exact approved Hemel Hempstead workplace.
 ---
 
-## REVIEW (82)
+---
+action: 
+decision: include
+automatic_decision: include
+title: Streetworks Coordinator
+company: Project Partners
+location: hemel hempstead
+source: WhatJobs
+job_id: whatjobs-3fb3b7c5918d3e323e5d9b0bc9a131d7bc1a1ebd8cbc6c20dff5eb9469f4ede9
+reason: Exact approved Hemel Hempstead workplace.
+---
+
+## REVIEW (90)
 
 ---
 action: 
@@ -366,6 +402,30 @@ reason: No exact Hemel Hempstead workplace matched; local geographic review is r
 action: 
 decision: review
 automatic_decision: review
+title: BIM Coordinator
+company: Ernest Gordon Recruitment
+location: watford
+source: WhatJobs
+job_id: whatjobs-2aed86ede5b29e91a3307a226a350bbe2d33b040328f36364df3d4f7e7e3b288
+reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: BIM Coordinator
+company: Ernest Gordon Recruitment
+location: st albans
+source: WhatJobs
+job_id: whatjobs-8dd7cf756aeb5c991ce6298c1d02312b0a13a87f8cbb0a4aae9026ff468ecb8a
+reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Board Secretary
 company: Osborne Appointments - Agency - Temporary
 location: Welwyn
@@ -395,6 +455,18 @@ company: Reed - Agency - Permanent
 location: Hertfordshire
 source: JobG8
 job_id: jobg8-2713469
+reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Brand Marketing Executive
+company: Stapletons Tyre Service
+location: letchworth
+source: WhatJobs
+job_id: whatjobs-6671ca4767a19e87e977131932b94126092130a1af3b0ee7f59ec89739409e9c
 reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
 ---
 
@@ -690,6 +762,18 @@ reason: No exact Hemel Hempstead workplace matched; local geographic review is r
 action: 
 decision: review
 automatic_decision: review
+title: Finance Officer
+company: Hunterlodge Advertising
+location: rickmansworth
+source: WhatJobs
+job_id: whatjobs-8790fc2198dd796aca7011c2e892a274e78243e9ea0ab7543aa6c67be3df92be
+reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Financial Administrator - Offices Near St Albans, Hertfordshire - &;25,000 - &;30,000 DOE
 company: Financial Divisions - Agency - Permanent
 location: Harpenden
@@ -858,6 +942,18 @@ reason: No exact Hemel Hempstead workplace matched; local geographic review is r
 action: 
 decision: review
 automatic_decision: review
+title: Media Planning Executive
+company: Allwyn UK
+location: watford
+source: WhatJobs
+job_id: whatjobs-1fde57ea19bbf12156acbd7a24eb0f89bb0e98e554d99fb68ef8a9812a1546c5
+reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Medical Receptionist / Admin
 company: Staff Partners Business - Agency - Temporary
 location: Hertfordshire
@@ -911,6 +1007,30 @@ company: Robertson Bell - Agency - Permanent
 location: Hertfordshire
 source: JobG8
 job_id: jobg8-2704723
+reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Payroll Administrator
+company: European Tyre Enterprise Limited
+location: watford
+source: WhatJobs
+job_id: whatjobs-15a804d43697d4e5d2f5a7b1df94d349b9ff8ba465f8f2be2a9229120ebfecb8
+reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Payroll Administrator
+company: European Tyre Enterprise Limited
+location: letchworth
+source: WhatJobs
+job_id: whatjobs-ee036045c5409d212f5a8a72fb8d5a7cff1e69b28157ca1672dbe338e132062c
 reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
 ---
 
@@ -1115,6 +1235,18 @@ company: NLB Solutions - Agency - Permanent
 location: Hertfordshire
 source: JobG8
 job_id: jobg8-23643_225329377
+reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Streetworks Coordinator
+company: Adler & Allan Ltd
+location: watford
+source: WhatJobs
+job_id: whatjobs-3dc4125d7416623e37b040655f3ef8c0eaa9faa6f99a265e738cef3feee27af5
 reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
 ---
 

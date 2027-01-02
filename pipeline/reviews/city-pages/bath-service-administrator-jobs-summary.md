@@ -4,7 +4,7 @@
 - Live route: `/bath/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 8
+- Effective included jobs: 15
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 8
-- automatic review: 94
+- automatic include: 15
+- automatic review: 102
 - automatic exclude: 0
-- effective include: 8
-- effective review: 94
+- effective include: 15
+- effective review: 102
 - effective exclude: 0
 
-## INCLUDE (8)
+## INCLUDE (15)
 
 ---
 action: 
@@ -40,11 +40,47 @@ reason: Exact approved Bath workplace.
 action: 
 decision: include
 automatic_decision: include
+title: Commercial Contracts Specialist
+company: Barclay Meade
+location: bath
+source: WhatJobs
+job_id: whatjobs-169d1251dcad62f6150266076a5aec8de778e3349e40ac39a60a36bed1a07284
+reason: Exact approved Bath workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Document Controller
+company: Omega Resource Group
+location: bath
+source: WhatJobs
+job_id: whatjobs-128f2ecdd2b2c14c4aa8d95ac9475091ed0e49e65420dadcca9c58dc24e2074a
+reason: Exact approved Bath workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Finance Officer
 company: Bath Cats & Dogs Home - Agency - Permanent
 location: Bath
 source: JobG8
 job_id: jobg8-2683012
+reason: Exact approved Bath workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Graduate Operational Administrator
+company: Ashley Rees Associates
+location: bath
+source: WhatJobs
+job_id: whatjobs-97df4a1741bc8870ee71fa407001b94ebce9af57d23ec5976fc6e12852343aec
 reason: Exact approved Bath workplace.
 ---
 
@@ -69,6 +105,18 @@ company: Reed - Agency - Permanent
 location: Bath
 source: JobG8
 job_id: jobg8-2749960
+reason: Exact approved Bath workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Part Time Site Administrator
+company: Bucks & Berks Recruitment PLC
+location: bath
+source: WhatJobs
+job_id: whatjobs-8a54374dda2c2bbe48bd4e0e024ee8a7733906c23f59315a35188d4c10c812e8
 reason: Exact approved Bath workplace.
 ---
 
@@ -120,7 +168,43 @@ job_id: jobg8-2737615
 reason: Exact approved Bath workplace.
 ---
 
-## REVIEW (94)
+---
+action: 
+decision: include
+automatic_decision: include
+title: Quality Coordinator
+company: Refresco Drinks UK Limited
+location: bath
+source: WhatJobs
+job_id: whatjobs-4a0d290267845346ff9aead466efcf7a55ce66ed1393eaa4ff2d026aedf65b4b
+reason: Exact approved Bath workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Senior Marketing Executive
+company: Draper Tools Limited
+location: bath
+source: WhatJobs
+job_id: whatjobs-087721b7381e6f43346acd7d640e1d0072da93ee5337310e8afa94ad2381c4ce
+reason: Exact approved Bath workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Service Coordinator
+company: Jones Lang LaSalle Limited
+location: bath
+source: WhatJobs
+job_id: whatjobs-1fbd0ced8746087d85408512f328de2d0ca3c2194fc9342f7003da3d1370fb10
+reason: Exact approved Bath workplace.
+---
+
+## REVIEW (102)
 
 ---
 action: 
@@ -131,6 +215,18 @@ company: Autograph Recruitment Ltd - Agency - Permanent
 location: Somerset
 source: JobG8
 job_id: jobg8-2700873
+reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant
+company: Garland UK
+location: bristol
+source: WhatJobs
+job_id: whatjobs-31610f4307c52260860e7f27e1659715c4505e605442010281e1108c1d6a9dac
 reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -227,6 +323,18 @@ company: Gleeson Recruitment Group - Agency - Temporary
 location: Bristol
 source: JobG8
 job_id: jobg8-23643_225936842
+reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Payable Supervisor
+company: Alexander Mae (HR) Ltd
+location: bristol
+source: WhatJobs
+job_id: whatjobs-ed5ba5dd411b133b0196f40fae624575f71636ba63fd3ece4423c3a5b2cba6d7
 reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -450,6 +558,18 @@ reason: No approved Bath employment-market rule matched the stated location; loc
 action: 
 decision: review
 automatic_decision: review
+title: Client Services Administrator
+company: Servaada - a Wipro Company
+location: bristol
+source: WhatJobs
+job_id: whatjobs-80cec5cfe73a83033e69e03f6aebef69beb246529b3f2d89af3074a40d0015db
+reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Clinical Administrator
 company: Harbourside Family Practice
 location: Bristol, BS20 7QA, Bristol, BS20 7QA
@@ -558,6 +678,18 @@ reason: No approved Bath employment-market rule matched the stated location; loc
 action: 
 decision: review
 automatic_decision: review
+title: CRM Marketing Executive/Manager
+company: TrueStart Coffee
+location: bristol
+source: WhatJobs
+job_id: whatjobs-a782cd9a444a1851642be531dd558c62a4b49a5a8a07b89639aea4d1b5871422
+reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Customer Service Administrator
 company: Ashley Rees Associates - Agency - Permanent
 location: Bristol
@@ -599,6 +731,18 @@ company: Travail Employment Group - Agency - Permanent
 location: Bristol
 source: JobG8
 job_id: jobg8-23643_225964983
+reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Document Controller
+company: Omega Resource Group
+location: bristol
+source: WhatJobs
+job_id: whatjobs-e7d4cf56010552a5a8fa3176c23b3611202d0d61f70695c6bb5bdbb4ba58fc66
 reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -803,6 +947,18 @@ company: LJ Recruitment - Agency - Permanent
 location: Gloucestershire
 source: JobG8
 job_id: jobg8-23643_225949294
+reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Legal Secretary  Family and Criminal
+company: Kelcey and Hall Solicitors
+location: bristol
+source: WhatJobs
+job_id: whatjobs-6e69cd681551ea5f1472682d239a17b612a3f6c5595813bee38f75f150b8f2b8
 reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -1026,6 +1182,18 @@ reason: No approved Bath employment-market rule matched the stated location; loc
 action: 
 decision: review
 automatic_decision: review
+title: Quality Coordinator
+company: TVS Supply Chain Solutions UK & Europe
+location: bristol
+source: WhatJobs
+job_id: whatjobs-94eecc1700605214d76f0895a161556e60761278ef15b770cf25b365d80cd401
+reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Receptionist
 company: Office Angels - Agency - Temporary
 location: Bristol
@@ -1087,18 +1255,6 @@ action:
 decision: review
 automatic_decision: review
 title: School Administrator
-company: St Nicholas of Tolentine Catholic Primary School
-location: Bristol
-source: Teaching Vacancies
-job_id: teaching-vacancies-school-administrator-st-nicholas-of-tolentine-catholic-primary-school-bristol
-reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: School Administrator
 company: TeacherActive - Agency - Temporary
 location: Bristol
 source: JobG8
@@ -1122,11 +1278,11 @@ reason: No approved Bath employment-market rule matched the stated location; loc
 action: 
 decision: review
 automatic_decision: review
-title: SEND Administrator
-company: Chipping Sodbury School
-location: Bristol
-source: Teaching Vacancies
-job_id: teaching-vacancies-send-administrator-250c2370-257c-44e4-a46b-416a6da254a6
+title: Senior Paralegal | Catastrophic Injury
+company: TSR Legal - South West
+location: bristol
+source: WhatJobs
+job_id: whatjobs-3272cf741efd0db2ecd189260684d7d54166b0b86091079f42952eae570b3c83
 reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -1139,6 +1295,30 @@ company: Digital Tonic - Agency - Permanent
 location: Somerset
 source: JobG8
 job_id: jobg8-2748663
+reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Service Coordinator
+company: INTERVENTIONS ALLIANCE LTD
+location: bristol
+source: WhatJobs
+job_id: whatjobs-e4b7bcd238465529f894f29c6e41740d994c26be72916008422b0bc4b6cfdc66
+reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Service Coordinator
+company: Jones Lang LaSalle Limited
+location: bristol
+source: WhatJobs
+job_id: whatjobs-2db12357d4684c1b0e93d810f946bf477fbce95545f80e80667d28a6ec567750
 reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
 ---
 

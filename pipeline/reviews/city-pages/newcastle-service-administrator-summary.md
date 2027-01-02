@@ -4,7 +4,7 @@
 - Live route: `/newcastle/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 54
+- Effective included jobs: 56
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 54
-- automatic review: 54
-- automatic exclude: 56
-- effective include: 54
-- effective review: 54
-- effective exclude: 56
+- automatic include: 56
+- automatic review: 66
+- automatic exclude: 61
+- effective include: 56
+- effective review: 66
+- effective exclude: 61
 
-## INCLUDE (54)
+## INCLUDE (56)
 
 ---
 action: 
@@ -520,6 +520,18 @@ reason: Approved Newcastle catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Executive Assistant
+company: Oliver Wyman
+location: newcastle upon tyne
+source: WhatJobs
+job_id: whatjobs-14eb788fe960443b41afdde17658ea49993574599e08c2f7b307db579788e168
+reason: Approved Newcastle catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Helpdesk Administrator
 company: Branta Consulting Limited - Agency - Permanent
 location: Newcastle Upon Tyne
@@ -640,6 +652,18 @@ reason: Approved Newcastle catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Support Coordinator
+company: Home Group Limited
+location: newcastle upon tyne
+source: WhatJobs
+job_id: whatjobs-86978907e9fad61de53e386625f6c12c5c03576d4d28a49fd616ab7fb7a68ebb
+reason: Approved Newcastle catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Talent Administrator
 company: Shaftesbury group - Agency - Permanent
 location: Gateshead
@@ -672,7 +696,7 @@ job_id: jobg8-23643_225921327
 reason: Approved Newcastle catchment.
 ---
 
-## REVIEW (54)
+## REVIEW (66)
 
 ---
 action: 
@@ -695,6 +719,18 @@ company: Paul Card Recruitment - Agency - Permanent
 location: Yorkshire
 source: JobG8
 job_id: jobg8-23643_225908468
+reason: No approved Newcastle catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant
+company: Persimmon Homes
+location: middlesbrough
+source: WhatJobs
+job_id: whatjobs-70d901fab2d3ca6ab77a9743fe5630542df84947c8854ee96b6f8079d9287171
 reason: No approved Newcastle catchment rule matched; local review required.
 ---
 
@@ -815,6 +851,18 @@ company: Practice Plus Group - Health in Justice
 location: Consett, DH8 6QY
 source: NHS Jobs
 job_id: nhs-5816520
+reason: No approved Newcastle catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Bookkeeper
+company: Si Recruitment Limited
+location: stockton on tees
+source: WhatJobs
+job_id: whatjobs-418195513597d6e5f5af911968f4d410762e82bd4edee4da7b0e34f6684bbe8a
 reason: No approved Newcastle catchment rule matched; local review required.
 ---
 
@@ -954,6 +1002,18 @@ reason: Broad location; review before city inclusion.
 action: 
 decision: review
 automatic_decision: review
+title: Ecommerce Manager
+company: Power Tool World
+location: newton aycliffe
+source: WhatJobs
+job_id: whatjobs-a1bf83ecc579a251701b09e819ccdd9c00d2795e81116ea63dd66fe144671c4f
+reason: No approved Newcastle catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Enrichment Coordinator
 company: Education Matters Group - Agency - Permanent
 location: Northumberland
@@ -1038,6 +1098,18 @@ reason: Broad location; review before city inclusion.
 action: 
 decision: review
 automatic_decision: review
+title: Financial Services Administrator
+company: Capital Outsourcing Group Limited
+location: middlesbrough
+source: WhatJobs
+job_id: whatjobs-0abf614022e15bd4a64b2a21e25dbc1037b1f5a6eadf9923c81b15c22599641b
+reason: No approved Newcastle catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Graduate Paralegal - Housing Disrepair
 company: Standard 8 - Agency - Permanent
 location: Tyne And Wear
@@ -1062,6 +1134,18 @@ reason: Broad location; review before city inclusion.
 action: 
 decision: review
 automatic_decision: review
+title: Legal Secretary
+company: KD Recruitment Limited
+location: middlesbrough
+source: WhatJobs
+job_id: whatjobs-87d4ca42f815f8e669009475434e59c04ead4fd175698e00eb512ac11874bdee
+reason: No approved Newcastle catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Marketing Executive
 company: Reed - Agency - Permanent
 location: Yorkshire
@@ -1075,10 +1159,34 @@ action:
 decision: review
 automatic_decision: review
 title: Marketing Manager
+company: Erin Associates
+location: middlesbrough
+source: WhatJobs
+job_id: whatjobs-7873d1bfa6adf47b0bef95a0b3c01f9112c32a2f4891e524ed149f37a61a558e
+reason: No approved Newcastle catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Marketing Manager
 company: MTrec Ltd Technical - Agency - Permanent
 location: Yorkshire
 source: JobG8
 job_id: jobg8-23643_225925462
+reason: No approved Newcastle catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Marketing Manager
+company: MTrec Technical
+location: middlesbrough
+source: WhatJobs
+job_id: whatjobs-4f49983faf4cac31bf8e27e0194e5cc3d76577f1b8fa0cd382e23a6eb7761899
 reason: No approved Newcastle catchment rule matched; local review required.
 ---
 
@@ -1115,6 +1223,18 @@ company: Westray Recruitment Consultants Ltd - Agency - Permanent
 location: Hexham
 source: JobG8
 job_id: jobg8-23643_225961259
+reason: No approved Newcastle catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Office Manager
+company: 3C Services Ltd
+location: ashington
+source: WhatJobs
+job_id: whatjobs-60d9b17c6f3c2205fc0beaf90fa8d335ed3150af1f58e0cee12a053ddb5a09c1
 reason: No approved Newcastle catchment rule matched; local review required.
 ---
 
@@ -1206,6 +1326,18 @@ reason: No approved Newcastle catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
+title: Purchase Ledger Administrator
+company: Optimum Recruitment Group Limited
+location: middlesbrough
+source: WhatJobs
+job_id: whatjobs-6999fa70af4c358eb3cf0118697340bcc166f99975265009602774c31bc1bfa8
+reason: No approved Newcastle catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Purchase Ledger/Accounts Assistant -Hebburn -Temporary Ongoing
 company: Office Angels - Agency - Permanent
 location: Hebburn
@@ -1223,6 +1355,18 @@ company: Office Angels - Agency - Temporary
 location: Hebburn
 source: JobG8
 job_id: jobg8-23643_225954008
+reason: No approved Newcastle catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Receptionist
+company: Northumberland National Park Authority
+location: hexham
+source: WhatJobs
+job_id: whatjobs-716cc7ba48571114d1f2837651018373600e2a01a951cc081780ebdce5dd5956
 reason: No approved Newcastle catchment rule matched; local review required.
 ---
 
@@ -1290,6 +1434,18 @@ reason: No approved Newcastle catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
+title: Secretary
+company: Capital Outsourcing Group Limited
+location: middlesbrough
+source: WhatJobs
+job_id: whatjobs-3ac9040f3727c807346dde2808cff88c3257c9e7ef56fcbedb4c7016822d7b3b
+reason: No approved Newcastle catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Site Administrator
 company: We Are Footprint - Agency - Contract
 location: Northumberland
@@ -1314,6 +1470,18 @@ reason: Broad location; review before city inclusion.
 action: 
 decision: review
 automatic_decision: review
+title: Support Coordinator
+company: Home Group Limited
+location: north shields
+source: WhatJobs
+job_id: whatjobs-51bf05e815d2bf553e2c005a530cc95c735b9ff1db85c868630dd1e249cfa78c
+reason: No approved Newcastle catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
 company: Qualify Nation Recruitment - Agency - Permanent
 location: Tyne And Wear
@@ -1322,7 +1490,7 @@ job_id: jobg8-2747902
 reason: Broad location; review before city inclusion.
 ---
 
-## EXCLUDE (56)
+## EXCLUDE (61)
 
 ---
 action: 
@@ -1400,6 +1568,18 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Admin Officer
+company: Tata Consultancy Services
+location: darlington
+source: WhatJobs
+job_id: whatjobs-7550e90af9e2f66ed0153acf05ca10af7deff87cd6782056ab07c63d679973e3
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Administrative Assistant
 company: St Teresa's Catholic Primary School
 location: Hartlepool
@@ -1418,6 +1598,30 @@ location: County Durham
 source: JobG8
 job_id: jobg8-2692508
 reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Bookkeeper
+company: SI RECRUITMENT LIMITED
+location: darlington
+source: WhatJobs
+job_id: whatjobs-186ec2695b6e8cd20823c330a9967377059f4092fbf9ff7d28ec8cda08070e1a
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Brand Manager
+company: Henderson Design Group
+location: hartlepool
+source: WhatJobs
+job_id: whatjobs-916df6495d074ff39133444939e75978b1a5ed2343bc23d53131b960b2d0f338
+reason: Outside Newcastle catchment.
 ---
 
 ---
@@ -1585,6 +1789,18 @@ company: Tees Esk and Wear Valleys NHS Foundation Trust
 location: Durham, DH1 5YA
 source: NHS Jobs
 job_id: nhs-5806540
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Construction Planner
+company: Aptus
+location: sunderland
+source: WhatJobs
+job_id: whatjobs-804d5e6b7b503e3437255fc128cba00c1d82bf9aec67cbed626675e1923f3937
 reason: Separate employment market.
 ---
 
@@ -1969,6 +2185,18 @@ company: Empowering Learning - Agency - Contract
 location: County Durham
 source: JobG8
 job_id: jobg8-23643_225895765
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Support Coordinator
+company: Home Group Limited
+location: durham
+source: WhatJobs
+job_id: whatjobs-26ecef2ee75c2549b7a69b1b27b51a222da6e574d5882d66f1467a3274c8a59c
 reason: Separate employment market.
 ---
 

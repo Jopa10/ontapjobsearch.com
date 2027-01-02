@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 5
-- automatic review: 73
+- automatic review: 75
 - automatic exclude: 0
 - effective include: 5
-- effective review: 73
+- effective review: 75
 - effective exclude: 0
 
 ## INCLUDE (5)
@@ -84,7 +84,7 @@ job_id: teaching-vacancies-school-administrator-whiston-worrygoose-junior-and-in
 reason: Exact approved Rotherham workplace.
 ---
 
-## REVIEW (73)
+## REVIEW (75)
 
 ---
 action: 
@@ -191,6 +191,18 @@ company: Stocksbridge Junior School
 location: Sheffield
 source: Teaching Vacancies
 job_id: teaching-vacancies-administrative-assistant-stocksbridge-junior-school
+reason: No exact Rotherham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrator
+company: Hays
+location: doncaster
+source: WhatJobs
+job_id: whatjobs-978b500c0f7d43a55c1f0bf2a839adb057c13d92d542c70e747ae4db85588f27
 reason: No exact Rotherham workplace matched; local geographic review is required.
 ---
 
@@ -559,18 +571,6 @@ action:
 decision: review
 automatic_decision: review
 title: HR Administrator
-company: Chorus Education Trust
-location: Sheffield
-source: Teaching Vacancies
-job_id: teaching-vacancies-hr-administrator-76734f7c-3279-40cc-a668-2ae6ecd2f9a1
-reason: No exact Rotherham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: HR Administrator
 company: Sheffield Park Academy
 location: Sheffield
 source: Teaching Vacancies
@@ -671,18 +671,6 @@ company: Bennett and Game Recruitment LTD - Agency - Permanent
 location: Sheffield
 source: JobG8
 job_id: jobg8-23643_225954285
-reason: No exact Rotherham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Office Administrator
-company: Birley Primary Academy
-location: Sheffield
-source: Teaching Vacancies
-job_id: teaching-vacancies-office-administrator-birley-primary-academy
 reason: No exact Rotherham workplace matched; local geographic review is required.
 ---
 
@@ -846,6 +834,18 @@ reason: No exact Rotherham workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
+title: Project Support Administrator
+company: Ask4.com
+location: sheffield
+source: WhatJobs
+job_id: whatjobs-411734a9f079ecf215398c95a8676c1ffd7c01d648a3eb8e6ebaeaa10e51c414
+reason: No exact Rotherham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Receptionist
 company: Westfield School
 location: Sheffield
@@ -863,6 +863,30 @@ company: Sheffield Park Academy
 location: Sheffield
 source: Teaching Vacancies
 job_id: teaching-vacancies-receptionist-administrator-679cebdf-3983-4e98-9e3a-07a18c3f430a
+reason: No exact Rotherham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Recruitment Account Coordinator - FTC
+company: Staffline Operations
+location: sheffield
+source: WhatJobs
+job_id: whatjobs-7e165e05e5b58151ff04173217cf00edc1b0c4cae41e6ad61ec0d3b9357ad647
+reason: No exact Rotherham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Recruitment Account Coordinator - FTC
+company: Staffline Operations
+location: doncaster
+source: WhatJobs
+job_id: whatjobs-d9403a8e712877f64e97a2f2ae4c2dc1179d057871c70bcc3db804aa4d91c1b5
 reason: No exact Rotherham workplace matched; local geographic review is required.
 ---
 
@@ -918,11 +942,11 @@ reason: No exact Rotherham workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
-title: SEND Administrator
-company: Aston Academy
-location: Sheffield
-source: Teaching Vacancies
-job_id: teaching-vacancies-send-administrator-aa7fd2ca-797a-49b8-881c-a28b286209de
+title: Search Strategist (SEO & AI Search)
+company: Circulate Digital
+location: sheffield
+source: WhatJobs
+job_id: whatjobs-fec89026d4eabc1b4f13be8a035e2968ce8ec0801ca479c5bbdfe8acc5df12fb
 reason: No exact Rotherham workplace matched; local geographic review is required.
 ---
 

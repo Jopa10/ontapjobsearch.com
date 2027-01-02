@@ -4,8 +4,8 @@
 - Live route: `/aylesbury/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 2
-- Threshold currently met: no
+- Effective included jobs: 4
+- Threshold currently met: yes
 
 ## How to review
 Edit only the `action:` line inside a job block.
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 2
-- automatic review: 75
+- automatic include: 4
+- automatic review: 79
 - automatic exclude: 0
-- effective include: 2
-- effective review: 75
+- effective include: 4
+- effective review: 79
 - effective exclude: 0
 
-## INCLUDE (2)
+## INCLUDE (4)
 
 ---
 action: 
@@ -48,7 +48,31 @@ job_id: jobg8-23643_225963064
 reason: Exact approved Aylesbury workplace.
 ---
 
-## REVIEW (75)
+---
+action: 
+decision: include
+automatic_decision: include
+title: Receptionist/Admissions Officer
+company: Bearbrook Combined School
+location: Aylesbury
+source: Teaching Vacancies
+job_id: teaching-vacancies-receptionist-admissions-officer-bearbrook-combined-school-aylesbury-buckinghamshire
+reason: Exact approved Aylesbury workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Wir suchen: Trainee HR Assistant
+company: ITOL Recruit
+location: aylesbury
+source: WhatJobs
+job_id: whatjobs-a830485f10f2afb42bf13bbd71d7ca5801ca3165ffdbf2df2f8f661097a4089a
+reason: Exact approved Aylesbury workplace.
+---
+
+## REVIEW (79)
 
 ---
 action: 
@@ -139,34 +163,10 @@ action:
 decision: review
 automatic_decision: review
 title: Administrator
-company: E-Act Ousedale School
-location: Newport Pagnell
-source: Teaching Vacancies
-job_id: teaching-vacancies-administrator-e-act-ousedale-school-newport-pagnell-buckinghamshire
-reason: No exact Aylesbury workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administrator
 company: Equation Recruitment - Agency - Permanent
 location: Buckinghamshire
 source: JobG8
 job_id: jobg8-23643_225506226
-reason: No exact Aylesbury workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administrator
-company: Oakgrove School
-location: Milton Keynes
-source: Teaching Vacancies
-job_id: teaching-vacancies-administrator-oakgrove-school
 reason: No exact Aylesbury workplace matched; local geographic review is required.
 ---
 
@@ -462,6 +462,18 @@ reason: No exact Aylesbury workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
+title: Graduate Marketing & Sales Assistant
+company: Relay Direct
+location: milton keynes
+source: WhatJobs
+job_id: whatjobs-14ff43ded3da674fd411880b4238266d487669736240ffedd8c192ca2d47907d
+reason: No exact Aylesbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Internal Communications Manager - Financial Services
 company: Reed - Agency - Permanent
 location: Buckinghamshire
@@ -479,6 +491,18 @@ company: Cameo Consultancy - Agency - Permanent
 location: Buckingham
 source: JobG8
 job_id: jobg8-23643_225948622
+reason: No exact Aylesbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Learning Coordinator
+company: BLETCHLEY PARK COMPANY LIMITED
+location: bletchley
+source: WhatJobs
+job_id: whatjobs-c7ad49a84da63cc508e3e475f4df2e316c90344f85103ab8ddcbf7842b06280d
 reason: No exact Aylesbury workplace matched; local geographic review is required.
 ---
 
@@ -606,6 +630,18 @@ reason: No exact Aylesbury workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
+title: Mortgage Administrator
+company: Premier Jobs UK Limited
+location: gerrards cross
+source: WhatJobs
+job_id: whatjobs-40063a53bbedebadc0eebd1daa19509dbce39c266f79b8e4cbcc537eb031b693
+reason: No exact Aylesbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Office Administrator
 company: Sir William Ramsay School
 location: High Wycombe
@@ -647,6 +683,30 @@ company: Aspire Personnel Ltd - Agency - Temporary
 location: Buckinghamshire
 source: JobG8
 job_id: jobg8-23643_225940214
+reason: No exact Aylesbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Partner Marketing Manager
+company: Softcat
+location: marlow, buckinghamshire
+source: WhatJobs
+job_id: whatjobs-36ce4d3ce713a78356485ec7fd9a7112765a1fc8061c93468da7a6be7ee7971d
+reason: No exact Aylesbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Partner Marketing Manager
+company: Softcat
+location: marlow
+source: WhatJobs
+job_id: whatjobs-b08c95ffa4a8784450c1426703f761159460215010d170e489d9c326d5ccf68c
 reason: No exact Aylesbury workplace matched; local geographic review is required.
 ---
 
@@ -935,6 +995,18 @@ company: Quality Personnel - Agency - Contract
 location: Buckinghamshire
 source: JobG8
 job_id: jobg8-23643_225901561
+reason: No exact Aylesbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Volunteer Administrative Assistant
+company: SkillsBridge MK
+location: milton keynes
+source: WhatJobs
+job_id: whatjobs-2f728b6eda6b1b5f13c804ee20c017c0d29f8968bffab0a7ffbf2560c66b326a
 reason: No exact Aylesbury workplace matched; local geographic review is required.
 ---
 

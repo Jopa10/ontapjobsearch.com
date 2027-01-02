@@ -17,10 +17,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 ## Counts
 - automatic include: 2
 - automatic review: 16
-- automatic exclude: 60
+- automatic exclude: 62
 - effective include: 2
 - effective review: 16
-- effective exclude: 60
+- effective exclude: 62
 
 ## INCLUDE (2)
 
@@ -242,7 +242,7 @@ job_id: jobg8-2747906
 reason: No approved Barnsley catchment rule matched; local review required.
 ---
 
-## EXCLUDE (60)
+## EXCLUDE (62)
 
 ---
 action: 
@@ -349,6 +349,18 @@ company: Stocksbridge Junior School
 location: Sheffield
 source: Teaching Vacancies
 job_id: teaching-vacancies-administrative-assistant-stocksbridge-junior-school
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Administrator
+company: Hays
+location: doncaster
+source: WhatJobs
+job_id: whatjobs-978b500c0f7d43a55c1f0bf2a839adb057c13d92d542c70e747ae4db85588f27
 reason: Separate employment market.
 ---
 
@@ -633,18 +645,6 @@ action:
 decision: exclude
 automatic_decision: exclude
 title: HR Administrator
-company: Chorus Education Trust
-location: Sheffield
-source: Teaching Vacancies
-job_id: teaching-vacancies-hr-administrator-76734f7c-3279-40cc-a668-2ae6ecd2f9a1
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: HR Administrator
 company: Sheffield Park Academy
 location: Sheffield
 source: Teaching Vacancies
@@ -709,18 +709,6 @@ company: Bennett and Game Recruitment LTD - Agency - Permanent
 location: Sheffield
 source: JobG8
 job_id: jobg8-23643_225954285
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Office Administrator
-company: Birley Primary Academy
-location: Sheffield
-source: Teaching Vacancies
-job_id: teaching-vacancies-office-administrator-birley-primary-academy
 reason: Separate employment market.
 ---
 
@@ -848,6 +836,18 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Project Support Administrator
+company: Ask4.com
+location: sheffield
+source: WhatJobs
+job_id: whatjobs-411734a9f079ecf215398c95a8676c1ffd7c01d648a3eb8e6ebaeaa10e51c414
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Receptionist
 company: Westfield School
 location: Sheffield
@@ -877,6 +877,30 @@ company: Sheffield Park Academy
 location: Sheffield
 source: Teaching Vacancies
 job_id: teaching-vacancies-receptionist-administrator-679cebdf-3983-4e98-9e3a-07a18c3f430a
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Recruitment Account Coordinator - FTC
+company: Staffline Operations
+location: sheffield
+source: WhatJobs
+job_id: whatjobs-7e165e05e5b58151ff04173217cf00edc1b0c4cae41e6ad61ec0d3b9357ad647
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Recruitment Account Coordinator - FTC
+company: Staffline Operations
+location: doncaster
+source: WhatJobs
+job_id: whatjobs-d9403a8e712877f64e97a2f2ae4c2dc1179d057871c70bcc3db804aa4d91c1b5
 reason: Separate employment market.
 ---
 
@@ -932,11 +956,11 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: SEND Administrator
-company: Aston Academy
-location: Sheffield
-source: Teaching Vacancies
-job_id: teaching-vacancies-send-administrator-aa7fd2ca-797a-49b8-881c-a28b286209de
+title: Search Strategist (SEO & AI Search)
+company: Circulate Digital
+location: sheffield
+source: WhatJobs
+job_id: whatjobs-fec89026d4eabc1b4f13be8a035e2968ce8ec0801ca479c5bbdfe8acc5df12fb
 reason: Separate employment market.
 ---
 

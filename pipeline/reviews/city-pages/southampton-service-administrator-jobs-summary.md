@@ -4,7 +4,7 @@
 - Live route: `/southampton/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 14
+- Effective included jobs: 17
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 14
-- automatic review: 116
-- automatic exclude: 33
-- effective include: 14
-- effective review: 116
-- effective exclude: 33
+- automatic include: 17
+- automatic review: 119
+- automatic exclude: 40
+- effective include: 17
+- effective review: 119
+- effective exclude: 40
 
-## INCLUDE (14)
+## INCLUDE (17)
 
 ---
 action: 
@@ -57,6 +57,18 @@ company: Weston Park Primary School
 location: Southampton
 source: Teaching Vacancies
 job_id: teaching-vacancies-attendance-officer-weston-park-primary-school
+reason: Approved Southampton catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Business Development Manager, E-commerce
+company: Expandly
+location: southampton
+source: WhatJobs
+job_id: whatjobs-3a879166524b6bdd856f3d4579cd4aa8a60a5c7c4a868e501de78fc424f26365
 reason: Approved Southampton catchment.
 ---
 
@@ -105,6 +117,30 @@ company: CMA Recruitment Group - Agency - Permanent
 location: Southampton
 source: JobG8
 job_id: jobg8-23643_225899152
+reason: Approved Southampton catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Marketing Manager
+company: 4 SALES MATTERS LIMITED
+location: southampton
+source: WhatJobs
+job_id: whatjobs-435c69497e5841532d2f7c8df84cba48546e3848d72afcd41e24d734850415fc
+reason: Approved Southampton catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Paralegal - Employment Law
+company: Settlement Agreement Solicitors
+location: southampton
+source: WhatJobs
+job_id: whatjobs-4734ea1b12084de9983bb4983a93788faa267395417189790c1ec69648459999
 reason: Approved Southampton catchment.
 ---
 
@@ -192,7 +228,7 @@ job_id: jobg8-23643_225948966
 reason: Approved Southampton catchment.
 ---
 
-## REVIEW (116)
+## REVIEW (119)
 
 ---
 action: 
@@ -486,6 +522,18 @@ reason: Broad location; review before city inclusion.
 action: 
 decision: review
 automatic_decision: review
+title: Communications Design Executive
+company: World Cruising Club Ltd
+location: cowes
+source: WhatJobs
+job_id: whatjobs-b4d0a6e559b3bfa0e9851b2cde41bb1e6a6d196f8e351614f17db3c0511d1424
+reason: No approved Southampton catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Communications Manager
 company: Proclinical - Agency - Contract
 location: Hampshire
@@ -655,6 +703,18 @@ action:
 decision: review
 automatic_decision: review
 title: Document Controller
+company: Hackajob Ltd
+location: lower froyle
+source: WhatJobs
+job_id: whatjobs-e4513d3738d3bccaf508f2089801e2f53b767af60bad3a9d37b6c64c0dcecda2
+reason: No approved Southampton catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Document Controller
 company: Melior Associates - Agency - Permanent
 location: Hampshire
 source: JobG8
@@ -744,6 +804,18 @@ location: Hampshire
 source: JobG8
 job_id: jobg8-23643_225906423
 reason: Broad location; review before city inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Finance Assistant
+company: Amery Hill School
+location: Alton
+source: Teaching Vacancies
+job_id: teaching-vacancies-finance-assistant-amery-hill-school
+reason: No approved Southampton catchment rule matched; local review required.
 ---
 
 ---
@@ -1586,7 +1658,7 @@ job_id: jobg8-23643_225962968
 reason: Broad location; review before city inclusion.
 ---
 
-## EXCLUDE (33)
+## EXCLUDE (40)
 
 ---
 action: 
@@ -1633,6 +1705,18 @@ company: Barchester Healthcare
 location: Winchester, SO21 2RT
 source: NHS Jobs
 job_id: nhs-5778031
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Admin Assistant - Bank - Care Home
+company: Barchester Healthcare
+location: winchester
+source: WhatJobs
+job_id: whatjobs-15a3686bc883fbfb3989a3f665a16c7504a4328cd4ce00a1494eedd4f4a05bab
 reason: Separate employment market.
 ---
 
@@ -1820,6 +1904,18 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Fundraising Grants & Projects Administrator
+company: Enham Trust
+location: andover
+source: WhatJobs
+job_id: whatjobs-821a6908b269120efff18461fc32fd95fb2418924810f70f657bb1cd5be698f8
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: HR Co-Ordinator
 company: Huntress - Bracknell - Agency - Permanent
 location: Aldershot
@@ -1928,11 +2024,47 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Sales Administrator
-company: Gi Group - Agency - Permanent
-location: Andover
-source: JobG8
-job_id: jobg8-23643_225913149
+title: Recruitment & Onboarding Administrator
+company: SYOS Aerospace
+location: fareham
+source: WhatJobs
+job_id: whatjobs-0aecf78d201cce3a86997e627aa8d667cab25b04ccc4977288aae20e15476228
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Recruitment Administrator - Full-time
+company: Barton Search Ltd
+location: portsmouth
+source: WhatJobs
+job_id: whatjobs-64a11f76d2a7c42d9b5ac14234285a588e459185e4a865a34b280f1fc4d9165e
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Senior Administrator
+company: Colten Care Limited
+location: winchester
+source: WhatJobs
+job_id: whatjobs-9c84ec086dd5a5ed034b8994055226d7db86f442af730c7531d39f0d3b253290
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Social Media & Community Assistant
+company: Hobby FC
+location: portsmouth
+source: WhatJobs
+job_id: whatjobs-043dc12fa30c02c186064898bb2fe24c9dfdedde2b400974860f3781ee8fe6d1
 reason: Separate employment market.
 ---
 
@@ -1945,6 +2077,18 @@ company: Mulberry Recruitment - Agency - Permanent
 location: Farnborough
 source: JobG8
 job_id: jobg8-23643_225968470
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Trainee HR Administrator (Full or Part Time)
+company: ITOL Recruit
+location: portsmouth
+source: WhatJobs
+job_id: whatjobs-323d0a02622d477f38074bd56e7bbed798bf08dbdb3b3ac03c27637ba75f46c7
 reason: Separate employment market.
 ---
 
@@ -1981,5 +2125,17 @@ company: Lloyd Recruitment - Epsom - Agency - Permanent
 location: Portsmouth
 source: JobG8
 job_id: jobg8-23643_225932341
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Weekend Receptionist
+company: Barchester Healthcare
+location: winchester
+source: WhatJobs
+job_id: whatjobs-2b80957a63e461ba1e4a91ed6d327453e48c67c3f010787442f275bfa58acd71
 reason: Separate employment market.
 ---

@@ -4,7 +4,7 @@
 - Live route: `/milton-keynes/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 16
+- Effective included jobs: 17
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 16
-- automatic review: 61
+- automatic include: 17
+- automatic review: 66
 - automatic exclude: 0
-- effective include: 16
-- effective review: 61
+- effective include: 17
+- effective review: 66
 - effective exclude: 0
 
-## INCLUDE (16)
+## INCLUDE (17)
 
 ---
 action: 
@@ -52,11 +52,11 @@ reason: Exact approved Milton Keynes workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Administrator
-company: Oakgrove School
+title: Exams Officer
+company: Kents Hill Park all-through school
 location: Milton Keynes
 source: Teaching Vacancies
-job_id: teaching-vacancies-administrator-oakgrove-school
+job_id: teaching-vacancies-exams-officer-kents-hill-park-all-through-school
 reason: Exact approved Milton Keynes workplace.
 ---
 
@@ -64,11 +64,11 @@ reason: Exact approved Milton Keynes workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Exams Officer
-company: Kents Hill Park all-through school
-location: Milton Keynes
-source: Teaching Vacancies
-job_id: teaching-vacancies-exams-officer-kents-hill-park-all-through-school
+title: Graduate Marketing & Sales Assistant
+company: Relay Direct
+location: milton keynes
+source: WhatJobs
+job_id: whatjobs-14ff43ded3da674fd411880b4238266d487669736240ffedd8c192ca2d47907d
 reason: Exact approved Milton Keynes workplace.
 ---
 
@@ -216,7 +216,19 @@ job_id: jobg8-23643_225963137
 reason: Exact approved Milton Keynes workplace.
 ---
 
-## REVIEW (61)
+---
+action: 
+decision: include
+automatic_decision: include
+title: Volunteer Administrative Assistant
+company: SkillsBridge MK
+location: milton keynes
+source: WhatJobs
+job_id: whatjobs-2f728b6eda6b1b5f13c804ee20c017c0d29f8968bffab0a7ffbf2560c66b326a
+reason: Exact approved Milton Keynes workplace.
+---
+
+## REVIEW (66)
 
 ---
 action: 
@@ -275,18 +287,6 @@ company: Reed - Agency - Permanent
 location: Buckinghamshire
 source: JobG8
 job_id: jobg8-2640604
-reason: No exact Milton Keynes workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administrator
-company: E-Act Ousedale School
-location: Newport Pagnell
-source: Teaching Vacancies
-job_id: teaching-vacancies-administrator-e-act-ousedale-school-newport-pagnell-buckinghamshire
 reason: No exact Milton Keynes workplace matched; local geographic review is required.
 ---
 
@@ -618,6 +618,18 @@ reason: No exact Milton Keynes workplace matched; local geographic review is req
 action: 
 decision: review
 automatic_decision: review
+title: Learning Coordinator
+company: BLETCHLEY PARK COMPANY LIMITED
+location: bletchley
+source: WhatJobs
+job_id: whatjobs-c7ad49a84da63cc508e3e475f4df2e316c90344f85103ab8ddcbf7842b06280d
+reason: No exact Milton Keynes workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Legal Marketing Manager
 company: 2i Recruit Ltd - Agency - Permanent
 location: Buckinghamshire
@@ -671,6 +683,18 @@ company: Connells Group HQ - Agency - Permanent
 location: Buckinghamshire
 source: JobG8
 job_id: jobg8-2684514
+reason: No exact Milton Keynes workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Mortgage Administrator
+company: Premier Jobs UK Limited
+location: gerrards cross
+source: WhatJobs
+job_id: whatjobs-40063a53bbedebadc0eebd1daa19509dbce39c266f79b8e4cbcc537eb031b693
 reason: No exact Milton Keynes workplace matched; local geographic review is required.
 ---
 
@@ -738,6 +762,30 @@ reason: No exact Milton Keynes workplace matched; local geographic review is req
 action: 
 decision: review
 automatic_decision: review
+title: Partner Marketing Manager
+company: Softcat
+location: marlow, buckinghamshire
+source: WhatJobs
+job_id: whatjobs-36ce4d3ce713a78356485ec7fd9a7112765a1fc8061c93468da7a6be7ee7971d
+reason: No exact Milton Keynes workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Partner Marketing Manager
+company: Softcat
+location: marlow
+source: WhatJobs
+job_id: whatjobs-b08c95ffa4a8784450c1426703f761159460215010d170e489d9c326d5ccf68c
+reason: No exact Milton Keynes workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Payroll Administrator
 company: Addington Ball - Agency - Permanent
 location: Buckinghamshire
@@ -779,6 +827,18 @@ company: Osborne Appointments - Agency - Temporary
 location: Buckinghamshire
 source: JobG8
 job_id: jobg8-23643_225945472
+reason: No exact Milton Keynes workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Receptionist/Admissions Officer
+company: Bearbrook Combined School
+location: Aylesbury
+source: Teaching Vacancies
+job_id: teaching-vacancies-receptionist-admissions-officer-bearbrook-combined-school-aylesbury-buckinghamshire
 reason: No exact Milton Keynes workplace matched; local geographic review is required.
 ---
 
@@ -947,6 +1007,18 @@ company: Pertemps Yusen - Agency - Temporary
 location: Buckinghamshire
 source: JobG8
 job_id: jobg8-23643_225892358
+reason: No exact Milton Keynes workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Wir suchen: Trainee HR Assistant
+company: ITOL Recruit
+location: aylesbury
+source: WhatJobs
+job_id: whatjobs-a830485f10f2afb42bf13bbd71d7ca5801ca3165ffdbf2df2f8f661097a4089a
 reason: No exact Milton Keynes workplace matched; local geographic review is required.
 ---
 

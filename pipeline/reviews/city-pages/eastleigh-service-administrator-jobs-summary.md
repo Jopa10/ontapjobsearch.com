@@ -16,11 +16,11 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 3
-- automatic review: 116
-- automatic exclude: 44
+- automatic review: 119
+- automatic exclude: 54
 - effective include: 3
-- effective review: 116
-- effective exclude: 44
+- effective review: 119
+- effective exclude: 54
 
 ## INCLUDE (3)
 
@@ -60,7 +60,7 @@ job_id: jobg8-23643_225911839
 reason: Exact approved Eastleigh workplace.
 ---
 
-## REVIEW (116)
+## REVIEW (119)
 
 ---
 action: 
@@ -354,6 +354,18 @@ reason: The stated location is broader or less specific than the approved Eastle
 action: 
 decision: review
 automatic_decision: review
+title: Communications Design Executive
+company: World Cruising Club Ltd
+location: cowes
+source: WhatJobs
+job_id: whatjobs-b4d0a6e559b3bfa0e9851b2cde41bb1e6a6d196f8e351614f17db3c0511d1424
+reason: No approved Eastleigh employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Communications Manager
 company: Proclinical - Agency - Contract
 location: Hampshire
@@ -523,6 +535,18 @@ action:
 decision: review
 automatic_decision: review
 title: Document Controller
+company: Hackajob Ltd
+location: lower froyle
+source: WhatJobs
+job_id: whatjobs-e4513d3738d3bccaf508f2089801e2f53b767af60bad3a9d37b6c64c0dcecda2
+reason: No approved Eastleigh employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Document Controller
 company: Melior Associates - Agency - Permanent
 location: Hampshire
 source: JobG8
@@ -612,6 +636,18 @@ location: Hampshire
 source: JobG8
 job_id: jobg8-23643_225906423
 reason: The stated location is broader or less specific than the approved Eastleigh employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Finance Assistant
+company: Amery Hill School
+location: Alton
+source: Teaching Vacancies
+job_id: teaching-vacancies-finance-assistant-amery-hill-school
+reason: No approved Eastleigh employment-market rule matched the stated location; local geographic review is required.
 ---
 
 ---
@@ -1454,7 +1490,7 @@ job_id: jobg8-23643_225962968
 reason: The stated location is broader or less specific than the approved Eastleigh employment market and needs review.
 ---
 
-## EXCLUDE (44)
+## EXCLUDE (54)
 
 ---
 action: 
@@ -1513,6 +1549,18 @@ company: Barchester Healthcare
 location: Winchester, SO21 2RT
 source: NHS Jobs
 job_id: nhs-5778031
+reason: The stated workplace belongs outside the approved Eastleigh employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Admin Assistant - Bank - Care Home
+company: Barchester Healthcare
+location: winchester
+source: WhatJobs
+job_id: whatjobs-15a3686bc883fbfb3989a3f665a16c7504a4328cd4ce00a1494eedd4f4a05bab
 reason: The stated workplace belongs outside the approved Eastleigh employment market.
 ---
 
@@ -1609,6 +1657,18 @@ company: SLR Recruitment - Agency - Permanent
 location: Portsmouth
 source: JobG8
 job_id: jobg8-23643_225915222
+reason: The stated workplace belongs outside the approved Eastleigh employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Business Development Manager, E-commerce
+company: Expandly
+location: southampton
+source: WhatJobs
+job_id: whatjobs-3a879166524b6bdd856f3d4579cd4aa8a60a5c7c4a868e501de78fc424f26365
 reason: The stated workplace belongs outside the approved Eastleigh employment market.
 ---
 
@@ -1724,6 +1784,18 @@ reason: The stated workplace belongs outside the approved Eastleigh employment m
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Fundraising Grants & Projects Administrator
+company: Enham Trust
+location: andover
+source: WhatJobs
+job_id: whatjobs-821a6908b269120efff18461fc32fd95fb2418924810f70f657bb1cd5be698f8
+reason: The stated workplace belongs outside the approved Eastleigh employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: HR Assistant
 company: CMA Recruitment Group - Agency - Permanent
 location: Southampton
@@ -1796,11 +1868,35 @@ reason: The stated workplace belongs outside the approved Eastleigh employment m
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Marketing Manager
+company: 4 SALES MATTERS LIMITED
+location: southampton
+source: WhatJobs
+job_id: whatjobs-435c69497e5841532d2f7c8df84cba48546e3848d72afcd41e24d734850415fc
+reason: The stated workplace belongs outside the approved Eastleigh employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Operations Co-ordinator
 company: Amour Recruitment - Agency - Permanent
 location: Portsmouth
 source: JobG8
 job_id: jobg8-23643_225946322
+reason: The stated workplace belongs outside the approved Eastleigh employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Paralegal - Employment Law
+company: Settlement Agreement Solicitors
+location: southampton
+source: WhatJobs
+job_id: whatjobs-4734ea1b12084de9983bb4983a93788faa267395417189790c1ec69648459999
 reason: The stated workplace belongs outside the approved Eastleigh employment market.
 ---
 
@@ -1880,11 +1976,47 @@ reason: The stated workplace belongs outside the approved Eastleigh employment m
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Sales Administrator
-company: Gi Group - Agency - Permanent
-location: Andover
-source: JobG8
-job_id: jobg8-23643_225913149
+title: Recruitment & Onboarding Administrator
+company: SYOS Aerospace
+location: fareham
+source: WhatJobs
+job_id: whatjobs-0aecf78d201cce3a86997e627aa8d667cab25b04ccc4977288aae20e15476228
+reason: The stated workplace belongs outside the approved Eastleigh employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Recruitment Administrator - Full-time
+company: Barton Search Ltd
+location: portsmouth
+source: WhatJobs
+job_id: whatjobs-64a11f76d2a7c42d9b5ac14234285a588e459185e4a865a34b280f1fc4d9165e
+reason: The stated workplace belongs outside the approved Eastleigh employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Senior Administrator
+company: Colten Care Limited
+location: winchester
+source: WhatJobs
+job_id: whatjobs-9c84ec086dd5a5ed034b8994055226d7db86f442af730c7531d39f0d3b253290
+reason: The stated workplace belongs outside the approved Eastleigh employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Social Media & Community Assistant
+company: Hobby FC
+location: portsmouth
+source: WhatJobs
+job_id: whatjobs-043dc12fa30c02c186064898bb2fe24c9dfdedde2b400974860f3781ee8fe6d1
 reason: The stated workplace belongs outside the approved Eastleigh employment market.
 ---
 
@@ -1940,6 +2072,18 @@ reason: The stated workplace belongs outside the approved Eastleigh employment m
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Trainee HR Administrator (Full or Part Time)
+company: ITOL Recruit
+location: portsmouth
+source: WhatJobs
+job_id: whatjobs-323d0a02622d477f38074bd56e7bbed798bf08dbdb3b3ac03c27637ba75f46c7
+reason: The stated workplace belongs outside the approved Eastleigh employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Trainee Sales Advisor
 company: Cowell Recruitment - Agency - Permanent
 location: Fareham
@@ -1969,6 +2113,18 @@ company: Lloyd Recruitment - Epsom - Agency - Permanent
 location: Portsmouth
 source: JobG8
 job_id: jobg8-23643_225932341
+reason: The stated workplace belongs outside the approved Eastleigh employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Weekend Receptionist
+company: Barchester Healthcare
+location: winchester
+source: WhatJobs
+job_id: whatjobs-2b80957a63e461ba1e4a91ed6d327453e48c67c3f010787442f275bfa58acd71
 reason: The stated workplace belongs outside the approved Eastleigh employment market.
 ---
 

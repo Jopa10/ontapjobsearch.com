@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 4
-- automatic review: 179
+- automatic review: 186
 - automatic exclude: 0
 - effective include: 4
-- effective review: 179
+- effective review: 186
 - effective exclude: 0
 
 ## INCLUDE (4)
@@ -72,7 +72,7 @@ job_id: jobg8-2721145
 reason: Exact approved Farnham workplace.
 ---
 
-## REVIEW (179)
+## REVIEW (186)
 
 ---
 action: 
@@ -227,18 +227,6 @@ company: Fernhurst Primary School
 location: Haslemere
 source: Teaching Vacancies
 job_id: teaching-vacancies-admin-assistant-fernhurst-primary-school
-reason: No exact Farnham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administration Assistant
-company: Ravenscote Junior School
-location: Camberley
-source: Teaching Vacancies
-job_id: teaching-vacancies-administration-assistant-ravenscote-junior-school
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 
@@ -738,6 +726,18 @@ reason: No exact Farnham workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Data Administrator
+company: Future Electronics
+location: egham
+source: WhatJobs
+job_id: whatjobs-65c81f33760f7e5daca0a0acc68d6a97dde1fbd492fc35c43bd8906e1167c426
+reason: No exact Farnham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Digital Marketing & E-Commerce Specialist D2C WordPress & WooCommerce
 company: Reed - Agency - Permanent
 location: Surrey
@@ -810,6 +810,18 @@ reason: No exact Farnham workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Ecommerce Manager
+company: Potential Recruitment
+location: woking
+source: WhatJobs
+job_id: whatjobs-19088739941fa5281114bb0c0f7db548c5b774cd7b28e2d0371a7381b9989ba9
+reason: No exact Farnham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Examinations Officer
 company: Thamesmead School
 location: Shepperton
@@ -839,6 +851,18 @@ company: Focus Resourcing - Agency - Permanent
 location: Egham
 source: JobG8
 job_id: jobg8-23643_225938381
+reason: No exact Farnham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Facilities Coordinator
+company: Focus Resourcing Group
+location: guildford
+source: WhatJobs
+job_id: whatjobs-a8d8a8de8b68bb94f06c5dbcf7488260ef6156ab23f2c2f7e9ed55a3f3ffc00a
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 
@@ -1230,11 +1254,35 @@ reason: No exact Farnham workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Marketing Assistant
+company: SAVVY RECRUITMENT
+location: guildford
+source: WhatJobs
+job_id: whatjobs-0aba4415a190f5e022a85f71220a1b98a76f5e677b7d3a5c4efbd133edc94005
+reason: No exact Farnham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Marketing Executive
 company: Mulberry Recruitment - Agency - Permanent
 location: Windlesham
 source: JobG8
 job_id: jobg8-23643_225968438
+reason: No exact Farnham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Marketing Executive
+company: SAVVY RECRUITMENT
+location: guildford
+source: WhatJobs
+job_id: whatjobs-33c4332a2ec31bfe1f3d08ee75bab024da48d66d47a357d49eed31b83e627d0d
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 
@@ -1314,6 +1362,18 @@ reason: No exact Farnham workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Obesity Brand Marketing Lead (BML)
+company: Pfizer
+location: surrey
+source: WhatJobs
+job_id: whatjobs-549e6440085fc305b85630258d77936b845b702f0df8ab80e8d0297857ec049e
+reason: No exact Farnham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Office Administrator
 company: Faith Recruitment - Agency - Permanent
 location: Guildford
@@ -1367,6 +1427,18 @@ company: Michael Page - Agency - Permanent
 location: Surrey
 source: JobG8
 job_id: jobg8-23643_225947395
+reason: No exact Farnham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Oncology Marketing Undergraduate
+company: Pfizer
+location: surrey
+source: WhatJobs
+job_id: whatjobs-22f2b7983afdd1d32fe08dabde7279274b3caeeb84e5687efee0e51aafcda235
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 
@@ -1687,6 +1759,18 @@ action:
 decision: review
 automatic_decision: review
 title: Publisher & Campaign Manager
+company: Ecruit
+location: woking
+source: WhatJobs
+job_id: whatjobs-21830526d98c673f3f8c63e4c36230840907cd9705f44cf37819c1bd0b5a8bdb
+reason: No exact Farnham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Publisher & Campaign Manager
 company: We Breathe Media - Agency - Permanent
 location: Surrey
 source: JobG8
@@ -1751,18 +1835,6 @@ company: St David's Family Practice
 location: Staines, TW19 7HE
 source: NHS Jobs
 job_id: nhs-5730660
-reason: No exact Farnham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Receptionist
-company: St Dominic's School
-location: Godalming
-source: Teaching Vacancies
-job_id: teaching-vacancies-receptionist-st-dominic-s-school
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 
@@ -2159,6 +2231,18 @@ company: YourRecruit - Agency - Permanent
 location: Epsom
 source: JobG8
 job_id: jobg8-23643_225941772
+reason: No exact Farnham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Talent Attraction Co-ordinator
+company: SeeAbility
+location: leatherhead
+source: WhatJobs
+job_id: whatjobs-fe31a6d22961dab65081344a6859948350c19ac69607c46ee65f412b5e2fbb0d
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 

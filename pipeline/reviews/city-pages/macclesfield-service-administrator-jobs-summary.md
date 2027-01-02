@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 4
-- automatic review: 21
+- automatic review: 22
 - automatic exclude: 0
 - effective include: 4
-- effective review: 21
+- effective review: 22
 - effective exclude: 0
 
 ## INCLUDE (4)
@@ -72,7 +72,7 @@ job_id: teaching-vacancies-vi-support-administrator
 reason: Exact approved Macclesfield workplace.
 ---
 
-## REVIEW (21)
+## REVIEW (22)
 
 ---
 action: 
@@ -311,6 +311,18 @@ company: EE - Company - Permanent
 location: Knutsford
 source: JobG8
 job_id: jobg8-20279_65265-a687a195cf015d3630943b2bd1c205d0
+reason: No exact Macclesfield workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Service Planner
+company: MURVILLE CONSULTANCY LIMITED
+location: knutsford
+source: WhatJobs
+job_id: whatjobs-395808f81e185fc41f62f321aaadd3d47e7b9d71a50bb06349b18ef59a8aa095
 reason: No exact Macclesfield workplace matched; local geographic review is required.
 ---
 

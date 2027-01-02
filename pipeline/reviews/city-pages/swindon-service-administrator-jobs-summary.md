@@ -4,7 +4,7 @@
 - Live route: `/swindon/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 14
+- Effective included jobs: 16
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 14
+- automatic include: 16
 - automatic review: 34
 - automatic exclude: 0
-- effective include: 14
+- effective include: 16
 - effective review: 34
 - effective exclude: 0
 
-## INCLUDE (14)
+## INCLUDE (16)
 
 ---
 action: 
@@ -136,6 +136,18 @@ reason: Exact approved Swindon workplace.
 action: 
 decision: include
 automatic_decision: include
+title: Fleet Administrator
+company: Fueler Consulting Ltd
+location: swindon
+source: WhatJobs
+job_id: whatjobs-ae2145735254d99e7a84f9b42243d0edc898cdf94a9faef8425e05a49571880e
+reason: Exact approved Swindon workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Public Health Nursing Business Support Administrator
 company: Connect2Swindon - Agency - Temporary
 location: Swindon
@@ -177,6 +189,18 @@ company: ProTech Recruitment Ltd - Agency - Contract
 location: Swindon
 source: JobG8
 job_id: jobg8-23643_225957151
+reason: Exact approved Swindon workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Technical Administrator/Analyst
+company: Burgh Recruitment Limited
+location: swindon
+source: WhatJobs
+job_id: whatjobs-8727ce4a34d66a265a72791a16c5173e4a9ef4e08395098ecce8d5280168a65b
 reason: Exact approved Swindon workplace.
 ---
 
@@ -306,18 +330,6 @@ reason: No approved Swindon employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
-title: Administrator
-company: Preshute Church of England Primary School
-location: Marlborough
-source: Teaching Vacancies
-job_id: teaching-vacancies-administrator-preshute-church-of-england-primary-school
-reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Aftersales Customer Support Advisor
 company: The Solution Auto - Agency - Permanent
 location: Salisbury
@@ -396,6 +408,18 @@ location: Wiltshire
 source: JobG8
 job_id: jobg8-23643_225915286
 reason: The stated location is broader or less specific than the approved Swindon employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: HR & Payroll Coordinator
+company: Alexander Mae (HR) Ltd
+location: malmesbury
+source: WhatJobs
+job_id: whatjobs-25dcfce8ff430d92e1eb6c5e2ba72c3acdce13ac1dc74c9e38ef7e8852b33760
+reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
 ---
 
 ---
