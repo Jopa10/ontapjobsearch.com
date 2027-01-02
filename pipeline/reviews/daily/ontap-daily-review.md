@@ -4,7 +4,7 @@
 > Do not start reviewing yet. Rebuild this review after those source refreshes complete.
 
 review_date: 2027-01-02
-generated_at: 2027-01-02T14:27:59+00:00
+generated_at: 2027-01-02T16:41:01+00:00
 
 **276 job(s) await a human decision; 0 already answered (276 review rows).**
 
@@ -12,8 +12,7 @@ Edit only each `action:` line:
 - `action: sel` (or `action: select`) = include the vacancy.
 - `action: exc` (or `action: exclude`) = reject the vacancy.
 - Leave `action:` blank while you are still deciding it.
-- Up to 15 unresolved/bad action rows per source are fail-closed at job level: those jobs are withheld and flagged while the rest of that source can continue.
-- More than 15 unresolved/bad action rows in one source isolate that source from the run; they do not block other clean sources.
+- Unresolved/bad action rows are fail-closed at job level: those jobs are withheld and flagged while the rest of that source can continue.
 - Unchanged decisions are remembered by the source pipelines; they should not keep returning here.
 - If the vacancy facts change, its fingerprint changes and it must be reviewed again.
 
@@ -2031,6 +2030,24 @@ hub_fingerprint: 498df123a780a7a424f149cf0141f00568d915a59a48cb8697198766badcba0
 
 ---
 action:
+POSS | JobG8 | London | London | £50000 per year | Service Advisor Supervisor
+source_key: jobg8
+source: JobG8
+category: admin_service
+source_job_id: 2683700
+title: Service Advisor Supervisor
+employer: 
+location: London
+region: London
+salary: £50000 per year
+closing_date: 
+reason: manual review required: title classification: HIGH_CONFIDENCE - high-confidence title pattern: service advisor; manual review required: Office/finance role salary over £40k
+source_url: 
+hub_fingerprint: 881997b24329cfc6a0bde821d179eb9a06f240f13893a632224348030881e98d
+---
+
+---
+action:
 POSS | JobG8 | London | London | £18834 per year (Leave, benefits, discount) | Service Manager
 source_key: jobg8
 source: JobG8
@@ -2981,24 +2998,6 @@ closing_date:
 reason: manual review required: title classification: HIGH_CONFIDENCE - Owner-reviewed adverts confirm corporate executive office support; manual review required: annualised upper salary £45,000 exceeds regional review point £37,000
 source_url: 
 hub_fingerprint: 225028e5c9a11cbe1f7130258cbbb9725ebee318b47d2faa89290aecec034624
----
-
----
-action:
-POSS | JobG8 | Yorkshire - South | Doncaster | Up to £45000 per year | Executive Assistant
-source_key: jobg8
-source: JobG8
-category: admin_service
-source_job_id: 2748355
-title: Executive Assistant
-employer: 
-location: Doncaster
-region: Yorkshire - South
-salary: Up to £45000 per year
-closing_date: 
-reason: manual review required: title classification: HIGH_CONFIDENCE - Owner-reviewed adverts confirm corporate executive office support; manual review required: annualised upper salary £45,000 exceeds regional review point £37,000
-source_url: 
-hub_fingerprint: 0d7378bd264e201ffaed1de1d814bb45409233c2f44e5c2ed7868dd554fb0e02
 ---
 
 ---
