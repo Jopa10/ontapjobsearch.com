@@ -9693,6 +9693,18 @@ SELECTED | Essex | Essex | £23000 - £23500 per year | Administrator
 job_id: 23643_225906027
 ---
 
+---
+action:
+SELECTED | Essex | Essex | £33,000 - £37,000 per year | Business Partnerships Coordinator
+job_id: 2766355
+---
+
+---
+action:
+SELECTED | Essex | Essex | £29,993.6 per year | Events and Campaigns Coordinator
+job_id: 2766354
+---
+
 ## ESSEX — POSSIBLES
 
 ---
