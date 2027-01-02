@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 5
-- automatic review: 66
+- automatic review: 71
 - automatic exclude: 0
 - effective include: 5
-- effective review: 66
+- effective review: 71
 - effective exclude: 0
 
 ## INCLUDE (5)
@@ -84,7 +84,7 @@ job_id: nhs-5805870
 reason: Exact approved Stoke-on-trent workplace.
 ---
 
-## REVIEW (66)
+## REVIEW (71)
 
 ---
 action: 
@@ -155,6 +155,30 @@ company: Blusource Professional Services Ltd - Agency - Permanent
 location: Staffordshire
 source: JobG8
 job_id: jobg8-23643_225939971
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Payable Clerk - temp to perm
+company: Gleeson Recruitment Group
+location: cannock
+source: WhatJobs
+job_id: whatjobs-6066a164fa364eba38a95c0592deaf6a2d9b0379f1009b5afb8b1e69a0d0f311
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Payable Clerk - temp to perm
+company: Gleeson Recruitment Group
+location: stafford
+source: WhatJobs
+job_id: whatjobs-9a22d4dd7733f5ad009b3741339b1dc9c1ab569cd011c7ab31f13458714897c0
 reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
 ---
 
@@ -347,6 +371,18 @@ company: Blue Sky Luxury Bathrooms - Agency - Permanent
 location: Staffordshire
 source: JobG8
 job_id: jobg8-23643_225966411
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Business Administrator
+company: Forrest Recruitment
+location: stoke on trent
+source: WhatJobs
+job_id: whatjobs-ad1e3fb049ae7e52f4e2f6b29dbeb998f9f505d4e754b95f7cd6f963f3f91bb9
 reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
 ---
 
@@ -619,6 +655,18 @@ action:
 decision: review
 automatic_decision: review
 title: Operations Administrator
+company: Bis Henderson
+location: cannock
+source: WhatJobs
+job_id: whatjobs-4f92d67308dd44b080e72e9efbc1167f94db72c248ffe62694e716026e5031bd
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Operations Administrator
 company: Bis Henderson - Agency - Permanent
 location: Staffordshire
 source: JobG8
@@ -658,7 +706,7 @@ title: Payroll & Finance Administrator
 company: INSTARMAC GROUP
 location: kingsbury
 source: WhatJobs
-job_id: whatjobs-8d8ab8ce9ff0f16a23e820d161a3199ccc688803f29389a1db8a9d306e5eb2e7
+job_id: whatjobs-e72609b84a5e43ce2e15af3b9280633c0f9b70e39ce3e629375358eac54cc649
 reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
 ---
 
@@ -875,6 +923,18 @@ company: Clinisupplies - Agency - Permanent
 location: Staffordshire
 source: JobG8
 job_id: jobg8-2745786
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Workshop Coordinator
+company: United Plant
+location: cannock
+source: WhatJobs
+job_id: whatjobs-beebc5c19cad94cf8fe8e7dccd79a6aee89f3262e7b85f4c061f968e0069385c
 reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
 ---
 

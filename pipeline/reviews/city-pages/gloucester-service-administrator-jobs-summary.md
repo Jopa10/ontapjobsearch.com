@@ -4,7 +4,7 @@
 - Live route: `/gloucester/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 11
+- Effective included jobs: 18
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 11
-- automatic review: 60
+- automatic include: 18
+- automatic review: 65
 - automatic exclude: 0
-- effective include: 11
-- effective review: 60
+- effective include: 18
+- effective review: 65
 - effective exclude: 0
 
-## INCLUDE (11)
+## INCLUDE (18)
 
 ---
 action: 
@@ -45,6 +45,18 @@ company: Gloucestershire Health and Care NHS Foundation Trust
 location: Gloucester, GL1 3NF
 source: NHS Jobs
 job_id: nhs-5815050
+reason: Exact approved Gloucester workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Collections Coordinator
+company: Anderson Recruitment
+location: gloucester
+source: WhatJobs
+job_id: whatjobs-b61fbab5c6a1892f3b668b12edfdfe3120e78d0c5da49b8e13ef4ece9cd9a2fc
 reason: Exact approved Gloucester workplace.
 ---
 
@@ -76,11 +88,47 @@ reason: Exact approved Gloucester workplace.
 action: 
 decision: include
 automatic_decision: include
+title: Digital Marketing Specialist
+company: Anderson Recruitment
+location: gloucester
+source: WhatJobs
+job_id: whatjobs-b814ad5d770b8b1db7fa250ddc4c35641695f3a61149fc7b6759593b9fe27cbe
+reason: Exact approved Gloucester workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Factory Administrator
+company: Travail Employment Group
+location: gloucester
+source: WhatJobs
+job_id: whatjobs-bf9228aebf3d07398984ea90a781a356e07bef252c80c2152f160d028b0c0ad0
+reason: Exact approved Gloucester workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Finance Officer - Rent & Service Charges
 company: Elevate Projects Ltd - Agency - Permanent
 location: Gloucester
 source: JobG8
 job_id: jobg8-23643_225917628
+reason: Exact approved Gloucester workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Finance Officer - Rent and Service Charges
+company: Niyaa People
+location: gloucester
+source: WhatJobs
+job_id: whatjobs-e526f8afcd72cb3a9f2e89aa006f2d0a20a1380df7a6a296fbc6bc9eb1f2821a
 reason: Exact approved Gloucester workplace.
 ---
 
@@ -137,6 +185,30 @@ action:
 decision: include
 automatic_decision: include
 title: Receptionist
+company: i2i Recruitment
+location: gloucester
+source: WhatJobs
+job_id: whatjobs-0686bdfede4f116d0f2e3efd00745f0d6f3692ea94a1d40b097df361236fc01a
+reason: Exact approved Gloucester workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Receptionist
+company: Travail Employment Group
+location: gloucester
+source: WhatJobs
+job_id: whatjobs-dfc72e373c77475bda09f173426431e0d46e63248d2fa6c5f10768dff95b079f
+reason: Exact approved Gloucester workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Receptionist
 company: Travail Employment Group - Agency - Temporary
 location: Gloucester
 source: JobG8
@@ -156,7 +228,31 @@ job_id: jobg8-23643_225941230
 reason: Exact approved Gloucester workplace.
 ---
 
-## REVIEW (60)
+---
+action: 
+decision: include
+automatic_decision: include
+title: UK Zone HRMS Coordinator
+company: SAFRAN UK
+location: gloucester
+source: WhatJobs
+job_id: whatjobs-3799686b31876a1b1e532440076e6ed5e8d6070407cf425ff72c114778e412b2
+reason: Exact approved Gloucester workplace.
+---
+
+## REVIEW (65)
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Access Arrangement Coordinator (PT, 13hrs)
+company: Lift Schools
+location: stroud
+source: WhatJobs
+job_id: whatjobs-71833d69052a35a7e93c0367d95418bde63f792b3a45ecf266893b208a92e1c1
+reason: No exact Gloucester workplace matched; local geographic review is required.
+---
 
 ---
 action: 
@@ -271,6 +367,18 @@ action:
 decision: review
 automatic_decision: review
 title: Accounts Assistant
+company: i2i Recruitment
+location: cheltenham
+source: WhatJobs
+job_id: whatjobs-524dbf8ede58630ec6cb3f137afc2fb04e060de4ca32c021482c57fd8d25d317
+reason: No exact Gloucester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant
 company: i2i Recruitment Consultancy - Agency - Permanent
 location: Gloucestershire
 source: JobG8
@@ -347,6 +455,18 @@ company: Adecco - Agency - Permanent
 location: Gloucestershire
 source: JobG8
 job_id: jobg8-23643_225905341
+reason: No exact Gloucester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Assistant Accountant
+company: Ashley Rees Associates
+location: stroud
+source: WhatJobs
+job_id: whatjobs-79ff29621a58d2ea27786d4286701ae359a144230fd7daaec967eef1eed7aa5f
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 
@@ -498,6 +618,18 @@ reason: No exact Gloucester workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
+title: Credit Controller
+company: Morson Edge
+location: norton
+source: WhatJobs
+job_id: whatjobs-70b44379769ca1eedc14c51be62ad763d9f2d0a9d66a572c4db69fc9cceab37d
+reason: No exact Gloucester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Credit Controller (Automotive/Agricultural)
 company: Ernest Gordon Recruitment Limited - Agency - Permanent
 location: Gloucestershire
@@ -575,6 +707,18 @@ company: Anderson Recruitment
 location: stroud
 source: WhatJobs
 job_id: whatjobs-433ae81f268a681a4e7ec09a8d05856be1c2232be63e9d16dd6d7e0cbd62656c
+reason: No exact Gloucester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Italian Speaking Accounts Receivable
+company: French Selection
+location: cirencester
+source: WhatJobs
+job_id: whatjobs-ec5c5b2e697f458b1e4ba97acecedf51b81b1a0b415877c43b09d581a02fcfb5
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 

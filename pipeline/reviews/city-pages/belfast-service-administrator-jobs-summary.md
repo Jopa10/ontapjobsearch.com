@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 22
-- automatic review: 5
+- automatic review: 10
 - automatic exclude: 0
 - effective include: 22
-- effective review: 5
+- effective review: 10
 - effective exclude: 0
 
 ## INCLUDE (22)
@@ -209,6 +209,18 @@ action:
 decision: include
 automatic_decision: include
 title: Payroll & Time Administrator
+company: Guidant Global
+location: belfast harbour estate
+source: WhatJobs
+job_id: whatjobs-e64e10088e3e6ccf7d57e6ab459fd63e9a73eba9a131b60adf3910526ee8cb1d
+reason: Approved conservative Belfast launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Payroll & Time Administrator
 company: Guidant Global - Agency - Temporary
 location: Belfast
 source: JobG8
@@ -276,19 +288,7 @@ job_id: whatjobs-ecb592ce92c5b21cec32c3f01eb4bc6784b40b3cc7d3e9ab41d6007f0cef80a
 reason: Approved conservative Belfast launch catchment.
 ---
 
----
-action: 
-decision: include
-automatic_decision: include
-title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
-company: Qualify Nation Recruitment - Agency - Permanent
-location: Belfast
-source: JobG8
-job_id: jobg8-2747889
-reason: Approved conservative Belfast launch catchment.
----
-
-## REVIEW (5)
+## REVIEW (10)
 
 ---
 action: 
@@ -299,6 +299,18 @@ company: Reed - Agency - Permanent
 location: Antrim
 source: JobG8
 job_id: jobg8-2754026
+reason: No approved Belfast catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Payable Administrator
+company: Douglas & Grahame
+location: carrickfergus
+source: WhatJobs
+job_id: whatjobs-f9055c2f7d30b5759b5c145e510897090e3f36247db9f36deb6702ad5609d9c8
 reason: No approved Belfast catchment rule matched; local review required.
 ---
 
@@ -331,10 +343,46 @@ action:
 decision: review
 automatic_decision: review
 title: Administrator
+company: Rise Technical Recruitment
+location: antrim
+source: WhatJobs
+job_id: whatjobs-d4ac40f832bf599b301c2c2d18cb436d6d2350db640f39c387bd7744f63af5d5
+reason: No approved Belfast catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrator
 company: Rise Technical Recruitment - Agency - Permanent
 location: Antrim
 source: JobG8
 job_id: jobg8-23643_225941970
+reason: No approved Belfast catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: BIM Coordinator (MEP)
+company: Hays
+location: mossley
+source: WhatJobs
+job_id: whatjobs-8b8a55b2e74675e12bd199f33a0b0b4f29f2febcbba2d32cf09fe20ffc8e9eb3
+reason: No approved Belfast catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: HR Administrator
+company: Ecruit
+location: newtownabbey
+source: WhatJobs
+job_id: whatjobs-350b49b30ccda12ca70c13f3dface4179cf7e484511c46e54bd172b43531e188
 reason: No approved Belfast catchment rule matched; local review required.
 ---
 
@@ -347,6 +395,18 @@ company: Maneely Mc Cann Chartered Accountants
 location: lisburn
 source: WhatJobs
 job_id: whatjobs-24f84ce0ace599367a1c3f5d5832bbe8479fe3bf40397e00300cdf91f6013165
+reason: No approved Belfast catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Planner/Works Programmer (Permanent)
+company: GRAHAM
+location: carryduff
+source: WhatJobs
+job_id: whatjobs-007bbd7abc45de740fcecba5da7ae16a8b2cabb7f0cb2edc20568bd8572686bc
 reason: No approved Belfast catchment rule matched; local review required.
 ---
 

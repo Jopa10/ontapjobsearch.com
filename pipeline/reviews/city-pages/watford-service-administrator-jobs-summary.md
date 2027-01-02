@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 7
-- automatic review: 97
+- automatic review: 104
 - automatic exclude: 0
 - effective include: 7
-- effective review: 97
+- effective review: 104
 - effective exclude: 0
 
 ## INCLUDE (7)
@@ -108,7 +108,7 @@ job_id: whatjobs-3dc4125d7416623e37b040655f3ef8c0eaa9faa6f99a265e738cef3feee27af
 reason: Exact approved Watford workplace.
 ---
 
-## REVIEW (97)
+## REVIEW (104)
 
 ---
 action: 
@@ -168,6 +168,18 @@ location: Hertfordshire
 source: JobG8
 job_id: jobg8-2740874
 reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant
+company: Tate
+location: tring
+source: WhatJobs
+job_id: whatjobs-4fc23050e2ae3a8943f82ada7d0b6c05d365dbcdc777ee6f8c45961aa5fff185
+reason: No approved Watford employment-market rule matched the stated location; local geographic review is required.
 ---
 
 ---
@@ -307,6 +319,18 @@ action:
 decision: review
 automatic_decision: review
 title: Administrator
+company: Tate
+location: stevenage
+source: WhatJobs
+job_id: whatjobs-9e24035d25e3207beef610141a6cf7a361846a4650ad3f256f8575013c9628cb
+reason: No approved Watford employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrator
 company: Tate - Agency - Temporary
 location: Hertfordshire
 source: JobG8
@@ -347,6 +371,18 @@ company: Ernest Gordon Recruitment
 location: st albans
 source: WhatJobs
 job_id: whatjobs-8dd7cf756aeb5c991ce6298c1d02312b0a13a87f8cbb0a4aae9026ff468ecb8a
+reason: No approved Watford employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Board Secretary
+company: Osborne Appointments
+location: welwyn garden city
+source: WhatJobs
+job_id: whatjobs-e8451caa30ccc552b5aa02f1aefb443dfbc16dee7b7d095ae0497cf067cbda04
 reason: No approved Watford employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -587,6 +623,18 @@ company: Apple Technical Recruitment (UK) Limited - Agency - Permanent
 location: Hertford
 source: JobG8
 job_id: jobg8-23643_225795914
+reason: No approved Watford employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Document Controller
+company: Fawkes & Reece London
+location: waltham cross
+source: WhatJobs
+job_id: whatjobs-f4cf0002fa5477b05977cf161863125574f9194492c86be77226b6f615e456a4
 reason: No approved Watford employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -847,6 +895,18 @@ action:
 decision: review
 automatic_decision: review
 title: Junior Payment Assistant
+company: HR GO Recruitment
+location: bishops stortford
+source: WhatJobs
+job_id: whatjobs-c81d528dacd58598c2380fffb58d4cf6257885217556c05544e0146136a17799
+reason: No approved Watford employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Junior Payment Assistant
 company: HR GO Recruitment - Agency - Permanent
 location: Hertfordshire
 source: JobG8
@@ -919,11 +979,35 @@ action:
 decision: review
 automatic_decision: review
 title: Medical Receptionist / Admin
+company: Staff Partners Business
+location: hertford
+source: WhatJobs
+job_id: whatjobs-fb493fe556d7ab304455576c272afebd592c4e0c2fce4f9b9901ab5a480f8c70
+reason: No approved Watford employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Medical Receptionist / Admin
 company: Staff Partners Business - Agency - Temporary
 location: Hertfordshire
 source: JobG8
 job_id: jobg8-23643_225934198
 reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Office Manager
+company: Fawkes & Reece London
+location: waltham cross
+source: WhatJobs
+job_id: whatjobs-dbaf9d3526ff4a0c27409b255166e7dfcb659da6f0cdececc176188c455b8aba
+reason: No approved Watford employment-market rule matched the stated location; local geographic review is required.
 ---
 
 ---
@@ -1038,18 +1122,6 @@ reason: The stated location is broader or less specific than the approved Watfor
 action: 
 decision: review
 automatic_decision: review
-title: Purchase Ledger
-company: Reed - Agency - Permanent
-location: Hertfordshire
-source: JobG8
-job_id: jobg8-2748860
-reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Purchase Ledger Clerk
 company: Sterling Recruitment Solutions Ltd - Agency - Permanent
 location: Bishop'S Stortford
@@ -1139,6 +1211,18 @@ company: Think Accountancy and Finance - Agency - Permanent
 location: Kings Langley
 source: JobG8
 job_id: jobg8-2715388
+reason: No approved Watford employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Sales Ledger Clerk
+company: Think Specialist Recruitment
+location: hemel hempstead
+source: WhatJobs
+job_id: whatjobs-4f45f4f3208a5a4501d37d0678372e0df80cf8e2084e3802d46b7055931cc0af
 reason: No approved Watford employment-market rule matched the stated location; local geographic review is required.
 ---
 

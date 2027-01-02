@@ -4,7 +4,7 @@
 - Live route: `/shrewsbury/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 9
+- Effective included jobs: 11
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 9
-- automatic review: 46
+- automatic include: 11
+- automatic review: 48
 - automatic exclude: 0
-- effective include: 9
-- effective review: 46
+- effective include: 11
+- effective review: 48
 - effective exclude: 0
 
-## INCLUDE (9)
+## INCLUDE (11)
 
 ---
 action: 
@@ -45,6 +45,18 @@ company: Hays Accounts and Finance - Agency - Temporary
 location: Shrewsbury
 source: JobG8
 job_id: jobg8-23643_225903849
+reason: Exact approved Shrewsbury workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Accounts Senior
+company: Addington Ball Recruitment Ltd
+location: shrewsbury
+source: WhatJobs
+job_id: whatjobs-2f8abdaed6df59988514b10f1cc48267eb6d1a1af1872cd558cc6e0ff4db0de2
 reason: Exact approved Shrewsbury workplace.
 ---
 
@@ -100,6 +112,18 @@ reason: Exact approved Shrewsbury workplace.
 action: 
 decision: include
 automatic_decision: include
+title: International Sales Executive - USA & Canada
+company: Thomas Lee Recruitment Limited - Agency - Permanent
+location: Shrewsbury
+source: JobG8
+job_id: jobg8-2658603
+reason: Exact approved Shrewsbury workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Mortgage Administrator
 company: GCB Recruitment - Agency - Permanent
 location: Shrewsbury
@@ -132,7 +156,7 @@ job_id: jobg8-23643_225967402
 reason: Exact approved Shrewsbury workplace.
 ---
 
-## REVIEW (46)
+## REVIEW (48)
 
 ---
 action: 
@@ -271,6 +295,18 @@ action:
 decision: review
 automatic_decision: review
 title: Administrator - Part Time
+company: Proactive Personnel Ltd
+location: telford
+source: WhatJobs
+job_id: whatjobs-b1909fc378cf039336dd807cd86b2849498848f7a587271957561567863ab5ff
+reason: No exact Shrewsbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrator - Part Time
 company: Proactive Personnel Ltd - Agency - Permanent
 location: Shropshire
 source: JobG8
@@ -371,18 +407,6 @@ company: Prince Personnel Limited - Agency - Temporary
 location: Shropshire
 source: JobG8
 job_id: jobg8-23643_225925232
-reason: No exact Shrewsbury workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Depot Administrator
-company: Hough Green Garage Ltd - Agency - Permanent
-location: Telford
-source: JobG8
-job_id: jobg8-23643_225905415
 reason: No exact Shrewsbury workplace matched; local geographic review is required.
 ---
 
@@ -523,6 +547,18 @@ action:
 decision: review
 automatic_decision: review
 title: Operations Support Co-ordinator
+company: Road to Logistics
+location: telford
+source: WhatJobs
+job_id: whatjobs-5973becb1853e33d6dacc7c6ed7493350c38dd2f8bf6bbcd43959af36d2205e3
+reason: No exact Shrewsbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Operations Support Co-ordinator
 company: Road to Logistics - Agency - Permanent
 location: Shropshire
 source: JobG8
@@ -599,6 +635,18 @@ company: Pertemps Telford - Agency - Temporary
 location: Shropshire
 source: JobG8
 job_id: jobg8-23643_225953063
+reason: No exact Shrewsbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Payroll HR Officer
+company: Prince Personnel Limited
+location: donnington
+source: WhatJobs
+job_id: whatjobs-14d343be1f31980b0f3324c29e60fa961d1deec06eb3d5afdd7f259f73c57a2d
 reason: No exact Shrewsbury workplace matched; local geographic review is required.
 ---
 

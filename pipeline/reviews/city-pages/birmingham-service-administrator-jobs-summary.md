@@ -4,7 +4,7 @@
 - Live route: `/birmingham/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 116
+- Effective included jobs: 119
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 116
-- automatic review: 20
-- automatic exclude: 15
-- effective include: 116
-- effective review: 20
-- effective exclude: 15
+- automatic include: 119
+- automatic review: 22
+- automatic exclude: 14
+- effective include: 119
+- effective review: 22
+- effective exclude: 14
 
-## INCLUDE (116)
+## INCLUDE (119)
 
 ---
 action: 
@@ -364,6 +364,18 @@ reason: Approved conservative Birmingham launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Construction Administrator
+company: Henley Chase
+location: birmingham
+source: WhatJobs
+job_id: whatjobs-78ce05beefd3ab9bda397d4c6578f976e576a12b02dbcb08ade2160fe4e3b5f1
+reason: Approved conservative Birmingham launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Construction Bookkeeper
 company: Mitchell Adam - Agency - Permanent
 location: Birmingham
@@ -460,6 +472,18 @@ reason: Approved conservative Birmingham launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Dealing Administrator
+company: Margetts
+location: birmingham
+source: WhatJobs
+job_id: whatjobs-d0bcf03a2e0b6813d5b367a65256959f6d2ff31b04e989225a06d20007641256
+reason: Approved conservative Birmingham launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Debt Recovery Paralegal
 company: Bell Cornwall Recruitment - Agency - Permanent
 location: Birmingham
@@ -508,6 +532,18 @@ reason: Approved conservative Birmingham launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Expo & Events Coordinator
+company: Kuehne+Nagel
+location: birmingham
+source: WhatJobs
+job_id: whatjobs-dedd662ca152d5368c6169197459d9a4c7ebaaa063d705c2d67b352a89078aba
+reason: Approved conservative Birmingham launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Family Legal Secretary
 company: Law Staff Limited - Agency - Permanent
 location: Birmingham
@@ -537,18 +573,6 @@ company: Reed - Agency - Permanent
 location: Birmingham
 source: JobG8
 job_id: jobg8-2749129
-reason: Approved conservative Birmingham launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Finance Assistant
-company: Mitchell Adam - Agency - Permanent
-location: Birmingham
-source: JobG8
-job_id: jobg8-2748724
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -628,18 +652,6 @@ reason: Approved conservative Birmingham launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Immediate Start Part Time Accounts Assistant
-company: Mitchell Adam - Agency - Permanent
-location: Birmingham
-source: JobG8
-job_id: jobg8-2748162
-reason: Approved conservative Birmingham launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Insolvency Administrator
 company: Ambition Europe Limited - Agency - Permanent
 location: Birmingham
@@ -664,11 +676,11 @@ reason: Approved conservative Birmingham launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Junior Accounts Assistant
-company: Mitchell Adam - Agency - Permanent
-location: Birmingham
-source: JobG8
-job_id: jobg8-2747921
+title: Junior Construction Administrator
+company: Henley Chase
+location: birmingham
+source: WhatJobs
+job_id: whatjobs-6c0fc1152f0461ecdac01739baa5cf44134d513ae85ccdb2f653b6d776ecfd24
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -844,6 +856,18 @@ reason: Approved conservative Birmingham launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Operations Coordinator
+company: Titan Partnership
+location: birmingham
+source: WhatJobs
+job_id: whatjobs-f269c5fa68cd2e13e4fc26c3e8baae3cdc3b6934888d81f2e863c73fed748256
+reason: Approved conservative Birmingham launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Operations Coordinator (Office Manager)
 company: Gleeson Recruitment Group - Agency - Permanent
 location: Birmingham
@@ -981,6 +1005,18 @@ company: Michael Page Finance - Agency - Permanent
 location: Birmingham
 source: JobG8
 job_id: jobg8-2721516
+reason: Approved conservative Birmingham launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Personal Assistant
+company: AWD online
+location: birmingham
+source: WhatJobs
+job_id: whatjobs-59caea5d82e8d0c7d31f2fbf9e0bb090eb9660358d83eb32e2eb700a0c124f73
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -1312,6 +1348,18 @@ reason: Approved conservative Birmingham launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Senior SEO Executive
+company: Nextech Group Limited
+location: birmingham
+source: WhatJobs
+job_id: whatjobs-417d3b4a84b0d4f59793da4820b6223378706d6c82a61c78d244f2aa1ed82545
+reason: Approved conservative Birmingham launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Seo Manager
 company: ADA Recruitment & Talent - Agency - Permanent
 location: Birmingham
@@ -1404,19 +1452,7 @@ job_id: jobg8-23643_225911386
 reason: Approved conservative Birmingham launch catchment.
 ---
 
----
-action: 
-decision: include
-automatic_decision: include
-title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
-company: Qualify Nation Recruitment - Agency - Permanent
-location: Birmingham
-source: JobG8
-job_id: jobg8-2747890
-reason: Approved conservative Birmingham launch catchment.
----
-
-## REVIEW (20)
+## REVIEW (22)
 
 ---
 action: 
@@ -1506,6 +1542,18 @@ reason: No approved Birmingham catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
+title: Facilities Coordinator
+company: Compass UK & Ireland
+location: rubery
+source: WhatJobs
+job_id: whatjobs-6b7e2ecf8f456bba1e03f537b3840f06b86489018f3008aa1b2477b6393c9659
+reason: No approved Birmingham catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Finance Admin
 company: Mitchell Adam - Agency - Permanent
 location: West Midlands
@@ -1548,6 +1596,18 @@ location: West Midlands
 source: JobG8
 job_id: jobg8-2752340
 reason: Broad regional location; review before Birmingham inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: International Marketing & Business Development Lead
+company: We Are Adam
+location: manchester
+source: WhatJobs
+job_id: whatjobs-c7d3eb31c700ccbf55b9cd05456dd51f1caf11c685b7a94dae80467c150e8d73
+reason: No approved Birmingham catchment rule matched; local review required.
 ---
 
 ---
@@ -1658,7 +1718,7 @@ job_id: jobg8-23643_225959426
 reason: No approved Birmingham catchment rule matched; local review required.
 ---
 
-## EXCLUDE (15)
+## EXCLUDE (14)
 
 ---
 action: 
@@ -1669,18 +1729,6 @@ company: Mitchell Adam - Agency - Permanent
 location: Solihull
 source: JobG8
 job_id: jobg8-2749084
-reason: Separate exact-city market at launch.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Accounts Assistant
-company: Robert Half - Agency - Permanent
-location: Solihull
-source: JobG8
-job_id: jobg8-2748564
 reason: Separate exact-city market at launch.
 ---
 

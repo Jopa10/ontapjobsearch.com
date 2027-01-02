@@ -4,7 +4,7 @@
 - Live route: `/liverpool/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 35
+- Effective included jobs: 37
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 35
-- automatic review: 9
+- automatic include: 37
+- automatic review: 7
 - automatic exclude: 0
-- effective include: 35
-- effective review: 9
+- effective include: 37
+- effective review: 7
 - effective exclude: 0
 
-## INCLUDE (35)
+## INCLUDE (37)
 
 ---
 action: 
@@ -268,6 +268,18 @@ reason: Approved conservative Liverpool launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Nutrition Marketing Student
+company: Vitaflo International Ltd
+location: liverpool
+source: WhatJobs
+job_id: whatjobs-bee528083dda02ebd915d41f7c5c08be58e871e6e87333dc53b7b5fdf54f8634
+reason: Approved conservative Liverpool launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Paid Media Manager
 company: Forward Role
 location: liverpool
@@ -436,6 +448,18 @@ reason: Approved conservative Liverpool launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Senior Purchase Ledger Clerk
+company: ADAPTABLE RECRUITMENT LTD
+location: liverpool
+source: WhatJobs
+job_id: whatjobs-f2ae4400ed981dc8d02e95bc20766244098d2fcc0a2829ff4f7e46238e727994
+reason: Approved conservative Liverpool launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Service Delivery Coordinator - HMRC Liverpool
 company: Sodexo - Company - Permanent
 location: Liverpool
@@ -444,7 +468,7 @@ job_id: jobg8-23643_225963535
 reason: Approved conservative Liverpool launch catchment.
 ---
 
-## REVIEW (9)
+## REVIEW (7)
 
 ---
 action: 
@@ -528,30 +552,6 @@ location: london
 source: WhatJobs
 job_id: whatjobs-05317d04ac209981ab2e70cc0434571ff8c7392cbc888593662b082a37e6bae8
 reason: No approved Liverpool catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Senior PPC Executive
-company: Aspire Recruitment
-location: old swan
-source: WhatJobs
-job_id: whatjobs-8e21d953a50e32fc15bef51352c5a0195c4fe9981fc1ef28d9322c1d08d87391
-reason: No approved Liverpool catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
-company: Qualify Nation Recruitment - Agency - Permanent
-location: Merseyside
-source: JobG8
-job_id: jobg8-2747900
-reason: Broad county location; review before Liverpool inclusion.
 ---
 
 ## EXCLUDE (0)

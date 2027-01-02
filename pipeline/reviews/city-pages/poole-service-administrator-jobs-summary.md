@@ -4,7 +4,7 @@
 - Live route: `/poole/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 17
+- Effective included jobs: 18
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 17
-- automatic review: 56
+- automatic include: 18
+- automatic review: 61
 - automatic exclude: 0
-- effective include: 17
-- effective review: 56
+- effective include: 18
+- effective review: 61
 - effective exclude: 0
 
-## INCLUDE (17)
+## INCLUDE (18)
 
 ---
 action: 
@@ -93,6 +93,18 @@ company: CMA Recruitment Group - Agency - Permanent
 location: Poole
 source: JobG8
 job_id: jobg8-2751251
+reason: Exact approved Poole workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Assistant Accountant
+company: Michael Page
+location: poole
+source: WhatJobs
+job_id: whatjobs-619be7f1e1949746fc89af6ce265e782b3640fd133a01ea719d579154935b4e4
 reason: Exact approved Poole workplace.
 ---
 
@@ -228,7 +240,7 @@ job_id: jobg8-23643_225925987
 reason: Exact approved Poole workplace.
 ---
 
-## REVIEW (56)
+## REVIEW (61)
 
 ---
 action: 
@@ -275,6 +287,18 @@ company: HYERED LIMITED - Agency - Permanent
 location: Dorset
 source: JobG8
 job_id: jobg8-2737781
+reason: No exact Poole workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrator
+company: Build Recruitment
+location: shaftesbury
+source: WhatJobs
+job_id: whatjobs-0f78901f23d86a37280f9dcb496bdda4d61b56d0bd9169323046867fe02b78ce
 reason: No exact Poole workplace matched; local geographic review is required.
 ---
 
@@ -414,18 +438,6 @@ reason: No exact Poole workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Contact Centre Advisor
-company: Stonewater - Agency - Permanent
-location: Dorset
-source: JobG8
-job_id: jobg8-23643_225911378
-reason: No exact Poole workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Customer Account Manager
 company: Rise Technical Recruitment - Agency - Permanent
 location: Bournemouth
@@ -535,6 +547,18 @@ action:
 decision: review
 automatic_decision: review
 title: Finance Assistant
+company: Adecco
+location: dorchester
+source: WhatJobs
+job_id: whatjobs-6224d30d37f365ee660eaa993b73b63af84a7d75c774b9d336b83c25b0f39177
+reason: No exact Poole workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Finance Assistant
 company: Adecco - Agency - Permanent
 location: Dorset
 source: JobG8
@@ -594,6 +618,18 @@ reason: No exact Poole workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: HR Administrator
+company: Jigsaw Specialist Recruitment
+location: bournemouth
+source: WhatJobs
+job_id: whatjobs-69899a420e2253dfdefcc5ed49014ef27ddaf7d66c888d64caaf1dc613213b33
+reason: No exact Poole workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: HR Coordinator
 company: CMA Recruitment Group - Agency - Temporary
 location: Bournemouth
@@ -635,6 +671,30 @@ company: Office Angels - Agency - Permanent
 location: Dorset
 source: JobG8
 job_id: jobg8-23643_225890624
+reason: No exact Poole workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: IT Administrator - Poole - Up to £27,000
+company: Bond Williams Limited
+location: branksome
+source: WhatJobs
+job_id: whatjobs-c2ac197691fad66ae403db85ed08ad6ad8c02000f7e54ccc800149bf2ebd6aa5
+reason: No exact Poole workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: JUNIOR ACCOUNT EXECUTIVE & EVENT COORDINATOR
+company: F42 Travel
+location: bournemouth
+source: WhatJobs
+job_id: whatjobs-5210bb6752ca9abe025087fcc719246dc289ca263d9943f3354138f831d28a79
 reason: No exact Poole workplace matched; local geographic review is required.
 ---
 
@@ -731,6 +791,18 @@ company: Resource Recruitment - Agency - Permanent
 location: Dorset
 source: JobG8
 job_id: jobg8-23643_225914995
+reason: No exact Poole workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Payroll & Pensions Coordinator - Bournemouth -PT £15.61
+company: Bond Williams Limited
+location: bournemouth
+source: WhatJobs
+job_id: whatjobs-f46334b4c9e4435ab7100b9492737b6041bc9e81fadd2018ad8e07e6682a7189
 reason: No exact Poole workplace matched; local geographic review is required.
 ---
 

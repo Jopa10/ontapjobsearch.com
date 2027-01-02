@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 4
-- automatic review: 22
+- automatic review: 28
 - automatic exclude: 0
 - effective include: 4
-- effective review: 22
+- effective review: 28
 - effective exclude: 0
 
 ## INCLUDE (4)
@@ -72,7 +72,7 @@ job_id: teaching-vacancies-vi-support-administrator
 reason: Exact approved Macclesfield workplace.
 ---
 
-## REVIEW (22)
+## REVIEW (28)
 
 ---
 action: 
@@ -83,6 +83,18 @@ company: Adelaide School
 location: Crewe
 source: Teaching Vacancies
 job_id: teaching-vacancies-admin-assistant-adelaide-school
+reason: No exact Macclesfield workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Assistant Accountant
+company: VRS-UK
+location: crewe
+source: WhatJobs
+job_id: whatjobs-4e1869994e0bc40db44f08e0ea35d52bc906db2bd8525654017f272347d601d5
 reason: No exact Macclesfield workplace matched; local geographic review is required.
 ---
 
@@ -143,6 +155,18 @@ company: EE - Company - Permanent
 location: Knutsford
 source: JobG8
 job_id: jobg8-20279_65265-d1c6bd5673f826e43797e1c92de24d69
+reason: No exact Macclesfield workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Chemical Operations Coordinator
+company: Li Ca Scientific Recruitment
+location: knutsford
+source: WhatJobs
+job_id: whatjobs-73c1807f1fe6e0e88e4888b6b0da9639405a9c208521188635b627e1b0a5c0e3
 reason: No exact Macclesfield workplace matched; local geographic review is required.
 ---
 
@@ -211,6 +235,18 @@ action:
 decision: review
 automatic_decision: review
 title: HR & Training Administrator
+company: Forrest Recruitment
+location: crewe
+source: WhatJobs
+job_id: whatjobs-986bcd4dc555b1381df932c755748c32adfdbc43c59510632df212f46b45412d
+reason: No exact Macclesfield workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: HR & Training Administrator
 company: Forrest Recruitment - Agency - Contract
 location: Crewe
 source: JobG8
@@ -223,10 +259,46 @@ action:
 decision: review
 automatic_decision: review
 title: Hr Administrator
+company: 365 Recruit
+location: wilmslow
+source: WhatJobs
+job_id: whatjobs-204295701f7d6a6691aa9b42c14014be9dc4d507b8ba89a92a153e439563bafe
+reason: No exact Macclesfield workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Hr Administrator
 company: 365 Recruit - Agency - Permanent
 location: Wilmslow
 source: JobG8
 job_id: jobg8-23643_225945135
+reason: No exact Macclesfield workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: HR-Training Administrator
+company: Pfeifer Drako LTD
+location: crewe
+source: WhatJobs
+job_id: whatjobs-2c8db0b38a04468d58a548e59f2697a89564d9080f36aead099a53bad998b5de
+reason: No exact Macclesfield workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: HR-Training Administrator
+company: Pfeifer Drako LTD - Agency - Permanent
+location: Crewe
+source: JobG8
+job_id: jobg8-2659824
 reason: No exact Macclesfield workplace matched; local geographic review is required.
 ---
 

@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 14
-- automatic review: 64
+- automatic review: 71
 - automatic exclude: 0
 - effective include: 14
-- effective review: 64
+- effective review: 71
 - effective exclude: 0
 
 ## INCLUDE (14)
@@ -192,7 +192,19 @@ job_id: whatjobs-ab721031e947d7c0646427c5f8b2270ab00ba6b50d5b0385ad9575fdaca1f99
 reason: Exact approved Plymouth workplace.
 ---
 
-## REVIEW (64)
+## REVIEW (71)
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant
+company: Ashley Rees Associates
+location: exeter
+source: WhatJobs
+job_id: whatjobs-b28f51720dc567fd963ae0c02f96f412086eaf161648c03dfd7e8e6e73b2e414
+reason: No exact Plymouth workplace matched; local geographic review is required.
+---
 
 ---
 action: 
@@ -203,6 +215,18 @@ company: Ashley Rees Associates - Agency - Permanent
 location: Exeter
 source: JobG8
 job_id: jobg8-23643_225948412
+reason: No exact Plymouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant
+company: ISCA Recruitment
+location: barnstaple
+source: WhatJobs
+job_id: whatjobs-dd47559d13bc45a868f2d5ac6019df94922c3f2c90f0a07428f986d7cd6c408d
 reason: No exact Plymouth workplace matched; local geographic review is required.
 ---
 
@@ -402,11 +426,35 @@ reason: No exact Plymouth workplace matched; local geographic review is required
 action: 
 decision: review
 automatic_decision: review
+title: Buying Admin Assistant
+company: Zachary Daniels Ltd
+location: devonport
+source: WhatJobs
+job_id: whatjobs-f96204b932b60f74aa80ac899dc1397c0297e44ddc2dfae3543d90d1cf5ccf61
+reason: No exact Plymouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Care Coordinator
 company: Nurseplus UK Ltd - Agency - Permanent
 location: Devon
 source: JobG8
 job_id: jobg8-23643_225929597
+reason: No exact Plymouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Care Home Administrator
+company: Nurse Seekers
+location: exeter
+source: WhatJobs
+job_id: whatjobs-f9fa3590c40c3018272cc070ef528b9a015c5a7ab19e93842be20fbed1cafe56
 reason: No exact Plymouth workplace matched; local geographic review is required.
 ---
 
@@ -558,6 +606,18 @@ reason: No exact Plymouth workplace matched; local geographic review is required
 action: 
 decision: review
 automatic_decision: review
+title: EHS Support Administrator
+company: Acorn by Synergie
+location: exeter
+source: WhatJobs
+job_id: whatjobs-400341e486adf7c904107da6160f81217241d607739c60f276f26b567f50dd22
+reason: No exact Plymouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Estates Administrator
 company: Dartmoor Multi Academy Trust
 location: Okehampton
@@ -575,6 +635,18 @@ company: Gregory Distribution Limited
 location: cullompton
 source: WhatJobs
 job_id: whatjobs-bd93b768a366e5dce9e7ff08f4edf4be81f907d407bf9b7d79a67da98854315b
+reason: No exact Plymouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Finance Assistant
+company: Adecco
+location: exeter
+source: WhatJobs
+job_id: whatjobs-ec0c054f6d8b88a1cc4ed06dc3253ae22aa9f9f17e63e1b54df824d0d864b00a
 reason: No exact Plymouth workplace matched; local geographic review is required.
 ---
 
@@ -623,6 +695,30 @@ company: Ivy Education Trust
 location: Teignmouth
 source: Teaching Vacancies
 job_id: teaching-vacancies-finance-officer-ivy-education-trust-teignmouth-not-recorded
+reason: No exact Plymouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Graduate Buying Admin Assistant
+company: Zachary Daniels Ltd
+location: devonport
+source: WhatJobs
+job_id: whatjobs-cea4c88eaabd2147e7ba367258e5bee93e42ceca534a9e070f0121b3b88af3cc
+reason: No exact Plymouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: HR Operations Administrator
+company: Portfolio HR & Reward
+location: exeter
+source: WhatJobs
+job_id: whatjobs-2e0e51e50d611a840449effa3f8ec1181784ec16f4e6183a80194d391deb88fd
 reason: No exact Plymouth workplace matched; local geographic review is required.
 ---
 
@@ -923,18 +1019,6 @@ company: Office Angels - Agency - Temporary
 location: Exeter
 source: JobG8
 job_id: jobg8-23643_225925937
-reason: No exact Plymouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Temporary Works Coordinator
-company: Hays
-location: exeter
-source: WhatJobs
-job_id: whatjobs-5b091aae3deb8c0b77d49224997a2d62abc265d7efc8055a74a5e620851113f2
 reason: No exact Plymouth workplace matched; local geographic review is required.
 ---
 

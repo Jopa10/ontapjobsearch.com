@@ -4,7 +4,7 @@
 - Live route: `/cardiff/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 30
+- Effective included jobs: 32
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 30
+- automatic include: 32
 - automatic review: 0
 - automatic exclude: 0
-- effective include: 30
+- effective include: 32
 - effective review: 0
 - effective exclude: 0
 
-## INCLUDE (30)
+## INCLUDE (32)
 
 ---
 action: 
@@ -273,6 +273,30 @@ company: Pertemps Cardiff - Agency - Permanent
 location: Cardiff
 source: JobG8
 job_id: jobg8-2740764
+reason: Approved conservative Cardiff launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Practice Bookkeeper
+company: Bowen Eldridge Recruitment
+location: cardiff
+source: WhatJobs
+job_id: whatjobs-b327018e95719e5515b4ee3cda10333560a560ee3cf2801096063c100ec14ebc
+reason: Approved conservative Cardiff launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Quality Administrator
+company: Acorn by Synergie
+location: cardiff
+source: WhatJobs
+job_id: whatjobs-e0149415f3dc53a8464837ad1a75b77608d9de4982932ed8410f512ad7fac5db
 reason: Approved conservative Cardiff launch catchment.
 ---
 

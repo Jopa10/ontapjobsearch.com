@@ -4,7 +4,7 @@
 - Live route: `/coventry/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 18
+- Effective included jobs: 25
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 18
-- automatic review: 5
+- automatic include: 25
+- automatic review: 7
 - automatic exclude: 80
-- effective include: 18
-- effective review: 5
+- effective include: 25
+- effective review: 7
 - effective exclude: 80
 
-## INCLUDE (18)
+## INCLUDE (25)
 
 ---
 action: 
@@ -57,6 +57,30 @@ company: St John Fisher Catholic Primary School
 location: Coventry
 source: Teaching Vacancies
 job_id: teaching-vacancies-administration-assistant-st-john-fisher-catholic-primary-school
+reason: Approved Coventry catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Administrator
+company: Plum Personnel
+location: coventry
+source: WhatJobs
+job_id: whatjobs-cdb002214b00f523d411c87e1991350ea3d29cac2597412796442155a294b435
+reason: Approved Coventry catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: BMW Corporate Administrator
+company: Sytner
+location: coventry
+source: WhatJobs
+job_id: whatjobs-1138a90749bb6b52ffed81915b8b15ac8732212c3792838e3670874d78aebb7d
 reason: Approved Coventry catchment.
 ---
 
@@ -112,11 +136,35 @@ reason: Approved Coventry catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Credit Controller
+company: Michael Page
+location: coventry
+source: WhatJobs
+job_id: whatjobs-1853fe95cf03a1141f0b80a5bbe9fca168d8b56d94b4d64dfbab4382af9f4963
+reason: Approved Coventry catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Customer Account Executive
 company: DCV Technologies - Agency - Contract
 location: Coventry
 source: JobG8
 job_id: jobg8-23643_225903474
+reason: Approved Coventry catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: eCommerce Marketing Assistant - 12 Month FTC
+company: Hackajob Ltd
+location: coventry
+source: WhatJobs
+job_id: whatjobs-1606ed969a4db3619947e8ab741b41cd8eaf7eaedcf065df9b659c150f9da4ce
 reason: Approved Coventry catchment.
 ---
 
@@ -137,10 +185,34 @@ action:
 decision: include
 automatic_decision: include
 title: Hire Desk Co-Ordinator
+company: Clements
+location: coventry
+source: WhatJobs
+job_id: whatjobs-2a358ec51d020c4d2af849d72e195d35d9b5d83b94977cae3a580f9f4e7f4e63
+reason: Approved Coventry catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Hire Desk Co-Ordinator
 company: Clements - Agency - Permanent
 location: Coventry
 source: JobG8
 job_id: jobg8-23643_225945823
+reason: Approved Coventry catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Payroll Officer
+company: Rose & Young Recruitment Ltd
+location: coventry
+source: WhatJobs
+job_id: whatjobs-d2f33e1fa01922faefbb12e28e0331571f9712334958dfbc63425ae42efda4d0
 reason: Approved Coventry catchment.
 ---
 
@@ -153,6 +225,18 @@ company: Pertemps Coventry - Agency - Permanent
 location: Coventry
 source: JobG8
 job_id: jobg8-23643_225899131
+reason: Approved Coventry catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Reception
+company: thefutureworks
+location: coventry
+source: WhatJobs
+job_id: whatjobs-5b5541447ffbaf07fdb60ec6ca825dc384f02f67f6c53fab747de668ea04561f
 reason: Approved Coventry catchment.
 ---
 
@@ -240,7 +324,7 @@ job_id: jobg8-23643_225876808
 reason: Approved Coventry catchment.
 ---
 
-## REVIEW (5)
+## REVIEW (7)
 
 ---
 action: 
@@ -282,6 +366,18 @@ reason: No approved Coventry catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
+title: Receptionist
+company: Brellis Recruitment
+location: southam
+source: WhatJobs
+job_id: whatjobs-64197a28bf68e89d1a29bdf6c46cc7ab81c0da895507dba66f3efba5886f7738
+reason: No approved Coventry catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Recruitment Administrator
 company: Provit Recruitment - Agency - Permanent
 location: Southam
@@ -299,6 +395,18 @@ company: Plus One Recruitment - Agency - Permanent
 location: Not Specified
 source: JobG8
 job_id: jobg8-23643_225963729
+reason: No approved Coventry catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Senior Administrator
+company: Provit Recruitment
+location: southam
+source: WhatJobs
+job_id: whatjobs-fd7fce90a10cfcdd03aa8115573983cdcad5db98ffc19279be392ec79845eeb6
 reason: No approved Coventry catchment rule matched; local review required.
 ---
 
@@ -745,6 +853,18 @@ company: Peter Knight Recruitment Ltd - Agency - Permanent
 location: Warwickshire
 source: JobG8
 job_id: jobg8-2726242
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Home Administrator
+company: Runwood Care Homes
+location: warwick
+source: WhatJobs
+job_id: whatjobs-ee458de6f31579c1e3dfeaf58fa28ffb8592bb32b3354c80e1a6bc3b86070b4e
 reason: Separate employment market.
 ---
 
@@ -1249,17 +1369,5 @@ company: Gleeson Recruitment Group - Agency - Permanent
 location: Warwickshire
 source: JobG8
 job_id: jobg8-23643_225942864
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
-company: Qualify Nation Recruitment - Agency - Permanent
-location: Warwickshire
-source: JobG8
-job_id: jobg8-2747894
 reason: Separate employment market.
 ---

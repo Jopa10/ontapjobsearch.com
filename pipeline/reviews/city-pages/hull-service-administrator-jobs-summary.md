@@ -4,7 +4,7 @@
 - Live route: `/hull/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 16
+- Effective included jobs: 20
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 16
-- automatic review: 10
+- automatic include: 20
+- automatic review: 12
 - automatic exclude: 0
-- effective include: 16
-- effective review: 10
+- effective include: 20
+- effective review: 12
 - effective exclude: 0
 
-## INCLUDE (16)
+## INCLUDE (20)
 
 ---
 action: 
@@ -33,6 +33,30 @@ company: Stafforce Recruitment - Agency - Permanent
 location: Hull
 source: JobG8
 job_id: jobg8-23643_225908344
+reason: Approved conservative Hull launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Accounts Assistant
+company: SAB CONSULTING YORKSHIRE LIMITED
+location: hull
+source: WhatJobs
+job_id: whatjobs-05edcbcaefc37c8d8e92da1ded9635557be299b73ed3dff6f91a351fe9f24f41
+reason: Approved conservative Hull launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Administrator
+company: Hull University Teaching Hospitals NHS Trust
+location: Hull, HU3 2JZ
+source: NHS Jobs
+job_id: nhs-5797449
 reason: Approved conservative Hull launch catchment.
 ---
 
@@ -161,6 +185,18 @@ action:
 decision: include
 automatic_decision: include
 title: Finance Assistant - Temporary
+company: Adecco
+location: kingston upon hull
+source: WhatJobs
+job_id: whatjobs-138f9a112bb2dd9537a7b0f4d2fbc35e4082d33ddf482b744c2dee5d670ec80b
+reason: Approved conservative Hull launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Finance Assistant - Temporary
 company: Adecco - Agency - Temporary
 location: Hull
 source: JobG8
@@ -197,6 +233,18 @@ action:
 decision: include
 automatic_decision: include
 title: Service Co-Ordinator
+company: Black Cat Recruitment Ltd
+location: kingston upon hull
+source: WhatJobs
+job_id: whatjobs-bb0c0f633d6b6991427a3f4a88851139702d83dcd6b071fc9debad73cf9f4550
+reason: Approved conservative Hull launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Service Co-Ordinator
 company: Black Cat Recruitment Ltd - Agency - Permanent
 location: Hull
 source: JobG8
@@ -216,7 +264,7 @@ job_id: jobg8-23643_225918281
 reason: Approved conservative Hull launch catchment.
 ---
 
-## REVIEW (10)
+## REVIEW (12)
 
 ---
 action: 
@@ -246,11 +294,35 @@ reason: No approved Hull catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
+title: BOM Administrator
+company: Consortium Professional Recruitment - Agency - Permanent
+location: Hessle
+source: JobG8
+job_id: jobg8-2684791
+reason: No approved Hull catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Business Support Administrator
 company: SaB Consulting Yorkshire Limited - Agency - Permanent
 location: Beverley
 source: JobG8
 job_id: jobg8-23643_225731702
+reason: No approved Hull catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Commercial Administrator
+company: Consortium Professional Recruitment
+location: north dalton
+source: WhatJobs
+job_id: whatjobs-764f666e8e7f65f787f24e349a7bd0837b4ede87d6e8a0f9a472c02df013b7c9
 reason: No approved Hull catchment rule matched; local review required.
 ---
 

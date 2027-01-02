@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 11
-- automatic review: 54
+- automatic review: 64
 - automatic exclude: 0
 - effective include: 11
-- effective review: 54
+- effective review: 64
 - effective exclude: 0
 
 ## INCLUDE (11)
@@ -88,11 +88,11 @@ reason: Exact approved Northampton workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Marketing Account Executive
-company: Commercial
+title: Junior Data Support Coordinator
+company: Back TO Work
 location: northampton
 source: WhatJobs
-job_id: whatjobs-56e0ebb2ced03ffeca92c5c0a173e45a78bf7c454cf9b1592df0690c9297466c
+job_id: whatjobs-04f7aff17fd3e8c92086656c9c9bf04f0e9f198036bb155bd73636fe1ce81627
 reason: Exact approved Northampton workplace.
 ---
 
@@ -105,18 +105,6 @@ company: Interaction Recruitment - Agency - Permanent
 location: Northampton
 source: JobG8
 job_id: jobg8-23643_225959915
-reason: Exact approved Northampton workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Partnerships Marketing Manager
-company: Proximity Recruitment - Agency - Permanent
-location: Northampton
-source: JobG8
-job_id: jobg8-2748675
 reason: Exact approved Northampton workplace.
 ---
 
@@ -156,7 +144,19 @@ job_id: teaching-vacancies-send-administrator-moulton-primary-school-northampton
 reason: Exact approved Northampton workplace.
 ---
 
-## REVIEW (54)
+---
+action: 
+decision: include
+automatic_decision: include
+title: Warranty Administrator
+company: Perfect Placement
+location: northampton
+source: WhatJobs
+job_id: whatjobs-5f1017b192382854ba3504f23fa85ddf2252238ae9cdf2bb0666242917cb3248
+reason: Exact approved Northampton workplace.
+---
+
+## REVIEW (64)
 
 ---
 action: 
@@ -283,6 +283,18 @@ action:
 decision: review
 automatic_decision: review
 title: Commercial Administrator
+company: PSR Solutions
+location: daventry
+source: WhatJobs
+job_id: whatjobs-f187aef4f909692e2b18d49db407c3c86685e3403423b4b554995990069b3562
+reason: No exact Northampton workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Commercial Administrator
 company: PSR Solutions - Agency - Contract
 location: Northamptonshire
 source: JobG8
@@ -311,6 +323,18 @@ company: Warner Recruitment Limited - Agency - Permanent
 location: Northamptonshire
 source: JobG8
 job_id: jobg8-2734753
+reason: No exact Northampton workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Customer administration assistant
+company: Adecco
+location: kettering
+source: WhatJobs
+job_id: whatjobs-5d8861573900cb3c79a9eb6f705d32d86dd955a26da12f8ef2596a67d38fab93
 reason: No exact Northampton workplace matched; local geographic review is required.
 ---
 
@@ -367,10 +391,46 @@ action:
 decision: review
 automatic_decision: review
 title: Experienced Sales Administrator
+company: Adecco
+location: corby
+source: WhatJobs
+job_id: whatjobs-28dbb0394d1af28312a915161f4387d5cd4661dc8327bb469b9971ffa32fc415
+reason: No exact Northampton workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Experienced Sales Administrator
 company: Adecco - Agency - Permanent
 location: Northamptonshire
 source: JobG8
 job_id: jobg8-23643_225952626
+reason: No exact Northampton workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Experienced Sales Administrator
+company: The Adecco Group
+location: corby
+source: WhatJobs
+job_id: whatjobs-b3934ffa6fcabc88eecdaad400cf6f0e8133ed5f9156e49d676fbba3bc7c22ad
+reason: No exact Northampton workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Finance Administrator (Payroll)
+company: First Military Recruitment Ltd
+location: burton latimer
+source: WhatJobs
+job_id: whatjobs-1fed0c2aa59f4e9a636f29968626f0032f2cb21728b6e66879be377f3420e9aa
 reason: No exact Northampton workplace matched; local geographic review is required.
 ---
 
@@ -383,6 +443,18 @@ company: First Military Recruitment Ltd - Agency - Permanent
 location: Northamptonshire
 source: JobG8
 job_id: jobg8-23643_225959554
+reason: No exact Northampton workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Finance Assistant
+company: Commercial
+location: towcester
+source: WhatJobs
+job_id: whatjobs-1a7d20e31d74732c4f39eebb2523a5c5b5ee82115853bf169393ef89ccedaf04
 reason: No exact Northampton workplace matched; local geographic review is required.
 ---
 
@@ -451,6 +523,18 @@ action:
 decision: review
 automatic_decision: review
 title: Full-Time Finance & Accounts Administrator
+company: Interaction Recruitment
+location: kettering
+source: WhatJobs
+job_id: whatjobs-5dd0e08ce25df2b26b5a61bf463adad79353401a43ec663a23a7a79aa35804f1
+reason: No exact Northampton workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Full-Time Finance & Accounts Administrator
 company: Interaction Recruitment - Agency - Contract
 location: Kettering
 source: JobG8
@@ -491,6 +575,30 @@ company: Martin Veasey Talent Solutions - Agency - Permanent
 location: Not Specified
 source: JobG8
 job_id: jobg8-23643_225950707
+reason: No exact Northampton workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Hire Coordinator
+company: First Military Recruitment Ltd
+location: burton latimer
+source: WhatJobs
+job_id: whatjobs-a7041a3075c941ba3b7daa089b60325ffb748939b4d94ce26b78d1adedd78568
+reason: No exact Northampton workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Junior Data Support Coordinator
+company: Back TO Work
+location: daventry
+source: WhatJobs
+job_id: whatjobs-5b2c44fd864d86b1eefb7cd98f7ae929eb6a7adeeb2ca9feeb4fe61292fafe49
 reason: No exact Northampton workplace matched; local geographic review is required.
 ---
 
@@ -619,10 +727,34 @@ action:
 decision: review
 automatic_decision: review
 title: Part-time Quality Administrator (22 hours)
+company: Impact Recruitment Services
+location: kettering
+source: WhatJobs
+job_id: whatjobs-8ed5954b9af9c262ff86e6405eaf9f1b7bf1d6e3c4c8b76787d972a1195b6192
+reason: No exact Northampton workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Part-time Quality Administrator (22 hours)
 company: Impact Recruitment Services - Agency - Permanent
 location: Northamptonshire
 source: JobG8
 job_id: jobg8-23643_225944591
+reason: No exact Northampton workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Payroll Administrator
+company: Interaction Recruitment
+location: burton latimer
+source: WhatJobs
+job_id: whatjobs-ee1e3b75217721b2e4f763a7d73f5c962e75be96b0dc919ae5a2c0e8e5ce0643
 reason: No exact Northampton workplace matched; local geographic review is required.
 ---
 
@@ -767,18 +899,6 @@ company: DSLV E-ACT Academy
 location: Daventry
 source: Teaching Vacancies
 job_id: teaching-vacancies-send-administrator-dslv-e-act-academy
-reason: No exact Northampton workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Senior Digital Marketing Executive
-company: Proximity Recruitment - Agency - Permanent
-location: Northamptonshire
-source: JobG8
-job_id: jobg8-2748585
 reason: No exact Northampton workplace matched; local geographic review is required.
 ---
 

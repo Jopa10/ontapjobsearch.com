@@ -4,7 +4,7 @@
 - Live route: `/glasgow/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 53
+- Effective included jobs: 56
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 53
-- automatic review: 8
+- automatic include: 56
+- automatic review: 7
 - automatic exclude: 0
-- effective include: 53
-- effective review: 8
+- effective include: 56
+- effective review: 7
 - effective exclude: 0
 
-## INCLUDE (53)
+## INCLUDE (56)
 
 ---
 action: 
@@ -64,11 +64,11 @@ reason: Approved conservative Glasgow launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Accounts Payable Administrator
-company: Reed - Agency - Permanent
-location: Glasgow
-source: JobG8
-job_id: jobg8-2748694
+title: Activities Coordinator
+company: Care Concern Group
+location: glasgow
+source: WhatJobs
+job_id: whatjobs-d506634eaa1f49638d68462d9a4192cb6c33c7ba9921c1d5ff5c888ff2d8da53
 reason: Approved conservative Glasgow launch catchment.
 ---
 
@@ -165,6 +165,18 @@ company: Search Consultancy Ltd - Agency - Permanent
 location: Glasgow
 source: JobG8
 job_id: jobg8-23643_225941185
+reason: Approved conservative Glasgow launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Business Support Assistant
+company: Office Angels
+location: glasgow
+source: WhatJobs
+job_id: whatjobs-18b012a9e661b85bd0ffab1f743265c4f90b839d1d17e2184b895cdf5336432a
 reason: Approved conservative Glasgow launch catchment.
 ---
 
@@ -364,6 +376,18 @@ reason: Approved conservative Glasgow launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: HR Administration Assistant - Immediate Start
+company: Search Consultancy Ltd
+location: glasgow
+source: WhatJobs
+job_id: whatjobs-87ad645b7fdecbd764260f1cb6e11a753cfd0ee86344e070526c6b2bb23d66e2
+reason: Approved conservative Glasgow launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: HR Assistant
 company: Pertemps Glasgow Perms - Agency - Permanent
 location: Glasgow
@@ -477,6 +501,18 @@ company: SD Worx UK Ltd
 location: glasgow
 source: WhatJobs
 job_id: whatjobs-6668aebf3db41a22f8b9c257ddc7103e749e7518fbc8e65b1796588b386cb812
+reason: Approved conservative Glasgow launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: People Systems Coordinator
+company: Carey Group Plc
+location: glasgow
+source: WhatJobs
+job_id: whatjobs-e96bc5d9c3ff2afba25035aa575046ea8a745ae240c1a7651b8085e96a96f09d
 reason: Approved conservative Glasgow launch catchment.
 ---
 
@@ -660,7 +696,7 @@ job_id: jobg8-23643_225915598
 reason: Approved conservative Glasgow launch catchment.
 ---
 
-## REVIEW (8)
+## REVIEW (7)
 
 ---
 action: 
@@ -743,18 +779,6 @@ company: The Portfolio Group - Agency - Permanent
 location: Not Specified
 source: JobG8
 job_id: jobg8-23643_225954540
-reason: No approved Glasgow catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
-company: Qualify Nation Recruitment - Agency - Permanent
-location: Lanarkshire
-source: JobG8
-job_id: jobg8-2747896
 reason: No approved Glasgow catchment rule matched; local review required.
 ---
 

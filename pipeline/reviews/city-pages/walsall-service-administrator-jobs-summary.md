@@ -4,7 +4,7 @@
 - Live route: `/walsall/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 7
+- Effective included jobs: 11
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 7
-- automatic review: 62
+- automatic include: 11
+- automatic review: 66
 - automatic exclude: 0
-- effective include: 7
-- effective review: 62
+- effective include: 11
+- effective review: 66
 - effective exclude: 0
 
-## INCLUDE (7)
+## INCLUDE (11)
 
 ---
 action: 
@@ -40,11 +40,35 @@ reason: Exact approved Walsall workplace.
 action: 
 decision: include
 automatic_decision: include
+title: Accounts Payable Clerk
+company: Arnett UK
+location: walsall
+source: WhatJobs
+job_id: whatjobs-12bffa0ecc95dbfecaba9a792a65ae07737e5306f33c46e0d5426e322c7b28ab
+reason: Exact approved Walsall workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Administrator
 company: Alma Personnel - Agency - Permanent
 location: Walsall
 source: JobG8
 job_id: jobg8-23643_225917799
+reason: Exact approved Walsall workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Administrator
+company: Aspire People
+location: walsall
+source: WhatJobs
+job_id: whatjobs-2719370c0df893f46c20e3e66fc65496d56e55b41629283c0f606257c2c82214
 reason: Exact approved Walsall workplace.
 ---
 
@@ -77,10 +101,34 @@ action:
 decision: include
 automatic_decision: include
 title: Finance Assistant
+company: Universal Care Group
+location: walsall
+source: WhatJobs
+job_id: whatjobs-0de6b138cd00c5fca8f03054d02bb87581e6f846330da0342075443c402ad656
+reason: Exact approved Walsall workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Finance Assistant
 company: Universal Care Group - Agency - Permanent
 location: Walsall
 source: JobG8
 job_id: jobg8-23643_225958471
+reason: Exact approved Walsall workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Income Collection Administrator
+company: JT Recruit
+location: walsall
+source: WhatJobs
+job_id: whatjobs-2fece222b7ebd0ab58043627e1e9289b749823f439740158abd4881bd3c168ae
 reason: Exact approved Walsall workplace.
 ---
 
@@ -108,7 +156,7 @@ job_id: jobg8-23643_225919221
 reason: Exact approved Walsall workplace.
 ---
 
-## REVIEW (62)
+## REVIEW (66)
 
 ---
 action: 
@@ -131,6 +179,18 @@ company: Arnett UK - Agency - Contract
 location: Staffordshire
 source: JobG8
 job_id: jobg8-23643_225947920
+reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Payable Clerk - temp
+company: Gleeson Recruitment Group
+location: dudley
+source: WhatJobs
+job_id: whatjobs-1a4931647f1c1d4a8bf15ef32809f0b7dbb892115745a930ea91cf250f5735c8
 reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -258,18 +318,6 @@ reason: No approved Walsall employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
-title: Assistant Accountant
-company: Robert Half - Agency - Permanent
-location: Oldbury
-source: JobG8
-job_id: jobg8-2748586
-reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Assistant Management Accountant
 company: SF Partners - Agency - Permanent
 location: Wolverhampton
@@ -299,6 +347,18 @@ company: Sytner - Company - Permanent
 location: Wolverhampton
 source: JobG8
 job_id: jobg8-23643_225949521
+reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Bookkeeper
+company: Transaction Recruitment
+location: dudley
+source: WhatJobs
+job_id: whatjobs-ee564e6dbe76187c9222b24fc6f4597d91394d5fdb784961fb4d8d407562cbfc
 reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -463,6 +523,18 @@ action:
 decision: review
 automatic_decision: review
 title: HR Administrator
+company: AWD online
+location: sandwell district
+source: WhatJobs
+job_id: whatjobs-5042f34d66cead1c3c771d4be287f657b4f2964e9dffc0338d99f865b928f2ff
+reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: HR Administrator
 company: Supporting Futures Consulting Ltd - Agency - Contract
 location: West Bromwich
 source: JobG8
@@ -539,6 +611,18 @@ company: Adecco - Agency - Temporary
 location: Wolverhampton
 source: JobG8
 job_id: jobg8-23643_225915167
+reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Payroll Administrator
+company: Evolve Personnel
+location: brierley hill
+source: WhatJobs
+job_id: whatjobs-1c25fbf51d609e065de9d7cef28acc437df4c9da3a6318d60d7aecbc6cb5ae36
 reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -791,6 +875,18 @@ company: Bean Medical Practice
 location: West Bromwich, B71 3AS
 source: NHS Jobs
 job_id: nhs-5807780
+reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Service Co-Ordinator
+company: Black Cat Recruitment Ltd
+location: wednesbury
+source: WhatJobs
+job_id: whatjobs-bf80f898d9446af89c6ef713789170d23eec78e8b7ef2f558080a368dedb1148
 reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
 

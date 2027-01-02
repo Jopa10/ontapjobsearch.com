@@ -4,7 +4,7 @@
 - Live route: `/manchester/marketing-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 27
+- Effective included jobs: 30
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 27
+- automatic include: 30
 - automatic review: 0
-- automatic exclude: 7
-- effective include: 27
+- automatic exclude: 8
+- effective include: 30
 - effective review: 0
-- effective exclude: 7
+- effective exclude: 8
 
-## INCLUDE (27)
+## INCLUDE (30)
 
 ---
 action: 
@@ -148,6 +148,18 @@ reason: Exact approved Manchester workplace.
 action: 
 decision: include
 automatic_decision: include
+title: Ecommerce Executive
+company: Zachary Daniels Ltd
+location: manchester
+source: WhatJobs
+job_id: whatjobs-2cd2f599267ebfc45d3abfc6bc91ace1b339420bef6a76f0f4ae55b93456cc81
+reason: Exact approved Manchester workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Head of E-Commerce
 company: Michael Page - Agency - Permanent
 location: Manchester
@@ -189,6 +201,18 @@ company: UK Staffing Group Limited - Agency - Permanent
 location: Manchester
 source: JobG8
 job_id: jobg8-23643_225955870
+reason: Exact approved Manchester workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Media Buyer Planner
+company: Nextech Group Limited
+location: manchester
+source: WhatJobs
+job_id: whatjobs-d274a05c0623750912bbd707adf20f388a9f6e6487362a722909bf0667a5a0f1
 reason: Exact approved Manchester workplace.
 ---
 
@@ -348,9 +372,21 @@ job_id: whatjobs-0365ed03330e640399708dfb8e6d896a954d3ae1d3fe4df77eecca5e63ec70b
 reason: Exact approved Manchester workplace.
 ---
 
+---
+action: 
+decision: include
+automatic_decision: include
+title: Social Media Manager
+company: The Portfolio Group
+location: manchester
+source: WhatJobs
+job_id: whatjobs-3a5217a5b9f4ba0f90f5d49feadee1f1379342b76f98b12d09d5099bb9ac5634
+reason: Exact approved Manchester workplace.
+---
+
 ## REVIEW (0)
 
-## EXCLUDE (7)
+## EXCLUDE (8)
 
 ---
 action: 
@@ -373,6 +409,30 @@ company: Michael Page Business Support - Agency - Permanent
 location: Lancashire
 source: JobG8
 job_id: jobg8-2741810
+reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Ecommerce Executive
+company: Vox Recruitment Ltd
+location: walkden
+source: WhatJobs
+job_id: whatjobs-d37bbcc09870f0a2c1a54aa148d86cf50a1bc67a17fedfd8fe6e0a7f85103453
+reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Marketing Operations Specialist - 12 Month Fixed Term Contract
+company: Hologic
+location: baguley
+source: WhatJobs
+job_id: whatjobs-e35d9c72ddf4b50a7365f0c1631bc5265c6ae3092666d70487ac9039e36085e4
 reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
 ---
 
@@ -421,17 +481,5 @@ company: The Portfolio Group - Agency - Permanent
 location: Lancashire
 source: JobG8
 job_id: jobg8-2746961
-reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
-company: Qualify Nation Recruitment - Agency - Permanent
-location: Lancashire
-source: JobG8
-job_id: jobg8-2747901
 reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
 ---

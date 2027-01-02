@@ -4,7 +4,7 @@
 - Live route: `/warwick/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 7
+- Effective included jobs: 8
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 7
-- automatic review: 96
+- automatic include: 8
+- automatic review: 104
 - automatic exclude: 0
-- effective include: 7
-- effective review: 96
+- effective include: 8
+- effective review: 104
 - effective exclude: 0
 
-## INCLUDE (7)
+## INCLUDE (8)
 
 ---
 action: 
@@ -76,6 +76,18 @@ reason: Exact approved Warwick workplace.
 action: 
 decision: include
 automatic_decision: include
+title: Home Administrator
+company: Runwood Care Homes
+location: warwick
+source: WhatJobs
+job_id: whatjobs-ee458de6f31579c1e3dfeaf58fa28ffb8592bb32b3354c80e1a6bc3b86070b4e
+reason: Exact approved Warwick workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Payroll Officer
 company: RECfinancial
 location: warwick
@@ -108,7 +120,7 @@ job_id: jobg8-2748637
 reason: Exact approved Warwick workplace.
 ---
 
-## REVIEW (96)
+## REVIEW (104)
 
 ---
 action: 
@@ -331,6 +343,18 @@ action:
 decision: review
 automatic_decision: review
 title: Administrator
+company: Plum Personnel
+location: coventry
+source: WhatJobs
+job_id: whatjobs-cdb002214b00f523d411c87e1991350ea3d29cac2597412796442155a294b435
+reason: No exact Warwick workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrator
 company: Plum Personnel - Agency - Contract
 location: Warwickshire
 source: JobG8
@@ -383,6 +407,18 @@ company: Sytner - Company - Permanent
 location: Warwickshire
 source: JobG8
 job_id: jobg8-23643_225967746
+reason: No exact Warwick workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: BMW Corporate Administrator
+company: Sytner
+location: coventry
+source: WhatJobs
+job_id: whatjobs-1138a90749bb6b52ffed81915b8b15ac8732212c3792838e3670874d78aebb7d
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 
@@ -479,6 +515,18 @@ company: Hays Accounts and Finance - Agency - Permanent
 location: Coventry
 source: JobG8
 job_id: jobg8-23643_225902399
+reason: No exact Warwick workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Credit Controller
+company: Michael Page
+location: coventry
+source: WhatJobs
+job_id: whatjobs-1853fe95cf03a1141f0b80a5bbe9fca168d8b56d94b4d64dfbab4382af9f4963
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 
@@ -606,6 +654,18 @@ reason: No exact Warwick workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: eCommerce Marketing Assistant - 12 Month FTC
+company: Hackajob Ltd
+location: coventry
+source: WhatJobs
+job_id: whatjobs-1606ed969a4db3619947e8ab741b41cd8eaf7eaedcf065df9b659c150f9da4ce
+reason: No exact Warwick workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Finance Administrator
 company: Reed Specialist Recruitment - Agency - Permanent
 location: Warwickshire
@@ -647,6 +707,18 @@ company: Peter Knight Recruitment Ltd - Agency - Permanent
 location: Warwickshire
 source: JobG8
 job_id: jobg8-2726242
+reason: No exact Warwick workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Hire Desk Co-Ordinator
+company: Clements
+location: coventry
+source: WhatJobs
+job_id: whatjobs-2a358ec51d020c4d2af849d72e195d35d9b5d83b94977cae3a580f9f4e7f4e63
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 
@@ -847,6 +919,18 @@ action:
 decision: review
 automatic_decision: review
 title: Payroll Officer
+company: Rose & Young Recruitment Ltd
+location: coventry
+source: WhatJobs
+job_id: whatjobs-d2f33e1fa01922faefbb12e28e0331571f9712334958dfbc63425ae42efda4d0
+reason: No exact Warwick workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Payroll Officer
 company: ROSE & YOUNG RECRUITMENT LTD - Agency - Permanent
 location: Warwickshire
 source: JobG8
@@ -911,6 +995,30 @@ company: Plus One Recruitment - Agency - Permanent
 location: Warwickshire
 source: JobG8
 job_id: jobg8-23643_225963706
+reason: No exact Warwick workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Reception
+company: thefutureworks
+location: coventry
+source: WhatJobs
+job_id: whatjobs-5b5541447ffbaf07fdb60ec6ca825dc384f02f67f6c53fab747de668ea04561f
+reason: No exact Warwick workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Receptionist
+company: Brellis Recruitment
+location: southam
+source: WhatJobs
+job_id: whatjobs-64197a28bf68e89d1a29bdf6c46cc7ab81c0da895507dba66f3efba5886f7738
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 
@@ -1099,6 +1207,18 @@ action:
 decision: review
 automatic_decision: review
 title: Senior Administrator
+company: Provit Recruitment
+location: southam
+source: WhatJobs
+job_id: whatjobs-fd7fce90a10cfcdd03aa8115573983cdcad5db98ffc19279be392ec79845eeb6
+reason: No exact Warwick workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Senior Administrator
 company: Provit Recruitment - Agency - Temporary
 location: Warwickshire
 source: JobG8
@@ -1235,18 +1355,6 @@ company: Finham Park School
 location: Coventry
 source: Teaching Vacancies
 job_id: teaching-vacancies-technical-services-team-administrator-exams-and-data
-reason: No exact Warwick workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
-company: Qualify Nation Recruitment - Agency - Permanent
-location: Warwickshire
-source: JobG8
-job_id: jobg8-2747894
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 

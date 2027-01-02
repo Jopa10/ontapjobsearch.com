@@ -16,11 +16,11 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 6
-- automatic review: 72
-- automatic exclude: 39
+- automatic review: 73
+- automatic exclude: 44
 - effective include: 6
-- effective review: 72
-- effective exclude: 39
+- effective review: 73
+- effective exclude: 44
 
 ## INCLUDE (6)
 
@@ -96,7 +96,7 @@ job_id: teaching-vacancies-trust-receptionist-admin-assistant
 reason: Exact approved Eastbourne workplace.
 ---
 
-## REVIEW (72)
+## REVIEW (73)
 
 ---
 action: 
@@ -228,6 +228,18 @@ location: Sussex
 source: JobG8
 job_id: jobg8-2752489
 reason: The stated location is broader or less specific than the approved Eastbourne employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Activities Coordinator
+company: Care UK
+location: haywards heath
+source: WhatJobs
+job_id: whatjobs-5f11b9488fcdcb1dfe2dd34d056016ea4e788a940d40dfde5c58e7a0821c74a2
+reason: No approved Eastbourne employment-market rule matched the stated location; local geographic review is required.
 ---
 
 ---
@@ -859,6 +871,18 @@ action:
 decision: review
 automatic_decision: review
 title: Talent & HR Coordinator
+company: Office Angels
+location: burgess hill
+source: WhatJobs
+job_id: whatjobs-efe03d2d9a567bba3d630843662f108a518851d44a2bc5be403c76abd78287cd
+reason: No approved Eastbourne employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Talent & HR Coordinator
 company: Office Angels - Agency - Contract
 location: Burgess Hill
 source: JobG8
@@ -918,23 +942,11 @@ reason: The stated location is broader or less specific than the approved Eastbo
 action: 
 decision: review
 automatic_decision: review
-title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
-company: Qualify Nation Recruitment - Agency - Permanent
-location: Sussex
-source: JobG8
-job_id: jobg8-2747891
-reason: The stated location is broader or less specific than the approved Eastbourne employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Veterinary Receptionist (Maternity Cover)
 company: The Curve Group
 location: heathfield
 source: WhatJobs
-job_id: whatjobs-3287597f398f185c2eb3764802d5fcec8b4c58577efb18ede55ba1b926bbceb8
+job_id: whatjobs-829eefe01947ca42d42428dabbee3546a1b0a46f3081d24c7dbc6d9724e9ba81
 reason: No approved Eastbourne employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -962,7 +974,19 @@ job_id: jobg8-2695444
 reason: The stated location is broader or less specific than the approved Eastbourne employment market and needs review.
 ---
 
-## EXCLUDE (39)
+## EXCLUDE (44)
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Accounts Assistant
+company: Alexander Lloyd
+location: crawley
+source: WhatJobs
+job_id: whatjobs-ccd544bc7d548d56ed0683c6fa1864b2272e19af2024881e0857469591cacbe2
+reason: The stated workplace belongs outside the approved Eastbourne employment market.
+---
 
 ---
 action: 
@@ -1045,6 +1069,18 @@ company: The Best Connection - Agency - Contract
 location: Brighton
 source: JobG8
 job_id: jobg8-23643_225903868
+reason: The stated workplace belongs outside the approved Eastbourne employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Administrative Works Coordinator
+company: Hatched Recruitment Group
+location: brighton
+source: WhatJobs
+job_id: whatjobs-2db62c18e9216559546e5fdaae7c3381533fe089ea6b09fa72cb54cd8ea9d420
 reason: The stated workplace belongs outside the approved Eastbourne employment market.
 ---
 
@@ -1244,6 +1280,18 @@ reason: The stated workplace belongs outside the approved Eastbourne employment 
 action: 
 decision: exclude
 automatic_decision: exclude
+title: FieldView Administrator
+company: Carmichael UK
+location: brighton
+source: WhatJobs
+job_id: whatjobs-f0abef96d0078127316c6b05182674d625caacbe957ab9abad3d081af344d3cd
+reason: The stated workplace belongs outside the approved Eastbourne employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Finance Assistant
 company: Academics - Agency - Permanent
 location: Crawley
@@ -1340,6 +1388,18 @@ reason: The stated workplace belongs outside the approved Eastbourne employment 
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Payroll , Pensions and HR Administrator (Hybrid)
+company: Essential Employment
+location: chichester
+source: WhatJobs
+job_id: whatjobs-895a1ac76306fa70334d57b1000fbdf8e92bdd6d5dbad1644146d38906dd3a26
+reason: The stated workplace belongs outside the approved Eastbourne employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Payroll Officer
 company: Tony Alan Recruitment - Agency - Permanent
 location: Hove
@@ -1417,6 +1477,18 @@ company: Michael Page - Agency - Permanent
 location: Hove
 source: JobG8
 job_id: jobg8-23643_225931220
+reason: The stated workplace belongs outside the approved Eastbourne employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Temporary HR Administrator
+company: Michael Page
+location: crawley
+source: WhatJobs
+job_id: whatjobs-2ddfeeb0930c7c5c4a0ec21f5beffe625112720d304575329ce190f3b4e58429
 reason: The stated workplace belongs outside the approved Eastbourne employment market.
 ---
 

@@ -4,7 +4,7 @@
 - Live route: `/swansea/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 12
+- Effective included jobs: 13
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 12
-- automatic review: 8
+- automatic include: 13
+- automatic review: 9
 - automatic exclude: 0
-- effective include: 12
-- effective review: 8
+- effective include: 13
+- effective review: 9
 - effective exclude: 0
 
-## INCLUDE (12)
+## INCLUDE (13)
 
 ---
 action: 
@@ -136,6 +136,18 @@ reason: Exact approved Swansea workplace.
 action: 
 decision: include
 automatic_decision: include
+title: Office Manager
+company: Fawkes & Reece London
+location: swansea
+source: WhatJobs
+job_id: whatjobs-24281f1d5d59bfd1267fe5b896164c8e64c7ffe0d9a40965be6f40c3034dd511
+reason: Exact approved Swansea workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Part-Time Finance Officer
 company: Môrwell Talent Solutions - Agency - Permanent
 location: Swansea
@@ -168,7 +180,7 @@ job_id: jobg8-23643_225950580
 reason: Exact approved Swansea workplace.
 ---
 
-## REVIEW (8)
+## REVIEW (9)
 
 ---
 action: 
@@ -227,6 +239,18 @@ company: EE - Company - Permanent
 location: Neath
 source: JobG8
 job_id: jobg8-20279_65757-379bc928ca4f579bb6a7963d308e55bb
+reason: No approved Swansea employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Office Administrator
+company: Fawkes & Reece London
+location: bridgend
+source: WhatJobs
+job_id: whatjobs-d5609d6db43e26ead2ddf2b96ac219c7c3b327195f4e1595804b9f044e4e4c84
 reason: No approved Swansea employment-market rule matched the stated location; local geographic review is required.
 ---
 

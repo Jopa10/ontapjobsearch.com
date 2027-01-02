@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 3
-- automatic review: 137
+- automatic review: 150
 - automatic exclude: 0
 - effective include: 3
-- effective review: 137
+- effective review: 150
 - effective exclude: 0
 
 ## INCLUDE (3)
@@ -60,7 +60,7 @@ job_id: jobg8-23643_225961466
 reason: Exact approved Ashford workplace.
 ---
 
-## REVIEW (137)
+## REVIEW (150)
 
 ---
 action: 
@@ -343,6 +343,18 @@ action:
 decision: review
 automatic_decision: review
 title: Bid Administrator
+company: Edge Careers
+location: west malling
+source: WhatJobs
+job_id: whatjobs-d2cfbdadf6b69d982890575d7f2c45839ba76d33ae4b5deb81f72d2e2791e576
+reason: No exact Ashford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Bid Administrator
 company: Edge Careers - Agency - Permanent
 location: Kent
 source: JobG8
@@ -395,6 +407,18 @@ company: TPF Recruitment - Agency - Permanent
 location: Kent
 source: JobG8
 job_id: jobg8-2751814
+reason: No exact Ashford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Business Support Administrator
+company: Michael Page
+location: westerham
+source: WhatJobs
+job_id: whatjobs-3d95b167cca3ee6d6fcab91a25500def231c3c0a2a2226dc9157b46f3b783720
 reason: No exact Ashford workplace matched; local geographic review is required.
 ---
 
@@ -643,6 +667,18 @@ action:
 decision: review
 automatic_decision: review
 title: Facilities Administrator
+company: MidKent College
+location: maidstone
+source: WhatJobs
+job_id: whatjobs-9eb9a459f62d3eaee9d4da8c525c334ba755502cfba602511d7e24eb6a600776
+reason: No exact Ashford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Facilities Administrator
 company: MidKent College - Agency - Permanent
 location: Kent
 source: JobG8
@@ -731,6 +767,18 @@ company: Cobb & Jones Recruitment Limited - Agency - Permanent
 location: Kent
 source: JobG8
 job_id: jobg8-2751529
+reason: No exact Ashford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Finance Assistant
+company: Coyles
+location: sittingbourne
+source: WhatJobs
+job_id: whatjobs-0601801ea638de6e8ee745ced22f3a42fd00105b01ec66702a9d7ab38a95889d
 reason: No exact Ashford workplace matched; local geographic review is required.
 ---
 
@@ -955,6 +1003,18 @@ action:
 decision: review
 automatic_decision: review
 title: Management Accounts Assistant
+company: MidKent College
+location: gillingham
+source: WhatJobs
+job_id: whatjobs-086ced3a307b25e504a6e0e92438cce19a99696a6b1fa1a6f456bf6d9427ac74
+reason: No exact Ashford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Management Accounts Assistant
 company: MidKent College - Agency - Permanent
 location: Kent
 source: JobG8
@@ -1091,6 +1151,18 @@ company: Office Angels - Agency - Permanent
 location: Tunbridge Wells
 source: JobG8
 job_id: jobg8-23643_225933607
+reason: No exact Ashford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Paralegal
+company: Julie Rose Recruitment
+location: sevenoaks
+source: WhatJobs
+job_id: whatjobs-15cdf5e4bc559a01cb7c265a5f840e6ab177986c150255b310549a5f8473f803
 reason: No exact Ashford workplace matched; local geographic review is required.
 ---
 
@@ -1459,6 +1531,30 @@ action:
 decision: review
 automatic_decision: review
 title: Sales Ledger Clerk
+company: Divalentinecalver Recruitment Ltd
+location: marden
+source: WhatJobs
+job_id: whatjobs-4edb2ada93fade903aefe2a6896e38dd9fc4427de117caf051753daca4c967cb
+reason: No exact Ashford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Sales Ledger Clerk
+company: Michael Page
+location: maidstone
+source: WhatJobs
+job_id: whatjobs-ed1f1bd9794a029f329523ec89f9db1beff6ffd7b2aec4741bafc042cfb2d7eb
+reason: No exact Ashford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Sales Ledger Clerk
 company: Michael Page - Agency - Permanent
 location: Kent
 source: JobG8
@@ -1530,6 +1626,18 @@ reason: No exact Ashford workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Senior Service Advisor
+company: Prima Hatfield Associates - Agency - Permanent
+location: Kent
+source: JobG8
+job_id: jobg8-2600374
+reason: No exact Ashford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Service Administrator
 company: Glenfield Invicta - Agency - Permanent
 location: Maidstone
@@ -1558,7 +1666,31 @@ title: Service Advisor
 company: Prima Hatfield Associates - Agency - Permanent
 location: Kent
 source: JobG8
+job_id: jobg8-2600375
+reason: No exact Ashford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Service Advisor
+company: Prima Hatfield Associates - Agency - Permanent
+location: Kent
+source: JobG8
 job_id: jobg8-2746852
+reason: No exact Ashford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Service Coordinator
+company: Veolia
+location: rochester
+source: WhatJobs
+job_id: whatjobs-6596b206d51ed5fd83ea2667b9ce588d13391be87f0d3c65d8f7426cfe70dd89
 reason: No exact Ashford workplace matched; local geographic review is required.
 ---
 
@@ -1615,6 +1747,18 @@ action:
 decision: review
 automatic_decision: review
 title: Technical Administrator
+company: AEM Limited
+location: ramsgate
+source: WhatJobs
+job_id: whatjobs-b2b1300ec2b90f5365089046563424dd8cc1e6ceb28451913dc63606631872dc
+reason: No exact Ashford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Technical Administrator
 company: AEM Limited - Agency - Temporary
 location: Ramsgate
 source: JobG8
@@ -1643,6 +1787,18 @@ company: Hawke Search - Agency - Permanent
 location: Canterbury
 source: JobG8
 job_id: jobg8-2753662
+reason: No exact Ashford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Tribunal admin assistant
+company: Connect2Kent
+location: maidstone
+source: WhatJobs
+job_id: whatjobs-3187f29172c36d09cb3a30560f3581128034701666a32bc27877ba7e6956f20f
 reason: No exact Ashford workplace matched; local geographic review is required.
 ---
 

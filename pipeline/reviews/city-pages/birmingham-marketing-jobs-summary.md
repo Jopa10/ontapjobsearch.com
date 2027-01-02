@@ -17,10 +17,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 ## Counts
 - automatic include: 16
 - automatic review: 0
-- automatic exclude: 4
+- automatic exclude: 5
 - effective include: 16
 - effective review: 0
-- effective exclude: 4
+- effective exclude: 5
 
 ## INCLUDE (16)
 
@@ -172,6 +172,18 @@ reason: Exact approved Birmingham workplace.
 action: 
 decision: include
 automatic_decision: include
+title: Senior SEO Executive
+company: Nextech Group Limited
+location: birmingham
+source: WhatJobs
+job_id: whatjobs-417d3b4a84b0d4f59793da4820b6223378706d6c82a61c78d244f2aa1ed82545
+reason: Exact approved Birmingham workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Seo Manager
 company: ADA Recruitment & Talent - Agency - Permanent
 location: Birmingham
@@ -204,21 +216,9 @@ job_id: whatjobs-0554a70d8c37f7b4ca196a8714de4fb701f62e7cc640ec828676a9f07903ad5
 reason: Exact approved Birmingham workplace.
 ---
 
----
-action: 
-decision: include
-automatic_decision: include
-title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
-company: Qualify Nation Recruitment - Agency - Permanent
-location: Birmingham
-source: JobG8
-job_id: jobg8-2747890
-reason: Exact approved Birmingham workplace.
----
-
 ## REVIEW (0)
 
-## EXCLUDE (4)
+## EXCLUDE (5)
 
 ---
 action: 
@@ -229,6 +229,18 @@ company: Tirebuck Recruitment - Agency - Permanent
 location: Solihull
 source: JobG8
 job_id: jobg8-2740157
+reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: International Marketing & Business Development Lead
+company: We Are Adam
+location: manchester
+source: WhatJobs
+job_id: whatjobs-c7d3eb31c700ccbf55b9cd05456dd51f1caf11c685b7a94dae80467c150e8d73
 reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
 ---
 

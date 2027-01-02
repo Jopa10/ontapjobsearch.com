@@ -4,7 +4,7 @@
 - Live route: `/oxford/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 12
+- Effective included jobs: 19
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 12
-- automatic review: 31
-- automatic exclude: 39
-- effective include: 12
-- effective review: 31
-- effective exclude: 39
+- automatic include: 19
+- automatic review: 41
+- automatic exclude: 38
+- effective include: 19
+- effective review: 41
+- effective exclude: 38
 
-## INCLUDE (12)
+## INCLUDE (19)
 
 ---
 action: 
@@ -33,6 +33,18 @@ company: In2 Consult - Agency - Permanent
 location: Oxford
 source: JobG8
 job_id: jobg8-2743086
+reason: Approved conservative Oxford launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Agricultural Property Paralegal
+company: TSR Legal
+location: oxford
+source: WhatJobs
+job_id: whatjobs-7b24a2ad5665a87d9577135a1e7291855331f55d5435b800000ef815c5af3602
 reason: Approved conservative Oxford launch catchment.
 ---
 
@@ -89,6 +101,18 @@ action:
 decision: include
 automatic_decision: include
 title: Finance Assistant
+company: Gill Cooke Personnel Ltd T/A The Recruitment Group
+location: oxford
+source: WhatJobs
+job_id: whatjobs-e4d52efbd95568fa7ccd2e4df987e0987e91600df19e43fd8e5d616f7bb3674c
+reason: Approved conservative Oxford launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Finance Assistant
 company: Gill Cooke Personnel Ltd T/A The Recruitment Group - Agency - Temporary
 location: Oxford
 source: JobG8
@@ -112,6 +136,30 @@ reason: Approved conservative Oxford launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Finance Officer
+company: Allen Associates
+location: oxford
+source: WhatJobs
+job_id: whatjobs-f08fd9fc9d57f3574333e0259b744aaa8267c0642bc6af491663c1b84b3bb142
+reason: Approved conservative Oxford launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: QHSF Administrator
+company: Pertemps Reading
+location: oxford district
+source: WhatJobs
+job_id: whatjobs-d74bfd1b9a8b600397c54e544446af6d72bc571169f6e977322ab395d9c25f42
+reason: Approved conservative Oxford launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Receptionist
 company: 4Recruitment Services - Agency - Temporary
 location: Oxford
@@ -124,11 +172,47 @@ reason: Approved conservative Oxford launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Receptionist
+company: Fairmead Managed Services LTD
+location: oxford
+source: WhatJobs
+job_id: whatjobs-babff7590bba356268fbf5bf9736b133680eb441907f14a35715275503ad5c3b
+reason: Approved conservative Oxford launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Receptionist/Administrator
 company: The Oxford Academy
 location: Oxford
 source: Teaching Vacancies
 job_id: teaching-vacancies-receptionist-administrator-the-oxford-academy
+reason: Approved conservative Oxford launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Recruitment and HR Coordinator
+company: Allen Associates
+location: oxford
+source: WhatJobs
+job_id: whatjobs-a84dfeae142bef99fcba86412084add41dd1f60fa8bf523ee046a29cb318c2c5
+reason: Approved conservative Oxford launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Sales Operations Co-Ordinator (Permanent)
+company: Grayton Limited
+location: oxford
+source: WhatJobs
+job_id: whatjobs-b92bf0a5de7ebf507b8725550f30b6c0d06140d84b455eb4e0ad0a41becd2bee
 reason: Approved conservative Oxford launch catchment.
 ---
 
@@ -168,7 +252,19 @@ job_id: whatjobs-06f75d8785464bccd0b9153016a2f966d88a4de5b827e82c97dd02980c6ac6f
 reason: Approved conservative Oxford launch catchment.
 ---
 
-## REVIEW (31)
+## REVIEW (41)
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Account Administrator
+company: Adecco
+location: thame
+source: WhatJobs
+job_id: whatjobs-ae4663486fbdf613142904ac4a65b721b86987146cd1d234b51a4e49f5abfece
+reason: No approved Oxford catchment rule matched; local review required.
+---
 
 ---
 action: 
@@ -187,10 +283,46 @@ action:
 decision: review
 automatic_decision: review
 title: Account Administrator
+company: Pertemps Milton Keynes
+location: thame
+source: WhatJobs
+job_id: whatjobs-43f0fe2b0ca04752fd20b890e930676bea4ae2917891c75b1501e2305f811d9a
+reason: No approved Oxford catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Account Administrator
+company: Planet Recruitment
+location: thame
+source: WhatJobs
+job_id: whatjobs-3a3da338a7ba61e7c6f2bd3a69c5641bfac21672c047c8a0dee6aa21f98df318
+reason: No approved Oxford catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Account Administrator
 company: Planet Recruitment - Agency - Permanent
 location: Thame
 source: JobG8
 job_id: jobg8-23643_225962251
+reason: No approved Oxford catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant
+company: Adecco
+location: kidlington
+source: WhatJobs
+job_id: whatjobs-d69db894e78d57826272bc1a722482a36f3be1b257dcfafe7cffb647067454de
 reason: No approved Oxford catchment rule matched; local review required.
 ---
 
@@ -227,6 +359,42 @@ company: Robert Half - Agency - Permanent
 location: Thame
 source: JobG8
 job_id: jobg8-2746475
+reason: No approved Oxford catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Senior
+company: Gleeson Recruitment Group
+location: henley on thames
+source: WhatJobs
+job_id: whatjobs-ebfae658967be77066606c223521b698b2e30ef4670e16cce84a2d0e58d1fa44
+reason: No approved Oxford catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Admin Assistant
+company: Planet Recruitment
+location: bicester
+source: WhatJobs
+job_id: whatjobs-174644c03247bc1b0976579dfcacd00392640e89afe635e167d58945109ee026
+reason: No approved Oxford catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administration Assistant
+company: Gill Cooke Personnel Ltd T/A The Recruitment Group
+location: abingdon
+source: WhatJobs
+job_id: whatjobs-b23074ffdd963b90829b0c2b0281ea9e28e6e9fcd0e671479ddc1c910c03c610
 reason: No approved Oxford catchment rule matched; local review required.
 ---
 
@@ -275,6 +443,18 @@ company: Practice Plus Group - Health in Justice
 location: Henley on Thames, RG9 5SB
 source: NHS Jobs
 job_id: nhs-5809654
+reason: No approved Oxford catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrator
+company: Vibe Recruit Limited
+location: abingdon
+source: WhatJobs
+job_id: whatjobs-af3f3b451e818dbe77106b14f80f9df42b0fef5f708ffa1f78502c003e63a2ef
 reason: No approved Oxford catchment rule matched; local review required.
 ---
 
@@ -343,6 +523,18 @@ action:
 decision: review
 automatic_decision: review
 title: HR Administrator
+company: Preservica
+location: abingdon
+source: WhatJobs
+job_id: whatjobs-a56701020c7aabd711096675a33a1b0810ad56c1a13d7cf9b4402481b1256b56
+reason: No approved Oxford catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: HR Administrator
 company: Sagoss Group
 location: henley on thames
 source: WhatJobs
@@ -395,6 +587,18 @@ company: Our Lady of Lourdes Catholic Primary School, Witney
 location: Witney
 source: Teaching Vacancies
 job_id: teaching-vacancies-office-administrator-fbbfa4a9-0038-4a4a-a262-6457e0e04bc6
+reason: No approved Oxford catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Operations Support Coordinator
+company: Euro Projects Recruitment
+location: thame
+source: WhatJobs
+job_id: whatjobs-811899010a272822e65c63fbd22d56e9d1354f4955e2239d62fa1fcbde100893
 reason: No approved Oxford catchment rule matched; local review required.
 ---
 
@@ -542,7 +746,7 @@ job_id: jobg8-23643_225934698
 reason: No approved Oxford catchment rule matched; local review required.
 ---
 
-## EXCLUDE (39)
+## EXCLUDE (38)
 
 ---
 action: 
@@ -721,18 +925,6 @@ company: Gill Cooke Personnel Ltd T/A The Recruitment Group - Agency - Temporary
 location: Oxfordshire
 source: JobG8
 job_id: jobg8-23643_225914537
-reason: Broad county location; not Oxford-city evidence.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Finance Officer (Donor Programmes)
-company: Robertson Bell - Agency - Permanent
-location: Oxfordshire
-source: JobG8
-job_id: jobg8-2748588
 reason: Broad county location; not Oxford-city evidence.
 ---
 

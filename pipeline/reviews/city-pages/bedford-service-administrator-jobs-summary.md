@@ -4,7 +4,7 @@
 - Live route: `/bedford/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 9
+- Effective included jobs: 11
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 9
-- automatic review: 29
+- automatic include: 11
+- automatic review: 32
 - automatic exclude: 0
-- effective include: 9
-- effective review: 29
+- effective include: 11
+- effective review: 32
 - effective exclude: 0
 
-## INCLUDE (9)
+## INCLUDE (11)
 
 ---
 action: 
@@ -45,6 +45,18 @@ company: Redborne Upper School and Community College
 location: Bedford
 source: Teaching Vacancies
 job_id: teaching-vacancies-attendance-officer-ae602d79-1093-45da-8d04-c8c96416a611
+reason: Exact approved Bedford workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Commercial Assistant
+company: Abacus Consulting
+location: bedford
+source: WhatJobs
+job_id: whatjobs-a20c2b4d6edc93a8ef02d0589cff9ca2b6c9e7a162cc85c7218aec42a14260ee
 reason: Exact approved Bedford workplace.
 ---
 
@@ -132,7 +144,19 @@ job_id: jobg8-2677511
 reason: Exact approved Bedford workplace.
 ---
 
-## REVIEW (29)
+---
+action: 
+decision: include
+automatic_decision: include
+title: Service Administrator - Customer Care
+company: Decidebloom Limited t/a Stoneacre
+location: bedford
+source: WhatJobs
+job_id: whatjobs-35ee7b96d15eb68e4bff495eaea894672ca7b25eb93c43167c7398035ff34637
+reason: Exact approved Bedford workplace.
+---
+
+## REVIEW (32)
 
 ---
 action: 
@@ -379,10 +403,34 @@ action:
 decision: review
 automatic_decision: review
 title: Payroll Administrator
+company: Morestaff Limited
+location: haynes
+source: WhatJobs
+job_id: whatjobs-266f7cbe2160b57d3b6a1d49effe95b2e4a30a0cdaf63d9ba3af996427275603
+reason: No exact Bedford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Payroll Administrator
 company: Oasis Business Personnel Ltd - Agency - Permanent
 location: Bedfordshire
 source: JobG8
 job_id: jobg8-2741300
+reason: No exact Bedford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Planning and Technical Coordinator
+company: Dandara
+location: luton
+source: WhatJobs
+job_id: whatjobs-3619be4cc0d7e1621d673e401e479a9f14e6eedc9a3a88ac5cfefcebea2418f9
 reason: No exact Bedford workplace matched; local geographic review is required.
 ---
 
@@ -455,6 +503,18 @@ company: Neville Road Surgery
 location: Luton, LU3 2JG
 source: NHS Jobs
 job_id: nhs-5817539
+reason: No exact Bedford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Repairs Scheduler
+company: T GILMARTIN LIMITED
+location: dunstable
+source: WhatJobs
+job_id: whatjobs-672f2dccbb1435e970adcb6fb77fbdc33c93b95429794c762889a8a477d316bd
 reason: No exact Bedford workplace matched; local geographic review is required.
 ---
 

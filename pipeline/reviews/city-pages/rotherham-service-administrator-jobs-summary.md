@@ -4,7 +4,7 @@
 - Live route: `/rotherham/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 5
+- Effective included jobs: 10
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,26 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 5
-- automatic review: 75
+- automatic include: 10
+- automatic review: 81
 - automatic exclude: 0
-- effective include: 5
-- effective review: 75
+- effective include: 10
+- effective review: 81
 - effective exclude: 0
 
-## INCLUDE (5)
+## INCLUDE (10)
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Accounts Payable Clerk
+company: Beyond Talent Solutions Limited
+location: rotherham
+source: WhatJobs
+job_id: whatjobs-9822867944777c2d32e3f8cc4607516608cb4d6ddd18152dce8e008f823ac9ee
+reason: Exact approved Rotherham workplace.
+---
 
 ---
 action: 
@@ -40,11 +52,59 @@ reason: Exact approved Rotherham workplace.
 action: 
 decision: include
 automatic_decision: include
+title: Digital Marketing Executive (Content Creation)
+company: Back TO Work
+location: rotherham
+source: WhatJobs
+job_id: whatjobs-467529b7e45641f62d40c2ef7ef77e8537cb00ba792234ab8b63f1bb44e547a1
+reason: Exact approved Rotherham workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: GP Practice Receptionist
 company: York Road Surgery
 location: Rotherham, S65 1PW
 source: NHS Jobs
 job_id: nhs-5817560
+reason: Exact approved Rotherham workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: HSE Co-Ordinator
+company: Shillito Group
+location: rotherham
+source: WhatJobs
+job_id: whatjobs-29323229ee96f86634c122f57844a0f704679122cd80044493bc4256ee3269f1
+reason: Exact approved Rotherham workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Interim Operations Coordinator
+company: Equals One Ltd
+location: rotherham
+source: WhatJobs
+job_id: whatjobs-2382f511dccbd2a34519a5738612400d97e97e681b925253d085d35824ea58eb
+reason: Exact approved Rotherham workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Interim Operations Coordinator
+company: Slice Solutions
+location: rotherham
+source: WhatJobs
+job_id: whatjobs-5cab503509af6f608bae3890c27b1033e769249eb7f54a8c2b8a4a40abbbc474
 reason: Exact approved Rotherham workplace.
 ---
 
@@ -84,7 +144,7 @@ job_id: teaching-vacancies-school-administrator-whiston-worrygoose-junior-and-in
 reason: Exact approved Rotherham workplace.
 ---
 
-## REVIEW (75)
+## REVIEW (81)
 
 ---
 action: 
@@ -487,6 +547,18 @@ action:
 decision: review
 automatic_decision: review
 title: Digital Administration Assistant
+company: Back TO Work
+location: barnsley
+source: WhatJobs
+job_id: whatjobs-7b594e44b53b1829e8c7d95c1ebe0ecb5734f097075696c6957833f01a17c546
+reason: No exact Rotherham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Digital Administration Assistant
 company: Back TO Work - Agency - Permanent
 location: Barnsley
 source: JobG8
@@ -510,11 +582,35 @@ reason: No exact Rotherham workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
+title: Digital Marketing Executive
+company: Back 2 Work
+location: doncaster
+source: WhatJobs
+job_id: whatjobs-7be6aab1ac6690fe9a09a95567164b9a8de252236b8be6277be022c66ce2c212
+reason: No exact Rotherham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Digital Marketing Executive (Content Creation)
 company: Back TO Work - Agency - Permanent
 location: Yorkshire
 source: JobG8
 job_id: jobg8-23643_225959299
+reason: No exact Rotherham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: E-Commerce Marketing Assistant
+company: Back TO Work
+location: doncaster
+source: WhatJobs
+job_id: whatjobs-3b48244269b028c9b347936176abf282f5f2a061dd2fda205a2840daaa5f59f1
 reason: No exact Rotherham workplace matched; local geographic review is required.
 ---
 
@@ -539,6 +635,18 @@ company: Back TO Work - Agency - Permanent
 location: Yorkshire
 source: JobG8
 job_id: jobg8-23643_225944913
+reason: No exact Rotherham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: E-Commerce Specialist (Polish speaking)
+company: Evolution Power Tools
+location: sheffield
+source: WhatJobs
+job_id: whatjobs-11f2f6e0fcfb6f17b212ad1c4048dfdcd2a11bd1d48df40f07c6727195a46b45
 reason: No exact Rotherham workplace matched; local geographic review is required.
 ---
 
@@ -726,11 +834,35 @@ reason: No exact Rotherham workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
+title: Part Time Receptionist
+company: TeacherActive
+location: mexborough
+source: WhatJobs
+job_id: whatjobs-d5c29f6fde5c05b3cb2a409ed39a50f322fb90aa9b6f77dc28aa25bbb6a8caf6
+reason: No exact Rotherham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Payroll Administrator
 company: Beyond Talent Solutions Ltd - Agency - Contract
 location: Brinsworth
 source: JobG8
 job_id: jobg8-23643_225890701
+reason: No exact Rotherham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Payroll Administrator
+company: DFS Head Office
+location: sheffield
+source: WhatJobs
+job_id: whatjobs-6280e11fd31113f88794b9d3b25a45403b85a94e8c8988a73cb3a52420a34e84
 reason: No exact Rotherham workplace matched; local geographic review is required.
 ---
 
@@ -954,6 +1086,18 @@ reason: No exact Rotherham workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
+title: Student Health Enablement Coordinator - Maternity Cover
+company: The Sheffield College
+location: sheffield
+source: WhatJobs
+job_id: whatjobs-b72b8b9784a46bf530f32b1d5f4b6cc8b51d89d6b5eac9139d05777d23fbf219
+reason: No exact Rotherham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Supply Chain & Logistics Coordinator
 company: Michael Page - Agency - Permanent
 location: Doncaster
@@ -971,18 +1115,6 @@ company: Office Angels - Agency - Temporary
 location: Sheffield
 source: JobG8
 job_id: jobg8-23643_225923394
-reason: No exact Rotherham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
-company: Qualify Nation Recruitment - Agency - Permanent
-location: Yorkshire
-source: JobG8
-job_id: jobg8-2747906
 reason: No exact Rotherham workplace matched; local geographic review is required.
 ---
 

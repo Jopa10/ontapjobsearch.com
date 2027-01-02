@@ -4,7 +4,7 @@
 - Live route: `/portsmouth/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 16
+- Effective included jobs: 14
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 16
-- automatic review: 160
+- automatic include: 14
+- automatic review: 181
 - automatic exclude: 0
-- effective include: 16
-- effective review: 160
+- effective include: 14
+- effective review: 181
 - effective exclude: 0
 
-## INCLUDE (16)
+## INCLUDE (14)
 
 ---
 action: 
@@ -172,35 +172,11 @@ reason: Exact approved Portsmouth workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Recruitment Administrator - Full-time
-company: Barton Search Ltd
-location: portsmouth
-source: WhatJobs
-job_id: whatjobs-64a11f76d2a7c42d9b5ac14234285a588e459185e4a865a34b280f1fc4d9165e
-reason: Exact approved Portsmouth workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Social Media & Community Assistant
 company: Hobby FC
 location: portsmouth
 source: WhatJobs
 job_id: whatjobs-043dc12fa30c02c186064898bb2fe24c9dfdedde2b400974860f3781ee8fe6d1
-reason: Exact approved Portsmouth workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Trainee HR Administrator (Full or Part Time)
-company: ITOL Recruit
-location: portsmouth
-source: WhatJobs
-job_id: whatjobs-323d0a02622d477f38074bd56e7bbed798bf08dbdb3b3ac03c27637ba75f46c7
 reason: Exact approved Portsmouth workplace.
 ---
 
@@ -216,7 +192,7 @@ job_id: jobg8-23643_225932341
 reason: Exact approved Portsmouth workplace.
 ---
 
-## REVIEW (160)
+## REVIEW (181)
 
 ---
 action: 
@@ -347,6 +323,18 @@ company: Barchester Healthcare
 location: winchester
 source: WhatJobs
 job_id: whatjobs-15a3686bc883fbfb3989a3f665a16c7504a4328cd4ce00a1494eedd4f4a05bab
+reason: No exact Portsmouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrator
+company: Adecco
+location: eastleigh
+source: WhatJobs
+job_id: whatjobs-c22817f6364516cce202240f91e2664799782590b917d6017c696a92c1367ef6
 reason: No exact Portsmouth workplace matched; local geographic review is required.
 ---
 
@@ -539,18 +527,6 @@ company: Reed - Agency - Permanent
 location: Hampshire
 source: JobG8
 job_id: jobg8-2721622
-reason: No exact Portsmouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Brand and Content Manager
-company: Draper Tools - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2747996
 reason: No exact Portsmouth workplace matched; local geographic review is required.
 ---
 
@@ -859,6 +835,18 @@ action:
 decision: review
 automatic_decision: review
 title: Document Controller
+company: Attega Group Ltd
+location: petersfield
+source: WhatJobs
+job_id: whatjobs-0225148bae4b89d6e45842c6f49d392f1e296843bd1755be6f1df7ae91455f8a
+reason: No exact Portsmouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Document Controller
 company: Attega Group Ltd - Agency - Permanent
 location: Hampshire
 source: JobG8
@@ -911,6 +899,18 @@ company: Wild Recruitment - Agency - Permanent
 location: Hampshire
 source: JobG8
 job_id: jobg8-23643_225934637
+reason: No exact Portsmouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Ecommerce Specialist
+company: GARMIN (EUROPE) LIMITED
+location: eastleigh
+source: WhatJobs
+job_id: whatjobs-1b465484eff7672f263c91cd5d5bf2e92590e6e8b4779853a8f1b6fbff4caf71
 reason: No exact Portsmouth workplace matched; local geographic review is required.
 ---
 
@@ -1051,6 +1051,18 @@ action:
 decision: review
 automatic_decision: review
 title: Fundraising Data and Finance Administrator
+company: Enham Trust
+location: andover
+source: WhatJobs
+job_id: whatjobs-e11d884cfa4dc0cdfd898f135f7706c2212bd7b057ca50c7b077f242732792e4
+reason: No exact Portsmouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Fundraising Data and Finance Administrator
 company: Enham Trust - Agency - Permanent
 location: Hampshire
 source: JobG8
@@ -1123,10 +1135,34 @@ action:
 decision: review
 automatic_decision: review
 title: HR Administrator
+company: Reality HR
+location: basingstoke
+source: WhatJobs
+job_id: whatjobs-4b9446f408418747d38a83a1703cb3d0b35dd966c22a11c18edeaaa3581bb16b
+reason: No exact Portsmouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: HR Administrator
 company: Reality HR - Agency - Permanent
 location: Hampshire
 source: JobG8
 job_id: jobg8-23643_225924787
+reason: No exact Portsmouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: HR Administrator
+company: Trusted Technology Partnership
+location: burley
+source: WhatJobs
+job_id: whatjobs-e0f4683b171663e81f7787c90875338c5b5775a4c443686f2927256a4342c45b
 reason: No exact Portsmouth workplace matched; local geographic review is required.
 ---
 
@@ -1194,6 +1230,18 @@ reason: No exact Portsmouth workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
+title: HR Coordinator
+company: Liberty HR Recruitment
+location: cosham
+source: WhatJobs
+job_id: whatjobs-967e7df44e172985112d11cbfa43110155dbc1a1b4c89648f1c02310f95d46f6
+reason: No exact Portsmouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Inbound Customer Service Advisor
 company: South West Recruitment - Agency - Permanent
 location: Ringwood
@@ -1247,6 +1295,18 @@ company: Amour Recruitment - Agency - Permanent
 location: Waterlooville
 source: JobG8
 job_id: jobg8-2703788
+reason: No exact Portsmouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Laboratory Commercial Admin Assistant
+company: South East Water
+location: farnborough
+source: WhatJobs
+job_id: whatjobs-7de8de1a5f1338d154fa33e4dcf75c853250b66f3462279f9913b76815a36cf4
 reason: No exact Portsmouth workplace matched; local geographic review is required.
 ---
 
@@ -1387,10 +1447,34 @@ action:
 decision: review
 automatic_decision: review
 title: Operations Administrator
+company: Vero Hr
+location: basingstoke
+source: WhatJobs
+job_id: whatjobs-37909642e5905f5524cf1ea018d6d427bec407a0b50d8dc2b0bc360aaec56492
+reason: No exact Portsmouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Operations Administrator
 company: Vero Hr - Agency - Permanent
 location: Hampshire
 source: JobG8
 job_id: jobg8-23643_225952541
+reason: No exact Portsmouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Operations Co-ordinator
+company: Amour Recruitment
+location: hilsea
+source: WhatJobs
+job_id: whatjobs-ae5606c36f37a05d0f0ba7f8fdf60fe4e8251ddc015dfe5a8cad5086cb9a6834
 reason: No exact Portsmouth workplace matched; local geographic review is required.
 ---
 
@@ -1458,11 +1542,35 @@ reason: No exact Portsmouth workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
+title: Part Time Payroll Administrator
+company: Cluett Reeve
+location: waterlooville
+source: WhatJobs
+job_id: whatjobs-b8c5b4dfa0b3879e7e5ac1c16e1866a2a313b030d80fc9a4e136d082db8ad77b
+reason: No exact Portsmouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Part Time Payroll Officer
 company: Cluett Reeve Ltd - Agency - Permanent
 location: Hampshire
 source: JobG8
 job_id: jobg8-2744619
+reason: No exact Portsmouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Part Time Purchase Ledger
+company: Cluett Reeve
+location: whiteley
+source: WhatJobs
+job_id: whatjobs-e530c710f2708ef777cf40ea39e8410034f7d6488fc081156757b9cc590fb343
 reason: No exact Portsmouth workplace matched; local geographic review is required.
 ---
 
@@ -1542,6 +1650,18 @@ reason: No exact Portsmouth workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
+title: Payroll and HR Administrator
+company: Cluett Reeve
+location: waterlooville
+source: WhatJobs
+job_id: whatjobs-edb6bf625fa408c32d69bf93c233e0c8f61ee47c38c52ec3fc1770e86ec9a276
+reason: No exact Portsmouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Payroll Clerk
 company: Michael Page Finance - Agency - Permanent
 location: Southampton
@@ -1571,6 +1691,18 @@ company: Huntress - Maidstone - Agency - Temporary
 location: Hampshire
 source: JobG8
 job_id: jobg8-23643_225903511
+reason: No exact Portsmouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: PPC Professional
+company: Cluett Reeve
+location: eastleigh
+source: WhatJobs
+job_id: whatjobs-15d0365328a7ec85a58c43d89dfb25fda61b1230b018b991e0001140ee82a31a
 reason: No exact Portsmouth workplace matched; local geographic review is required.
 ---
 
@@ -1746,6 +1878,18 @@ reason: No exact Portsmouth workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
+title: Retail Ecommerce Assistant
+company: Enham Trust
+location: andover
+source: WhatJobs
+job_id: whatjobs-2b42db253c8dc84831a90f597386a64d8626e1af27bf591f854617e43301b560
+reason: No exact Portsmouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Sales Administrator
 company: Workshop Recruitment - Agency - Contract
 location: Hampshire
@@ -1787,6 +1931,30 @@ company: Dynamite Recruitment - Agency - Permanent
 location: Cosham
 source: JobG8
 job_id: jobg8-23643_225952567
+reason: No exact Portsmouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Sales Support Administrator
+company: Office Angels
+location: andover
+source: WhatJobs
+job_id: whatjobs-de73766dfcbc680932977a71ad37089f9c5df36ed5422fa0ae20d6d281e3fe00
+reason: No exact Portsmouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: School Admin Assistant
+company: Prospero Teaching Southampton
+location: southampton
+source: WhatJobs
+job_id: whatjobs-a371fe2e8330fdfb23fb4405b51d89c8be4c2700b9909285572dc784b14914c1
 reason: No exact Portsmouth workplace matched; local geographic review is required.
 ---
 
@@ -1854,11 +2022,23 @@ reason: No exact Portsmouth workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Senior Marketing Executive
-company: Draper Tools - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2748081
+title: Senior Recruitment Campaign Coordinator
+company: Matchtech
+location: fareham
+source: WhatJobs
+job_id: whatjobs-555825a42104379555773c6b0b91848291c945cf808d2fc4168b468fafeaf688
+reason: No exact Portsmouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: SEO /SEA Specialist
+company: Cluett Reeve
+location: eastleigh
+source: WhatJobs
+job_id: whatjobs-9c3ea67f0a9f53c347a20d97a5cc6db6dec4c5884a144347b96fe04021d94fc5
 reason: No exact Portsmouth workplace matched; local geographic review is required.
 ---
 
@@ -1895,6 +2075,18 @@ company: The Recruitment Solution - Agency - Permanent
 location: Hampshire
 source: JobG8
 job_id: jobg8-23643_225958634
+reason: No exact Portsmouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Service Advisor - Ford Basingstoke
+company: Group 1 Automotive - Company - Permanent
+location: Hampshire
+source: JobG8
+job_id: jobg8-2685279
 reason: No exact Portsmouth workplace matched; local geographic review is required.
 ---
 
@@ -2023,6 +2215,18 @@ action:
 decision: review
 automatic_decision: review
 title: Technical/Engineering Administrator
+company: Amour Recruitment
+location: totton
+source: WhatJobs
+job_id: whatjobs-10b375c2de41b410f1bd790df380a7da115689fe71a2110f89834ee506f759c7
+reason: No exact Portsmouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Technical/Engineering Administrator
 company: Amour Recruitment - Agency - Permanent
 location: Totton
 source: JobG8
@@ -2083,10 +2287,10 @@ action:
 decision: review
 automatic_decision: review
 title: Tribunal Admin Support Officer
-company: Connect2Hampshire - Agency - Contract
-location: Winchester
-source: JobG8
-job_id: jobg8-23643_225954452
+company: Connect2Hampshire
+location: winchester
+source: WhatJobs
+job_id: whatjobs-c31991f44d41424c5eb6de5e2e8474c0886473fe770c0416ed15e45b212a7582
 reason: No exact Portsmouth workplace matched; local geographic review is required.
 ---
 
@@ -2094,11 +2298,11 @@ reason: No exact Portsmouth workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Vendor Marketing Manager
-company: Salt Search - Agency - Permanent
-location: Hampshire
+title: Tribunal Admin Support Officer
+company: Connect2Hampshire - Agency - Contract
+location: Winchester
 source: JobG8
-job_id: jobg8-2748711
+job_id: jobg8-23643_225954452
 reason: No exact Portsmouth workplace matched; local geographic review is required.
 ---
 
@@ -2118,11 +2322,35 @@ reason: No exact Portsmouth workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
+title: Workforce Planner
+company: CBSbutler Holdings Limited trading as CBSbutler
+location: romsey
+source: WhatJobs
+job_id: whatjobs-1ac2784f240d5eed5730d4155d3900699f0ded6e85373214f6e93007e544ffee
+reason: No exact Portsmouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Workplace Coordinator
 company: Invictus Group - Agency - Permanent
 location: Hampshire
 source: JobG8
 job_id: jobg8-23643_225962968
+reason: No exact Portsmouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Workplace Experience Co-ordinator
+company: Sodexo
+location: southampton
+source: WhatJobs
+job_id: whatjobs-90b7e2ae2f1159b4f78d0ef726e3baeedd4f2ca96304d363241c28acd9029a5c
 reason: No exact Portsmouth workplace matched; local geographic review is required.
 ---
 

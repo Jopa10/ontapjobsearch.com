@@ -4,7 +4,7 @@
 - Live route: `/chelmsford/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 7
+- Effective included jobs: 14
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 7
-- automatic review: 139
+- automatic include: 14
+- automatic review: 149
 - automatic exclude: 0
-- effective include: 7
-- effective review: 139
+- effective include: 14
+- effective review: 149
 - effective exclude: 0
 
-## INCLUDE (7)
+## INCLUDE (14)
 
 ---
 action: 
@@ -33,6 +33,18 @@ company: Reed - Agency - Permanent
 location: Chelmsford
 source: JobG8
 job_id: jobg8-2752519
+reason: Exact approved Chelmsford workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Administration Assistant - Excellent Benefits
+company: Office Angels
+location: chelmsford
+source: WhatJobs
+job_id: whatjobs-0a2ba94c868f8ce8b88b74198d76837d4ca033b7f5f88950a5bf65dca77f2955
 reason: Exact approved Chelmsford workplace.
 ---
 
@@ -64,11 +76,59 @@ reason: Exact approved Chelmsford workplace.
 action: 
 decision: include
 automatic_decision: include
+title: Apprenticeship Coordinator - Recruitment
+company: Colchester Institute
+location: chelmsford
+source: WhatJobs
+job_id: whatjobs-d3c5576cb4f95775ebec8c70fde40f8d977629b25a624695a61b8ccb2bb105f0
+reason: Exact approved Chelmsford workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: B2B Sales & Business Development Executive
 company: French Selection - Agency - Permanent
 location: Chelmsford
 source: JobG8
 job_id: jobg8-23643_225868268
+reason: Exact approved Chelmsford workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Commercial Property Legal Secretary
+company: The Recruiter Specialists Ltd
+location: chelmsford
+source: WhatJobs
+job_id: whatjobs-c276b6bc1a42cb71b6a5dceada8e64aa85c98a10e5693ee14680f7c339cdcf96
+reason: Exact approved Chelmsford workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Executive Assistant
+company: Pure Resourcing Solutions Limited
+location: chelmsford
+source: WhatJobs
+job_id: whatjobs-f1a38f69735ea297c954ec50639658c0c8280a9750159b7b95e0cfe44b9eefb6
+reason: Exact approved Chelmsford workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Graduate Administrator - Excellent Benefits
+company: Office Angels
+location: chelmsford
+source: WhatJobs
+job_id: whatjobs-3f9f5d523910ec2b219948246188f44381f0c610d91f0c45d7c20cf4e4da0793
 reason: Exact approved Chelmsford workplace.
 ---
 
@@ -108,7 +168,31 @@ job_id: whatjobs-930fea2fa07ccc79ebc0ce974d6a6419c20ce8bd18cf9b5ca146b7ebca854c3
 reason: Exact approved Chelmsford workplace.
 ---
 
-## REVIEW (139)
+---
+action: 
+decision: include
+automatic_decision: include
+title: School Receptionist
+company: Remedy Education
+location: chelmsford
+source: WhatJobs
+job_id: whatjobs-af82f03437d84d44353fea8288ec4d0e7216b87a37f36d47f91f815fd0fc7565
+reason: Exact approved Chelmsford workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Temporary Finance Assistant
+company: Office Angels
+location: chelmsford
+source: WhatJobs
+job_id: whatjobs-afa7dac63277c92e26167d94681239434ff210722cfcf7f2afd8267d2b06c62f
+reason: Exact approved Chelmsford workplace.
+---
+
+## REVIEW (149)
 
 ---
 action: 
@@ -155,6 +239,18 @@ company: Nxtgen Recruitment - Agency - Permanent
 location: Essex
 source: JobG8
 job_id: jobg8-2734485
+reason: No exact Chelmsford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant
+company: Office Angels
+location: chipping ongar
+source: WhatJobs
+job_id: whatjobs-59609f0dfc33a34532d7e5696f9ed9fd9185338db6e7a422d0c186039b68f839
 reason: No exact Chelmsford workplace matched; local geographic review is required.
 ---
 
@@ -235,6 +331,18 @@ action:
 decision: review
 automatic_decision: review
 title: Administration Assistant
+company: Focus Resourcing
+location: brentwood
+source: WhatJobs
+job_id: whatjobs-fe170d6467e9b1dfd3a19d930787effedeb8aea6f1ba0ffd0dff100eb8e30cf4
+reason: No exact Chelmsford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administration Assistant
 company: Focus Resourcing - Agency - Permanent
 location: Brentwood
 source: JobG8
@@ -263,6 +371,18 @@ company: Paxman Academy
 location: Colchester
 source: Teaching Vacancies
 job_id: teaching-vacancies-administrative-assistant-paxman-academy
+reason: No exact Chelmsford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrator
+company: Huntress
+location: waltham abbey
+source: WhatJobs
+job_id: whatjobs-99e06d02b14d528d51f0967d1ea85fa9cf84beba5452b3eaf351d9e39d372e99
 reason: No exact Chelmsford workplace matched; local geographic review is required.
 ---
 
@@ -323,6 +443,18 @@ company: Colchester Institute
 location: colchester
 source: WhatJobs
 job_id: whatjobs-566566ec0d444a4fc4a0112cb90551966df022a4ff677f51cc64328488b64d41
+reason: No exact Chelmsford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Assistant Accountant
+company: HR GO Recruitment
+location: harlow
+source: WhatJobs
+job_id: whatjobs-96d03873f7ea279890b843e7dbc9e894862ad4cdc586a973313dccd51fa55287
 reason: No exact Chelmsford workplace matched; local geographic review is required.
 ---
 
@@ -463,6 +595,18 @@ action:
 decision: review
 automatic_decision: review
 title: Business Services Administrator
+company: SCCI Alphatrack
+location: harlow
+source: WhatJobs
+job_id: whatjobs-be453e12ff53a46aab953c639094092d17b4765256945031f8f71db8841bc6e9
+reason: No exact Chelmsford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Business Services Administrator
 company: SCCI Alphatrack - Agency - Permanent
 location: Harlow
 source: JobG8
@@ -527,6 +671,18 @@ company: Leaders in Care - Agency - Permanent
 location: Essex
 source: JobG8
 job_id: jobg8-23643_225923352
+reason: No exact Chelmsford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Commercial Assistant
+company: Just Recruitment Group Ltd
+location: witham
+source: WhatJobs
+job_id: whatjobs-207c2b8aca95940b9f31b3af9bdd0825fe97bdab6278596fb3dac937d201f1a4
 reason: No exact Chelmsford workplace matched; local geographic review is required.
 ---
 
@@ -931,6 +1087,18 @@ action:
 decision: review
 automatic_decision: review
 title: HR Administrator
+company: Adecco
+location: southend on sea
+source: WhatJobs
+job_id: whatjobs-ae7b150b49dc90078d3f367b54921b323eb0db79f665f03719332d5e5ef52801
+reason: No exact Chelmsford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: HR Administrator
 company: Adecco - Agency - Permanent
 location: Essex
 source: JobG8
@@ -1315,6 +1483,18 @@ action:
 decision: review
 automatic_decision: review
 title: Payroll Administrator
+company: Searley Owen
+location: halstead
+source: WhatJobs
+job_id: whatjobs-4e7ffcde933b4a1ee0e8a2c8ef32d8529f46e28abbaea55a85ee52dc9f0f0591
+reason: No exact Chelmsford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Payroll Administrator
 company: Searley Owen - Agency - Permanent
 location: Essex
 source: JobG8
@@ -1603,6 +1783,18 @@ action:
 decision: review
 automatic_decision: review
 title: School Office Administrator
+company: Remedy Education
+location: brentwood
+source: WhatJobs
+job_id: whatjobs-0ff1c872b13686237a0daf6c9179ab9a0955ca3291b8392bd816f2a451855cf7
+reason: No exact Chelmsford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: School Office Administrator
 company: Remedy Education - Agency - Contract
 location: Essex
 source: JobG8
@@ -1643,6 +1835,18 @@ company: HR GO Recruitment - Agency - Temporary
 location: Essex
 source: JobG8
 job_id: jobg8-23643_225896945
+reason: No exact Chelmsford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Senior Marketing Executive
+company: Searley Owen
+location: rochford
+source: WhatJobs
+job_id: whatjobs-1264e4e496e0db488b943353a71bea8d75e65e956dc7ca95e2ea4662ae90f691
 reason: No exact Chelmsford workplace matched; local geographic review is required.
 ---
 

@@ -4,7 +4,7 @@
 - Live route: `/barnsley/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 2
+- Effective included jobs: 3
 - Threshold currently met: no
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 2
+- automatic include: 3
 - automatic review: 16
-- automatic exclude: 62
-- effective include: 2
+- automatic exclude: 72
+- effective include: 3
 - effective review: 16
-- effective exclude: 62
+- effective exclude: 72
 
-## INCLUDE (2)
+## INCLUDE (3)
 
 ---
 action: 
@@ -33,6 +33,18 @@ company: Rullion Managed Services - Agency - Contract
 location: Barnsley
 source: JobG8
 job_id: jobg8-23643_225911741
+reason: Approved Barnsley catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Digital Administration Assistant
+company: Back TO Work
+location: barnsley
+source: WhatJobs
+job_id: whatjobs-7b594e44b53b1829e8c7d95c1ebe0ecb5734f097075696c6957833f01a17c546
 reason: Approved Barnsley catchment.
 ---
 
@@ -186,6 +198,18 @@ reason: No approved Barnsley catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
+title: Part Time Receptionist
+company: TeacherActive
+location: mexborough
+source: WhatJobs
+job_id: whatjobs-d5c29f6fde5c05b3cb2a409ed39a50f322fb90aa9b6f77dc28aa25bbb6a8caf6
+reason: No approved Barnsley catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Payroll Administrator
 company: Beyond Talent Solutions Ltd - Agency - Contract
 location: Brinsworth
@@ -230,19 +254,7 @@ job_id: jobg8-23643_225907693
 reason: No approved Barnsley catchment rule matched; local review required.
 ---
 
----
-action: 
-decision: review
-automatic_decision: review
-title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
-company: Qualify Nation Recruitment - Agency - Permanent
-location: Yorkshire
-source: JobG8
-job_id: jobg8-2747906
-reason: No approved Barnsley catchment rule matched; local review required.
----
-
-## EXCLUDE (62)
+## EXCLUDE (72)
 
 ---
 action: 
@@ -289,6 +301,18 @@ company: Michael Page Finance - Agency - Permanent
 location: Sheffield
 source: JobG8
 job_id: jobg8-2745101
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Accounts Payable Clerk
+company: Beyond Talent Solutions Limited
+location: rotherham
+source: WhatJobs
+job_id: whatjobs-9822867944777c2d32e3f8cc4607516608cb4d6ddd18152dce8e008f823ac9ee
 reason: Separate employment market.
 ---
 
@@ -608,11 +632,59 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Digital Marketing Executive
+company: Back 2 Work
+location: doncaster
+source: WhatJobs
+job_id: whatjobs-7be6aab1ac6690fe9a09a95567164b9a8de252236b8be6277be022c66ce2c212
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Digital Marketing Executive (Content Creation)
+company: Back TO Work
+location: rotherham
+source: WhatJobs
+job_id: whatjobs-467529b7e45641f62d40c2ef7ef77e8537cb00ba792234ab8b63f1bb44e547a1
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: E-Commerce Marketing Assistant
+company: Back TO Work
+location: doncaster
+source: WhatJobs
+job_id: whatjobs-3b48244269b028c9b347936176abf282f5f2a061dd2fda205a2840daaa5f59f1
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: E-Commerce Marketing Assistant
 company: Back TO Work - Agency - Permanent
 location: Sheffield
 source: JobG8
 job_id: jobg8-23643_225944912
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: E-Commerce Specialist (Polish speaking)
+company: Evolution Power Tools
+location: sheffield
+source: WhatJobs
+job_id: whatjobs-11f2f6e0fcfb6f17b212ad1c4048dfdcd2a11bd1d48df40f07c6727195a46b45
 reason: Separate employment market.
 ---
 
@@ -661,6 +733,42 @@ company: Astrea Academy Trust
 location: Sheffield
 source: Teaching Vacancies
 job_id: teaching-vacancies-hr-people-administrator-fixed-term
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: HSE Co-Ordinator
+company: Shillito Group
+location: rotherham
+source: WhatJobs
+job_id: whatjobs-29323229ee96f86634c122f57844a0f704679122cd80044493bc4256ee3269f1
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Interim Operations Coordinator
+company: Equals One Ltd
+location: rotherham
+source: WhatJobs
+job_id: whatjobs-2382f511dccbd2a34519a5738612400d97e97e681b925253d085d35824ea58eb
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Interim Operations Coordinator
+company: Slice Solutions
+location: rotherham
+source: WhatJobs
+job_id: whatjobs-5cab503509af6f608bae3890c27b1033e769249eb7f54a8c2b8a4a40abbbc474
 reason: Separate employment market.
 ---
 
@@ -757,6 +865,18 @@ company: Elevation Recruitment Group - Agency - Permanent
 location: Rotherham
 source: JobG8
 job_id: jobg8-2713740
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Payroll Administrator
+company: DFS Head Office
+location: sheffield
+source: WhatJobs
+job_id: whatjobs-6280e11fd31113f88794b9d3b25a45403b85a94e8c8988a73cb3a52420a34e84
 reason: Separate employment market.
 ---
 
@@ -961,6 +1081,18 @@ company: Circulate Digital
 location: sheffield
 source: WhatJobs
 job_id: whatjobs-fec89026d4eabc1b4f13be8a035e2968ce8ec0801ca479c5bbdfe8acc5df12fb
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Student Health Enablement Coordinator - Maternity Cover
+company: The Sheffield College
+location: sheffield
+source: WhatJobs
+job_id: whatjobs-b72b8b9784a46bf530f32b1d5f4b6cc8b51d89d6b5eac9139d05777d23fbf219
 reason: Separate employment market.
 ---
 

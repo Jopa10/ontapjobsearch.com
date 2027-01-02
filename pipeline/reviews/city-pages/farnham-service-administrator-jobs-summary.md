@@ -4,7 +4,7 @@
 - Live route: `/farnham/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 4
+- Effective included jobs: 5
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 4
-- automatic review: 186
+- automatic include: 5
+- automatic review: 197
 - automatic exclude: 0
-- effective include: 4
-- effective review: 186
+- effective include: 5
+- effective review: 197
 - effective exclude: 0
 
-## INCLUDE (4)
+## INCLUDE (5)
 
 ---
 action: 
@@ -72,7 +72,19 @@ job_id: jobg8-2721145
 reason: Exact approved Farnham workplace.
 ---
 
-## REVIEW (186)
+---
+action: 
+decision: include
+automatic_decision: include
+title: Part-Time Receptionist
+company: Spire Healthcare
+location: farnham
+source: WhatJobs
+job_id: whatjobs-9f5bc3409e1bd7540f096529cf83fe5f86de900f541c367028223792dcdb646f
+reason: Exact approved Farnham workplace.
+---
+
+## REVIEW (197)
 
 ---
 action: 
@@ -239,6 +251,18 @@ company: AQA - Company - Temporary
 location: Surrey
 source: JobG8
 job_id: jobg8-23643_225932470
+reason: No exact Farnham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrator
+company: Future Electronics
+location: egham
+source: WhatJobs
+job_id: whatjobs-be17999381ec8f1a34da29c9869e57aa7590611d9c1edd25e514303a8c58b6f4
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 
@@ -847,6 +871,18 @@ action:
 decision: review
 automatic_decision: review
 title: Facilities Coordinator
+company: Focus Resourcing
+location: egham
+source: WhatJobs
+job_id: whatjobs-60a7ba4d26567c17dd4f08c6ce3d8537422cfd5fd3d44ad8a98860f222e6b81f
+reason: No exact Farnham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Facilities Coordinator
 company: Focus Resourcing - Agency - Permanent
 location: Egham
 source: JobG8
@@ -1375,6 +1411,18 @@ action:
 decision: review
 automatic_decision: review
 title: Office Administrator
+company: Faith Recruitment
+location: guildford
+source: WhatJobs
+job_id: whatjobs-3f4b4e592529d48da846e7c6bff58ad124d7c96f701ab9ebd1e2caaf21f74f8c
+reason: No exact Farnham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Office Administrator
 company: Faith Recruitment - Agency - Permanent
 location: Guildford
 source: JobG8
@@ -1411,10 +1459,34 @@ action:
 decision: review
 automatic_decision: review
 title: Office Manager
+company: Eclectic Recruitment
+location: reigate
+source: WhatJobs
+job_id: whatjobs-bde6832298c30f28a6f18bbcf154e570dc20053ac8d939bb01f9887387e7d8d7
+reason: No exact Farnham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Office Manager
 company: Eclectic Recruitment - Agency - Temporary
 location: Reigate
 source: JobG8
 job_id: jobg8-23643_225954110
+reason: No exact Farnham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Office Manager
+company: Michael Page
+location: dorking
+source: WhatJobs
+job_id: whatjobs-b0002053a8499df7f94c9858aa0f8d88c9739900f3c57c29eba6bef6cbc8df2b
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 
@@ -1507,6 +1579,18 @@ action:
 decision: review
 automatic_decision: review
 title: Paralegal (Property and Private Client)
+company: 2i Recruit Ltd
+location: guildford
+source: WhatJobs
+job_id: whatjobs-4fc37de6f3973a3e47c4f40d93dcca669ebd39f0d33d9e6fb4bc01ce68f26c96
+reason: No exact Farnham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Paralegal (Property and Private Client)
 company: 2i Recruit Ltd - Agency - Permanent
 location: Surrey
 source: JobG8
@@ -1523,6 +1607,18 @@ company: 2i Recruit Ltd - Agency - Permanent
 location: Surrey
 source: JobG8
 job_id: jobg8-2597094
+reason: No exact Farnham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Paralegal (Property)
+company: 2i Recruit Ltd
+location: weybridge
+source: WhatJobs
+job_id: whatjobs-08772633395d40672ce2c74b0c03056c1ee1c07e960430700c1bad670dac5033
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 
@@ -1595,6 +1691,18 @@ company: Spire Healthcare - Company - Permanent
 location: Surrey
 source: JobG8
 job_id: jobg8-23643_225946383
+reason: No exact Farnham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Payroll Advisor
+company: Electus Recruitment
+location: epsom
+source: WhatJobs
+job_id: whatjobs-a2176a91c44bc631b75932ba6f8f6af252c6039fe9f1ec08dd057423e0df5406
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 
@@ -1759,18 +1867,6 @@ action:
 decision: review
 automatic_decision: review
 title: Publisher & Campaign Manager
-company: Ecruit
-location: woking
-source: WhatJobs
-job_id: whatjobs-21830526d98c673f3f8c63e4c36230840907cd9705f44cf37819c1bd0b5a8bdb
-reason: No exact Farnham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Publisher & Campaign Manager
 company: We Breathe Media - Agency - Permanent
 location: Surrey
 source: JobG8
@@ -1787,6 +1883,18 @@ company: Berry Group Ltd - Agency - Permanent
 location: Surrey
 source: JobG8
 job_id: jobg8-23643_225894160
+reason: No exact Farnham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Receptionist
+company: 2i Recruit Ltd
+location: guildford
+source: WhatJobs
+job_id: whatjobs-18e97c074689dfef4572aeb33ad44e7af890a7a8945f1ac3d7aa2fefa2b7a89e
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 
@@ -1847,6 +1955,18 @@ company: The Molebridge Practice
 location: Leatherhead, KT22 7PZ, LEATHERHEAD, KT22 9LE
 source: NHS Jobs
 job_id: nhs-5546948
+reason: No exact Farnham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Receptionist / Administrator
+company: Huntress - Crawley
+location: leatherhead
+source: WhatJobs
+job_id: whatjobs-9e23ca611cbabec8bf541363f470a03b8f380d852b451f8d3595e14272ac1264
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 
@@ -2190,6 +2310,18 @@ reason: No exact Farnham workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Service Advisor - Jaguar Land Rover Guildford
+company: Group 1 Automotive - Company - Permanent
+location: Surrey
+source: JobG8
+job_id: jobg8-2655484
+reason: No exact Farnham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Service Coordinator
 company: 4way Recruitment - Agency - Permanent
 location: Camberley
@@ -2255,6 +2387,18 @@ company: Morgan Mckinley (Crawley) - Agency - Temporary
 location: Surrey
 source: JobG8
 job_id: jobg8-23643_225933312
+reason: No exact Farnham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Temporary Operations Administrator
+company: Michael Page
+location: leatherhead
+source: WhatJobs
+job_id: whatjobs-59cdb1cfdbd0cf0087f7cbdb90399a611bda3530917a85757ff948fe4e131597
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 

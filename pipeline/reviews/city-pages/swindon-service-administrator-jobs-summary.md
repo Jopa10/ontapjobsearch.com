@@ -4,7 +4,7 @@
 - Live route: `/swindon/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 16
+- Effective included jobs: 18
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 16
-- automatic review: 34
+- automatic include: 18
+- automatic review: 35
 - automatic exclude: 0
-- effective include: 16
-- effective review: 34
+- effective include: 18
+- effective review: 35
 - effective exclude: 0
 
-## INCLUDE (16)
+## INCLUDE (18)
 
 ---
 action: 
@@ -124,6 +124,18 @@ reason: Exact approved Swindon workplace.
 action: 
 decision: include
 automatic_decision: include
+title: Commercial Property Legal Assistant
+company: Yolk Recruitment Limited
+location: swindon
+source: WhatJobs
+job_id: whatjobs-5634cf44567d8d2a1f0deef1a20c30b220211873a4721e1c3687ade78bf52ff1
+reason: Exact approved Swindon workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Customer Services Information Guide (Contact Centre)
 company: Connect2Swindon - Agency - Temporary
 location: Swindon
@@ -141,6 +153,18 @@ company: Fueler Consulting Ltd
 location: swindon
 source: WhatJobs
 job_id: whatjobs-ae2145735254d99e7a84f9b42243d0edc898cdf94a9faef8425e05a49571880e
+reason: Exact approved Swindon workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Legal Assistant / Paralegal - Children&#39;s Law
+company: Connect2Swindon
+location: swindon
+source: WhatJobs
+job_id: whatjobs-0aeca63ba9f0e1d243c253d1ed64b9fd98a2b267d9a9b64884296e9dfee97587
 reason: Exact approved Swindon workplace.
 ---
 
@@ -216,7 +240,7 @@ job_id: jobg8-23643_225958258
 reason: Exact approved Swindon workplace.
 ---
 
-## REVIEW (34)
+## REVIEW (35)
 
 ---
 action: 
@@ -323,6 +347,18 @@ company: CMD Recruitment - Agency - Contract
 location: Westbury
 source: JobG8
 job_id: jobg8-23643_225967760
+reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrator (6 week internship)
+company: M Group
+location: melksham
+source: WhatJobs
+job_id: whatjobs-a97f46b5b716b2193a21e336d33392214d992ab228f86f9bfc7e670520dca684
 reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -455,6 +491,18 @@ company: Thrive Group - Agency - Permanent
 location: Chippenham
 source: JobG8
 job_id: jobg8-23643_225966628
+reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Legal Secretary (commercial property)
+company: Thrive Group
+location: chippenham
+source: WhatJobs
+job_id: whatjobs-9dc054034cbfab76244927d4012507ffd52940831f3875e35a8197c59f3c3bd4
 reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -599,18 +647,6 @@ company: Exponential-e - Agency - Permanent
 location: Wiltshire
 source: JobG8
 job_id: jobg8-2733385
-reason: The stated location is broader or less specific than the approved Swindon employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Technical Administrator / Analyst
-company: Burgh Recruitment Ltd - Agency - Permanent
-location: Wiltshire
-source: JobG8
-job_id: jobg8-2748777
 reason: The stated location is broader or less specific than the approved Swindon employment market and needs review.
 ---
 

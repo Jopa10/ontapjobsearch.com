@@ -4,7 +4,7 @@
 - Live route: `/york/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 22
+- Effective included jobs: 25
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 22
-- automatic review: 23
-- automatic exclude: 39
-- effective include: 22
-- effective review: 23
-- effective exclude: 39
+- automatic include: 25
+- automatic review: 27
+- automatic exclude: 45
+- effective include: 25
+- effective review: 27
+- effective exclude: 45
 
-## INCLUDE (22)
+## INCLUDE (25)
 
 ---
 action: 
@@ -69,6 +69,18 @@ company: Persimmon Homes
 location: york
 source: WhatJobs
 job_id: whatjobs-5bab19380cc0a2a2f3e2c75ead8eb081b3ec152b5f33999448a175f9df875deb
+reason: Approved York catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Accounts Semi-Senior
+company: SI RECRUITMENT LIMITED
+location: york
+source: WhatJobs
+job_id: whatjobs-ffb6899ae0b1355e0f62519bd1438df172fb50909286c74040f89b7d409eb7bd
 reason: Approved York catchment.
 ---
 
@@ -184,11 +196,35 @@ reason: Approved York catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Marketing Manager
+company: MTrec Technical
+location: york
+source: WhatJobs
+job_id: whatjobs-d159d613ba5aeb5f64bfa8e3f1e6d267068e8b1bce065f4d4c83b83292b89624
+reason: Approved York catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Office Administrator
 company: Unity Resourcing Ltd - Agency - Permanent
 location: York
 source: JobG8
 job_id: jobg8-23643_225921996
+reason: Approved York catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Payroll Administrator
+company: Adler & Allan Ltd
+location: york
+source: WhatJobs
+job_id: whatjobs-da721165dffa18b82b7f664f29403b3fd808d9fc29414867730b435089c98cdb
 reason: Approved York catchment.
 ---
 
@@ -288,7 +324,7 @@ job_id: whatjobs-58d4727f8012fe55a2ba74f8101b4e454be1b41dbb1277f675e7e525bd158df
 reason: Approved York catchment.
 ---
 
-## REVIEW (23)
+## REVIEW (27)
 
 ---
 action: 
@@ -402,6 +438,30 @@ reason: No approved York catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
+title: HR Administrator (Manufacturing)
+company: Ernest Gordon Recruitment
+location: thirsk
+source: WhatJobs
+job_id: whatjobs-9a32b6e7698b9bc8a145b1bdd7f2ad9b82dae273cd82664b0de5c95c53775941
+reason: No approved York catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Office Administrator
+company: Complii
+location: knaresborough
+source: WhatJobs
+job_id: whatjobs-98ff940e7c8a14c5d92f4b4327d065a7643dbc4ad54b4fdcbc5d6daf1c10f3d0
+reason: No approved York catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Office Administrator
 company: Complii - Agency - Permanent
 location: Knaresborough
@@ -462,6 +522,18 @@ reason: No approved York catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
+title: Recoveries Paralegal
+company: Persimmon Homes
+location: deighton
+source: WhatJobs
+job_id: whatjobs-4a662e7814e8d26c1e4a4f499b2f41bff01eedec1251a524a0a4d0627487b7e3
+reason: No approved York catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Safeguarding/Vulnerable Learner Administrator.
 company: Tadcaster Grammar School
 location: Tadcaster
@@ -491,6 +563,18 @@ company: Capital Outsourcing Group Ltd - Agency - Permanent
 location: Malton
 source: JobG8
 job_id: jobg8-2695202
+reason: No approved York catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Service Co-ordinator
+company: KD Recruitment
+location: cayton
+source: WhatJobs
+job_id: whatjobs-4b012ba9414e6de19e4d872f8f82cb1b6f8f86aefdbfbfecd679cdfcb31055a9
 reason: No approved York catchment rule matched; local review required.
 ---
 
@@ -566,7 +650,19 @@ job_id: jobg8-108473362
 reason: No approved York catchment rule matched; local review required.
 ---
 
-## EXCLUDE (39)
+## EXCLUDE (45)
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Accounts Assistant
+company: Travail Employment Group
+location: harrogate
+source: WhatJobs
+job_id: whatjobs-86e1c03cb9bd34edb94ee76caf38dd574ac56a86662061fdd68eabb78657d8c5
+reason: Separate employment market.
+---
 
 ---
 action: 
@@ -681,6 +777,18 @@ action:
 decision: exclude
 automatic_decision: exclude
 title: Bookkeeper
+company: TSA Surveying Ltd
+location: harrogate
+source: WhatJobs
+job_id: whatjobs-b60a94bd7143797426403ad60fde058c036d94d21d1f4f34e0826fa7f75d44a5
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Bookkeeper
 company: TSA Surveying Ltd - Agency - Permanent
 location: Harrogate
 source: JobG8
@@ -733,6 +841,18 @@ company: EE - Company - Permanent
 location: Northallerton
 source: JobG8
 job_id: jobg8-20279_65394-4b1cce4fd7d9ccd1adb77d117448873e
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Credit Controller (Debt Recovery)
+company: Inicio Funding Solutions Ltd_2026-10-19-08:21:16.112
+location: harrogate
+source: WhatJobs
+job_id: whatjobs-0e926b573bf08f8fb551a99b8c222045fd28f051fb36bde806b76aa0063f2936
 reason: Separate employment market.
 ---
 
@@ -850,6 +970,18 @@ decision: exclude
 automatic_decision: exclude
 title: Legal Secretary
 company: KD Recruitment Limited
+location: selby
+source: WhatJobs
+job_id: whatjobs-0e97842211dbba11cb3f24c5fc14112ff6f0e7733b0987b06334a68dad961eac
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Legal Secretary
+company: KD Recruitment Limited
 location: malton, north yorkshire
 source: WhatJobs
 job_id: whatjobs-904d711d653ffc98152d0e29c0c63c524b1371abec54a7aa6ae0da1db53eaa72
@@ -925,6 +1057,42 @@ company: Beech Tree Surgery
 location: Selby, YO8 9AJ
 source: NHS Jobs
 job_id: nhs-5806642
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Purchase Ledger Assistant (Hybrid Working)
+company: Si Recruitment Limited
+location: selby
+source: WhatJobs
+job_id: whatjobs-4b31bd338d1bfa93e30677b66a5b47d31055b0df4495ca0ea38da011e9a3fcff
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Purchase Ledger Assistant (Maternity Cover)
+company: Si Recruitment Limited
+location: selby
+source: WhatJobs
+job_id: whatjobs-e199d48021e30e1898cf19c78b6dc49eb1a71a393dff8b4077f63f3a09527e44
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Purchase Ledger Assistant- Reconciliation
+company: Si Recruitment Limited
+location: selby
+source: WhatJobs
+job_id: whatjobs-ced5f1586861bc27c2c9ab8ed7eb99b64b018bf36a48452546590fc48d1b9a4f
 reason: Separate employment market.
 ---
 
@@ -1021,17 +1189,5 @@ company: Decidebloom Limited t/a Stoneacre - Agency - Permanent
 location: Scarborough
 source: JobG8
 job_id: jobg8-108489000
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Temporary Part Time Bookkeeper
-company: Pratap Partnership Ltd
-location: selby
-source: WhatJobs
-job_id: whatjobs-18c07c622bf244584f2a09f6d366eb052a3c2f7cdd92ddbbb77c532b50b700c3
 reason: Separate employment market.
 ---

@@ -4,8 +4,8 @@
 - Live route: `/worcester/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 4
-- Threshold currently met: yes
+- Effective included jobs: 3
+- Threshold currently met: no
 
 ## How to review
 Edit only the `action:` line inside a job block.
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 4
-- automatic review: 29
+- automatic include: 3
+- automatic review: 28
 - automatic exclude: 0
-- effective include: 4
-- effective review: 29
+- effective include: 3
+- effective review: 28
 - effective exclude: 0
 
-## INCLUDE (4)
+## INCLUDE (3)
 
 ---
 action: 
@@ -52,18 +52,6 @@ reason: Exact approved Worcester workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Credit Controller
-company: Hays Specialist Recruitment Limited - Agency - Permanent
-location: Worcester
-source: JobG8
-job_id: jobg8-2748071
-reason: Exact approved Worcester workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Purchase Ledger Clerk
 company: Hays Accounts and Finance - Agency - Temporary
 location: Worcester
@@ -72,7 +60,7 @@ job_id: jobg8-23643_225967651
 reason: Exact approved Worcester workplace.
 ---
 
-## REVIEW (29)
+## REVIEW (28)
 
 ---
 action: 
@@ -270,11 +258,11 @@ reason: No exact Worcester workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
-title: Immediate Start Accounts Payable Clerk
-company: Mitchell Adam - Agency - Permanent
-location: Worcestershire
-source: JobG8
-job_id: jobg8-2747924
+title: Installation Coordinator/Scheduler
+company: Complii
+location: bromsgrove
+source: WhatJobs
+job_id: whatjobs-9084c88e8a931ee476a0cf541f9f684b05afb818159c6503f98443c0c395da83
 reason: No exact Worcester workplace matched; local geographic review is required.
 ---
 
@@ -299,18 +287,6 @@ company: Jonathan Lee Recruitment Ltd - Agency - Permanent
 location: Worcestershire
 source: JobG8
 job_id: jobg8-23643_225911763
-reason: No exact Worcester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Mental Health Act Administrator
-company: Elysium Healthcare
-location: Redditch, B975PD
-source: NHS Jobs
-job_id: nhs-5806494
 reason: No exact Worcester workplace matched; local geographic review is required.
 ---
 

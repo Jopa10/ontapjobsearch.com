@@ -4,7 +4,7 @@
 - Live route: `/manchester/finance-accounts-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 22
+- Effective included jobs: 23
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 22
+- automatic include: 23
 - automatic review: 0
-- automatic exclude: 21
-- effective include: 22
+- automatic exclude: 22
+- effective include: 23
 - effective review: 0
-- effective exclude: 21
+- effective exclude: 22
 
-## INCLUDE (22)
+## INCLUDE (23)
 
 ---
 action: 
@@ -81,6 +81,18 @@ company: Hays Accounts and Finance - Agency - Permanent
 location: Manchester
 source: JobG8
 job_id: jobg8-23643_225902272
+reason: Exact approved Manchester workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Credit Controller
+company: Lee Floorstok Limited
+location: manchester
+source: WhatJobs
+job_id: whatjobs-c94bd8e9b6445d0e024dbf37493e408dc6f8b07e0c5b79191f87cedd67aa2956
 reason: Exact approved Manchester workplace.
 ---
 
@@ -290,7 +302,7 @@ reason: Exact approved Manchester workplace.
 
 ## REVIEW (0)
 
-## EXCLUDE (21)
+## EXCLUDE (22)
 
 ---
 action: 
@@ -469,6 +481,18 @@ company: The Portfolio Group - Agency - Permanent
 location: Lancashire
 source: JobG8
 job_id: jobg8-2735107
+reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Finance Manager
+company: Crystal Ball Ltd
+location: stretford
+source: WhatJobs
+job_id: whatjobs-141964f333197f91bd30521cd92b169f4aa7409bd1feaafaab3b951a7b5744aa
 reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
 ---
 

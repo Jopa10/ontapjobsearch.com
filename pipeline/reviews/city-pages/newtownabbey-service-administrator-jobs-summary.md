@@ -4,7 +4,7 @@
 - Live route: `/newtownabbey/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 1
+- Effective included jobs: 2
 - Threshold currently met: no
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 1
-- automatic review: 26
+- automatic include: 2
+- automatic review: 30
 - automatic exclude: 0
-- effective include: 1
-- effective review: 26
+- effective include: 2
+- effective review: 30
 - effective exclude: 0
 
-## INCLUDE (1)
+## INCLUDE (2)
 
 ---
 action: 
@@ -36,7 +36,19 @@ job_id: whatjobs-a19dec7198978138e80684f59eab44cd32e04af9e3d009d0df2ef1935580149
 reason: Exact approved Newtownabbey workplace.
 ---
 
-## REVIEW (26)
+---
+action: 
+decision: include
+automatic_decision: include
+title: HR Administrator
+company: Ecruit
+location: newtownabbey
+source: WhatJobs
+job_id: whatjobs-350b49b30ccda12ca70c13f3dface4179cf7e484511c46e54bd172b43531e188
+reason: Exact approved Newtownabbey workplace.
+---
+
+## REVIEW (30)
 
 ---
 action: 
@@ -71,6 +83,18 @@ company: HireIQ
 location: belfast
 source: WhatJobs
 job_id: whatjobs-3cc235cd3deea288f80019c28e02c1f4d0d5ea5bba0354e4d28b55ae0baea7e8
+reason: No exact Newtownabbey workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Payable Administrator
+company: Douglas & Grahame
+location: carrickfergus
+source: WhatJobs
+job_id: whatjobs-f9055c2f7d30b5759b5c145e510897090e3f36247db9f36deb6702ad5609d9c8
 reason: No exact Newtownabbey workplace matched; local geographic review is required.
 ---
 
@@ -139,10 +163,34 @@ action:
 decision: review
 automatic_decision: review
 title: Administrator
+company: Rise Technical Recruitment
+location: antrim
+source: WhatJobs
+job_id: whatjobs-d4ac40f832bf599b301c2c2d18cb436d6d2350db640f39c387bd7744f63af5d5
+reason: No exact Newtownabbey workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrator
 company: Rise Technical Recruitment - Agency - Permanent
 location: Antrim
 source: JobG8
 job_id: jobg8-23643_225941970
+reason: No exact Newtownabbey workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: BIM Coordinator (MEP)
+company: Hays
+location: mossley
+source: WhatJobs
+job_id: whatjobs-8b8a55b2e74675e12bd199f33a0b0b4f29f2febcbba2d32cf09fe20ffc8e9eb3
 reason: No exact Newtownabbey workplace matched; local geographic review is required.
 ---
 
@@ -271,6 +319,18 @@ action:
 decision: review
 automatic_decision: review
 title: Payroll & Time Administrator
+company: Guidant Global
+location: belfast harbour estate
+source: WhatJobs
+job_id: whatjobs-e64e10088e3e6ccf7d57e6ab459fd63e9a73eba9a131b60adf3910526ee8cb1d
+reason: No exact Newtownabbey workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Payroll & Time Administrator
 company: Guidant Global - Agency - Temporary
 location: Belfast
 source: JobG8
@@ -299,6 +359,18 @@ company: Inventum Group (Formally Wells Tobias) - Agency - Temporary
 location: Belfast
 source: JobG8
 job_id: jobg8-23643_225929613
+reason: No exact Newtownabbey workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Planner/Works Programmer (Permanent)
+company: GRAHAM
+location: carryduff
+source: WhatJobs
+job_id: whatjobs-007bbd7abc45de740fcecba5da7ae16a8b2cabb7f0cb2edc20568bd8572686bc
 reason: No exact Newtownabbey workplace matched; local geographic review is required.
 ---
 
@@ -335,18 +407,6 @@ company: VANRATH
 location: belfast
 source: WhatJobs
 job_id: whatjobs-ecb592ce92c5b21cec32c3f01eb4bc6784b40b3cc7d3e9ab41d6007f0cef80a3
-reason: No exact Newtownabbey workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
-company: Qualify Nation Recruitment - Agency - Permanent
-location: Belfast
-source: JobG8
-job_id: jobg8-2747889
 reason: No exact Newtownabbey workplace matched; local geographic review is required.
 ---
 

@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 5
-- automatic review: 79
+- automatic review: 92
 - automatic exclude: 0
 - effective include: 5
-- effective review: 79
+- effective review: 92
 - effective exclude: 0
 
 ## INCLUDE (5)
@@ -84,7 +84,7 @@ job_id: jobg8-108489000
 reason: Exact approved Scarborough workplace.
 ---
 
-## REVIEW (79)
+## REVIEW (92)
 
 ---
 action: 
@@ -151,6 +151,18 @@ action:
 decision: review
 automatic_decision: review
 title: Accounts Assistant
+company: Travail Employment Group
+location: harrogate
+source: WhatJobs
+job_id: whatjobs-86e1c03cb9bd34edb94ee76caf38dd574ac56a86662061fdd68eabb78657d8c5
+reason: No exact Scarborough workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant
 company: Travail Employment Group - Agency - Permanent
 location: Harrogate
 source: JobG8
@@ -179,6 +191,18 @@ company: SI RECRUITMENT LIMITED
 location: harrogate
 source: WhatJobs
 job_id: whatjobs-4b6b4579d128a375aaff462266e93efbff636e7e5f72120fd48b7df48f4190bc
+reason: No exact Scarborough workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Semi-Senior
+company: SI RECRUITMENT LIMITED
+location: york
+source: WhatJobs
+job_id: whatjobs-ffb6899ae0b1355e0f62519bd1438df172fb50909286c74040f89b7d409eb7bd
 reason: No exact Scarborough workplace matched; local geographic review is required.
 ---
 
@@ -275,6 +299,18 @@ company: PRATAP PARTNERSHIP LTD - Agency - Permanent
 location: Malton
 source: JobG8
 job_id: jobg8-2749254
+reason: No exact Scarborough workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Bookkeeper
+company: TSA Surveying Ltd
+location: harrogate
+source: WhatJobs
+job_id: whatjobs-b60a94bd7143797426403ad60fde058c036d94d21d1f4f34e0826fa7f75d44a5
 reason: No exact Scarborough workplace matched; local geographic review is required.
 ---
 
@@ -438,6 +474,18 @@ reason: No exact Scarborough workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
+title: Credit Controller (Debt Recovery)
+company: Inicio Funding Solutions Ltd_2026-10-19-08:21:16.112
+location: harrogate
+source: WhatJobs
+job_id: whatjobs-0e926b573bf08f8fb551a99b8c222045fd28f051fb36bde806b76aa0063f2936
+reason: No exact Scarborough workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Customer Service Advisor - Uncapped Commission
 company: EE - Company - Permanent
 location: Bedale
@@ -546,6 +594,18 @@ reason: No exact Scarborough workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
+title: HR Administrator (Manufacturing)
+company: Ernest Gordon Recruitment
+location: thirsk
+source: WhatJobs
+job_id: whatjobs-9a32b6e7698b9bc8a145b1bdd7f2ad9b82dae273cd82664b0de5c95c53775941
+reason: No exact Scarborough workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Legal Assistant (Private Client)
 company: IMPRESSION RECRUITMENT LIMITED - Agency - Permanent
 location: Harrogate
@@ -596,6 +656,18 @@ decision: review
 automatic_decision: review
 title: Legal Secretary
 company: KD Recruitment Limited
+location: selby
+source: WhatJobs
+job_id: whatjobs-0e97842211dbba11cb3f24c5fc14112ff6f0e7733b0987b06334a68dad961eac
+reason: No exact Scarborough workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Legal Secretary
+company: KD Recruitment Limited
 location: york
 source: WhatJobs
 job_id: whatjobs-58aa987fdef7be0f12db0df08a8fb1f830845c178e1cb9f1c0fffedfe8b86258
@@ -623,6 +695,30 @@ company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Yorkshire
 source: JobG8
 job_id: jobg8-2741838
+reason: No exact Scarborough workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Marketing Manager
+company: MTrec Technical
+location: york
+source: WhatJobs
+job_id: whatjobs-d159d613ba5aeb5f64bfa8e3f1e6d267068e8b1bce065f4d4c83b83292b89624
+reason: No exact Scarborough workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Office Administrator
+company: Complii
+location: knaresborough
+source: WhatJobs
+job_id: whatjobs-98ff940e7c8a14c5d92f4b4327d065a7643dbc4ad54b4fdcbc5d6daf1c10f3d0
 reason: No exact Scarborough workplace matched; local geographic review is required.
 ---
 
@@ -691,6 +787,18 @@ action:
 decision: review
 automatic_decision: review
 title: Payroll Administrator
+company: Adler & Allan Ltd
+location: york
+source: WhatJobs
+job_id: whatjobs-da721165dffa18b82b7f664f29403b3fd808d9fc29414867730b435089c98cdb
+reason: No exact Scarborough workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Payroll Administrator
 company: Butler Rose - Agency - Permanent
 location: York
 source: JobG8
@@ -743,6 +851,42 @@ company: SI RECRUITMENT LIMITED - Agency - Permanent
 location: Ripon
 source: JobG8
 job_id: jobg8-108378783
+reason: No exact Scarborough workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Purchase Ledger Assistant (Hybrid Working)
+company: Si Recruitment Limited
+location: selby
+source: WhatJobs
+job_id: whatjobs-4b31bd338d1bfa93e30677b66a5b47d31055b0df4495ca0ea38da011e9a3fcff
+reason: No exact Scarborough workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Purchase Ledger Assistant (Maternity Cover)
+company: Si Recruitment Limited
+location: selby
+source: WhatJobs
+job_id: whatjobs-e199d48021e30e1898cf19c78b6dc49eb1a71a393dff8b4077f63f3a09527e44
+reason: No exact Scarborough workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Purchase Ledger Assistant- Reconciliation
+company: Si Recruitment Limited
+location: selby
+source: WhatJobs
+job_id: whatjobs-ced5f1586861bc27c2c9ab8ed7eb99b64b018bf36a48452546590fc48d1b9a4f
 reason: No exact Scarborough workplace matched; local geographic review is required.
 ---
 
@@ -815,6 +959,18 @@ company: Barchester Healthcare
 location: York, YO30 5PD
 source: NHS Jobs
 job_id: nhs-5818184
+reason: No exact Scarborough workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Recoveries Paralegal
+company: Persimmon Homes
+location: deighton
+source: WhatJobs
+job_id: whatjobs-4a662e7814e8d26c1e4a4f499b2f41bff01eedec1251a524a0a4d0627487b7e3
 reason: No exact Scarborough workplace matched; local geographic review is required.
 ---
 
@@ -943,6 +1099,18 @@ action:
 decision: review
 automatic_decision: review
 title: Service Co-ordinator
+company: KD Recruitment
+location: cayton
+source: WhatJobs
+job_id: whatjobs-4b012ba9414e6de19e4d872f8f82cb1b6f8f86aefdbfbfecd679cdfcb31055a9
+reason: No exact Scarborough workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Service Co-ordinator
 company: KD Recruitment - Agency - Permanent
 location: Cayton
 source: JobG8
@@ -995,18 +1163,6 @@ company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Knaresborough
 source: JobG8
 job_id: jobg8-2744739
-reason: No exact Scarborough workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Temporary Part Time Bookkeeper
-company: Pratap Partnership Ltd
-location: selby
-source: WhatJobs
-job_id: whatjobs-18c07c622bf244584f2a09f6d366eb052a3c2f7cdd92ddbbb77c532b50b700c3
 reason: No exact Scarborough workplace matched; local geographic review is required.
 ---
 

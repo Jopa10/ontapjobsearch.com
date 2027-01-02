@@ -4,7 +4,7 @@
 - Live route: `/liverpool/marketing-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 7
+- Effective included jobs: 8
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 7
+- automatic include: 8
 - automatic review: 0
-- automatic exclude: 3
-- effective include: 7
+- automatic exclude: 1
+- effective include: 8
 - effective review: 0
-- effective exclude: 3
+- effective exclude: 1
 
-## INCLUDE (7)
+## INCLUDE (8)
 
 ---
 action: 
@@ -57,6 +57,18 @@ company: Four Recruitment
 location: liverpool
 source: WhatJobs
 job_id: whatjobs-68fae8d6b9e6cdb1aaf44afb30915dc813acfb7077e46a9522a03620ea736e06
+reason: Exact approved Liverpool workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Nutrition Marketing Student
+company: Vitaflo International Ltd
+location: liverpool
+source: WhatJobs
+job_id: whatjobs-bee528083dda02ebd915d41f7c5c08be58e871e6e87333dc53b7b5fdf54f8634
 reason: Exact approved Liverpool workplace.
 ---
 
@@ -110,7 +122,7 @@ reason: Exact approved Liverpool workplace.
 
 ## REVIEW (0)
 
-## EXCLUDE (3)
+## EXCLUDE (1)
 
 ---
 action: 
@@ -121,29 +133,5 @@ company: Zachary Daniels Ltd
 location: london
 source: WhatJobs
 job_id: whatjobs-05317d04ac209981ab2e70cc0434571ff8c7392cbc888593662b082a37e6bae8
-reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Senior PPC Executive
-company: Aspire Recruitment
-location: old swan
-source: WhatJobs
-job_id: whatjobs-8e21d953a50e32fc15bef51352c5a0195c4fe9981fc1ef28d9322c1d08d87391
-reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
-company: Qualify Nation Recruitment - Agency - Permanent
-location: Merseyside
-source: JobG8
-job_id: jobg8-2747900
 reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
 ---

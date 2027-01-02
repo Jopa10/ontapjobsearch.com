@@ -4,7 +4,7 @@
 - Live route: `/maidstone/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 9
+- Effective included jobs: 12
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 9
-- automatic review: 131
+- automatic include: 12
+- automatic review: 141
 - automatic exclude: 0
-- effective include: 9
-- effective review: 131
+- effective include: 12
+- effective review: 141
 - effective exclude: 0
 
-## INCLUDE (9)
+## INCLUDE (12)
 
 ---
 action: 
@@ -33,6 +33,18 @@ company: Oculus Legal Group
 location: maidstone
 source: WhatJobs
 job_id: whatjobs-072888e5573cf65df3814d594b68c96feab11173281c5d2d118b2fd6b6c725cd
+reason: Exact approved Maidstone workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Facilities Administrator
+company: MidKent College
+location: maidstone
+source: WhatJobs
+job_id: whatjobs-9eb9a459f62d3eaee9d4da8c525c334ba755502cfba602511d7e24eb6a600776
 reason: Exact approved Maidstone workplace.
 ---
 
@@ -112,6 +124,18 @@ reason: Exact approved Maidstone workplace.
 action: 
 decision: include
 automatic_decision: include
+title: Sales Ledger Clerk
+company: Michael Page
+location: maidstone
+source: WhatJobs
+job_id: whatjobs-ed1f1bd9794a029f329523ec89f9db1beff6ffd7b2aec4741bafc042cfb2d7eb
+reason: Exact approved Maidstone workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Service Administrator
 company: Glenfield Invicta - Agency - Permanent
 location: Maidstone
@@ -132,7 +156,19 @@ job_id: jobg8-23643_225961317
 reason: Exact approved Maidstone workplace.
 ---
 
-## REVIEW (131)
+---
+action: 
+decision: include
+automatic_decision: include
+title: Tribunal admin assistant
+company: Connect2Kent
+location: maidstone
+source: WhatJobs
+job_id: whatjobs-3187f29172c36d09cb3a30560f3581128034701666a32bc27877ba7e6956f20f
+reason: Exact approved Maidstone workplace.
+---
+
+## REVIEW (141)
 
 ---
 action: 
@@ -427,6 +463,18 @@ action:
 decision: review
 automatic_decision: review
 title: Bid Administrator
+company: Edge Careers
+location: west malling
+source: WhatJobs
+job_id: whatjobs-d2cfbdadf6b69d982890575d7f2c45839ba76d33ae4b5deb81f72d2e2791e576
+reason: No exact Maidstone workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Bid Administrator
 company: Edge Careers - Agency - Permanent
 location: Kent
 source: JobG8
@@ -479,6 +527,18 @@ company: TPF Recruitment - Agency - Permanent
 location: Kent
 source: JobG8
 job_id: jobg8-2751814
+reason: No exact Maidstone workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Business Support Administrator
+company: Michael Page
+location: westerham
+source: WhatJobs
+job_id: whatjobs-3d95b167cca3ee6d6fcab91a25500def231c3c0a2a2226dc9157b46f3b783720
 reason: No exact Maidstone workplace matched; local geographic review is required.
 ---
 
@@ -787,6 +847,18 @@ action:
 decision: review
 automatic_decision: review
 title: Finance Assistant
+company: Coyles
+location: sittingbourne
+source: WhatJobs
+job_id: whatjobs-0601801ea638de6e8ee745ced22f3a42fd00105b01ec66702a9d7ab38a95889d
+reason: No exact Maidstone workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Finance Assistant
 company: Coyles - Agency - Contract
 location: Kent
 source: JobG8
@@ -1003,6 +1075,18 @@ action:
 decision: review
 automatic_decision: review
 title: Management Accounts Assistant
+company: MidKent College
+location: gillingham
+source: WhatJobs
+job_id: whatjobs-086ced3a307b25e504a6e0e92438cce19a99696a6b1fa1a6f456bf6d9427ac74
+reason: No exact Maidstone workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Management Accounts Assistant
 company: MidKent College - Agency - Permanent
 location: Kent
 source: JobG8
@@ -1127,6 +1211,18 @@ company: Office Angels - Agency - Permanent
 location: Tunbridge Wells
 source: JobG8
 job_id: jobg8-23643_225933607
+reason: No exact Maidstone workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Paralegal
+company: Julie Rose Recruitment
+location: sevenoaks
+source: WhatJobs
+job_id: whatjobs-15cdf5e4bc559a01cb7c265a5f840e6ab177986c150255b310549a5f8473f803
 reason: No exact Maidstone workplace matched; local geographic review is required.
 ---
 
@@ -1483,6 +1579,18 @@ action:
 decision: review
 automatic_decision: review
 title: Sales Ledger Clerk
+company: Divalentinecalver Recruitment Ltd
+location: marden
+source: WhatJobs
+job_id: whatjobs-4edb2ada93fade903aefe2a6896e38dd9fc4427de117caf051753daca4c967cb
+reason: No exact Maidstone workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Sales Ledger Clerk
 company: Michael Page - Agency - Permanent
 location: Kent
 source: JobG8
@@ -1554,6 +1662,18 @@ reason: No exact Maidstone workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
+title: Senior Service Advisor
+company: Prima Hatfield Associates - Agency - Permanent
+location: Kent
+source: JobG8
+job_id: jobg8-2600374
+reason: No exact Maidstone workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Service Advisor
 company: Group 1 Automotive - Company - Permanent
 location: Kent
@@ -1570,7 +1690,31 @@ title: Service Advisor
 company: Prima Hatfield Associates - Agency - Permanent
 location: Kent
 source: JobG8
+job_id: jobg8-2600375
+reason: No exact Maidstone workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Service Advisor
+company: Prima Hatfield Associates - Agency - Permanent
+location: Kent
+source: JobG8
 job_id: jobg8-2746852
+reason: No exact Maidstone workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Service Coordinator
+company: Veolia
+location: rochester
+source: WhatJobs
+job_id: whatjobs-6596b206d51ed5fd83ea2667b9ce588d13391be87f0d3c65d8f7426cfe70dd89
 reason: No exact Maidstone workplace matched; local geographic review is required.
 ---
 
@@ -1607,6 +1751,18 @@ company: Cityscape Recruitment - Agency - Permanent
 location: Kent
 source: JobG8
 job_id: jobg8-23643_225956811
+reason: No exact Maidstone workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Technical Administrator
+company: AEM Limited
+location: ramsgate
+source: WhatJobs
+job_id: whatjobs-b2b1300ec2b90f5365089046563424dd8cc1e6ceb28451913dc63606631872dc
 reason: No exact Maidstone workplace matched; local geographic review is required.
 ---
 

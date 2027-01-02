@@ -16,11 +16,11 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 19
-- automatic review: 8
-- automatic exclude: 39
+- automatic review: 9
+- automatic exclude: 46
 - effective include: 19
-- effective review: 8
-- effective exclude: 39
+- effective review: 9
+- effective exclude: 46
 
 ## INCLUDE (19)
 
@@ -252,7 +252,7 @@ job_id: jobg8-23643_225907702
 reason: Approved conservative Peterborough launch catchment.
 ---
 
-## REVIEW (8)
+## REVIEW (9)
 
 ---
 action: 
@@ -342,6 +342,18 @@ reason: No approved Peterborough catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
+title: Marketing Executive
+company: INTRAROW LIMITED
+location: st neots
+source: WhatJobs
+job_id: whatjobs-1fca1f7cce01aa79cc746d63219ac93c460cb5b2217d56f8c093c2d9bb284c2f
+reason: No approved Peterborough catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Telesales Executive
 company: Interaction Recruitment - Agency - Contract
 location: St. Ives
@@ -350,7 +362,7 @@ job_id: jobg8-23643_225953036
 reason: No approved Peterborough catchment rule matched; local review required.
 ---
 
-## EXCLUDE (39)
+## EXCLUDE (46)
 
 ---
 action: 
@@ -361,6 +373,18 @@ company: Michael Page - Agency - Temporary
 location: Cambridgeshire
 source: JobG8
 job_id: jobg8-23643_225898575
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Accounts Payable Administrator
+company: DCV Technologies Limited
+location: cambridge
+source: WhatJobs
+job_id: whatjobs-d878e8c7ea60707b1f22c6d184c614bf54d18640d6b6b9020915c496c56214c5
 reason: Separate employment market.
 ---
 
@@ -397,6 +421,18 @@ company: NHS Central East ICB
 location: Ely, Cambridge, CB7 4EA
 source: NHS Jobs
 job_id: nhs-5800902
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Agricultural Paralegal
+company: LJ Recruitment Limited
+location: huntingdon
+source: WhatJobs
+job_id: whatjobs-86b7b0d843e039051cfcdfb6bd55f2e5fe0ec7e002de2be7c6c70528a7de2f51
 reason: Separate employment market.
 ---
 
@@ -464,6 +500,18 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Assistant Administrator
+company: Reed Specialist Recruitment
+location: cambridgeshire
+source: WhatJobs
+job_id: whatjobs-76e981fffdd4170748dd921bbeba135efd7129dd208183a39bdcac792ccd39fd
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Attendance Officer and Office Administrator
 company: Hartford Junior School
 location: Huntingdon
@@ -500,6 +548,30 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Despatch / Hampers Administrator
+company: Staffline Operations
+location: huntingdon
+source: WhatJobs
+job_id: whatjobs-41aff926408e653b1039daebe47e90589567c267524fc5930ec58f2c1f7c032b
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Finance Assistant
+company: Fawkes & Reece London
+location: cambridge
+source: WhatJobs
+job_id: whatjobs-e3bfc04523d94dfff3004567a4fdc3f5f5922f9c702929acfc996c0f64c89a56
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Finance Assistant
 company: Fawkes & Reece London - Agency - Permanent
 location: Cambridge
@@ -529,18 +601,6 @@ company: Pure Resourcing Solutions Limited - Agency - Contract
 location: Cambridge
 source: JobG8
 job_id: jobg8-23643_225906460
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Fundraising Data and Finance Administrator
-company: Enham Trust
-location: cambridge
-source: WhatJobs
-job_id: whatjobs-16f8bbdb534fdcbb4a6acc4e8ccb4fb09bbe64d6005376a0cad4b92743141162
 reason: Separate employment market.
 ---
 
@@ -589,6 +649,30 @@ company: ACS Recruitment Solutions Ltd - Agency - Permanent
 location: Cambridgeshire
 source: JobG8
 job_id: jobg8-2700875
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Marketing Executive - Cambridge
+company: The Royal Society of Chemistry
+location: cambridge
+source: WhatJobs
+job_id: whatjobs-e07676b7cf22ef1b3eab3ff47a32519751ab716b96f2105baa5f0580a4f2a332
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Marketing Manager
+company: Reed Specialist Recruitment
+location: cambridge
+source: WhatJobs
+job_id: whatjobs-afed83c7b958c8ef65d9a1724377931ac715114b100b0f1f3e1610792444270e
 reason: Separate employment market.
 ---
 
@@ -793,6 +877,18 @@ company: S&B Herba Foods Ltd - Agency - Permanent
 location: Cambridge
 source: JobG8
 job_id: jobg8-23643_225895211
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Team Administrator - Cambridge
+company: The Royal Society of Chemistry
+location: cambridge
+source: WhatJobs
+job_id: whatjobs-7969421a7d17612c7c76c6e6032f8b3434eee4709404c865e3bf5d87f2a13dc6
 reason: Separate employment market.
 ---
 

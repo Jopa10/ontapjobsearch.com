@@ -16,27 +16,15 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 0
-- automatic review: 183
+- automatic review: 199
 - automatic exclude: 0
 - effective include: 0
-- effective review: 183
+- effective review: 199
 - effective exclude: 0
 
 ## INCLUDE (0)
 
-## REVIEW (183)
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts & Office Administrator Permanent based in Newburn
-company: Office Angels - Agency - Permanent
-location: Tyne And Wear
-source: JobG8
-job_id: jobg8-2748856
-reason: No exact Chester Le Street workplace matched; local geographic review is required.
----
+## REVIEW (199)
 
 ---
 action: 
@@ -67,6 +55,18 @@ action:
 decision: review
 automatic_decision: review
 title: Accounts Assistant
+company: LUXE Recruitment Ltd
+location: barmpton
+source: WhatJobs
+job_id: whatjobs-80cf712645a4620c19df51ee30d6b8cb52c0a2903118605341763833423924ed
+reason: No exact Chester Le Street workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant
 company: Paul Card Recruitment - Agency - Permanent
 location: Yorkshire
 source: JobG8
@@ -83,6 +83,42 @@ company: Persimmon Homes
 location: middlesbrough
 source: WhatJobs
 job_id: whatjobs-70d901fab2d3ca6ab77a9743fe5630542df84947c8854ee96b6f8079d9287171
+reason: No exact Chester Le Street workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant
+company: SI RECRUITMENT LIMITED
+location: middlesbrough
+source: WhatJobs
+job_id: whatjobs-36bc75db5aff3b6c7f85abb518d83e22d636815a82747e63c2d37824145fef49
+reason: No exact Chester Le Street workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant
+company: SI RECRUITMENT LIMITED
+location: seaton delaval
+source: WhatJobs
+job_id: whatjobs-803659a73060e73f4c324462c136b369abaa2156d197a694c723666b09b71abc
+reason: No exact Chester Le Street workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant
+company: SI RECRUITMENT LIMITED
+location: north shields
+source: WhatJobs
+job_id: whatjobs-92290b83caacd0c32e34bdb0491a99c77a59b78cdaf989fc39b54857e0e14764
 reason: No exact Chester Le Street workplace matched; local geographic review is required.
 ---
 
@@ -139,6 +175,18 @@ action:
 decision: review
 automatic_decision: review
 title: Accounts Payable Clerk
+company: Paul Card Recruitment
+location: stockton on tees
+source: WhatJobs
+job_id: whatjobs-a71e2f90a25c3552c0365e86bc65e97ae5ad20a1ded979419b5d4a442b40c048
+reason: No exact Chester Le Street workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Payable Clerk
 company: Paul Card Recruitment - Agency - Permanent
 location: County Durham
 source: JobG8
@@ -155,6 +203,18 @@ company: Jackson Hogg Ltd - Agency - Contract
 location: Tyne And Wear
 source: JobG8
 job_id: jobg8-23643_225969272
+reason: No exact Chester Le Street workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Payable | Darlington | Hybrid
+company: Hays Accounts and Finance
+location: darlington
+source: WhatJobs
+job_id: whatjobs-0e1368224b58be40e722d7970fd849ab9fabf90a51f576bea23f275808dcc93e
 reason: No exact Chester Le Street workplace matched; local geographic review is required.
 ---
 
@@ -186,11 +246,35 @@ reason: No exact Chester Le Street workplace matched; local geographic review is
 action: 
 decision: review
 automatic_decision: review
+title: Activities Coordinator
+company: Exemplar Health Care
+location: blakelaw
+source: WhatJobs
+job_id: whatjobs-8267d4cee3f275d33714e79854f8c8758223ea2de38eb1c6c9dc63df945f0acc
+reason: No exact Chester Le Street workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Ad Hoc Receptionist - Sunderland
 company: Office Angels - Agency - Temporary
 location: Sunderland
 source: JobG8
 job_id: jobg8-23643_225896338
+reason: No exact Chester Le Street workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Admin assistant
+company: CJ Facilities Management LTD
+location: newcastle upon tyne
+source: WhatJobs
+job_id: whatjobs-052493e49c0146f215e3baa032ea0d3a0422645da56d98ca388008b958e37921
 reason: No exact Chester Le Street workplace matched; local geographic review is required.
 ---
 
@@ -295,6 +379,18 @@ action:
 decision: review
 automatic_decision: review
 title: Administrator
+company: Interaction Recruitment
+location: peterlee
+source: WhatJobs
+job_id: whatjobs-62dfa1dfb0c26cae7cbb025d8d0fd699ba9b46fdc9e36594b942224b8bf7a9a1
+reason: No exact Chester Le Street workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrator
 company: MTrec Recruitment - Agency - Permanent
 location: County Durham
 source: JobG8
@@ -359,6 +455,18 @@ company: Si Recruitment Limited
 location: stockton on tees
 source: WhatJobs
 job_id: whatjobs-418195513597d6e5f5af911968f4d410762e82bd4edee4da7b0e34f6684bbe8a
+reason: No exact Chester Le Street workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Bookkeeper – Accountancy Practice
+company: SI RECRUITMENT LIMITED
+location: cramlington
+source: WhatJobs
+job_id: whatjobs-b529007b9798bcc1048ee6070b94c7af6a9a0233883ea69d4c6b86227977bc41
 reason: No exact Chester Le Street workplace matched; local geographic review is required.
 ---
 
@@ -1195,6 +1303,18 @@ action:
 decision: review
 automatic_decision: review
 title: Delivery Administrator- Temp to Perm - Team Valley
+company: Office Angels
+location: gateshead
+source: WhatJobs
+job_id: whatjobs-5decc1edfce4c2e2f6f2101e8bcc1cff44ab3ebf227b90d408c425b39a1fdb62
+reason: No exact Chester Le Street workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Delivery Administrator- Temp to Perm - Team Valley
 company: Office Angels - Agency - Temporary
 location: Tyne And Wear
 source: JobG8
@@ -1291,6 +1411,18 @@ action:
 decision: review
 automatic_decision: review
 title: Ecommerce Manager
+company: MacGregor Black
+location: stockton on tees
+source: WhatJobs
+job_id: whatjobs-c4ad8c3a72f555675eca18e28355aa8d72a29cc18be912770239bb854e03b688
+reason: No exact Chester Le Street workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Ecommerce Manager
 company: Power Tool World
 location: newton aycliffe
 source: WhatJobs
@@ -1331,6 +1463,18 @@ company: Oliver Wyman
 location: newcastle upon tyne
 source: WhatJobs
 job_id: whatjobs-14eb788fe960443b41afdde17658ea49993574599e08c2f7b307db579788e168
+reason: No exact Chester Le Street workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Family Legal Secretary
+company: Adkins & Cheurfi Recruitment
+location: newcastle upon tyne
+source: WhatJobs
+job_id: whatjobs-357c2e03898606fb5bc86ade159ff06779b231a22251c4a37200aaf959b525b4
 reason: No exact Chester Le Street workplace matched; local geographic review is required.
 ---
 
@@ -1403,6 +1547,18 @@ company: Sellick Partnership - Agency - Permanent
 location: Tyne And Wear
 source: JobG8
 job_id: jobg8-2737444
+reason: No exact Chester Le Street workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Finance Coordinator
+company: Hays
+location: newcastle upon tyne
+source: WhatJobs
+job_id: whatjobs-e99bcda6357cfd399c30c73d08610928204af2f52be0c0be65538a36eedb6469
 reason: No exact Chester Le Street workplace matched; local geographic review is required.
 ---
 
@@ -1915,10 +2071,34 @@ action:
 decision: review
 automatic_decision: review
 title: Purchase Ledger Clerk
+company: Elix Sourcing Solutions
+location: stanley
+source: WhatJobs
+job_id: whatjobs-2e6c2e493f5e82abf8cda293fb3b549eda05587da731c3a92873f60bade523fe
+reason: No exact Chester Le Street workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Purchase Ledger Clerk
 company: Elix Sourcing Solutions - Agency - Permanent
 location: County Durham
 source: JobG8
 job_id: jobg8-23643_225963951
+reason: No exact Chester Le Street workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Purchase Ledger/Accounts Assistant -Hebburn -Temporary Ongoing
+company: Office Angels
+location: hebburn
+source: WhatJobs
+job_id: whatjobs-f9e83a91b64917fc481827f19395c3c9583aed7d1bc588e36b09c6ac8ba40c3d
 reason: No exact Chester Le Street workplace matched; local geographic review is required.
 ---
 
@@ -2082,6 +2262,18 @@ reason: No exact Chester Le Street workplace matched; local geographic review is
 action: 
 decision: review
 automatic_decision: review
+title: Senior Paid Social Account Manager
+company: Central Employment
+location: county durham
+source: WhatJobs
+job_id: whatjobs-5824ee981886f672c3328cf23df33c044590eab6174b09b9e0fd2da1583da7c6
+reason: No exact Chester Le Street workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Senior Payroll Administrator
 company: Portfolio Payroll Limited - Agency - Permanent
 location: Newcastle
@@ -2167,6 +2359,18 @@ action:
 decision: review
 automatic_decision: review
 title: Tax Administrator
+company: Paul Card Recruitment
+location: darlington
+source: WhatJobs
+job_id: whatjobs-5b8719ca09841d97cf1a3a881df5ff048d4b761f8c43d7d200c84970009c6acd
+reason: No exact Chester Le Street workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Tax Administrator
 company: Paul Card Recruitment - Agency - Permanent
 location: County Durham
 source: JobG8
@@ -2207,18 +2411,6 @@ company: Office Angels - Agency - Temporary
 location: Newcastle
 source: JobG8
 job_id: jobg8-23643_225921327
-reason: No exact Chester Le Street workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
-company: Qualify Nation Recruitment - Agency - Permanent
-location: Tyne And Wear
-source: JobG8
-job_id: jobg8-2747902
 reason: No exact Chester Le Street workplace matched; local geographic review is required.
 ---
 

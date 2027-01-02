@@ -4,7 +4,7 @@
 - Live route: `/altrincham/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 10
+- Effective included jobs: 14
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 10
-- automatic review: 19
+- automatic include: 14
+- automatic review: 23
 - automatic exclude: 0
-- effective include: 10
-- effective review: 19
+- effective include: 14
+- effective review: 23
 - effective exclude: 0
 
-## INCLUDE (10)
+## INCLUDE (14)
 
 ---
 action: 
@@ -33,6 +33,18 @@ company: JANE GORSE RECRUITMENT LIMITED - Agency - Permanent
 location: Altrincham
 source: JobG8
 job_id: jobg8-2721703
+reason: Exact approved Altrincham workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Accounts Semi Senior / Senior
+company: ProTalent
+location: altrincham
+source: WhatJobs
+job_id: whatjobs-dbaaa876e81528e271acc232c79a87df707a22a0ccb2deb9534b2e379c5a9da8
 reason: Exact approved Altrincham workplace.
 ---
 
@@ -69,6 +81,18 @@ company: Conrad Consulting Ltd - Agency - Permanent
 location: Altrincham
 source: JobG8
 job_id: jobg8-23643_225935035
+reason: Exact approved Altrincham workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Executive Assistant/Account Coordinator
+company: Experis
+location: altrincham
+source: WhatJobs
+job_id: whatjobs-9d9d72a7b2dfd5e53fda75705f2bc12485df5e687e5b41c1296d3fa16cbac285
 reason: Exact approved Altrincham workplace.
 ---
 
@@ -125,10 +149,34 @@ action:
 decision: include
 automatic_decision: include
 title: Production Administrator
+company: Adecco
+location: altrincham
+source: WhatJobs
+job_id: whatjobs-555618b9867e6fb72aed3c75a8cdb3d56828764b53d9f6aaf6227fe24386f099
+reason: Exact approved Altrincham workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Production Administrator
 company: Adecco - Agency - Temporary
 location: Altrincham
 source: JobG8
 job_id: jobg8-23643_225963007
+reason: Exact approved Altrincham workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Scheduling Coordinator
+company: Halecroft Recruitment
+location: altrincham
+source: WhatJobs
+job_id: whatjobs-7834fdced08a52332cad1c707f643930dd634055b6714d903e611ada5021640d
 reason: Exact approved Altrincham workplace.
 ---
 
@@ -144,7 +192,7 @@ job_id: jobg8-23643_225955997
 reason: Exact approved Altrincham workplace.
 ---
 
-## REVIEW (19)
+## REVIEW (23)
 
 ---
 action: 
@@ -187,6 +235,18 @@ action:
 decision: review
 automatic_decision: review
 title: Credit Controller
+company: Accountable Recruitment
+location: cheadle
+source: WhatJobs
+job_id: whatjobs-3e7f00b6e019c423ffda2d03fe3299ede493b2eb6ebec56d079c5e7d04dc991f
+reason: No exact Altrincham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Credit Controller
 company: Accountable Recruitment - Agency - Permanent
 location: Stockport
 source: JobG8
@@ -199,10 +259,34 @@ action:
 decision: review
 automatic_decision: review
 title: Data Entry/Admin
+company: Alliance Personnel
+location: stockport
+source: WhatJobs
+job_id: whatjobs-9955cf2afd3736aa8ff88b0be2c099b247d83b3fd8b9a4ca2db93d0f601fa081
+reason: No exact Altrincham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Data Entry/Admin
 company: Alliance Personnel - Agency - Temporary
 location: Stockport
 source: JobG8
 job_id: jobg8-23643_225944220
+reason: No exact Altrincham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Estate Agency Office Manager
+company: We Are PROPA Limited
+location: cheadle
+source: WhatJobs
+job_id: whatjobs-ecf753f0c5a1e7353d502143f02acd8f559c53786703e3969de8e22040238ea4
 reason: No exact Altrincham workplace matched; local geographic review is required.
 ---
 
@@ -347,6 +431,18 @@ company: Prospa
 location: trafford park
 source: WhatJobs
 job_id: whatjobs-f33e34d23990989a6e72b3caa132d880dbce1fb8bd30465f77cf281eda7b6780
+reason: No exact Altrincham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Senior Partnerships Executive (Marketing)
+company: BD Talent Limited
+location: stockport
+source: WhatJobs
+job_id: whatjobs-d42839e3be8fe3076550391820b6a55419e8a80904904685761c7cfce68474b9
 reason: No exact Altrincham workplace matched; local geographic review is required.
 ---
 

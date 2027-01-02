@@ -4,7 +4,7 @@
 - Live route: `/lincoln/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 31
+- Effective included jobs: 32
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 31
-- automatic review: 20
+- automatic include: 32
+- automatic review: 23
 - automatic exclude: 0
-- effective include: 31
-- effective review: 20
+- effective include: 32
+- effective review: 23
 - effective exclude: 0
 
-## INCLUDE (31)
+## INCLUDE (32)
 
 ---
 action: 
@@ -232,6 +232,18 @@ reason: The stated workplace matches the approved Lincoln employment-market patt
 action: 
 decision: include
 automatic_decision: include
+title: Payroll Administrator
+company: Blusource Professional Services Ltd
+location: lincoln
+source: WhatJobs
+job_id: whatjobs-4f493d3e50330253bcc32693f899615e8131e2005d3f6c132cd2949edd5b8660
+reason: Exact approved Lincoln workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Payroll Coordinator
 company: Reed - Agency - Permanent
 location: Lincolnshire
@@ -396,7 +408,7 @@ job_id: jobg8-23643_225935661
 reason: Exact approved Lincoln workplace.
 ---
 
-## REVIEW (20)
+## REVIEW (23)
 
 ---
 action: 
@@ -427,6 +439,18 @@ action:
 decision: review
 automatic_decision: review
 title: Administrator
+company: ARC Group
+location: grantham
+source: WhatJobs
+job_id: whatjobs-6335dc1b419b0d8027c7c1c8e94b186bc1ffc1000f0491b2e24c3ec0e86f7310
+reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrator
 company: ARC Group - Agency - Permanent
 location: Grantham
 source: JobG8
@@ -443,6 +467,18 @@ company: Navigo Health and Social Care CIC
 location: Grimsby, DN32 0QE
 source: NHS Jobs
 job_id: nhs-5810487
+reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrator
+company: Stafforce Ports
+location: immingham
+source: WhatJobs
+job_id: whatjobs-9961172d58f93ecbced0ab3f9244ade1aa4a1d9f49ba2c5a9c9af8684e470eee
 reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -546,11 +582,11 @@ reason: No approved Lincoln employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
-title: Product Development Coordinator
-company: Branston Potatoes
-location: grantham
-source: WhatJobs
-job_id: whatjobs-21cca65a66da6363674d2b34877dbbaea5949448410dfb5f4c7fa7f4bd0075d5
+title: Recruitment & HR Administrator
+company: St George's Academy
+location: Sleaford
+source: Teaching Vacancies
+job_id: teaching-vacancies-recruitment-hr-administrator
 reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -558,11 +594,11 @@ reason: No approved Lincoln employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
-title: Recruitment & HR Administrator
-company: St George's Academy
-location: Sleaford
-source: Teaching Vacancies
-job_id: teaching-vacancies-recruitment-hr-administrator
+title: Repairs Administrator
+company: Hamilton Woods
+location: gainsborough
+source: WhatJobs
+job_id: whatjobs-5404487d9860ab5571633827f915c7b0264f463c2ff9131642da4a069261fff5
 reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -623,6 +659,18 @@ company: Interaction - Northampton
 location: grantham
 source: WhatJobs
 job_id: whatjobs-70868b7f9e6ebf9c44118113a061b800f287b7a2c9ef3fbf3808bd0cee2da40d
+reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Service Scheduler / Service Planner / Service Coordinator
+company: MDE Consultants Ltd
+location: grantham
+source: WhatJobs
+job_id: whatjobs-27ec17dd85bfd2396e69259d20411a892ff6553d5735ebf87d6244ca08963710
 reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
 ---
 

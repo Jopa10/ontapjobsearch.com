@@ -4,7 +4,7 @@
 - Live route: `/exeter/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 20
+- Effective included jobs: 24
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,26 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 20
-- automatic review: 58
+- automatic include: 24
+- automatic review: 61
 - automatic exclude: 0
-- effective include: 20
-- effective review: 58
+- effective include: 24
+- effective review: 61
 - effective exclude: 0
 
-## INCLUDE (20)
+## INCLUDE (24)
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Accounts Assistant
+company: Ashley Rees Associates
+location: exeter
+source: WhatJobs
+job_id: whatjobs-b28f51720dc567fd963ae0c02f96f412086eaf161648c03dfd7e8e6e73b2e414
+reason: Exact approved Exeter workplace.
+---
 
 ---
 action: 
@@ -45,6 +57,18 @@ company: Devon Partnership NHS Trust
 location: Exeter, EX1 3PQ
 source: NHS Jobs
 job_id: nhs-5771975
+reason: Exact approved Exeter workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Care Home Administrator
+company: Nurse Seekers
+location: exeter
+source: WhatJobs
+job_id: whatjobs-f9fa3590c40c3018272cc070ef528b9a015c5a7ab19e93842be20fbed1cafe56
 reason: Exact approved Exeter workplace.
 ---
 
@@ -88,6 +112,30 @@ reason: Exact approved Exeter workplace.
 action: 
 decision: include
 automatic_decision: include
+title: EHS Support Administrator
+company: Acorn by Synergie
+location: exeter
+source: WhatJobs
+job_id: whatjobs-400341e486adf7c904107da6160f81217241d607739c60f276f26b567f50dd22
+reason: Exact approved Exeter workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Finance Assistant
+company: Adecco
+location: exeter
+source: WhatJobs
+job_id: whatjobs-ec0c054f6d8b88a1cc4ed06dc3253ae22aa9f9f17e63e1b54df824d0d864b00a
+reason: Exact approved Exeter workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Finance Assistant
 company: Adecco - Agency - Permanent
 location: Exeter
@@ -117,6 +165,18 @@ company: Office Angels - Agency - Temporary
 location: Exeter
 source: JobG8
 job_id: jobg8-23643_225893118
+reason: Exact approved Exeter workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: HR Operations Administrator
+company: Portfolio HR & Reward
+location: exeter
+source: WhatJobs
+job_id: whatjobs-2e0e51e50d611a840449effa3f8ec1181784ec16f4e6183a80194d391deb88fd
 reason: Exact approved Exeter workplace.
 ---
 
@@ -244,18 +304,6 @@ reason: Exact approved Exeter workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Temporary Works Coordinator
-company: Hays
-location: exeter
-source: WhatJobs
-job_id: whatjobs-5b091aae3deb8c0b77d49224997a2d62abc265d7efc8055a74a5e620851113f2
-reason: Exact approved Exeter workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Works Coordinator
 company: NORTH DEVON HOMES LTD
 location: exeter
@@ -264,7 +312,19 @@ job_id: whatjobs-09bdd0e3b512097af5f7279b64f551608136649ddb61a8e65ab94aecb808c64
 reason: Exact approved Exeter workplace.
 ---
 
-## REVIEW (58)
+## REVIEW (61)
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant
+company: ISCA Recruitment
+location: barnstaple
+source: WhatJobs
+job_id: whatjobs-dd47559d13bc45a868f2d5ac6019df94922c3f2c90f0a07428f986d7cd6c408d
+reason: No exact Exeter workplace matched; local geographic review is required.
+---
 
 ---
 action: 
@@ -467,6 +527,18 @@ company: Devon Partnership NHS Trust
 location: Torquay, TQ2 7AA
 source: NHS Jobs
 job_id: nhs-5811601
+reason: No exact Exeter workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Buying Admin Assistant
+company: Zachary Daniels Ltd
+location: devonport
+source: WhatJobs
+job_id: whatjobs-f96204b932b60f74aa80ac899dc1397c0297e44ddc2dfae3543d90d1cf5ccf61
 reason: No exact Exeter workplace matched; local geographic review is required.
 ---
 
@@ -683,6 +755,18 @@ company: Ivy Education Trust
 location: Teignmouth
 source: Teaching Vacancies
 job_id: teaching-vacancies-finance-officer-ivy-education-trust-teignmouth-not-recorded
+reason: No exact Exeter workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Graduate Buying Admin Assistant
+company: Zachary Daniels Ltd
+location: devonport
+source: WhatJobs
+job_id: whatjobs-cea4c88eaabd2147e7ba367258e5bee93e42ceca534a9e070f0121b3b88af3cc
 reason: No exact Exeter workplace matched; local geographic review is required.
 ---
 
