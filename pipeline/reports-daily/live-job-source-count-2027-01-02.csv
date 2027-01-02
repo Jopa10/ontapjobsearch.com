@@ -1,11 +1,11 @@
 report_date,level,source,region,category,count
-2027-01-02,total,All,,,5247
-2027-01-02,source_summary,JobG8,,,4241
-2027-01-02,source_summary,External,,,1006
-2027-01-02,provider,JobG8,,,4241
+2027-01-02,total,All,,,5682
+2027-01-02,source_summary,JobG8,,,4208
+2027-01-02,source_summary,External,,,1474
+2027-01-02,provider,JobG8,,,4208
 2027-01-02,provider,NHS Jobs,,,243
 2027-01-02,provider,Teaching Vacancies,,,263
-2027-01-02,provider,WhatJobs,,,500
+2027-01-02,provider,WhatJobs,,,968
 2027-01-02,region_category,JobG8,Bedfordshire,Admin/Service – Office Support,21
 2027-01-02,region_category,JobG8,Bedfordshire,Customer Sales / Sales Advisor,5
 2027-01-02,region_category,JobG8,Bedfordshire,Finance / Accounts,4
@@ -17,7 +17,7 @@ report_date,level,source,region,category,count
 2027-01-02,region_category,JobG8,Berkshire,Legal Assistant / Paralegal,4
 2027-01-02,region_category,JobG8,Berkshire,Marketing,7
 2027-01-02,region_category,JobG8,Berkshire,Support Worker – Wide,28
-2027-01-02,region_category,JobG8,Bristol & Bath,Admin/Service – Office Support,57
+2027-01-02,region_category,JobG8,Bristol & Bath,Admin/Service – Office Support,55
 2027-01-02,region_category,JobG8,Bristol & Bath,Customer Sales / Sales Advisor,13
 2027-01-02,region_category,JobG8,Bristol & Bath,Finance / Accounts,15
 2027-01-02,region_category,JobG8,Bristol & Bath,Legal Assistant / Paralegal,5
@@ -31,7 +31,7 @@ report_date,level,source,region,category,count
 2027-01-02,region_category,JobG8,Cambridgeshire,Finance / Accounts,6
 2027-01-02,region_category,JobG8,Cambridgeshire,Legal Assistant / Paralegal,4
 2027-01-02,region_category,JobG8,Cambridgeshire,Marketing,6
-2027-01-02,region_category,JobG8,Cheshire - East,Admin/Service – Office Support,13
+2027-01-02,region_category,JobG8,Cheshire - East,Admin/Service – Office Support,14
 2027-01-02,region_category,JobG8,Cheshire - East,Customer Sales / Sales Advisor,3
 2027-01-02,region_category,JobG8,Cheshire - East,Finance / Accounts,6
 2027-01-02,region_category,JobG8,Cheshire - Warrington & Halton,Admin/Service – Office Support,41
@@ -49,7 +49,7 @@ report_date,level,source,region,category,count
 2027-01-02,region_category,JobG8,Devon,Admin/Service – Office Support,41
 2027-01-02,region_category,JobG8,Devon,Customer Sales / Sales Advisor,5
 2027-01-02,region_category,JobG8,Devon,Finance / Accounts,5
-2027-01-02,region_category,JobG8,Dorset,Admin/Service – Office Support,40
+2027-01-02,region_category,JobG8,Dorset,Admin/Service – Office Support,39
 2027-01-02,region_category,JobG8,Dorset,Customer Sales / Sales Advisor,5
 2027-01-02,region_category,JobG8,Dorset,Customer Service / Contact Centre,1
 2027-01-02,region_category,JobG8,Dorset,Finance / Accounts,6
@@ -68,31 +68,31 @@ report_date,level,source,region,category,count
 2027-01-02,region_category,JobG8,Greater Manchester - Manchester & Salford,Admin/Service – Office Support,74
 2027-01-02,region_category,JobG8,Greater Manchester - Manchester & Salford,Customer Sales / Sales Advisor,7
 2027-01-02,region_category,JobG8,Greater Manchester - Manchester & Salford,Finance / Accounts,16
-2027-01-02,region_category,JobG8,Greater Manchester - Manchester & Salford,HR / Recruitment,5
+2027-01-02,region_category,JobG8,Greater Manchester - Manchester & Salford,HR / Recruitment,3
 2027-01-02,region_category,JobG8,Greater Manchester - Manchester & Salford,Legal Assistant / Paralegal,13
-2027-01-02,region_category,JobG8,Greater Manchester - Manchester & Salford,Marketing,19
+2027-01-02,region_category,JobG8,Greater Manchester - Manchester & Salford,Marketing,18
 2027-01-02,region_category,JobG8,Greater Manchester - Manchester & Salford,Support Worker – Wide,12
-2027-01-02,region_category,JobG8,Greater Manchester - North,Admin/Service – Office Support,12
+2027-01-02,region_category,JobG8,Greater Manchester - North,Admin/Service – Office Support,13
 2027-01-02,region_category,JobG8,Greater Manchester - North,Finance / Accounts,6
 2027-01-02,region_category,JobG8,Greater Manchester - South,Admin/Service – Office Support,21
 2027-01-02,region_category,JobG8,Greater Manchester - South,Finance / Accounts,1
 2027-01-02,region_category,JobG8,Greater Manchester - Wigan & Bolton,Admin/Service – Office Support,24
 2027-01-02,region_category,JobG8,Greater Manchester - Wigan & Bolton,Finance / Accounts,3
-2027-01-02,region_category,JobG8,Hampshire,Admin/Service – Office Support,107
+2027-01-02,region_category,JobG8,Hampshire,Admin/Service – Office Support,108
 2027-01-02,region_category,JobG8,Hampshire,Customer Sales / Sales Advisor,22
 2027-01-02,region_category,JobG8,Hampshire,Customer Service / Contact Centre,2
 2027-01-02,region_category,JobG8,Hampshire,Finance / Accounts,13
 2027-01-02,region_category,JobG8,Hampshire,HR / Recruitment,1
 2027-01-02,region_category,JobG8,Hampshire,Legal Assistant / Paralegal,3
-2027-01-02,region_category,JobG8,Hampshire,Marketing,11
+2027-01-02,region_category,JobG8,Hampshire,Marketing,8
 2027-01-02,region_category,JobG8,Hampshire,Support Worker – Wide,33
 2027-01-02,region_category,JobG8,Herefordshire,Admin/Service – Office Support,5
 2027-01-02,region_category,JobG8,Hertfordshire,Admin/Service – Office Support,57
 2027-01-02,region_category,JobG8,Hertfordshire,Customer Sales / Sales Advisor,9
-2027-01-02,region_category,JobG8,Hertfordshire,Finance / Accounts,10
+2027-01-02,region_category,JobG8,Hertfordshire,Finance / Accounts,9
 2027-01-02,region_category,JobG8,Hertfordshire,Legal Assistant / Paralegal,10
 2027-01-02,region_category,JobG8,Hertfordshire,Marketing,2
-2027-01-02,region_category,JobG8,Kent,Admin/Service – Office Support,87
+2027-01-02,region_category,JobG8,Kent,Admin/Service – Office Support,89
 2027-01-02,region_category,JobG8,Kent,Customer Sales / Sales Advisor,10
 2027-01-02,region_category,JobG8,Kent,Customer Service / Contact Centre,1
 2027-01-02,region_category,JobG8,Kent,Finance / Accounts,10
@@ -102,29 +102,29 @@ report_date,level,source,region,category,count
 2027-01-02,region_category,JobG8,Lancashire - Blackpool & Fylde,Admin/Service – Office Support,8
 2027-01-02,region_category,JobG8,Lancashire - Central,Admin/Service – Office Support,12
 2027-01-02,region_category,JobG8,Lancashire - East,Admin/Service – Office Support,14
-2027-01-02,region_category,JobG8,Leicestershire,Admin/Service – Office Support,47
+2027-01-02,region_category,JobG8,Leicestershire,Admin/Service – Office Support,45
 2027-01-02,region_category,JobG8,Leicestershire,Customer Sales / Sales Advisor,9
 2027-01-02,region_category,JobG8,Leicestershire,Finance / Accounts,22
 2027-01-02,region_category,JobG8,Leicestershire,HR / Recruitment,3
-2027-01-02,region_category,JobG8,Leicestershire,Marketing,3
+2027-01-02,region_category,JobG8,Leicestershire,Marketing,2
 2027-01-02,region_category,JobG8,Lincolnshire,Admin/Service – Office Support,27
 2027-01-02,region_category,JobG8,Lincolnshire,Customer Sales / Sales Advisor,9
 2027-01-02,region_category,JobG8,Lincolnshire,Finance / Accounts,2
 2027-01-02,region_category,JobG8,London,Admin/Service – Office Support,348
-2027-01-02,region_category,JobG8,London,Customer Sales / Sales Advisor,93
+2027-01-02,region_category,JobG8,London,Customer Sales / Sales Advisor,94
 2027-01-02,region_category,JobG8,London,Customer Service / Contact Centre,3
-2027-01-02,region_category,JobG8,London,Finance / Accounts,55
+2027-01-02,region_category,JobG8,London,Finance / Accounts,54
 2027-01-02,region_category,JobG8,London,HR / Recruitment,16
-2027-01-02,region_category,JobG8,London,Legal Assistant / Paralegal,43
-2027-01-02,region_category,JobG8,London,Marketing,57
+2027-01-02,region_category,JobG8,London,Legal Assistant / Paralegal,42
+2027-01-02,region_category,JobG8,London,Marketing,56
 2027-01-02,region_category,JobG8,London,Support Worker – Wide,100
 2027-01-02,region_category,JobG8,Merseyside - Liverpool,Admin/Service – Office Support,17
 2027-01-02,region_category,JobG8,Merseyside - Liverpool,Finance / Accounts,5
 2027-01-02,region_category,JobG8,Merseyside - Liverpool,Legal Assistant / Paralegal,5
-2027-01-02,region_category,JobG8,Merseyside - Liverpool,Marketing,4
+2027-01-02,region_category,JobG8,Merseyside - Liverpool,Marketing,3
 2027-01-02,region_category,JobG8,Merseyside - St Helens & Knowsley,Admin/Service – Office Support,8
 2027-01-02,region_category,JobG8,Merseyside - Wirral,Admin/Service – Office Support,4
-2027-01-02,region_category,JobG8,Norfolk,Admin/Service – Office Support,30
+2027-01-02,region_category,JobG8,Norfolk,Admin/Service – Office Support,28
 2027-01-02,region_category,JobG8,Norfolk,Customer Sales / Sales Advisor,8
 2027-01-02,region_category,JobG8,Norfolk,Finance / Accounts,4
 2027-01-02,region_category,JobG8,Norfolk,Legal Assistant / Paralegal,13
@@ -134,10 +134,10 @@ report_date,level,source,region,category,count
 2027-01-02,region_category,JobG8,North East,Finance / Accounts,15
 2027-01-02,region_category,JobG8,North East,HR / Recruitment,2
 2027-01-02,region_category,JobG8,North East,Legal Assistant / Paralegal,4
-2027-01-02,region_category,JobG8,North East,Marketing,9
+2027-01-02,region_category,JobG8,North East,Marketing,8
 2027-01-02,region_category,JobG8,North East,Support Worker – Wide,15
 2027-01-02,region_category,JobG8,North East - County Durham & Darlington/Hartlepool,Admin/Service – Office Support,16
-2027-01-02,region_category,JobG8,"North East - Tyneside, Wearside & Northumberland",Admin/Service – Office Support,43
+2027-01-02,region_category,JobG8,"North East - Tyneside, Wearside & Northumberland",Admin/Service – Office Support,42
 2027-01-02,region_category,JobG8,North Scotland,Admin/Service – Office Support,15
 2027-01-02,region_category,JobG8,North Scotland,Legal Assistant / Paralegal,1
 2027-01-02,region_category,JobG8,North Wales - East,Admin/Service – Office Support,10
@@ -145,20 +145,20 @@ report_date,level,source,region,category,count
 2027-01-02,region_category,JobG8,Northamptonshire,Customer Sales / Sales Advisor,8
 2027-01-02,region_category,JobG8,Northamptonshire,Finance / Accounts,4
 2027-01-02,region_category,JobG8,Northamptonshire,HR / Recruitment,1
-2027-01-02,region_category,JobG8,Northamptonshire,Marketing,6
+2027-01-02,region_category,JobG8,Northamptonshire,Marketing,4
 2027-01-02,region_category,JobG8,Northern Ireland - East,Admin/Service – Office Support,12
 2027-01-02,region_category,JobG8,Northern Ireland - East,HR / Recruitment,2
-2027-01-02,region_category,JobG8,Northern Ireland - East,Marketing,2
+2027-01-02,region_category,JobG8,Northern Ireland - East,Marketing,1
 2027-01-02,region_category,JobG8,Northern Ireland - West,Admin/Service – Office Support,6
 2027-01-02,region_category,JobG8,Nottinghamshire,Admin/Service – Office Support,45
 2027-01-02,region_category,JobG8,Nottinghamshire,Customer Sales / Sales Advisor,4
-2027-01-02,region_category,JobG8,Nottinghamshire,Finance / Accounts,6
+2027-01-02,region_category,JobG8,Nottinghamshire,Finance / Accounts,5
 2027-01-02,region_category,JobG8,Nottinghamshire,Legal Assistant / Paralegal,9
-2027-01-02,region_category,JobG8,Nottinghamshire,Marketing,14
+2027-01-02,region_category,JobG8,Nottinghamshire,Marketing,13
 2027-01-02,region_category,JobG8,Nottinghamshire,Support Worker – Wide,12
 2027-01-02,region_category,JobG8,Oxfordshire,Admin/Service – Office Support,41
 2027-01-02,region_category,JobG8,Oxfordshire,Customer Sales / Sales Advisor,11
-2027-01-02,region_category,JobG8,Oxfordshire,Finance / Accounts,9
+2027-01-02,region_category,JobG8,Oxfordshire,Finance / Accounts,8
 2027-01-02,region_category,JobG8,Oxfordshire,HR / Recruitment,2
 2027-01-02,region_category,JobG8,Oxfordshire,Legal Assistant / Paralegal,2
 2027-01-02,region_category,JobG8,Oxfordshire,Marketing,7
@@ -169,15 +169,15 @@ report_date,level,source,region,category,count
 2027-01-02,region_category,JobG8,Scotland Central - Fife,Admin/Service – Office Support,6
 2027-01-02,region_category,JobG8,Scotland Central - Tayside,Admin/Service – Office Support,7
 2027-01-02,region_category,JobG8,Scotland West - Ayrshire,Admin/Service – Office Support,2
-2027-01-02,region_category,JobG8,Scotland West - Glasgow,Admin/Service – Office Support,37
+2027-01-02,region_category,JobG8,Scotland West - Glasgow,Admin/Service – Office Support,36
 2027-01-02,region_category,JobG8,Scotland West - Glasgow,Customer Sales / Sales Advisor,9
 2027-01-02,region_category,JobG8,Scotland West - Glasgow,Finance / Accounts,5
 2027-01-02,region_category,JobG8,Scotland West - Glasgow,HR / Recruitment,1
 2027-01-02,region_category,JobG8,Scotland West - Glasgow,Legal Assistant / Paralegal,5
-2027-01-02,region_category,JobG8,Scotland West - Glasgow,Marketing,3
+2027-01-02,region_category,JobG8,Scotland West - Glasgow,Marketing,2
 2027-01-02,region_category,JobG8,Scotland West - Lanarkshire,Admin/Service – Office Support,9
-2027-01-02,region_category,JobG8,Shropshire,Admin/Service – Office Support,28
-2027-01-02,region_category,JobG8,Shropshire,Customer Sales / Sales Advisor,2
+2027-01-02,region_category,JobG8,Shropshire,Admin/Service – Office Support,27
+2027-01-02,region_category,JobG8,Shropshire,Customer Sales / Sales Advisor,3
 2027-01-02,region_category,JobG8,Shropshire,Finance / Accounts,9
 2027-01-02,region_category,JobG8,Shropshire,Marketing,2
 2027-01-02,region_category,JobG8,Somerset,Admin/Service – Office Support,31
@@ -193,7 +193,7 @@ report_date,level,source,region,category,count
 2027-01-02,region_category,JobG8,Suffolk,Finance / Accounts,6
 2027-01-02,region_category,JobG8,Suffolk,Legal Assistant / Paralegal,19
 2027-01-02,region_category,JobG8,Suffolk,Marketing,3
-2027-01-02,region_category,JobG8,Surrey,Admin/Service – Office Support,107
+2027-01-02,region_category,JobG8,Surrey,Admin/Service – Office Support,108
 2027-01-02,region_category,JobG8,Surrey,Customer Sales / Sales Advisor,14
 2027-01-02,region_category,JobG8,Surrey,Finance / Accounts,18
 2027-01-02,region_category,JobG8,Surrey,HR / Recruitment,4
@@ -204,34 +204,34 @@ report_date,level,source,region,category,count
 2027-01-02,region_category,JobG8,Sussex,Customer Sales / Sales Advisor,14
 2027-01-02,region_category,JobG8,Sussex,Finance / Accounts,9
 2027-01-02,region_category,JobG8,Sussex,Legal Assistant / Paralegal,8
-2027-01-02,region_category,JobG8,Sussex,Marketing,6
+2027-01-02,region_category,JobG8,Sussex,Marketing,5
 2027-01-02,region_category,JobG8,Sussex,Support Worker – Wide,31
 2027-01-02,region_category,JobG8,Wales South - Cardiff & Vale,Admin/Service – Office Support,29
 2027-01-02,region_category,JobG8,Wales South - Gwent,Admin/Service – Office Support,9
 2027-01-02,region_category,JobG8,Wales South - Swansea Bay,Admin/Service – Office Support,20
 2027-01-02,region_category,JobG8,Wales South - Valleys,Admin/Service – Office Support,13
-2027-01-02,region_category,JobG8,West Midlands - Birmingham & Solihull,Admin/Service – Office Support,79
+2027-01-02,region_category,JobG8,West Midlands - Birmingham & Solihull,Admin/Service – Office Support,75
 2027-01-02,region_category,JobG8,West Midlands - Birmingham & Solihull,Finance / Accounts,20
 2027-01-02,region_category,JobG8,West Midlands - Birmingham & Solihull,HR / Recruitment,2
 2027-01-02,region_category,JobG8,West Midlands - Birmingham & Solihull,Legal Assistant / Paralegal,10
-2027-01-02,region_category,JobG8,West Midlands - Birmingham & Solihull,Marketing,12
+2027-01-02,region_category,JobG8,West Midlands - Birmingham & Solihull,Marketing,11
 2027-01-02,region_category,JobG8,West Midlands - Black Country,Admin/Service – Office Support,43
-2027-01-02,region_category,JobG8,West Midlands - Black Country,Finance / Accounts,11
+2027-01-02,region_category,JobG8,West Midlands - Black Country,Finance / Accounts,10
 2027-01-02,region_category,JobG8,West Midlands - Black Country,HR / Recruitment,1
 2027-01-02,region_category,JobG8,West Midlands - Coventry & Warwickshire,Admin/Service – Office Support,62
 2027-01-02,region_category,JobG8,West Midlands - Coventry & Warwickshire,Customer Sales / Sales Advisor,13
 2027-01-02,region_category,JobG8,West Midlands - Coventry & Warwickshire,Finance / Accounts,13
 2027-01-02,region_category,JobG8,West Midlands - Coventry & Warwickshire,HR / Recruitment,3
 2027-01-02,region_category,JobG8,West Midlands - Coventry & Warwickshire,Legal Assistant / Paralegal,2
-2027-01-02,region_category,JobG8,West Midlands - Coventry & Warwickshire,Marketing,2
-2027-01-02,region_category,JobG8,Wiltshire,Admin/Service – Office Support,33
+2027-01-02,region_category,JobG8,West Midlands - Coventry & Warwickshire,Marketing,1
+2027-01-02,region_category,JobG8,Wiltshire,Admin/Service – Office Support,32
 2027-01-02,region_category,JobG8,Wiltshire,Finance / Accounts,2
 2027-01-02,region_category,JobG8,Wiltshire,Legal Assistant / Paralegal,3
 2027-01-02,region_category,JobG8,Wiltshire,Support Worker – Wide,9
-2027-01-02,region_category,JobG8,Worcestershire,Admin/Service – Office Support,18
+2027-01-02,region_category,JobG8,Worcestershire,Admin/Service – Office Support,17
 2027-01-02,region_category,JobG8,Worcestershire,Customer Sales / Sales Advisor,6
-2027-01-02,region_category,JobG8,Worcestershire,Finance / Accounts,5
-2027-01-02,region_category,JobG8,Yorkshire - East,Admin/Service – Office Support,16
+2027-01-02,region_category,JobG8,Worcestershire,Finance / Accounts,4
+2027-01-02,region_category,JobG8,Yorkshire - East,Admin/Service – Office Support,17
 2027-01-02,region_category,JobG8,Yorkshire - East,Finance / Accounts,2
 2027-01-02,region_category,JobG8,Yorkshire - North,Admin/Service – Office Support,44
 2027-01-02,region_category,JobG8,Yorkshire - North,Finance / Accounts,4
@@ -241,10 +241,10 @@ report_date,level,source,region,category,count
 2027-01-02,region_category,JobG8,Yorkshire - South,Customer Sales / Sales Advisor,4
 2027-01-02,region_category,JobG8,Yorkshire - South,Finance / Accounts,5
 2027-01-02,region_category,JobG8,Yorkshire - South,Legal Assistant / Paralegal,5
-2027-01-02,region_category,JobG8,Yorkshire - South,Marketing,10
+2027-01-02,region_category,JobG8,Yorkshire - South,Marketing,9
 2027-01-02,region_category,JobG8,Yorkshire - South,Support Worker – Wide,4
-2027-01-02,region_category,JobG8,Yorkshire - West,Admin/Service – Office Support,104
-2027-01-02,region_category,JobG8,Yorkshire - West,Customer Sales / Sales Advisor,7
+2027-01-02,region_category,JobG8,Yorkshire - West,Admin/Service – Office Support,103
+2027-01-02,region_category,JobG8,Yorkshire - West,Customer Sales / Sales Advisor,8
 2027-01-02,region_category,JobG8,Yorkshire - West,Customer Service / Contact Centre,1
 2027-01-02,region_category,JobG8,Yorkshire - West,Finance / Accounts,14
 2027-01-02,region_category,JobG8,Yorkshire - West,HR / Recruitment,4
@@ -296,8 +296,8 @@ report_date,level,source,region,category,count
 2027-01-02,region_category,NHS Jobs,West Midlands - Black Country,,8
 2027-01-02,region_category,NHS Jobs,West Midlands - Coventry & Warwickshire,,3
 2027-01-02,region_category,NHS Jobs,Wiltshire,,2
-2027-01-02,region_category,NHS Jobs,Worcestershire,,5
-2027-01-02,region_category,NHS Jobs,Yorkshire - East,,4
+2027-01-02,region_category,NHS Jobs,Worcestershire,,4
+2027-01-02,region_category,NHS Jobs,Yorkshire - East,,5
 2027-01-02,region_category,NHS Jobs,Yorkshire - North,,5
 2027-01-02,region_category,NHS Jobs,Yorkshire - South,,6
 2027-01-02,region_category,NHS Jobs,Yorkshire - West,,13
@@ -350,123 +350,154 @@ report_date,level,source,region,category,count
 2027-01-02,region_category,Teaching Vacancies,Yorkshire - North,Admin/Service – Office Support,6
 2027-01-02,region_category,Teaching Vacancies,Yorkshire - South,Admin/Service – Office Support,10
 2027-01-02,region_category,Teaching Vacancies,Yorkshire - West,Admin/Service – Office Support,22
-2027-01-02,region_category,WhatJobs,Bedfordshire,Admin/Service – Office Support,1
-2027-01-02,region_category,WhatJobs,Berkshire,Admin/Service – Office Support,1
+2027-01-02,region_category,WhatJobs,Bedfordshire,Admin/Service – Office Support,6
+2027-01-02,region_category,WhatJobs,Berkshire,Admin/Service – Office Support,11
+2027-01-02,region_category,WhatJobs,Berkshire,Finance / Accounts,1
 2027-01-02,region_category,WhatJobs,Berkshire,Legal Assistant / Paralegal,3
-2027-01-02,region_category,WhatJobs,Berkshire,Marketing,8
-2027-01-02,region_category,WhatJobs,Bristol & Bath,Admin/Service – Office Support,11
-2027-01-02,region_category,WhatJobs,Bristol & Bath,Finance / Accounts,1
-2027-01-02,region_category,WhatJobs,Bristol & Bath,Legal Assistant / Paralegal,3
-2027-01-02,region_category,WhatJobs,Bristol & Bath,Marketing,2
-2027-01-02,region_category,WhatJobs,Buckinghamshire,Admin/Service – Office Support,4
+2027-01-02,region_category,WhatJobs,Berkshire,Marketing,9
+2027-01-02,region_category,WhatJobs,Bristol & Bath,Admin/Service – Office Support,26
+2027-01-02,region_category,WhatJobs,Bristol & Bath,Finance / Accounts,3
+2027-01-02,region_category,WhatJobs,Bristol & Bath,Legal Assistant / Paralegal,6
+2027-01-02,region_category,WhatJobs,Bristol & Bath,Marketing,3
+2027-01-02,region_category,WhatJobs,Buckinghamshire,Admin/Service – Office Support,16
 2027-01-02,region_category,WhatJobs,Buckinghamshire,Marketing,3
-2027-01-02,region_category,WhatJobs,Cambridgeshire,Admin/Service – Office Support,1
-2027-01-02,region_category,WhatJobs,Cambridgeshire,Legal Assistant / Paralegal,1
-2027-01-02,region_category,WhatJobs,Cambridgeshire,Marketing,4
-2027-01-02,region_category,WhatJobs,Cheshire - East,Admin/Service – Office Support,1
-2027-01-02,region_category,WhatJobs,Cheshire - Warrington & Halton,Admin/Service – Office Support,7
-2027-01-02,region_category,WhatJobs,Cheshire - Warrington & Halton,Marketing,1
+2027-01-02,region_category,WhatJobs,Cambridgeshire,Admin/Service – Office Support,5
+2027-01-02,region_category,WhatJobs,Cambridgeshire,Legal Assistant / Paralegal,2
+2027-01-02,region_category,WhatJobs,Cambridgeshire,Marketing,7
+2027-01-02,region_category,WhatJobs,Cheshire - East,Admin/Service – Office Support,5
+2027-01-02,region_category,WhatJobs,Cheshire - East,Finance / Accounts,1
+2027-01-02,region_category,WhatJobs,Cheshire - Warrington & Halton,Admin/Service – Office Support,9
 2027-01-02,region_category,WhatJobs,Cheshire - West,Admin/Service – Office Support,2
-2027-01-02,region_category,WhatJobs,Cornwall,Admin/Service – Office Support,3
-2027-01-02,region_category,WhatJobs,Cumbria - South,Admin/Service – Office Support,3
-2027-01-02,region_category,WhatJobs,Derbyshire,Admin/Service – Office Support,7
+2027-01-02,region_category,WhatJobs,Cheshire - West,Finance / Accounts,1
+2027-01-02,region_category,WhatJobs,Cornwall,Admin/Service – Office Support,4
+2027-01-02,region_category,WhatJobs,Cumbria - North,Admin/Service – Office Support,2
+2027-01-02,region_category,WhatJobs,Cumbria - South,Admin/Service – Office Support,5
+2027-01-02,region_category,WhatJobs,Derbyshire,Admin/Service – Office Support,4
+2027-01-02,region_category,WhatJobs,Derbyshire,Finance / Accounts,1
 2027-01-02,region_category,WhatJobs,Derbyshire,Marketing,5
-2027-01-02,region_category,WhatJobs,Devon,Admin/Service – Office Support,14
+2027-01-02,region_category,WhatJobs,Devon,Admin/Service – Office Support,21
 2027-01-02,region_category,WhatJobs,Devon,Legal Assistant / Paralegal,1
-2027-01-02,region_category,WhatJobs,Dorset,Admin/Service – Office Support,4
-2027-01-02,region_category,WhatJobs,Dorset,Finance / Accounts,1
+2027-01-02,region_category,WhatJobs,Dorset,Admin/Service – Office Support,10
+2027-01-02,region_category,WhatJobs,Dorset,Finance / Accounts,2
 2027-01-02,region_category,WhatJobs,Dorset,Marketing,4
-2027-01-02,region_category,WhatJobs,Essex,Admin/Service – Office Support,3
-2027-01-02,region_category,WhatJobs,Essex,Legal Assistant / Paralegal,1
-2027-01-02,region_category,WhatJobs,Essex,Marketing,3
-2027-01-02,region_category,WhatJobs,Gloucestershire,Admin/Service – Office Support,6
-2027-01-02,region_category,WhatJobs,Gloucestershire,Marketing,1
-2027-01-02,region_category,WhatJobs,Greater Manchester - Manchester & Salford,Admin/Service – Office Support,3
-2027-01-02,region_category,WhatJobs,Greater Manchester - Manchester & Salford,Finance / Accounts,2
-2027-01-02,region_category,WhatJobs,Greater Manchester - Manchester & Salford,Legal Assistant / Paralegal,3
-2027-01-02,region_category,WhatJobs,Greater Manchester - Manchester & Salford,Marketing,15
-2027-01-02,region_category,WhatJobs,Greater Manchester - North,Admin/Service – Office Support,1
-2027-01-02,region_category,WhatJobs,Greater Manchester - South,Admin/Service – Office Support,2
-2027-01-02,region_category,WhatJobs,Greater Manchester - South,Marketing,1
-2027-01-02,region_category,WhatJobs,Greater Manchester - Wigan & Bolton,Admin/Service – Office Support,3
-2027-01-02,region_category,WhatJobs,Greater Manchester - Wigan & Bolton,Finance / Accounts,2
-2027-01-02,region_category,WhatJobs,Hampshire,Admin/Service – Office Support,8
+2027-01-02,region_category,WhatJobs,Essex,Admin/Service – Office Support,17
+2027-01-02,region_category,WhatJobs,Essex,Finance / Accounts,1
+2027-01-02,region_category,WhatJobs,Essex,Legal Assistant / Paralegal,2
+2027-01-02,region_category,WhatJobs,Essex,Marketing,4
+2027-01-02,region_category,WhatJobs,Gloucestershire,Admin/Service – Office Support,15
+2027-01-02,region_category,WhatJobs,Gloucestershire,Finance / Accounts,2
+2027-01-02,region_category,WhatJobs,Gloucestershire,Marketing,2
+2027-01-02,region_category,WhatJobs,Greater Manchester - Manchester & Salford,Admin/Service – Office Support,6
+2027-01-02,region_category,WhatJobs,Greater Manchester - Manchester & Salford,Finance / Accounts,3
+2027-01-02,region_category,WhatJobs,Greater Manchester - Manchester & Salford,Legal Assistant / Paralegal,4
+2027-01-02,region_category,WhatJobs,Greater Manchester - Manchester & Salford,Marketing,19
+2027-01-02,region_category,WhatJobs,Greater Manchester - North,Admin/Service – Office Support,3
+2027-01-02,region_category,WhatJobs,Greater Manchester - North,Finance / Accounts,1
+2027-01-02,region_category,WhatJobs,Greater Manchester - South,Admin/Service – Office Support,8
+2027-01-02,region_category,WhatJobs,Greater Manchester - South,Finance / Accounts,1
+2027-01-02,region_category,WhatJobs,Greater Manchester - South,Marketing,2
+2027-01-02,region_category,WhatJobs,Greater Manchester - Wigan & Bolton,Admin/Service – Office Support,10
+2027-01-02,region_category,WhatJobs,Hampshire,Admin/Service – Office Support,24
+2027-01-02,region_category,WhatJobs,Hampshire,Finance / Accounts,1
 2027-01-02,region_category,WhatJobs,Hampshire,Legal Assistant / Paralegal,1
-2027-01-02,region_category,WhatJobs,Hampshire,Marketing,4
-2027-01-02,region_category,WhatJobs,Hertfordshire,Admin/Service – Office Support,7
+2027-01-02,region_category,WhatJobs,Hampshire,Marketing,8
+2027-01-02,region_category,WhatJobs,Hertfordshire,Admin/Service – Office Support,13
+2027-01-02,region_category,WhatJobs,Hertfordshire,Finance / Accounts,2
 2027-01-02,region_category,WhatJobs,Hertfordshire,Marketing,4
-2027-01-02,region_category,WhatJobs,Kent,Admin/Service – Office Support,5
-2027-01-02,region_category,WhatJobs,Kent,Legal Assistant / Paralegal,1
+2027-01-02,region_category,WhatJobs,Kent,Admin/Service – Office Support,13
+2027-01-02,region_category,WhatJobs,Kent,Finance / Accounts,2
+2027-01-02,region_category,WhatJobs,Kent,Legal Assistant / Paralegal,2
 2027-01-02,region_category,WhatJobs,Kent,Marketing,1
-2027-01-02,region_category,WhatJobs,Lancashire - Blackpool & Fylde,Admin/Service – Office Support,2
-2027-01-02,region_category,WhatJobs,Lancashire - East,Admin/Service – Office Support,3
-2027-01-02,region_category,WhatJobs,Leicestershire,Admin/Service – Office Support,5
-2027-01-02,region_category,WhatJobs,Leicestershire,Finance / Accounts,1
+2027-01-02,region_category,WhatJobs,Lancashire - Blackpool & Fylde,Admin/Service – Office Support,3
+2027-01-02,region_category,WhatJobs,Lancashire - Central,Admin/Service – Office Support,4
+2027-01-02,region_category,WhatJobs,Lancashire - East,Admin/Service – Office Support,6
+2027-01-02,region_category,WhatJobs,Leicestershire,Admin/Service – Office Support,13
+2027-01-02,region_category,WhatJobs,Leicestershire,Finance / Accounts,6
 2027-01-02,region_category,WhatJobs,Leicestershire,Marketing,6
-2027-01-02,region_category,WhatJobs,Lincolnshire,Admin/Service – Office Support,8
+2027-01-02,region_category,WhatJobs,Lincolnshire,Admin/Service – Office Support,12
 2027-01-02,region_category,WhatJobs,Lincolnshire,Finance / Accounts,2
-2027-01-02,region_category,WhatJobs,London,Admin/Service – Office Support,32
-2027-01-02,region_category,WhatJobs,London,Finance / Accounts,4
-2027-01-02,region_category,WhatJobs,London,Legal Assistant / Paralegal,12
-2027-01-02,region_category,WhatJobs,London,Marketing,53
+2027-01-02,region_category,WhatJobs,London,Admin/Service – Office Support,56
+2027-01-02,region_category,WhatJobs,London,Finance / Accounts,8
+2027-01-02,region_category,WhatJobs,London,Legal Assistant / Paralegal,13
+2027-01-02,region_category,WhatJobs,London,Marketing,65
 2027-01-02,region_category,WhatJobs,Merseyside - Liverpool,Admin/Service – Office Support,1
-2027-01-02,region_category,WhatJobs,Merseyside - Liverpool,Finance / Accounts,1
+2027-01-02,region_category,WhatJobs,Merseyside - Liverpool,Finance / Accounts,2
 2027-01-02,region_category,WhatJobs,Merseyside - Liverpool,Marketing,6
-2027-01-02,region_category,WhatJobs,Merseyside - St Helens & Knowsley,Admin/Service – Office Support,1
-2027-01-02,region_category,WhatJobs,Norfolk,Admin/Service – Office Support,8
+2027-01-02,region_category,WhatJobs,Merseyside - St Helens & Knowsley,Admin/Service – Office Support,2
+2027-01-02,region_category,WhatJobs,Norfolk,Admin/Service – Office Support,11
 2027-01-02,region_category,WhatJobs,Norfolk,Finance / Accounts,1
 2027-01-02,region_category,WhatJobs,Norfolk,Legal Assistant / Paralegal,1
 2027-01-02,region_category,WhatJobs,Norfolk,Marketing,1
-2027-01-02,region_category,WhatJobs,North East,Admin/Service – Office Support,14
-2027-01-02,region_category,WhatJobs,North East,Legal Assistant / Paralegal,1
-2027-01-02,region_category,WhatJobs,North East,Marketing,4
-2027-01-02,region_category,WhatJobs,North Scotland,Admin/Service – Office Support,9
-2027-01-02,region_category,WhatJobs,North Scotland,Legal Assistant / Paralegal,1
-2027-01-02,region_category,WhatJobs,North Wales - East,Admin/Service – Office Support,2
-2027-01-02,region_category,WhatJobs,Northamptonshire,Admin/Service – Office Support,1
-2027-01-02,region_category,WhatJobs,Northamptonshire,Marketing,3
-2027-01-02,region_category,WhatJobs,Northern Ireland - East,Admin/Service – Office Support,6
+2027-01-02,region_category,WhatJobs,North East,Admin/Service – Office Support,26
+2027-01-02,region_category,WhatJobs,North East,Finance / Accounts,3
+2027-01-02,region_category,WhatJobs,North East,Legal Assistant / Paralegal,2
+2027-01-02,region_category,WhatJobs,North East,Marketing,6
+2027-01-02,region_category,WhatJobs,North Scotland,Admin/Service – Office Support,13
+2027-01-02,region_category,WhatJobs,North Scotland,Legal Assistant / Paralegal,3
+2027-01-02,region_category,WhatJobs,North Wales - East,Admin/Service – Office Support,3
+2027-01-02,region_category,WhatJobs,Northamptonshire,Admin/Service – Office Support,13
+2027-01-02,region_category,WhatJobs,Northamptonshire,Finance / Accounts,1
+2027-01-02,region_category,WhatJobs,Northamptonshire,Marketing,2
+2027-01-02,region_category,WhatJobs,Northern Ireland - East,Admin/Service – Office Support,12
 2027-01-02,region_category,WhatJobs,Northern Ireland - East,Finance / Accounts,3
 2027-01-02,region_category,WhatJobs,Northern Ireland - East,Marketing,2
 2027-01-02,region_category,WhatJobs,Northern Ireland - West,Admin/Service – Office Support,3
-2027-01-02,region_category,WhatJobs,Nottinghamshire,Admin/Service – Office Support,2
+2027-01-02,region_category,WhatJobs,Nottinghamshire,Admin/Service – Office Support,3
 2027-01-02,region_category,WhatJobs,Nottinghamshire,Legal Assistant / Paralegal,3
-2027-01-02,region_category,WhatJobs,Nottinghamshire,Marketing,7
-2027-01-02,region_category,WhatJobs,Oxfordshire,Admin/Service – Office Support,8
+2027-01-02,region_category,WhatJobs,Nottinghamshire,Marketing,9
+2027-01-02,region_category,WhatJobs,Oxfordshire,Admin/Service – Office Support,23
+2027-01-02,region_category,WhatJobs,Oxfordshire,Finance / Accounts,1
+2027-01-02,region_category,WhatJobs,Oxfordshire,Legal Assistant / Paralegal,1
 2027-01-02,region_category,WhatJobs,Oxfordshire,Marketing,1
-2027-01-02,region_category,WhatJobs,Scotland Central - Edinburgh & Lothians,Admin/Service – Office Support,1
+2027-01-02,region_category,WhatJobs,Scotland Central - Edinburgh & Lothians,Admin/Service – Office Support,4
 2027-01-02,region_category,WhatJobs,Scotland Central - Edinburgh & Lothians,Finance / Accounts,1
-2027-01-02,region_category,WhatJobs,Scotland Central - Edinburgh & Lothians,Legal Assistant / Paralegal,1
-2027-01-02,region_category,WhatJobs,Scotland Central - Falkirk & Stirling,Admin/Service – Office Support,1
-2027-01-02,region_category,WhatJobs,Scotland Central - Tayside,Admin/Service – Office Support,2
+2027-01-02,region_category,WhatJobs,Scotland Central - Edinburgh & Lothians,Legal Assistant / Paralegal,3
+2027-01-02,region_category,WhatJobs,Scotland Central - Falkirk & Stirling,Admin/Service – Office Support,3
+2027-01-02,region_category,WhatJobs,Scotland Central - Fife,Admin/Service – Office Support,2
+2027-01-02,region_category,WhatJobs,Scotland Central - Tayside,Admin/Service – Office Support,6
 2027-01-02,region_category,WhatJobs,Scotland West - Ayrshire,Admin/Service – Office Support,1
-2027-01-02,region_category,WhatJobs,Scotland West - Glasgow,Admin/Service – Office Support,2
+2027-01-02,region_category,WhatJobs,Scotland West - Glasgow,Admin/Service – Office Support,6
 2027-01-02,region_category,WhatJobs,Scotland West - Glasgow,Finance / Accounts,1
 2027-01-02,region_category,WhatJobs,Scotland West - Glasgow,Marketing,3
-2027-01-02,region_category,WhatJobs,Shropshire,Admin/Service – Office Support,5
-2027-01-02,region_category,WhatJobs,Shropshire,Finance / Accounts,1
+2027-01-02,region_category,WhatJobs,Scotland West - Lanarkshire,Admin/Service – Office Support,5
+2027-01-02,region_category,WhatJobs,Shropshire,Admin/Service – Office Support,7
+2027-01-02,region_category,WhatJobs,Shropshire,Finance / Accounts,3
 2027-01-02,region_category,WhatJobs,Shropshire,Marketing,2
-2027-01-02,region_category,WhatJobs,Somerset,Admin/Service – Office Support,10
-2027-01-02,region_category,WhatJobs,Staffordshire,Finance / Accounts,1
+2027-01-02,region_category,WhatJobs,Somerset,Admin/Service – Office Support,24
+2027-01-02,region_category,WhatJobs,Staffordshire,Admin/Service – Office Support,3
+2027-01-02,region_category,WhatJobs,Staffordshire,Finance / Accounts,3
 2027-01-02,region_category,WhatJobs,Staffordshire,Marketing,1
-2027-01-02,region_category,WhatJobs,Suffolk,Admin/Service – Office Support,2
-2027-01-02,region_category,WhatJobs,Surrey,Admin/Service – Office Support,3
-2027-01-02,region_category,WhatJobs,Surrey,Marketing,6
-2027-01-02,region_category,WhatJobs,Sussex,Admin/Service – Office Support,5
-2027-01-02,region_category,WhatJobs,Wales South - Gwent,Admin/Service – Office Support,3
+2027-01-02,region_category,WhatJobs,Suffolk,Admin/Service – Office Support,10
+2027-01-02,region_category,WhatJobs,Suffolk,Finance / Accounts,1
+2027-01-02,region_category,WhatJobs,Suffolk,Legal Assistant / Paralegal,1
+2027-01-02,region_category,WhatJobs,Suffolk,Marketing,1
+2027-01-02,region_category,WhatJobs,Surrey,Admin/Service – Office Support,12
+2027-01-02,region_category,WhatJobs,Surrey,Finance / Accounts,1
+2027-01-02,region_category,WhatJobs,Surrey,Legal Assistant / Paralegal,2
+2027-01-02,region_category,WhatJobs,Surrey,Marketing,5
+2027-01-02,region_category,WhatJobs,Sussex,Admin/Service – Office Support,12
+2027-01-02,region_category,WhatJobs,Wales South - Cardiff & Vale,Admin/Service – Office Support,2
+2027-01-02,region_category,WhatJobs,Wales South - Gwent,Admin/Service – Office Support,7
+2027-01-02,region_category,WhatJobs,Wales South - Swansea Bay,Admin/Service – Office Support,2
 2027-01-02,region_category,WhatJobs,Wales South - Valleys,Admin/Service – Office Support,2
-2027-01-02,region_category,WhatJobs,West Midlands - Birmingham & Solihull,Admin/Service – Office Support,1
-2027-01-02,region_category,WhatJobs,West Midlands - Birmingham & Solihull,Marketing,6
-2027-01-02,region_category,WhatJobs,West Midlands - Coventry & Warwickshire,Admin/Service – Office Support,2
-2027-01-02,region_category,WhatJobs,West Midlands - Coventry & Warwickshire,Finance / Accounts,1
-2027-01-02,region_category,WhatJobs,Wiltshire,Admin/Service – Office Support,3
-2027-01-02,region_category,WhatJobs,Yorkshire - East,Admin/Service – Office Support,1
-2027-01-02,region_category,WhatJobs,Yorkshire - North,Admin/Service – Office Support,9
-2027-01-02,region_category,WhatJobs,Yorkshire - North,Finance / Accounts,3
-2027-01-02,region_category,WhatJobs,Yorkshire - North,Legal Assistant / Paralegal,2
-2027-01-02,region_category,WhatJobs,Yorkshire - North,Marketing,4
-2027-01-02,region_category,WhatJobs,Yorkshire - South,Admin/Service – Office Support,4
-2027-01-02,region_category,WhatJobs,Yorkshire - South,Marketing,1
-2027-01-02,region_category,WhatJobs,Yorkshire - West,Admin/Service – Office Support,7
-2027-01-02,region_category,WhatJobs,Yorkshire - West,Finance / Accounts,3
-2027-01-02,region_category,WhatJobs,Yorkshire - West,Marketing,8
+2027-01-02,region_category,WhatJobs,West Midlands - Birmingham & Solihull,Admin/Service – Office Support,8
+2027-01-02,region_category,WhatJobs,West Midlands - Birmingham & Solihull,Marketing,8
+2027-01-02,region_category,WhatJobs,West Midlands - Black Country,Admin/Service – Office Support,7
+2027-01-02,region_category,WhatJobs,West Midlands - Black Country,Finance / Accounts,2
+2027-01-02,region_category,WhatJobs,West Midlands - Coventry & Warwickshire,Admin/Service – Office Support,10
+2027-01-02,region_category,WhatJobs,West Midlands - Coventry & Warwickshire,Finance / Accounts,2
+2027-01-02,region_category,WhatJobs,West Midlands - Coventry & Warwickshire,Marketing,1
+2027-01-02,region_category,WhatJobs,Wiltshire,Admin/Service – Office Support,5
+2027-01-02,region_category,WhatJobs,Wiltshire,Legal Assistant / Paralegal,2
+2027-01-02,region_category,WhatJobs,Worcestershire,Admin/Service – Office Support,1
+2027-01-02,region_category,WhatJobs,Yorkshire - East,Admin/Service – Office Support,5
+2027-01-02,region_category,WhatJobs,Yorkshire - North,Admin/Service – Office Support,15
+2027-01-02,region_category,WhatJobs,Yorkshire - North,Finance / Accounts,7
+2027-01-02,region_category,WhatJobs,Yorkshire - North,Legal Assistant / Paralegal,4
+2027-01-02,region_category,WhatJobs,Yorkshire - North,Marketing,5
+2027-01-02,region_category,WhatJobs,Yorkshire - South,Admin/Service – Office Support,11
+2027-01-02,region_category,WhatJobs,Yorkshire - South,Finance / Accounts,1
+2027-01-02,region_category,WhatJobs,Yorkshire - South,Marketing,5
+2027-01-02,region_category,WhatJobs,Yorkshire - West,Admin/Service – Office Support,16
+2027-01-02,region_category,WhatJobs,Yorkshire - West,Finance / Accounts,5
+2027-01-02,region_category,WhatJobs,Yorkshire - West,Marketing,11
