@@ -41,6 +41,13 @@
       "date": "2027-01-02",
       "reason": "Owner-authorised same-day refresh to apply merged WhatJobs salary parser correction PR #464. Retain all publication safeguards.",
       "run_id": "53283693639"
+    },
+    "53291062453": {
+      "actor": "Jopa10",
+      "completed_at": "2027-01-02T11:53:29.694616+00:00",
+      "date": "2027-01-02",
+      "reason": "Owner authorised full recovery after merged PR #465 (60-minute WhatJobs staging limit) and PR #464 salary correction; publish only after both verified receipts.",
+      "run_id": "53291062453"
     }
   },
   "schema_version": 1
