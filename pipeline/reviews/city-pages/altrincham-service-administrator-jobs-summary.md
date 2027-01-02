@@ -4,7 +4,7 @@
 - Live route: `/altrincham/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 11
+- Effective included jobs: 10
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 11
-- automatic review: 18
+- automatic include: 10
+- automatic review: 17
 - automatic exclude: 0
-- effective include: 11
-- effective review: 18
+- effective include: 10
+- effective review: 17
 - effective exclude: 0
 
-## INCLUDE (11)
+## INCLUDE (10)
 
 ---
 action: 
@@ -88,18 +88,6 @@ reason: Exact approved Altrincham workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Financial Services Administrator
-company: NJR Recruitment - Agency - Permanent
-location: Altrincham
-source: JobG8
-job_id: jobg8-2662537
-reason: Exact approved Altrincham workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Medical Receptionist
 company: Shay Lane Medical Centre
 location: Altrincham, WA15 8NZ
@@ -156,7 +144,7 @@ job_id: jobg8-23643_225955997
 reason: Exact approved Altrincham workplace.
 ---
 
-## REVIEW (18)
+## REVIEW (17)
 
 ---
 action: 
@@ -359,18 +347,6 @@ company: The Laurus Trust
 location: Cheadle
 source: Teaching Vacancies
 job_id: teaching-vacancies-trust-finance-administrator-the-laurus-trust
-reason: No exact Altrincham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Welding Coordinator
-company: Hyde Group Ltd
-location: dukinfield
-source: WhatJobs
-job_id: whatjobs-ab832743e1258f2dbb897e96da822e09eb64ca8e8e613aac33dace393cfd761a
 reason: No exact Altrincham workplace matched; local geographic review is required.
 ---
 

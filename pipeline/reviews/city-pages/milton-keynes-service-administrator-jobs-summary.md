@@ -4,7 +4,7 @@
 - Live route: `/milton-keynes/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 17
+- Effective included jobs: 16
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 17
-- automatic review: 60
+- automatic include: 16
+- automatic review: 61
 - automatic exclude: 0
-- effective include: 17
-- effective review: 60
+- effective include: 16
+- effective review: 61
 - effective exclude: 0
 
-## INCLUDE (17)
+## INCLUDE (16)
 
 ---
 action: 
@@ -89,18 +89,6 @@ action:
 decision: include
 automatic_decision: include
 title: Legal Assistant - Corporate Team
-company: ACS Staffing Solutions
-location: milton keynes
-source: WhatJobs
-job_id: whatjobs-3718cfb279b01b9dca6c4ac3c828a044feea92b628d297be2b18b3668ed97eb4
-reason: Exact approved Milton Keynes workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Legal Assistant - Corporate Team
 company: ACS Staffing Solutions - Agency - Permanent
 location: Milton Keynes
 source: JobG8
@@ -141,18 +129,6 @@ company: MFK Recruitment - Agency - Permanent
 location: Milton Keynes
 source: JobG8
 job_id: jobg8-23643_225776201
-reason: Exact approved Milton Keynes workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: People & Culture Coordinator
-company: Lifesearch
-location: milton keynes
-source: WhatJobs
-job_id: whatjobs-1d1325d5acb39f3a85c0f0caeb439bc223493c30c87f274d608fc540249ea12b
 reason: Exact approved Milton Keynes workplace.
 ---
 
@@ -208,6 +184,18 @@ reason: Exact approved Milton Keynes workplace.
 action: 
 decision: include
 automatic_decision: include
+title: Senior Credit Controller
+company: Robert Walters - Agency - Permanent
+location: Milton Keynes
+source: JobG8
+job_id: jobg8-2652334
+reason: Exact approved Milton Keynes workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Service Support Administrator
 company: Hays Business Support - Agency - Temporary
 location: Milton Keynes
@@ -228,7 +216,7 @@ job_id: jobg8-23643_225963137
 reason: Exact approved Milton Keynes workplace.
 ---
 
-## REVIEW (60)
+## REVIEW (61)
 
 ---
 action: 
@@ -275,6 +263,18 @@ company: Wade Macdonald - Agency - Permanent
 location: Buckinghamshire
 source: JobG8
 job_id: jobg8-2692244
+reason: No exact Milton Keynes workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Payable Clerk
+company: Reed - Agency - Permanent
+location: Buckinghamshire
+source: JobG8
+job_id: jobg8-2640604
 reason: No exact Milton Keynes workplace matched; local geographic review is required.
 ---
 
@@ -443,6 +443,18 @@ company: Marc Daniels - Agency - Permanent
 location: High Wycombe
 source: JobG8
 job_id: jobg8-23643_225914927
+reason: No exact Milton Keynes workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Credit Controller
+company: Marc Daniels - Agency - Permanent
+location: High Wycombe
+source: JobG8
+job_id: jobg8-2586914
 reason: No exact Milton Keynes workplace matched; local geographic review is required.
 ---
 
@@ -678,18 +690,6 @@ reason: No exact Milton Keynes workplace matched; local geographic review is req
 action: 
 decision: review
 automatic_decision: review
-title: Office Coordinator
-company: The King&;s Head - Agency - Permanent
-location: Aylesbury
-source: JobG8
-job_id: jobg8-2744285
-reason: No exact Milton Keynes workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Operations Administrator
 company: Complii - Agency - Permanent
 location: Buckinghamshire
@@ -719,18 +719,6 @@ company: Chiltern Recruitment - Agency - Permanent
 location: Aylesbury
 source: JobG8
 job_id: jobg8-23643_225963064
-reason: No exact Milton Keynes workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Part time Finance Assistant
-company: Chiltern Recruitment Ltd - Agency - Permanent
-location: Aylesbury
-source: JobG8
-job_id: jobg8-2745252
 reason: No exact Milton Keynes workplace matched; local geographic review is required.
 ---
 
@@ -911,6 +899,18 @@ company: Daniel Owen Ltd - Agency - Temporary
 location: Buckinghamshire
 source: JobG8
 job_id: jobg8-23643_225936484
+reason: No exact Milton Keynes workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Social Media Executive - Field Based, Various Locations
+company: Connells Group HQ - Agency - Permanent
+location: Buckinghamshire
+source: JobG8
+job_id: jobg8-2623760
 reason: No exact Milton Keynes workplace matched; local geographic review is required.
 ---
 

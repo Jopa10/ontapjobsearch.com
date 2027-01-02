@@ -4,7 +4,7 @@
 - Live route: `/birmingham/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 119
+- Effective included jobs: 115
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 119
+- automatic include: 115
 - automatic review: 18
-- automatic exclude: 17
-- effective include: 119
+- automatic exclude: 16
+- effective include: 115
 - effective review: 18
-- effective exclude: 17
+- effective exclude: 16
 
-## INCLUDE (119)
+## INCLUDE (115)
 
 ---
 action: 
@@ -141,18 +141,6 @@ company: Linear Recruitment Ltd - Agency - Permanent
 location: Birmingham
 source: JobG8
 job_id: jobg8-23643_225947517
-reason: Approved conservative Birmingham launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Accounts Receivable
-company: Mitchell Adam - Agency - Permanent
-location: Birmingham
-source: JobG8
-job_id: jobg8-2743853
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -429,18 +417,6 @@ company: Four Squared - Agency - Permanent
 location: Birmingham
 source: JobG8
 job_id: jobg8-2750342
-reason: Approved conservative Birmingham launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Credit Controller
-company: James Andrew Recruitment Solutions (JAR Solutions) - Agency - Permanent
-location: Birmingham
-source: JobG8
-job_id: jobg8-2745234
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -844,18 +820,6 @@ reason: Approved conservative Birmingham launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Office Manager & PA to Directors
-company: Four Squared Recruitment Ltd - Agency - Permanent
-location: Birmingham
-source: JobG8
-job_id: jobg8-23643_225908909
-reason: Approved conservative Birmingham launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Onsite Coordinator
 company: Proman - Agency - Permanent
 location: Birmingham
@@ -1017,18 +981,6 @@ company: Michael Page Finance - Agency - Permanent
 location: Birmingham
 source: JobG8
 job_id: jobg8-2721516
-reason: Approved conservative Birmingham launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Personal Assistant
-company: AWD online
-location: birmingham
-source: WhatJobs
-job_id: whatjobs-59caea5d82e8d0c7d31f2fbf9e0bb090eb9660358d83eb32e2eb700a0c124f73
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -1670,7 +1622,7 @@ job_id: jobg8-23643_225959426
 reason: No approved Birmingham catchment rule matched; local review required.
 ---
 
-## EXCLUDE (17)
+## EXCLUDE (16)
 
 ---
 action: 
@@ -1825,18 +1777,6 @@ company: SF Partners - Agency - Permanent
 location: Solihull
 source: JobG8
 job_id: jobg8-2749594
-reason: Separate exact-city market at launch.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Purchase Ledger
-company: Mitchell Adam - Agency - Permanent
-location: Solihull
-source: JobG8
-job_id: jobg8-2743868
 reason: Separate exact-city market at launch.
 ---
 

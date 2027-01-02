@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 8
-- automatic review: 64
+- automatic review: 63
 - automatic exclude: 0
 - effective include: 8
-- effective review: 64
+- effective review: 63
 - effective exclude: 0
 
 ## INCLUDE (8)
@@ -120,7 +120,7 @@ job_id: jobg8-23643_225919221
 reason: Exact approved Walsall workplace.
 ---
 
-## REVIEW (64)
+## REVIEW (63)
 
 ---
 action: 
@@ -179,6 +179,18 @@ company: Rekroot - Agency - Permanent
 location: Dudley
 source: JobG8
 job_id: jobg8-2741799
+reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Activities Coordinator - Care Home
+company: Barchester Healthcare - Company - Permanent
+location: Dudley
+source: JobG8
+job_id: jobg8-23643_225952789
 reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -467,18 +479,6 @@ company: Walker Workforce Solutions Ltd - Agency - Permanent
 location: Wolverhampton
 source: JobG8
 job_id: jobg8-23643_225680795
-reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: HR Administrator
-company: AWD online
-location: sandwell district
-source: WhatJobs
-job_id: whatjobs-5042f34d66cead1c3c771d4be287f657b4f2964e9dffc0338d99f865b928f2ff
 reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -839,18 +839,6 @@ company: Black Country Healthcare NHS Foundation Trust
 location: Dudley, DY1 1RN
 source: NHS Jobs
 job_id: nhs-5802645
-reason: The stated location is broader or less specific than the approved Walsall employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Team Administrator
-company: Black Country Healthcare NHS Foundation Trust
-location: Oldbury, B69 1EJ
-source: NHS Jobs
-job_id: nhs-5806172
 reason: The stated location is broader or less specific than the approved Walsall employment market and needs review.
 ---
 

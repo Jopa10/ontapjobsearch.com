@@ -378,18 +378,6 @@ reason: No exact Exeter workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Business Development Executive
-company: Cooper Golding - Agency - Permanent
-location: Barnstaple
-source: JobG8
-job_id: jobg8-23643_225905751
-reason: No exact Exeter workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Business Support Administrator
 company: Devon Partnership NHS Trust
 location: Newton Abbot, TQ12 4PH, PAIGNTON, TQ3 2DW
@@ -558,18 +546,6 @@ reason: No exact Exeter workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Dental Receptionist
-company: Livewell Southwest
-location: PLYMOUTH, PL4 8NF
-source: NHS Jobs
-job_id: nhs-5794985
-reason: No exact Exeter workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Estates Administrator
 company: Dartmoor Multi Academy Trust
 location: Okehampton
@@ -654,6 +630,18 @@ reason: No exact Exeter workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Mental Health Act Administrator and Medical Secretary
+company: Elysium Healthcare
+location: Cullompton, EX15 1EA
+source: NHS Jobs
+job_id: nhs-5818352
+reason: No exact Exeter workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Ocean Freight Coordinator
 company: Randstad Construction & Property - Agency - Permanent
 location: Devon
@@ -719,6 +707,18 @@ company: Litchdon Medical Centre
 location: Barnstaple, EX32 9LL
 source: NHS Jobs
 job_id: nhs-5803457
+reason: No exact Exeter workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Receptionist - Bank - Care Home
+company: Barchester Healthcare - Company - Permanent
+location: Devon
+source: JobG8
+job_id: jobg8-23643_225960726
 reason: No exact Exeter workplace matched; local geographic review is required.
 ---
 

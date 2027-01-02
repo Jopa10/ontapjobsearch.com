@@ -4,7 +4,7 @@
 - Live route: `/shrewsbury/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 9
+- Effective included jobs: 8
 - Threshold currently met: yes
 
 ## How to review
@@ -15,26 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 9
-- automatic review: 37
+- automatic include: 8
+- automatic review: 39
 - automatic exclude: 0
-- effective include: 9
-- effective review: 37
+- effective include: 8
+- effective review: 39
 - effective exclude: 0
 
-## INCLUDE (9)
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Accounts and Administration Manager
-company: Prince Personnel Limited
-location: shrewsbury
-source: WhatJobs
-job_id: whatjobs-16ba33b22198023aa9467c7d143a59b927d04cf64453957e8582ae73c571b242
-reason: Exact approved Shrewsbury workplace.
----
+## INCLUDE (8)
 
 ---
 action: 
@@ -132,7 +120,7 @@ job_id: jobg8-23643_225967402
 reason: Exact approved Shrewsbury workplace.
 ---
 
-## REVIEW (37)
+## REVIEW (39)
 
 ---
 action: 
@@ -214,7 +202,31 @@ title: Accounts Senior
 company: Addington Ball Recruitment Ltd - Agency - Permanent
 location: Shropshire
 source: JobG8
+job_id: jobg8-108372538
+reason: No exact Shrewsbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Senior
+company: Addington Ball Recruitment Ltd - Agency - Permanent
+location: Shropshire
+source: JobG8
 job_id: jobg8-2695248
+reason: No exact Shrewsbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Activities Coordinator - Care Home
+company: Barchester Healthcare - Company - Permanent
+location: Shropshire
+source: JobG8
+job_id: jobg8-23643_225968848
 reason: No exact Shrewsbury workplace matched; local geographic review is required.
 ---
 
@@ -346,7 +358,7 @@ title: Digital Marketing Specialist
 company: Kensa Creative - Agency - Permanent
 location: Telford
 source: JobG8
-job_id: jobg8-2744106
+job_id: jobg8-23643_225964928
 reason: No exact Shrewsbury workplace matched; local geographic review is required.
 ---
 
@@ -394,7 +406,7 @@ title: Marketing Project Manager
 company: Kensa Creative - Agency - Permanent
 location: Telford
 source: JobG8
-job_id: jobg8-2744101
+job_id: jobg8-23643_225964922
 reason: No exact Shrewsbury workplace matched; local geographic review is required.
 ---
 

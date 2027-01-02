@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 4
-- automatic review: 28
+- automatic review: 27
 - automatic exclude: 0
 - effective include: 4
-- effective review: 28
+- effective review: 27
 - effective exclude: 0
 
 ## INCLUDE (4)
@@ -72,7 +72,7 @@ job_id: jobg8-23643_225967651
 reason: Exact approved Worcester workplace.
 ---
 
-## REVIEW (28)
+## REVIEW (27)
 
 ---
 action: 
@@ -263,18 +263,6 @@ company: Mitchell Adam - Agency - Permanent
 location: Worcestershire
 source: JobG8
 job_id: jobg8-2747924
-reason: No exact Worcester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Installation Coordinator/Scheduler
-company: Complii
-location: bromsgrove
-source: WhatJobs
-job_id: whatjobs-9084c88e8a931ee476a0cf541f9f684b05afb818159c6503f98443c0c395da83
 reason: No exact Worcester workplace matched; local geographic review is required.
 ---
 

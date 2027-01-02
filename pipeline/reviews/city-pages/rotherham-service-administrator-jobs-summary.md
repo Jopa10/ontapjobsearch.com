@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 5
-- automatic review: 72
+- automatic review: 73
 - automatic exclude: 0
 - effective include: 5
-- effective review: 72
+- effective review: 73
 - effective exclude: 0
 
 ## INCLUDE (5)
@@ -84,7 +84,7 @@ job_id: teaching-vacancies-school-administrator-whiston-worrygoose-junior-and-in
 reason: Exact approved Rotherham workplace.
 ---
 
-## REVIEW (72)
+## REVIEW (73)
 
 ---
 action: 
@@ -270,6 +270,30 @@ reason: No exact Rotherham workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
+title: Call Centre Agent
+company: EE - Company - Permanent
+location: Doncaster
+source: JobG8
+job_id: jobg8-20279_63174-89740a075c6163b74ea2c52702062e5d
+reason: No exact Rotherham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Call Centre Operator
+company: EE - Company - Permanent
+location: Doncaster
+source: JobG8
+job_id: jobg8-20279_63174-73862c8b83139033e4e4a8b6efca9a33
+reason: No exact Rotherham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Care Navigator/Receptionist
 company: The Edlington Practice
 location: Doncaster, DN12 1BW
@@ -342,6 +366,18 @@ reason: No exact Rotherham workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
+title: Contact Centre Agent
+company: EE - Company - Permanent
+location: Doncaster
+source: JobG8
+job_id: jobg8-20279_63174-d24d3d6916a209e15b1680693740da2f
+reason: No exact Rotherham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Conveyancing Paralegal/ Legal Assistant
 company: Sue Ross Recruitment Ltd - Agency - Permanent
 location: Sheffield
@@ -383,6 +419,18 @@ company: Travail Employment Group - Agency - Permanent
 location: Doncaster
 source: JobG8
 job_id: jobg8-23643_225800042
+reason: No exact Rotherham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Customer Service Advisor
+company: EE - Company - Permanent
+location: Doncaster
+source: JobG8
+job_id: jobg8-20279_63174-153faf593eb64b88272f45adeaa28d87
 reason: No exact Rotherham workplace matched; local geographic review is required.
 ---
 
@@ -583,18 +631,6 @@ action:
 decision: review
 automatic_decision: review
 title: Marketing Executive
-company: PHS Group Limited - Company - Permanent
-location: Yorkshire
-source: JobG8
-job_id: jobg8-2746526
-reason: No exact Rotherham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Marketing Executive
 company: Sue Ross Recruitment Ltd - Agency - Permanent
 location: Sheffield
 source: JobG8
@@ -727,18 +763,6 @@ action:
 decision: review
 automatic_decision: review
 title: Payroll Administrator
-company: Elevation Recruitment Group - Agency - Permanent
-location: Doncaster
-source: JobG8
-job_id: jobg8-2660799
-reason: No exact Rotherham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Payroll Administrator
 company: Portfolio Payroll - Agency - Permanent
 location: Doncaster
 source: JobG8
@@ -779,18 +803,6 @@ company: CRA Consulting - Agency - Permanent
 location: Sheffield
 source: JobG8
 job_id: jobg8-2744627
-reason: No exact Rotherham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Planning Coordinator
-company: Staffline Divisions
-location: doncaster
-source: WhatJobs
-job_id: whatjobs-612fafa8d52da51a29b82b2ad6a5c5c6ff5f18cefc4da02d425e7c73d516606f
 reason: No exact Rotherham workplace matched; local geographic review is required.
 ---
 

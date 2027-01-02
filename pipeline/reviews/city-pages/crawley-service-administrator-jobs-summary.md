@@ -4,7 +4,7 @@
 - Live route: `/crawley/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 12
+- Effective included jobs: 10
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 12
-- automatic review: 71
-- automatic exclude: 34
-- effective include: 12
-- effective review: 71
-- effective exclude: 34
+- automatic include: 10
+- automatic review: 72
+- automatic exclude: 31
+- effective include: 10
+- effective review: 72
+- effective exclude: 31
 
-## INCLUDE (12)
+## INCLUDE (10)
 
 ---
 action: 
@@ -33,18 +33,6 @@ company: Alexander Lloyd - Agency - Permanent
 location: Crawley
 source: JobG8
 job_id: jobg8-23643_225962916
-reason: Exact approved Crawley workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Accounts Assistant
-company: Alexander Lloyd - Agency - Permanent
-location: Crawley
-source: JobG8
-job_id: jobg8-2745033
 reason: Exact approved Crawley workplace.
 ---
 
@@ -112,18 +100,6 @@ reason: Exact approved Crawley workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Credit Controller & Accounts Assistant
-company: Specialist Recruit - Agency - Permanent
-location: Crawley
-source: JobG8
-job_id: jobg8-2660798
-reason: Exact approved Crawley workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Customer Service Advisor - Immediate Start before Xmas
 company: Office Angels - Agency - Contract
 location: Crawley
@@ -168,7 +144,7 @@ job_id: teaching-vacancies-people-administrator-southgate-primary
 reason: Exact approved Crawley workplace.
 ---
 
-## REVIEW (71)
+## REVIEW (72)
 
 ---
 action: 
@@ -204,6 +180,18 @@ location: Lancing
 source: JobG8
 job_id: jobg8-2752630
 reason: No approved Crawley employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts and Payroll
+company: Tony Alan Recruitment - Agency - Permanent
+location: Sussex
+source: JobG8
+job_id: jobg8-2639916
+reason: The stated location is broader or less specific than the approved Crawley employment market and needs review.
 ---
 
 ---
@@ -300,18 +288,6 @@ location: Sussex
 source: JobG8
 job_id: jobg8-23643_225928970
 reason: The stated location is broader or less specific than the approved Crawley employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administrator
-company: Practice Plus Group - Health in Justice
-location: Lewes, BN7 1EA
-source: NHS Jobs
-job_id: nhs-5802589
-reason: No approved Crawley employment-market rule matched the stated location; local geographic review is required.
 ---
 
 ---
@@ -906,6 +882,18 @@ reason: The stated location is broader or less specific than the approved Crawle
 action: 
 decision: review
 automatic_decision: review
+title: Service Advisor
+company: Reed - Agency - Permanent
+location: Sussex
+source: JobG8
+job_id: jobg8-2698472
+reason: The stated location is broader or less specific than the approved Crawley employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Service Advisor - BMW Watford
 company: Group 1 Automotive - Company - Permanent
 location: Sussex
@@ -1022,7 +1010,7 @@ job_id: jobg8-2695444
 reason: The stated location is broader or less specific than the approved Crawley employment market and needs review.
 ---
 
-## EXCLUDE (34)
+## EXCLUDE (31)
 
 ---
 action: 
@@ -1208,18 +1196,6 @@ reason: The stated workplace belongs outside the approved Crawley employment mar
 action: 
 decision: exclude
 automatic_decision: exclude
-title: FieldView Administrator
-company: Carmichael UK
-location: brighton
-source: WhatJobs
-job_id: whatjobs-f0abef96d0078127316c6b05182674d625caacbe957ab9abad3d081af344d3cd
-reason: The stated workplace belongs outside the approved Crawley employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: HR Coordinator
 company: Liberty HR Recruitment - Agency - Permanent
 location: Chichester
@@ -1309,30 +1285,6 @@ company: Tony Alan Recruitment - Agency - Permanent
 location: Hove
 source: JobG8
 job_id: jobg8-2668430
-reason: The stated workplace belongs outside the approved Crawley employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: QMS Coordinator
-company: Redline Group Ltd
-location: eastbourne, east sussex
-source: WhatJobs
-job_id: whatjobs-0c93cd38c3294a1a657277ce1b910ca7d5a7a0369e24b209bcf490656c8a3996
-reason: The stated workplace belongs outside the approved Crawley employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Receptionist
-company: Hastings & Rother Healthcare
-location: St. Leonards-on-sea, TN37 6BG, Hastings, TN34 3DW, St. Leonards-on-sea, TN38 9PA
-source: NHS Jobs
-job_id: nhs-5796646
 reason: The stated workplace belongs outside the approved Crawley employment market.
 ---
 

@@ -4,7 +4,7 @@
 - Live route: `/manchester/finance-accounts-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 21
+- Effective included jobs: 20
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 21
+- automatic include: 20
 - automatic review: 0
-- automatic exclude: 20
-- effective include: 21
+- automatic exclude: 21
+- effective include: 20
 - effective review: 0
-- effective exclude: 20
+- effective exclude: 21
 
-## INCLUDE (21)
+## INCLUDE (20)
 
 ---
 action: 
@@ -129,18 +129,6 @@ company: Hays Accounts and Finance - Agency - Contract
 location: Manchester
 source: JobG8
 job_id: jobg8-23643_225935114
-reason: Exact approved Manchester workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Finance Administrator
-company: Cherry Professional - Relationship Led Recruitment - Agency - Permanent
-location: Manchester
-source: JobG8
-job_id: jobg8-2699784
 reason: Exact approved Manchester workplace.
 ---
 
@@ -278,7 +266,7 @@ reason: Exact approved Manchester workplace.
 
 ## REVIEW (0)
 
-## EXCLUDE (20)
+## EXCLUDE (21)
 
 ---
 action: 
@@ -493,6 +481,18 @@ company: Portfolio Payroll - Agency - Permanent
 location: Lancashire
 source: JobG8
 job_id: jobg8-2740289
+reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Payroll Administrator/Coordinator
+company: Reed - Agency - Permanent
+location: Lancashire
+source: JobG8
+job_id: jobg8-2643358
 reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
 ---
 

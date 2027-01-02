@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 3
-- automatic review: 91
+- automatic review: 90
 - automatic exclude: 0
 - effective include: 3
-- effective review: 91
+- effective review: 90
 - effective exclude: 0
 
 ## INCLUDE (3)
@@ -60,7 +60,7 @@ job_id: jobg8-2712528
 reason: Exact approved Watford workplace.
 ---
 
-## REVIEW (91)
+## REVIEW (90)
 
 ---
 action: 
@@ -138,11 +138,11 @@ reason: No approved Watford employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
-title: Accounts Receivable Specialist
+title: Accounts Payable Specialist
 company: Reed - Agency - Permanent
 location: Hemel Hempstead
 source: JobG8
-job_id: jobg8-2744575
+job_id: jobg8-2653082
 reason: No approved Watford employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -595,10 +595,10 @@ action:
 decision: review
 automatic_decision: review
 title: Family Legal Secretary
-company: qed legal - Agency - Permanent
+company: Reed - Agency - Permanent
 location: Hertfordshire
 source: JobG8
-job_id: jobg8-2659177
+job_id: jobg8-2751288
 reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
 ---
 
@@ -606,11 +606,11 @@ reason: The stated location is broader or less specific than the approved Watfor
 action: 
 decision: review
 automatic_decision: review
-title: Family Legal Secretary
+title: Family Paralegal
 company: Reed - Agency - Permanent
 location: Hertfordshire
 source: JobG8
-job_id: jobg8-2751288
+job_id: jobg8-2638022
 reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
 ---
 
@@ -786,18 +786,6 @@ reason: No approved Watford employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
-title: Legal Accounts Assistant
-company: Mission 4 Recruitment Ltd - Agency - Permanent
-location: Hertford
-source: JobG8
-job_id: jobg8-2664035
-reason: No approved Watford employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Legal Secretary
 company: Reed - Agency - Permanent
 location: Hertfordshire
@@ -827,18 +815,6 @@ company: Reed - Agency - Permanent
 location: Hertfordshire
 source: JobG8
 job_id: jobg8-2751628
-reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Marketing Executive
-company: Pure Resourcing Limited - Agency - Permanent
-location: Hertfordshire
-source: JobG8
-job_id: jobg8-2662723
 reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
 ---
 
@@ -960,6 +936,18 @@ location: Hertfordshire
 source: JobG8
 job_id: jobg8-2748860
 reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Purchase Ledger Clerk
+company: Sterling Recruitment Solutions Ltd - Agency - Permanent
+location: Bishop'S Stortford
+source: JobG8
+job_id: jobg8-2597395
+reason: No approved Watford employment-market rule matched the stated location; local geographic review is required.
 ---
 
 ---

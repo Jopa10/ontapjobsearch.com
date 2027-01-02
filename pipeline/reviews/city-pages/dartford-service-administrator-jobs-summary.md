@@ -16,11 +16,11 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 10
-- automatic review: 97
-- automatic exclude: 35
+- automatic review: 93
+- automatic exclude: 31
 - effective include: 10
-- effective review: 97
-- effective exclude: 35
+- effective review: 93
+- effective exclude: 31
 
 ## INCLUDE (10)
 
@@ -144,7 +144,7 @@ job_id: jobg8-23643_225950078
 reason: Exact approved Dartford workplace.
 ---
 
-## REVIEW (97)
+## REVIEW (93)
 
 ---
 action: 
@@ -227,18 +227,6 @@ company: TN Recruits - Agency - Permanent
 location: Kent
 source: JobG8
 job_id: jobg8-2749325
-reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Manager
-company: Farrer Barnes Limited - Agency - Permanent
-location: Kent
-source: JobG8
-job_id: jobg8-2743811
 reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
 ---
 
@@ -419,18 +407,6 @@ company: North Kent College - Agency - Permanent
 location: Kent
 source: JobG8
 job_id: jobg8-2744307
-reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Chartered Company Secretary
-company: Fresh People - Agency - Permanent
-location: Kent
-source: JobG8
-job_id: jobg8-2662138
 reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
 ---
 
@@ -786,18 +762,6 @@ reason: The stated location is broader or less specific than the approved Dartfo
 action: 
 decision: review
 automatic_decision: review
-title: Legal Secretary (Property)
-company: LR Legal Recruitment - Agency - Permanent
-location: Kent
-source: JobG8
-job_id: jobg8-2659190
-reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Logistics Administrator
 company: Pearson Whiffin Recruitment Ltd - Agency - Permanent
 location: Kent
@@ -954,18 +918,6 @@ reason: The stated location is broader or less specific than the approved Dartfo
 action: 
 decision: review
 automatic_decision: review
-title: Part-time Finance and Office Administrator
-company: Farrer Barnes Limited - Agency - Permanent
-location: Kent
-source: JobG8
-job_id: jobg8-2743810
-reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Part-time Practice Bookkeeper
 company: Farrer Barnes Limited - Agency - Permanent
 location: Kent
@@ -1080,18 +1032,6 @@ location: Sittingbourne
 source: JobG8
 job_id: jobg8-23643_225940498
 reason: No approved Dartford employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Sales and Marketing Executive
-company: Trapeze Recruitment Services Limited - Agency - Permanent
-location: Kent
-source: JobG8
-job_id: jobg8-2746335
-reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
 ---
 
 ---
@@ -1302,6 +1242,18 @@ reason: The stated location is broader or less specific than the approved Dartfo
 action: 
 decision: review
 automatic_decision: review
+title: Weekend Receptionist
+company: Barchester Healthcare - Company - Permanent
+location: Kent
+source: JobG8
+job_id: jobg8-23643_225968926
+reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Workflow Administrator
 company: Channel Health Alliance
 location: Dover, CT16 1RW
@@ -1310,7 +1262,7 @@ job_id: nhs-5799205
 reason: No approved Dartford employment-market rule matched the stated location; local geographic review is required.
 ---
 
-## EXCLUDE (35)
+## EXCLUDE (31)
 
 ---
 action: 
@@ -1460,47 +1412,11 @@ reason: The stated workplace belongs outside the approved Dartford employment ma
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Marketing & Campaigns Coordinator
-company: Fresh People - Agency - Permanent
-location: Canterbury
-source: JobG8
-job_id: jobg8-2661993
-reason: The stated workplace belongs outside the approved Dartford employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Marketing & Campaigns Coordinator
-company: Fresh People Ltd
-location: canterbury
-source: WhatJobs
-job_id: whatjobs-013aba9036d1b700cefd1eb1e0999198624099cf7365249bf069dbff71b9dd91
-reason: The stated workplace belongs outside the approved Dartford employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: New Business Development Executive
 company: Jump IT Recruitment - Agency - Permanent
 location: Tunbridge Wells
 source: JobG8
 job_id: jobg8-23643_225938826
-reason: The stated workplace belongs outside the approved Dartford employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Nursery Admissions & Admin Assistant
-company: Hilltop Primary School
-location: Rochester
-source: Teaching Vacancies
-job_id: teaching-vacancies-nursery-admissions-admin-assistant
 reason: The stated workplace belongs outside the approved Dartford employment market.
 ---
 
@@ -1645,18 +1561,6 @@ company: Netbox Recruitment - Agency - Permanent
 location: Ashford
 source: JobG8
 job_id: jobg8-23643_225961466
-reason: The stated workplace belongs outside the approved Dartford employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Sales Ledger Clerk
-company: Michael Page
-location: maidstone
-source: WhatJobs
-job_id: whatjobs-ed1f1bd9794a029f329523ec89f9db1beff6ffd7b2aec4741bafc042cfb2d7eb
 reason: The stated workplace belongs outside the approved Dartford employment market.
 ---
 

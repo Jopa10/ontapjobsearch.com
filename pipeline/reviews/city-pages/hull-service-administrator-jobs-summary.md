@@ -4,7 +4,7 @@
 - Live route: `/hull/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 18
+- Effective included jobs: 16
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 18
+- automatic include: 16
 - automatic review: 9
 - automatic exclude: 0
-- effective include: 18
+- effective include: 16
 - effective review: 9
 - effective exclude: 0
 
-## INCLUDE (18)
+## INCLUDE (16)
 
 ---
 action: 
@@ -33,18 +33,6 @@ company: Stafforce Recruitment - Agency - Permanent
 location: Hull
 source: JobG8
 job_id: jobg8-23643_225908344
-reason: Approved conservative Hull launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Administrator
-company: Hull University Teaching Hospitals NHS Trust
-location: Hull, HU3 2JZ
-source: NHS Jobs
-job_id: nhs-5797449
 reason: Approved conservative Hull launch catchment.
 ---
 
@@ -228,18 +216,6 @@ job_id: jobg8-23643_225918281
 reason: Approved conservative Hull launch catchment.
 ---
 
----
-action: 
-decision: include
-automatic_decision: include
-title: Trainee Graduate Finance Assistant
-company: Hays Specialist Recruitment Limited - Agency - Permanent
-location: Hull
-source: JobG8
-job_id: jobg8-2660395
-reason: Approved conservative Hull launch catchment.
----
-
 ## REVIEW (9)
 
 ---
@@ -331,10 +307,10 @@ action:
 decision: review
 automatic_decision: review
 title: Payroll Administrator
-company: Elevation Recruitment Group - Agency - Permanent
+company: Si Recruitment - Agency - Permanent
 location: Goole
 source: JobG8
-job_id: jobg8-2660800
+job_id: jobg8-2577229
 reason: No approved Hull catchment rule matched; local review required.
 ---
 

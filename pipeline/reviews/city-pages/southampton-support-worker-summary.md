@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 8
-- automatic review: 11
+- automatic review: 12
 - automatic exclude: 13
 - effective include: 8
-- effective review: 11
+- effective review: 12
 - effective exclude: 13
 
 ## INCLUDE (8)
@@ -120,17 +120,29 @@ job_id: jobg8-2750414
 reason: Approved Southampton catchment.
 ---
 
-## REVIEW (11)
+## REVIEW (12)
 
 ---
 action: 
 decision: review
 automatic_decision: review
-title: Care Assistant
-company: Caring Homes Group - Agency - Permanent
-location: Waterlooville
+title: Care Assistant - Care Home
+company: Barchester Healthcare - Company - Permanent
+location: Hampshire
 source: JobG8
-job_id: jobg8-2658228
+job_id: jobg8-23643_225953518
+reason: Broad location; review before city inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Care Assistant - Care Home
+company: Barchester Healthcare - Company - Permanent
+location: Hedge End
+source: JobG8
+job_id: jobg8-23643_225963221
 reason: No approved Southampton catchment rule matched; local review required.
 ---
 

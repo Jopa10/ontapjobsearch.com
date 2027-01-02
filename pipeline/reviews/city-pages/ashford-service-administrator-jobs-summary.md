@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 3
-- automatic review: 139
+- automatic review: 131
 - automatic exclude: 0
 - effective include: 3
-- effective review: 139
+- effective review: 131
 - effective exclude: 0
 
 ## INCLUDE (3)
@@ -60,7 +60,7 @@ job_id: jobg8-23643_225961466
 reason: Exact approved Ashford workplace.
 ---
 
-## REVIEW (139)
+## REVIEW (131)
 
 ---
 action: 
@@ -179,18 +179,6 @@ company: Attega Group Ltd - Agency - Permanent
 location: Dartford
 source: JobG8
 job_id: jobg8-23643_225914248
-reason: No exact Ashford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Manager
-company: Farrer Barnes Limited - Agency - Permanent
-location: Kent
-source: JobG8
-job_id: jobg8-2743811
 reason: No exact Ashford workplace matched; local geographic review is required.
 ---
 
@@ -431,18 +419,6 @@ company: North Kent College - Agency - Permanent
 location: Kent
 source: JobG8
 job_id: jobg8-2744307
-reason: No exact Ashford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Chartered Company Secretary
-company: Fresh People - Agency - Permanent
-location: Kent
-source: JobG8
-job_id: jobg8-2662138
 reason: No exact Ashford workplace matched; local geographic review is required.
 ---
 
@@ -894,18 +870,6 @@ reason: No exact Ashford workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Legal Secretary (Property)
-company: LR Legal Recruitment - Agency - Permanent
-location: Kent
-source: JobG8
-job_id: jobg8-2659190
-reason: No exact Ashford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Logistics Administrator
 company: Pearson Whiffin Recruitment Ltd - Agency - Permanent
 location: Kent
@@ -935,30 +899,6 @@ company: MidKent College - Agency - Permanent
 location: Kent
 source: JobG8
 job_id: jobg8-23643_225945349
-reason: No exact Ashford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Marketing & Campaigns Coordinator
-company: Fresh People - Agency - Permanent
-location: Canterbury
-source: JobG8
-job_id: jobg8-2661993
-reason: No exact Ashford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Marketing & Campaigns Coordinator
-company: Fresh People Ltd
-location: canterbury
-source: WhatJobs
-job_id: whatjobs-013aba9036d1b700cefd1eb1e0999198624099cf7365249bf069dbff71b9dd91
 reason: No exact Ashford workplace matched; local geographic review is required.
 ---
 
@@ -1019,18 +959,6 @@ company: Jump IT Recruitment - Agency - Permanent
 location: Tunbridge Wells
 source: JobG8
 job_id: jobg8-23643_225938826
-reason: No exact Ashford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Nursery Admissions & Admin Assistant
-company: Hilltop Primary School
-location: Rochester
-source: Teaching Vacancies
-job_id: teaching-vacancies-nursery-admissions-admin-assistant
 reason: No exact Ashford workplace matched; local geographic review is required.
 ---
 
@@ -1151,18 +1079,6 @@ company: Farrer Barnes Limited - Agency - Permanent
 location: Rochester
 source: JobG8
 job_id: jobg8-2737070
-reason: No exact Ashford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Part-time Finance and Office Administrator
-company: Farrer Barnes Limited - Agency - Permanent
-location: Kent
-source: JobG8
-job_id: jobg8-2743810
 reason: No exact Ashford workplace matched; local geographic review is required.
 ---
 
@@ -1423,18 +1339,6 @@ action:
 decision: review
 automatic_decision: review
 title: Sales and Marketing Executive
-company: Trapeze Recruitment Services Limited - Agency - Permanent
-location: Kent
-source: JobG8
-job_id: jobg8-2746335
-reason: No exact Ashford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Sales and Marketing Executive
 company: Trapeze Recruitment Services Ltd - Agency - Permanent
 location: Kent
 source: JobG8
@@ -1475,18 +1379,6 @@ company: DivalentineCalver Recruitment - Agency - Permanent
 location: Tonbridge
 source: JobG8
 job_id: jobg8-23643_225941982
-reason: No exact Ashford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Sales Ledger Clerk
-company: Michael Page
-location: maidstone
-source: WhatJobs
-job_id: whatjobs-ed1f1bd9794a029f329523ec89f9db1beff6ffd7b2aec4741bafc042cfb2d7eb
 reason: No exact Ashford workplace matched; local geographic review is required.
 ---
 
@@ -1715,6 +1607,18 @@ company: The Big Cat Sanctuary - Agency - Permanent
 location: Kent
 source: JobG8
 job_id: jobg8-23643_225934942
+reason: No exact Ashford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Weekend Receptionist
+company: Barchester Healthcare - Company - Permanent
+location: Kent
+source: JobG8
+job_id: jobg8-23643_225968926
 reason: No exact Ashford workplace matched; local geographic review is required.
 ---
 

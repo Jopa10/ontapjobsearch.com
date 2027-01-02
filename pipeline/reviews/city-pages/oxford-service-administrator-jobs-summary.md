@@ -4,7 +4,7 @@
 - Live route: `/oxford/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 10
+- Effective included jobs: 9
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 10
-- automatic review: 30
-- automatic exclude: 36
-- effective include: 10
-- effective review: 30
-- effective exclude: 36
+- automatic include: 9
+- automatic review: 27
+- automatic exclude: 38
+- effective include: 9
+- effective review: 27
+- effective exclude: 38
 
-## INCLUDE (10)
+## INCLUDE (9)
 
 ---
 action: 
@@ -69,18 +69,6 @@ company: Ritz Recruitment - Agency - Temporary
 location: Oxford
 source: JobG8
 job_id: jobg8-23643_225941007
-reason: Approved conservative Oxford launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Digital Construction Coordinator
-company: Sir Robert McAlpine
-location: oxford
-source: WhatJobs
-job_id: whatjobs-c958d526bdd280cfef4c22bc53378cc028ac4da036843a48bb604dd93ebe8b16
 reason: Approved conservative Oxford launch catchment.
 ---
 
@@ -144,7 +132,7 @@ job_id: nhs-5796563
 reason: Approved conservative Oxford launch catchment.
 ---
 
-## REVIEW (30)
+## REVIEW (27)
 
 ---
 action: 
@@ -306,18 +294,6 @@ reason: No approved Oxford catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: HR Administrator
-company: Sagoss Group
-location: henley on thames
-source: WhatJobs
-job_id: whatjobs-3ae54b9009bba3b992873a0b36190c32e11b971800771d3b1109e8b86ae5a9d4
-reason: No approved Oxford catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Inclusion Administrator
 company: Faringdon Community College
 location: Faringdon
@@ -335,18 +311,6 @@ company: Reed Specialist Recruitment - Agency - Permanent
 location: Kidlington
 source: JobG8
 job_id: jobg8-23643_225915717
-reason: No approved Oxford catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Motorsport Planning Coordinator
-company: Pirelli Motorsport
-location: didcot
-source: WhatJobs
-job_id: whatjobs-6d44f60e654c6c92c2b15834511a88572ef12c503e54827961a4e51808d1a75c
 reason: No approved Oxford catchment rule matched; local review required.
 ---
 
@@ -383,18 +347,6 @@ company: Bartholomew School
 location: Witney
 source: Teaching Vacancies
 job_id: teaching-vacancies-part-time-receptionist-bartholomew-school
-reason: No approved Oxford catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: QHSF Administrator
-company: Reading Industrial Pertemps - Agency - Permanent
-location: Wallingford
-source: JobG8
-job_id: jobg8-2659791
 reason: No approved Oxford catchment rule matched; local review required.
 ---
 
@@ -506,7 +458,7 @@ job_id: jobg8-23643_225934698
 reason: No approved Oxford catchment rule matched; local review required.
 ---
 
-## EXCLUDE (36)
+## EXCLUDE (38)
 
 ---
 action: 
@@ -584,6 +536,18 @@ reason: Broad county location; not Oxford-city evidence.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Care Coordinator
+company: Care Outlook Ltd - Agency - Permanent
+location: Oxfordshire
+source: JobG8
+job_id: jobg8-108423753
+reason: Broad county location; not Oxford-city evidence.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Communications Assistant
 company: Diocese of Oxford - Agency - Contract
 location: Oxfordshire
@@ -649,6 +613,18 @@ company: Corriculo Ltd - Agency - Permanent
 location: Oxfordshire
 source: JobG8
 job_id: jobg8-2736929
+reason: Broad county location; not Oxford-city evidence.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Finance Administrator
+company: The Employment Network - Agency - Permanent
+location: Oxfordshire
+source: JobG8
+job_id: jobg8-2607552
 reason: Broad county location; not Oxford-city evidence.
 ---
 

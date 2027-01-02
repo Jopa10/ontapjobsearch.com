@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 13
-- automatic review: 155
+- automatic review: 150
 - automatic exclude: 0
 - effective include: 13
-- effective review: 155
+- effective review: 150
 - effective exclude: 0
 
 ## INCLUDE (13)
@@ -180,7 +180,7 @@ job_id: jobg8-23643_225932341
 reason: Exact approved Portsmouth workplace.
 ---
 
-## REVIEW (155)
+## REVIEW (150)
 
 ---
 action: 
@@ -263,6 +263,18 @@ company: TPF Recruitment - Agency - Permanent
 location: Waterlooville
 source: JobG8
 job_id: jobg8-2722837
+reason: No exact Portsmouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Activities Coordinator - Care Home
+company: Barchester Healthcare - Company - Permanent
+location: Hampshire
+source: JobG8
+job_id: jobg8-23643_225954279
 reason: No exact Portsmouth workplace matched; local geographic review is required.
 ---
 
@@ -594,18 +606,6 @@ reason: No exact Portsmouth workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Complex Injury Paralegal
-company: Keoghs LLP - Agency - Permanent
-location: Southampton
-source: JobG8
-job_id: jobg8-2747683
-reason: No exact Portsmouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Contract Administrator
 company: Veolia - Agency - Permanent
 location: Hampshire
@@ -715,18 +715,6 @@ action:
 decision: review
 automatic_decision: review
 title: Customer Service Executive
-company: Dynamite Recruitment - Agency - Permanent
-location: Cosham
-source: JobG8
-job_id: jobg8-23643_225905759
-reason: No exact Portsmouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Customer Service Executive
 company: Faith Recruitment - Agency - Permanent
 location: Aldershot
 source: JobG8
@@ -779,18 +767,6 @@ company: Workshop Recruitment - Agency - Permanent
 location: Alton
 source: JobG8
 job_id: jobg8-23643_225901327
-reason: No exact Portsmouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Delivery Consultant / Resourcer
-company: Find Recruitment Group LTD - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-23643_225906527
 reason: No exact Portsmouth workplace matched; local geographic review is required.
 ---
 
@@ -870,11 +846,11 @@ reason: No exact Portsmouth workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Entry Level Accounts with AAT study Support
-company: Source4 Personnel Solutions - Agency - Permanent
-location: Farnborough
+title: Engagement Centre Assistant
+company: Compassion UK - Agency - Permanent
+location: Hampshire
 source: JobG8
-job_id: jobg8-2661770
+job_id: jobg8-108490484
 reason: No exact Portsmouth workplace matched; local geographic review is required.
 ---
 
@@ -942,18 +918,6 @@ reason: No exact Portsmouth workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Finance and Purchasing Assistant
-company: Howett Thorpe - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2660420
-reason: No exact Portsmouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Finance Manager
 company: CMD Recruitment - Agency - Permanent
 location: Hampshire
@@ -1007,18 +971,6 @@ company: Enham Trust - Agency - Permanent
 location: Hampshire
 source: JobG8
 job_id: jobg8-23643_225955098
-reason: No exact Portsmouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Fundraising Grants & Projects Administrator
-company: Enham Trust
-location: andover
-source: WhatJobs
-job_id: whatjobs-6f5be15fb6fe53af63192d4ba211321f8d6ba54ade0f06f8246958d5d419181e
 reason: No exact Portsmouth workplace matched; local geographic review is required.
 ---
 
@@ -1499,6 +1451,18 @@ company: Curtis Recruitment Limited - Agency - Permanent
 location: Hampshire
 source: JobG8
 job_id: jobg8-23643_225844793
+reason: No exact Portsmouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Private Client Paralegal
+company: Clear Legal & Financial Recruitment - Agency - Permanent
+location: Emsworth
+source: JobG8
+job_id: jobg8-2615739
 reason: No exact Portsmouth workplace matched; local geographic review is required.
 ---
 
@@ -1998,35 +1962,11 @@ reason: No exact Portsmouth workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Workforce Planner
-company: CBSbutler Holdings Limited trading as CBSbutler
-location: romsey
-source: WhatJobs
-job_id: whatjobs-1ac2784f240d5eed5730d4155d3900699f0ded6e85373214f6e93007e544ffee
-reason: No exact Portsmouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Workplace Coordinator
 company: Invictus Group - Agency - Permanent
 location: Hampshire
 source: JobG8
 job_id: jobg8-23643_225962968
-reason: No exact Portsmouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Workplace Experience Co-ordinator
-company: Sodexo
-location: southampton
-source: WhatJobs
-job_id: whatjobs-90b7e2ae2f1159b4f78d0ef726e3baeedd4f2ca96304d363241c28acd9029a5c
 reason: No exact Portsmouth workplace matched; local geographic review is required.
 ---
 

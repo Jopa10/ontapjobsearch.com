@@ -4,7 +4,7 @@
 - Live route: `/leicester/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 18
+- Effective included jobs: 17
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 18
-- automatic review: 71
+- automatic include: 17
+- automatic review: 68
 - automatic exclude: 0
-- effective include: 18
-- effective review: 71
+- effective include: 17
+- effective review: 68
 - effective exclude: 0
 
-## INCLUDE (18)
+## INCLUDE (17)
 
 ---
 action: 
@@ -69,18 +69,6 @@ company: Clarence Recruitment - Agency - Contract
 location: Leicester
 source: JobG8
 job_id: jobg8-23643_225899170
-reason: Exact approved Leicester workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Administrative Assistant
-company: Glenfield Primary School
-location: Leicester
-source: Teaching Vacancies
-job_id: teaching-vacancies-administrative-assistant-glenfield-primary-school
 reason: Exact approved Leicester workplace.
 ---
 
@@ -240,7 +228,7 @@ job_id: jobg8-108479539
 reason: Exact approved Leicester workplace.
 ---
 
-## REVIEW (71)
+## REVIEW (68)
 
 ---
 action: 
@@ -263,18 +251,6 @@ company: SF Partners - Agency - Permanent
 location: Coalville
 source: JobG8
 job_id: jobg8-23643_225904971
-reason: No exact Leicester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Administrator
-company: SF Partners - Agency - Permanent
-location: Coalville
-source: JobG8
-job_id: jobg8-2658023
 reason: No exact Leicester workplace matched; local geographic review is required.
 ---
 
@@ -654,18 +630,6 @@ reason: No exact Leicester workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
-title: Finance Assistant
-company: Macildowie Recruitment and Retention - Agency - Permanent
-location: Loughborough
-source: JobG8
-job_id: jobg8-2744729
-reason: No exact Leicester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Finance Assistant - Credit Control
 company: Pontoon - Agency - Temporary
 location: Leicestershire
@@ -767,18 +731,6 @@ company: Office Angels - Agency - Permanent
 location: Loughborough
 source: JobG8
 job_id: jobg8-23643_225951802
-reason: No exact Leicester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: New Homes Plot Sales Administrator
-company: Office Angels - Agency - Permanent
-location: Loughborough
-source: JobG8
-job_id: jobg8-2747808
 reason: No exact Leicester workplace matched; local geographic review is required.
 ---
 
@@ -906,6 +858,18 @@ reason: No exact Leicester workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
+title: Planner Scheduler
+company: Interaction Recruitment - Agency - Permanent
+location: Coalville
+source: JobG8
+job_id: jobg8-23643_225969388
+reason: No exact Leicester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Purchase Ledger Clerk
 company: Blusource Professional Services Ltd - Agency - Permanent
 location: Leicestershire
@@ -923,18 +887,6 @@ company: BTG Recruitment - Agency - Permanent
 location: Leicestershire
 source: JobG8
 job_id: jobg8-2743850
-reason: No exact Leicester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Quality Administrator
-company: Bardon
-location: coalville
-source: WhatJobs
-job_id: whatjobs-6e9b5f1eebfcf34737a34d1eac396a29497846d9e2fb4983bc300a38722ba3e5
 reason: No exact Leicester workplace matched; local geographic review is required.
 ---
 

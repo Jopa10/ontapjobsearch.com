@@ -4,7 +4,7 @@
 - Live route: `/poole/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 18
+- Effective included jobs: 17
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 18
-- automatic review: 52
+- automatic include: 17
+- automatic review: 49
 - automatic exclude: 0
-- effective include: 18
-- effective review: 52
+- effective include: 17
+- effective review: 49
 - effective exclude: 0
 
-## INCLUDE (18)
+## INCLUDE (17)
 
 ---
 action: 
@@ -93,18 +93,6 @@ company: CMA Recruitment Group - Agency - Permanent
 location: Poole
 source: JobG8
 job_id: jobg8-2751251
-reason: Exact approved Poole workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Credit Controller
-company: NET Recruit - Agency - Permanent
-location: Poole
-source: JobG8
-job_id: jobg8-2745147
 reason: Exact approved Poole workplace.
 ---
 
@@ -240,7 +228,7 @@ job_id: jobg8-23643_225925987
 reason: Exact approved Poole workplace.
 ---
 
-## REVIEW (52)
+## REVIEW (49)
 
 ---
 action: 
@@ -510,18 +498,6 @@ reason: No exact Poole workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Ecommerce Manager
-company: CV SCREEN LTD.
-location: bournemouth
-source: WhatJobs
-job_id: whatjobs-b3ea69ee89927d3ab2bda9d77926e8e641edec2762cb970c2c2d83f8b2623a70
-reason: No exact Poole workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Finance Assistant
 company: Adecco - Agency - Permanent
 location: Dorset
@@ -551,6 +527,18 @@ company: Rubicon Recruitment - Agency - Permanent
 location: Dorset
 source: JobG8
 job_id: jobg8-23643_225906341
+reason: No exact Poole workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Finance Assistant
+company: Rubicon Recruitment - Agency - Permanent
+location: Dorset
+source: JobG8
+job_id: jobg8-2643626
 reason: No exact Poole workplace matched; local geographic review is required.
 ---
 
@@ -630,35 +618,23 @@ reason: No exact Poole workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Operations Coordinator
-company: Adler & Allan Ltd
-location: shaftesbury
-source: WhatJobs
-job_id: whatjobs-33f35d326ac300e145d5e9ad7a233df558b4d5ec76a946ce464a4e034c3662c8
-reason: No exact Poole workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Operations Coordinator
-company: Adler & Allan Ltd
-location: blandford forum
-source: WhatJobs
-job_id: whatjobs-3cafb9290ce0428328106722253f165f10831ee6e7d2cdfb9724e3a37ed7d4f2
-reason: No exact Poole workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Part Time Accounts / Admin Assistant
 company: Resource Recruitment - Agency - Permanent
 location: Dorset
 source: JobG8
 job_id: jobg8-23643_225914995
+reason: No exact Poole workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Payroll Administrator - Hybrid
+company: Sheridan Maine - Agency - Permanent
+location: Dorset
+source: JobG8
+job_id: jobg8-2643625
 reason: No exact Poole workplace matched; local geographic review is required.
 ---
 
@@ -767,30 +743,6 @@ company: Shaftesbury School
 location: Shaftesbury
 source: Teaching Vacancies
 job_id: teaching-vacancies-school-administrator-shaftesbury-school-shaftesbury-dorset
-reason: No exact Poole workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Senior Administrator
-company: Colten Care Limited
-location: christchurch, dorset
-source: WhatJobs
-job_id: whatjobs-d77d82829d65682c9f6afec655ef61d2c708b95b5c3dd7366214d19030c1df2b
-reason: No exact Poole workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Senior Administrator
-company: Colten Care Limited - Agency - Permanent
-location: Dorset
-source: JobG8
-job_id: jobg8-108425883
 reason: No exact Poole workplace matched; local geographic review is required.
 ---
 

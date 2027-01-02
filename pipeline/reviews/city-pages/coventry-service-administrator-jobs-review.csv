@@ -2,7 +2,6 @@ decision,job_id,title,company,location,source,automatic_decision,effective_decis
 include,jobg8-2691285,Accounts Assistant,Counted Recruitment - Agency - Permanent,Coventry,JobG8,include,include,Approved Coventry catchment.,coventry,coventry-service-administrator-jobs
 include,jobg8-2741800,Accounts Semi Senior,Rekroot - Agency - Permanent,Coventry,JobG8,include,include,Approved Coventry catchment.,coventry,coventry-service-administrator-jobs
 include,teaching-vacancies-administration-assistant-st-john-fisher-catholic-primary-school,Administration Assistant,St John Fisher Catholic Primary School,Coventry,Teaching Vacancies,include,include,Approved Coventry catchment.,coventry,coventry-service-administrator-jobs
-include,whatjobs-1138a90749bb6b52ffed81915b8b15ac8732212c3792838e3670874d78aebb7d,BMW Corporate Administrator,Sytner,coventry,WhatJobs,include,include,Approved Coventry catchment.,coventry,coventry-service-administrator-jobs
 include,jobg8-23643_225950611,BMW Corporate Administrator,Sytner - Company - Permanent,Coventry,JobG8,include,include,Approved Coventry catchment.,coventry,coventry-service-administrator-jobs
 include,jobg8-23643_225958652,Bookkeeper,Bennett and Game Recruitment LTD - Agency - Permanent,Coventry,JobG8,include,include,Approved Coventry catchment.,coventry,coventry-service-administrator-jobs
 include,jobg8-23643_225894881,Business Development Executive,TalentTech Recruitment Ltd - Agency - Permanent,Coventry,JobG8,include,include,Approved Coventry catchment.,coventry,coventry-service-administrator-jobs
@@ -35,6 +34,7 @@ exclude,jobg8-23643_225943437,Accounts Payable,Gleeson Recruitment Group - Agenc
 exclude,jobg8-2746936,Accounts Payable,Gleeson Recruitment Group - Agency - Permanent,Warwickshire,JobG8,exclude,exclude,Separate employment market.,warwick,coventry-service-administrator-jobs
 exclude,jobg8-2688008,Accounts Payable,Mitchell Adam - Agency - Permanent,Warwickshire,JobG8,exclude,exclude,Separate employment market.,warwick,coventry-service-administrator-jobs
 exclude,jobg8-2706775,Accounts Payable Assistant,Mitchell Adam - Agency - Permanent,Warwickshire,JobG8,exclude,exclude,Separate employment market.,warwick,coventry-service-administrator-jobs
+exclude,jobg8-23643_225956367,Activities Coordinator - Care Home,Barchester Healthcare - Company - Permanent,Warwickshire,JobG8,exclude,exclude,Separate employment market.,warwick,coventry-service-administrator-jobs
 exclude,teaching-vacancies-administration-assistant-higham-lane-school,Administration Assistant,Higham Lane School,Nuneaton,Teaching Vacancies,exclude,exclude,Separate employment market.,nuneaton,coventry-service-administrator-jobs
 exclude,jobg8-23643_225031670,Administrator,Plum Personnel - Agency - Contract,Warwickshire,JobG8,exclude,exclude,Separate employment market.,warwick,coventry-service-administrator-jobs
 exclude,jobg8-23643_225930028,Administrator,The Supply Register - Agency - Temporary,Stratford-Upon-Avon,JobG8,exclude,exclude,Separate employment market.,stratford-upon-avon,coventry-service-administrator-jobs

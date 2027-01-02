@@ -4,7 +4,7 @@
 - Live route: `/glasgow/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 44
+- Effective included jobs: 47
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 44
-- automatic review: 7
+- automatic include: 47
+- automatic review: 8
 - automatic exclude: 0
-- effective include: 44
-- effective review: 7
+- effective include: 47
+- effective review: 8
 - effective exclude: 0
 
-## INCLUDE (44)
+## INCLUDE (47)
 
 ---
 action: 
@@ -160,6 +160,30 @@ reason: Approved conservative Glasgow launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Call Centre Agent
+company: EE - Company - Permanent
+location: Glasgow
+source: JobG8
+job_id: jobg8-20279_65372-89740a075c6163b74ea2c52702062e5d
+reason: Approved conservative Glasgow launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Call Centre Operator
+company: EE - Company - Permanent
+location: Glasgow
+source: JobG8
+job_id: jobg8-20279_65372-73862c8b83139033e4e4a8b6efca9a33
+reason: Approved conservative Glasgow launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Commercial Administrator - Immediate Start
 company: Search Consultancy Ltd - Agency - Contract
 location: Glasgow
@@ -177,6 +201,18 @@ company: Travel Trade Recruitment Limited - Agency - Permanent
 location: Glasgow
 source: JobG8
 job_id: jobg8-23643_225906669
+reason: Approved conservative Glasgow launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Contact Centre Agent
+company: EE - Company - Permanent
+location: Glasgow
+source: JobG8
+job_id: jobg8-20279_65372-d24d3d6916a209e15b1680693740da2f
 reason: Approved conservative Glasgow launch catchment.
 ---
 
@@ -225,6 +261,18 @@ company: Travel Trade Recruitment Limited - Agency - Permanent
 location: Glasgow
 source: JobG8
 job_id: jobg8-23643_225906622
+reason: Approved conservative Glasgow launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Customer Service Advisor
+company: EE - Company - Permanent
+location: Glasgow
+source: JobG8
+job_id: jobg8-20279_65372-153faf593eb64b88272f45adeaa28d87
 reason: Approved conservative Glasgow launch catchment.
 ---
 
@@ -388,18 +436,6 @@ reason: Approved conservative Glasgow launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: People Systems Coordinator
-company: Carey Group Plc
-location: glasgow
-source: WhatJobs
-job_id: whatjobs-e96bc5d9c3ff2afba25035aa575046ea8a745ae240c1a7651b8085e96a96f09d
-reason: Approved conservative Glasgow launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Purchase Ledger Clerk (Temp)
 company: Michael Page - Agency - Temporary
 location: Glasgow
@@ -552,7 +588,7 @@ job_id: jobg8-23643_225915598
 reason: Approved conservative Glasgow launch catchment.
 ---
 
-## REVIEW (7)
+## REVIEW (8)
 
 ---
 action: 
@@ -611,6 +647,18 @@ company: qed legal - Agency - Permanent
 location: Lanarkshire
 source: JobG8
 job_id: jobg8-2716530
+reason: No approved Glasgow catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Sales Advisor
+company: EE - Company - Permanent
+location: Not Specified
+source: JobG8
+job_id: jobg8-20279_65372
 reason: No approved Glasgow catchment rule matched; local review required.
 ---
 

@@ -16,11 +16,11 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 8
-- automatic review: 49
-- automatic exclude: 138
+- automatic review: 46
+- automatic exclude: 134
 - effective include: 8
-- effective review: 49
-- effective exclude: 138
+- effective review: 46
+- effective exclude: 134
 
 ## INCLUDE (8)
 
@@ -120,7 +120,7 @@ job_id: teaching-vacancies-school-administrator-west-vale-academy
 reason: Exact approved Halifax workplace.
 ---
 
-## REVIEW (49)
+## REVIEW (46)
 
 ---
 action: 
@@ -198,18 +198,6 @@ reason: No approved Halifax employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
-title: Assistant Accountant
-company: PRATAP PARTNERSHIP LTD - Agency - Permanent
-location: Yorkshire
-source: JobG8
-job_id: jobg8-2745226
-reason: No approved Halifax employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Attendance & Admissions Officer
 company: Highfield School
 location: Ossett
@@ -258,30 +246,6 @@ reason: No approved Halifax employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
-title: Commercial Co-ordinator
-company: Smurfit Westrock
-location: wetherby
-source: WhatJobs
-job_id: whatjobs-521d52b1f8fbbf0e01bc93337eca2bbe7ac6358accf323b937e12b1a1dcc1e67
-reason: No approved Halifax employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Complex Injury Paralegal
-company: Keoghs LLP - Agency - Permanent
-location: Yorkshire
-source: JobG8
-job_id: jobg8-2747681
-reason: No approved Halifax employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Contact Centre Advisor
 company: Michael Page - Agency - Permanent
 location: Morley
@@ -318,11 +282,11 @@ reason: No approved Halifax employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
-title: Credit Control Assistant
-company: Elevation Recruitment Group - Agency - Permanent
-location: Yorkshire
+title: Credit Controller
+company: Crossroads Truck & Bus Limited - Agency - Permanent
+location: Batley
 source: JobG8
-job_id: jobg8-2744362
+job_id: jobg8-2745574
 reason: No approved Halifax employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -331,10 +295,10 @@ action:
 decision: review
 automatic_decision: review
 title: Credit Controller
-company: Crossroads Truck & Bus Limited - Agency - Permanent
-location: Batley
+company: Ramsay Health Care - Company - Permanent
+location: Bingley
 source: JobG8
-job_id: jobg8-2745574
+job_id: jobg8-108483793
 reason: No approved Halifax employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -359,6 +323,18 @@ company: Search Consultancy Ltd - Agency - Contract
 location: Sowerby Bridge
 source: JobG8
 job_id: jobg8-23643_225896025
+reason: No approved Halifax employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: GP Practice Receptionist
+company: Meltham Group Practice
+location: Holmfirth, HD9 5QQ
+source: NHS Jobs
+job_id: nhs-5818814
 reason: No approved Halifax employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -618,18 +594,6 @@ reason: No approved Halifax employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
-title: Planning Coordinator
-company: JLA Limited
-location: sowerby bridge
-source: WhatJobs
-job_id: whatjobs-662795ad37a37b738a140fb81b7138f1c8179b629f7dc571a6aa447ca1f94cbd
-reason: No approved Halifax employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Procurement Coordinator
 company: Checkmate Fire Solutions Ltd - Agency - Permanent
 location: Elland
@@ -710,7 +674,7 @@ job_id: jobg8-2740400
 reason: No approved Halifax employment-market rule matched the stated location; local geographic review is required.
 ---
 
-## EXCLUDE (138)
+## EXCLUDE (134)
 
 ---
 action: 
@@ -781,18 +745,6 @@ company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Leeds
 source: JobG8
 job_id: jobg8-2734143
-reason: The stated workplace belongs outside the approved Halifax employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Activities Coordinator
-company: Exemplar Health Care
-location: castleford
-source: WhatJobs
-job_id: whatjobs-403f1a4b70a942e0e975696689efa7fb8ddc85bbcf5e09af87c55cc3f982d123
 reason: The stated workplace belongs outside the approved Halifax employment market.
 ---
 
@@ -1412,18 +1364,6 @@ reason: The stated workplace belongs outside the approved Halifax employment mar
 action: 
 decision: exclude
 automatic_decision: exclude
-title: E-commerce Merchandiser
-company: Hackajob Ltd
-location: leeds
-source: WhatJobs
-job_id: whatjobs-0a079458b09749d2f850672927cdf3966876d7152b2618d18ad26df88a5c3851
-reason: The stated workplace belongs outside the approved Halifax employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Examinations Officer
 company: Greenhead College
 location: Huddersfield
@@ -1561,18 +1501,6 @@ company: Adecco - Agency - Permanent
 location: Leeds
 source: JobG8
 job_id: jobg8-2750997
-reason: The stated workplace belongs outside the approved Halifax employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: GP Receptionist
-company: FARROW MEDICAL CENTRE
-location: Bradford, BD3 0HX
-source: NHS Jobs
-job_id: nhs-5759642
 reason: The stated workplace belongs outside the approved Halifax employment market.
 ---
 
@@ -1868,18 +1796,6 @@ reason: The stated workplace belongs outside the approved Halifax employment mar
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Part Qualified Management Accountant
-company: Marks Sattin (UK) Ltd
-location: leeds
-source: WhatJobs
-job_id: whatjobs-a3ebb42853417c254f4a76b6fefd32f148c47aaadb990f785b84cc3ab5fd55e3
-reason: The stated workplace belongs outside the approved Halifax employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Part Time Administrator
 company: Huntress - Leeds - Agency - Permanent
 location: Leeds
@@ -2029,18 +1945,6 @@ company: The Ruth Gorse Academy
 location: Leeds
 source: Teaching Vacancies
 job_id: teaching-vacancies-personal-assistant-pa-to-the-principal-the-ruth-gorse-academy
-reason: The stated workplace belongs outside the approved Halifax employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Personalisation Coordinator
-company: Hackajob Ltd
-location: leeds
-source: WhatJobs
-job_id: whatjobs-5399bb53dec7d6f84d8d5af46c7425dbaa5201d93d5d317bf87d2d041d27cc8d
 reason: The stated workplace belongs outside the approved Halifax employment market.
 ---
 
@@ -2329,6 +2233,18 @@ company: Freight Personnel - Agency - Permanent
 location: Bradford
 source: JobG8
 job_id: jobg8-23643_225605406
+reason: The stated workplace belongs outside the approved Halifax employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Senior Paid Media Executive
+company: Elevation Recruitment Group - Agency - Permanent
+location: Wakefield
+source: JobG8
+job_id: jobg8-2634567
 reason: The stated workplace belongs outside the approved Halifax employment market.
 ---
 

@@ -4,8 +4,8 @@
 - Live route: `/aylesbury/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 4
-- Threshold currently met: yes
+- Effective included jobs: 2
+- Threshold currently met: no
 
 ## How to review
 Edit only the `action:` line inside a job block.
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 4
-- automatic review: 73
+- automatic include: 2
+- automatic review: 75
 - automatic exclude: 0
-- effective include: 4
-- effective review: 73
+- effective include: 2
+- effective review: 75
 - effective exclude: 0
 
-## INCLUDE (4)
+## INCLUDE (2)
 
 ---
 action: 
@@ -40,18 +40,6 @@ reason: Exact approved Aylesbury workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Office Coordinator
-company: The King&;s Head - Agency - Permanent
-location: Aylesbury
-source: JobG8
-job_id: jobg8-2744285
-reason: Exact approved Aylesbury workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Part time Finance Assistant
 company: Chiltern Recruitment - Agency - Permanent
 location: Aylesbury
@@ -60,19 +48,7 @@ job_id: jobg8-23643_225963064
 reason: Exact approved Aylesbury workplace.
 ---
 
----
-action: 
-decision: include
-automatic_decision: include
-title: Part time Finance Assistant
-company: Chiltern Recruitment Ltd - Agency - Permanent
-location: Aylesbury
-source: JobG8
-job_id: jobg8-2745252
-reason: Exact approved Aylesbury workplace.
----
-
-## REVIEW (73)
+## REVIEW (75)
 
 ---
 action: 
@@ -143,6 +119,18 @@ company: Wade Macdonald - Agency - Permanent
 location: Buckinghamshire
 source: JobG8
 job_id: jobg8-2692244
+reason: No exact Aylesbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Payable Clerk
+company: Reed - Agency - Permanent
+location: Buckinghamshire
+source: JobG8
+job_id: jobg8-2640604
 reason: No exact Aylesbury workplace matched; local geographic review is required.
 ---
 
@@ -311,6 +299,18 @@ company: Marc Daniels - Agency - Permanent
 location: High Wycombe
 source: JobG8
 job_id: jobg8-23643_225914927
+reason: No exact Aylesbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Credit Controller
+company: Marc Daniels - Agency - Permanent
+location: High Wycombe
+source: JobG8
+job_id: jobg8-2586914
 reason: No exact Aylesbury workplace matched; local geographic review is required.
 ---
 
@@ -491,18 +491,6 @@ company: Bletchley Park Trust Limited - Agency - Permanent
 location: Milton Keynes
 source: JobG8
 job_id: jobg8-23643_225939076
-reason: No exact Aylesbury workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Legal Assistant - Corporate Team
-company: ACS Staffing Solutions
-location: milton keynes
-source: WhatJobs
-job_id: whatjobs-3718cfb279b01b9dca6c4ac3c828a044feea92b628d297be2b18b3668ed97eb4
 reason: No exact Aylesbury workplace matched; local geographic review is required.
 ---
 
@@ -703,18 +691,6 @@ action:
 decision: review
 automatic_decision: review
 title: People & Culture Coordinator
-company: Lifesearch
-location: milton keynes
-source: WhatJobs
-job_id: whatjobs-1d1325d5acb39f3a85c0f0caeb439bc223493c30c87f274d608fc540249ea12b
-reason: No exact Aylesbury workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: People & Culture Coordinator
 company: Lifesearch - Agency - Contract
 location: Milton Keynes
 source: JobG8
@@ -858,6 +834,18 @@ reason: No exact Aylesbury workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
+title: Senior Credit Controller
+company: Robert Walters - Agency - Permanent
+location: Milton Keynes
+source: JobG8
+job_id: jobg8-2652334
+reason: No exact Aylesbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Senior Sales Support & Project Coordinator
 company: LTS Resourcing - Agency - Permanent
 location: Buckingham
@@ -899,6 +887,18 @@ company: Daniel Owen Ltd - Agency - Temporary
 location: Buckinghamshire
 source: JobG8
 job_id: jobg8-23643_225936484
+reason: No exact Aylesbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Social Media Executive - Field Based, Various Locations
+company: Connells Group HQ - Agency - Permanent
+location: Buckinghamshire
+source: JobG8
+job_id: jobg8-2623760
 reason: No exact Aylesbury workplace matched; local geographic review is required.
 ---
 

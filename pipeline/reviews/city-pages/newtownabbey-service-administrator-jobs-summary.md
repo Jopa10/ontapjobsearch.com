@@ -16,15 +16,15 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 0
-- automatic review: 18
+- automatic review: 16
 - automatic exclude: 0
 - effective include: 0
-- effective review: 18
+- effective review: 16
 - effective exclude: 0
 
 ## INCLUDE (0)
 
-## REVIEW (18)
+## REVIEW (16)
 
 ---
 action: 
@@ -42,11 +42,11 @@ reason: No exact Newtownabbey workplace matched; local geographic review is requ
 action: 
 decision: review
 automatic_decision: review
-title: Accounts Receivable Clerk
-company: McKinty Associates
-location: holywood, county down
-source: WhatJobs
-job_id: whatjobs-91c8154bde74617b8fa90e22e90f31fa260ec011e0ca513bb7fb8dbaea2a06ea
+title: Accounts Payable Administrator
+company: Douglas & Grahame - Agency - Temporary
+location: Carrickfergus
+source: JobG8
+job_id: jobg8-108477409
 reason: No exact Newtownabbey workplace matched; local geographic review is required.
 ---
 
@@ -83,30 +83,6 @@ company: Rise Technical Recruitment - Agency - Permanent
 location: Antrim
 source: JobG8
 job_id: jobg8-23643_225941970
-reason: No exact Newtownabbey workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Assistant accountant
-company: Black Fox Solutions
-location: belfast
-source: WhatJobs
-job_id: whatjobs-bf2cd08427c146ecd7f85eaabd3c177067ed34b82037136953e53e1e259bf192
-reason: No exact Newtownabbey workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Band 4 Administrator
-company: Honeycomb Jobs Limited
-location: lisburn
-source: WhatJobs
-job_id: whatjobs-6cee44e624fc8f6daa18e78ced616fe46f9f5c74a352c58931731a096b0a40f7
 reason: No exact Newtownabbey workplace matched; local geographic review is required.
 ---
 
@@ -174,18 +150,6 @@ reason: No exact Newtownabbey workplace matched; local geographic review is requ
 action: 
 decision: review
 automatic_decision: review
-title: Digital Marketing & Content Executive -Newry
-company: Haldane Fisher Ltd
-location: newry
-source: WhatJobs
-job_id: whatjobs-1efa222d7710443a0a1a3c102595ff50cf79cd7fa5c80de3a81889ba8e0bc8d3
-reason: No exact Newtownabbey workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Office Assistant - Part time
 company: Affinity People - Agency - Permanent
 location: Belfast
@@ -227,6 +191,18 @@ company: Inventum Group (Formally Wells Tobias) - Agency - Temporary
 location: Belfast
 source: JobG8
 job_id: jobg8-23643_225929613
+reason: No exact Newtownabbey workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: PR & Communications - Senior Manager
+company: Fieldfisher - Agency - Permanent
+location: Belfast
+source: JobG8
+job_id: jobg8-2643152
 reason: No exact Newtownabbey workplace matched; local geographic review is required.
 ---
 

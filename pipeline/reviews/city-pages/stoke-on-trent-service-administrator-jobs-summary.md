@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 5
-- automatic review: 62
+- automatic review: 64
 - automatic exclude: 0
 - effective include: 5
-- effective review: 62
+- effective review: 64
 - effective exclude: 0
 
 ## INCLUDE (5)
@@ -84,7 +84,7 @@ job_id: nhs-5805870
 reason: Exact approved Stoke-on-trent workplace.
 ---
 
-## REVIEW (62)
+## REVIEW (64)
 
 ---
 action: 
@@ -203,6 +203,18 @@ company: Gleeson Recruitment Group - Agency - Temporary
 location: Staffordshire
 source: JobG8
 job_id: jobg8-23643_225918131
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Activities Coordinator - Care Home
+company: Barchester Healthcare - Company - Permanent
+location: Staffordshire
+source: JobG8
+job_id: jobg8-23643_225968854
 reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
 ---
 
@@ -563,6 +575,18 @@ company: Reevr Talent Ltd - Agency - Permanent
 location: Staffordshire
 source: JobG8
 job_id: jobg8-23643_225895292
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Marketing Executive
+company: Forward Role - Agency - Permanent
+location: Staffordshire
+source: JobG8
+job_id: jobg8-1704748
 reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
 ---
 

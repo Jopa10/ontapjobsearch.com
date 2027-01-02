@@ -4,7 +4,7 @@
 - Live route: `/coventry/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 19
+- Effective included jobs: 18
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 19
+- automatic include: 18
 - automatic review: 5
-- automatic exclude: 79
-- effective include: 19
+- automatic exclude: 80
+- effective include: 18
 - effective review: 5
-- effective exclude: 79
+- effective exclude: 80
 
-## INCLUDE (19)
+## INCLUDE (18)
 
 ---
 action: 
@@ -57,18 +57,6 @@ company: St John Fisher Catholic Primary School
 location: Coventry
 source: Teaching Vacancies
 job_id: teaching-vacancies-administration-assistant-st-john-fisher-catholic-primary-school
-reason: Approved Coventry catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: BMW Corporate Administrator
-company: Sytner
-location: coventry
-source: WhatJobs
-job_id: whatjobs-1138a90749bb6b52ffed81915b8b15ac8732212c3792838e3670874d78aebb7d
 reason: Approved Coventry catchment.
 ---
 
@@ -314,7 +302,7 @@ job_id: jobg8-23643_225963729
 reason: No approved Coventry catchment rule matched; local review required.
 ---
 
-## EXCLUDE (79)
+## EXCLUDE (80)
 
 ---
 action: 
@@ -457,6 +445,18 @@ company: Mitchell Adam - Agency - Permanent
 location: Warwickshire
 source: JobG8
 job_id: jobg8-2706775
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Activities Coordinator - Care Home
+company: Barchester Healthcare - Company - Permanent
+location: Warwickshire
+source: JobG8
+job_id: jobg8-23643_225956367
 reason: Separate employment market.
 ---
 

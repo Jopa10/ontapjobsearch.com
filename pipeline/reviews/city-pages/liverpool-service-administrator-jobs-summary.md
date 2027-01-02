@@ -4,7 +4,7 @@
 - Live route: `/liverpool/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 33
+- Effective included jobs: 30
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 33
-- automatic review: 8
+- automatic include: 30
+- automatic review: 7
 - automatic exclude: 0
-- effective include: 33
-- effective review: 8
+- effective include: 30
+- effective review: 7
 - effective exclude: 0
 
-## INCLUDE (33)
+## INCLUDE (30)
 
 ---
 action: 
@@ -125,18 +125,6 @@ action:
 decision: include
 automatic_decision: include
 title: Credit Controller
-company: No1 Legal and Professional - Agency - Permanent
-location: Liverpool
-source: JobG8
-job_id: jobg8-2747268
-reason: Approved conservative Liverpool launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Credit Controller
 company: RG Consultancy Ltd - Agency - Permanent
 location: Liverpool
 source: JobG8
@@ -220,35 +208,11 @@ reason: Approved conservative Liverpool launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Housing Disrepair Fee Earner / Paralegal
-company: Standard 8 - Agency - Permanent
-location: Liverpool
-source: JobG8
-job_id: jobg8-2658375
-reason: Approved conservative Liverpool launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Junior Accounts Assistant
 company: Spotlightjobs - Agency - Permanent
 location: Liverpool
 source: JobG8
 job_id: jobg8-2733048
-reason: Approved conservative Liverpool launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Legal Secretary / Administrator
-company: Hays Business Support - Agency - Permanent
-location: Liverpool
-source: JobG8
-job_id: jobg8-23643_225941531
 reason: Approved conservative Liverpool launch catchment.
 ---
 
@@ -420,7 +384,7 @@ job_id: jobg8-23643_225905807
 reason: Approved conservative Liverpool launch catchment.
 ---
 
-## REVIEW (8)
+## REVIEW (7)
 
 ---
 action: 
@@ -431,18 +395,6 @@ company: Reed in Partnership - Agency - Permanent
 location: Merseyside
 source: JobG8
 job_id: jobg8-2696057
-reason: Broad county location; review before Liverpool inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Assistant Management Accountant
-company: Accountable Recruitment - Agency - Permanent
-location: Merseyside
-source: JobG8
-job_id: jobg8-2659174
 reason: Broad county location; review before Liverpool inclusion.
 ---
 

@@ -16,11 +16,11 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 18
-- automatic review: 9
-- automatic exclude: 40
+- automatic review: 8
+- automatic exclude: 35
 - effective include: 18
-- effective review: 9
-- effective exclude: 40
+- effective review: 8
+- effective exclude: 35
 
 ## INCLUDE (18)
 
@@ -240,19 +240,7 @@ job_id: jobg8-23643_225907702
 reason: Approved conservative Peterborough launch catchment.
 ---
 
-## REVIEW (9)
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Administrator
-company: CEH Recruitment Limited - Agency - Permanent
-location: St. Ives
-source: JobG8
-job_id: jobg8-2702152
-reason: No approved Peterborough catchment rule matched; local review required.
----
+## REVIEW (8)
 
 ---
 action: 
@@ -350,7 +338,7 @@ job_id: jobg8-23643_225953036
 reason: No approved Peterborough catchment rule matched; local review required.
 ---
 
-## EXCLUDE (40)
+## EXCLUDE (35)
 
 ---
 action: 
@@ -464,35 +452,11 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Assistant Administrator
-company: Reed Specialist Recruitment
-location: cambridgeshire
-source: WhatJobs
-job_id: whatjobs-76e981fffdd4170748dd921bbeba135efd7129dd208183a39bdcac792ccd39fd
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Attendance Officer and Office Administrator
 company: Hartford Junior School
 location: Huntingdon
 source: Teaching Vacancies
 job_id: teaching-vacancies-attendance-officer-and-office-administrator
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Despatch / Hampers Administrator
-company: Staffline Operations
-location: huntingdon
-source: WhatJobs
-job_id: whatjobs-6540acf98a656aeb63aa257a9206ba538d89a53a79fba6d191f5a21189de1dd4
 reason: Separate employment market.
 ---
 
@@ -577,30 +541,6 @@ company: ACS Recruitment Solutions Ltd - Agency - Permanent
 location: Cambridgeshire
 source: JobG8
 job_id: jobg8-2700875
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Marketing Executive - Cambridge
-company: The Royal Society of Chemistry
-location: cambridge
-source: WhatJobs
-job_id: whatjobs-e07676b7cf22ef1b3eab3ff47a32519751ab716b96f2105baa5f0580a4f2a332
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Marketing Manager
-company: Reed Specialist Recruitment
-location: cambridge
-source: WhatJobs
-job_id: whatjobs-afed83c7b958c8ef65d9a1724377931ac715114b100b0f1f3e1610792444270e
 reason: Separate employment market.
 ---
 
@@ -793,18 +733,6 @@ company: S&B Herba Foods Ltd - Agency - Permanent
 location: Cambridge
 source: JobG8
 job_id: jobg8-23643_225895211
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Team Administrator - Cambridge
-company: The Royal Society of Chemistry
-location: cambridge
-source: WhatJobs
-job_id: whatjobs-7969421a7d17612c7c76c6e6032f8b3434eee4709404c865e3bf5d87f2a13dc6
 reason: Separate employment market.
 ---
 

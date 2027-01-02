@@ -17,10 +17,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 ## Counts
 - automatic include: 31
 - automatic review: 15
-- automatic exclude: 7
+- automatic exclude: 6
 - effective include: 31
 - effective review: 15
-- effective exclude: 7
+- effective exclude: 6
 
 ## INCLUDE (31)
 
@@ -232,11 +232,11 @@ reason: Approved conservative Warrington launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Finance Assistant
-company: Adele Carr Recruitment Limited - Agency - Permanent
+title: Logistics Coordinator
+company: Adecco - Agency - Temporary
 location: Warrington
 source: JobG8
-job_id: jobg8-2664248
+job_id: jobg8-23643_225945132
 reason: Approved conservative Warrington launch catchment.
 ---
 
@@ -244,11 +244,11 @@ reason: Approved conservative Warrington launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Logistics Coordinator
-company: Adecco - Agency - Temporary
-location: Warrington
-source: JobG8
-job_id: jobg8-23643_225945132
+title: Medical Receptionist
+company: Folly Lane Medical Centre
+location: Warrington, WA5 0LU
+source: NHS Jobs
+job_id: nhs-5818815
 reason: Approved conservative Warrington launch catchment.
 ---
 
@@ -578,7 +578,7 @@ job_id: jobg8-23643_225917470
 reason: No approved Warrington catchment rule matched; local review required.
 ---
 
-## EXCLUDE (7)
+## EXCLUDE (6)
 
 ---
 action: 
@@ -637,18 +637,6 @@ company: Hamilton Jones Consulting - Agency - Permanent
 location: Runcorn
 source: JobG8
 job_id: jobg8-2745903
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Health, Safety and Environmental Coordinator
-company: AWD online
-location: runcorn
-source: WhatJobs
-job_id: whatjobs-61fc7f9e8a7711582585122644ebdb3e0b33b20d6fb079a4c2f958ac099f552b
 reason: Separate employment market.
 ---
 

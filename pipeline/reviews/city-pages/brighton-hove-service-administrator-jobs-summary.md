@@ -4,7 +4,7 @@
 - Live route: `/brighton-hove/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 18
+- Effective included jobs: 17
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 18
-- automatic review: 70
-- automatic exclude: 29
-- effective include: 18
-- effective review: 70
-- effective exclude: 29
+- automatic include: 17
+- automatic review: 71
+- automatic exclude: 25
+- effective include: 17
+- effective review: 71
+- effective exclude: 25
 
-## INCLUDE (18)
+## INCLUDE (17)
 
 ---
 action: 
@@ -117,18 +117,6 @@ company: The Best Connection - Agency - Contract
 location: Brighton
 source: JobG8
 job_id: jobg8-23643_225903865
-reason: Approved Brighton & Hove catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: FieldView Administrator
-company: Carmichael UK
-location: brighton
-source: WhatJobs
-job_id: whatjobs-f0abef96d0078127316c6b05182674d625caacbe957ab9abad3d081af344d3cd
 reason: Approved Brighton & Hove catchment.
 ---
 
@@ -240,7 +228,7 @@ job_id: jobg8-2712396
 reason: Approved Brighton & Hove catchment.
 ---
 
-## REVIEW (70)
+## REVIEW (71)
 
 ---
 action: 
@@ -276,6 +264,18 @@ location: Lancing
 source: JobG8
 job_id: jobg8-2752630
 reason: No approved Brighton & Hove catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts and Payroll
+company: Tony Alan Recruitment - Agency - Permanent
+location: Sussex
+source: JobG8
+job_id: jobg8-2639916
+reason: Broad location; review before city inclusion.
 ---
 
 ---
@@ -372,18 +372,6 @@ location: Sussex
 source: JobG8
 job_id: jobg8-23643_225928970
 reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administrator
-company: Practice Plus Group - Health in Justice
-location: Lewes, BN7 1EA
-source: NHS Jobs
-job_id: nhs-5802589
-reason: No approved Brighton & Hove catchment rule matched; local review required.
 ---
 
 ---
@@ -966,6 +954,18 @@ reason: Broad location; review before city inclusion.
 action: 
 decision: review
 automatic_decision: review
+title: Service Advisor
+company: Reed - Agency - Permanent
+location: Sussex
+source: JobG8
+job_id: jobg8-2698472
+reason: Broad location; review before city inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Service Advisor - BMW Watford
 company: Group 1 Automotive - Company - Permanent
 location: Sussex
@@ -1082,7 +1082,7 @@ job_id: jobg8-2695444
 reason: Broad location; review before city inclusion.
 ---
 
-## EXCLUDE (29)
+## EXCLUDE (25)
 
 ---
 action: 
@@ -1093,18 +1093,6 @@ company: Alexander Lloyd - Agency - Permanent
 location: Crawley
 source: JobG8
 job_id: jobg8-23643_225962916
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Accounts Assistant
-company: Alexander Lloyd - Agency - Permanent
-location: Crawley
-source: JobG8
-job_id: jobg8-2745033
 reason: Separate employment market.
 ---
 
@@ -1256,18 +1244,6 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Credit Controller & Accounts Assistant
-company: Specialist Recruit - Agency - Permanent
-location: Crawley
-source: JobG8
-job_id: jobg8-2660798
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Customer Service Advisor - Immediate Start before Xmas
 company: Office Angels - Agency - Contract
 location: Crawley
@@ -1357,30 +1333,6 @@ company: Southgate Primary
 location: Crawley
 source: Teaching Vacancies
 job_id: teaching-vacancies-people-administrator-southgate-primary
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: QMS Coordinator
-company: Redline Group Ltd
-location: eastbourne, east sussex
-source: WhatJobs
-job_id: whatjobs-0c93cd38c3294a1a657277ce1b910ca7d5a7a0369e24b209bcf490656c8a3996
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Receptionist
-company: Hastings & Rother Healthcare
-location: St. Leonards-on-sea, TN37 6BG, Hastings, TN34 3DW, St. Leonards-on-sea, TN38 9PA
-source: NHS Jobs
-job_id: nhs-5796646
 reason: Separate employment market.
 ---
 

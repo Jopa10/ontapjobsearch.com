@@ -16,11 +16,11 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 2
-- automatic review: 17
-- automatic exclude: 58
+- automatic review: 16
+- automatic exclude: 60
 - effective include: 2
-- effective review: 17
-- effective exclude: 58
+- effective review: 16
+- effective exclude: 60
 
 ## INCLUDE (2)
 
@@ -48,7 +48,7 @@ job_id: jobg8-23643_225959319
 reason: Approved Barnsley catchment.
 ---
 
-## REVIEW (17)
+## REVIEW (16)
 
 ---
 action: 
@@ -150,18 +150,6 @@ reason: No approved Barnsley catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Marketing Executive
-company: PHS Group Limited - Company - Permanent
-location: Yorkshire
-source: JobG8
-job_id: jobg8-2746526
-reason: No approved Barnsley catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Marketing Manager
 company: Reed - Agency - Permanent
 location: Yorkshire
@@ -254,7 +242,7 @@ job_id: jobg8-2747906
 reason: No approved Barnsley catchment rule matched; local review required.
 ---
 
-## EXCLUDE (58)
+## EXCLUDE (60)
 
 ---
 action: 
@@ -428,6 +416,30 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Call Centre Agent
+company: EE - Company - Permanent
+location: Doncaster
+source: JobG8
+job_id: jobg8-20279_63174-89740a075c6163b74ea2c52702062e5d
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Call Centre Operator
+company: EE - Company - Permanent
+location: Doncaster
+source: JobG8
+job_id: jobg8-20279_63174-73862c8b83139033e4e4a8b6efca9a33
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Care Navigator/Receptionist
 company: The Edlington Practice
 location: Doncaster, DN12 1BW
@@ -500,6 +512,18 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Contact Centre Agent
+company: EE - Company - Permanent
+location: Doncaster
+source: JobG8
+job_id: jobg8-20279_63174-d24d3d6916a209e15b1680693740da2f
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Conveyancing Paralegal/ Legal Assistant
 company: Sue Ross Recruitment Ltd - Agency - Permanent
 location: Sheffield
@@ -529,6 +553,18 @@ company: Travail Employment Group - Agency - Permanent
 location: Doncaster
 source: JobG8
 job_id: jobg8-23643_225800042
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Customer Service Advisor
+company: EE - Company - Permanent
+location: Doncaster
+source: JobG8
+job_id: jobg8-20279_63174-153faf593eb64b88272f45adeaa28d87
 reason: Separate employment market.
 ---
 
@@ -753,18 +789,6 @@ action:
 decision: exclude
 automatic_decision: exclude
 title: Payroll Administrator
-company: Elevation Recruitment Group - Agency - Permanent
-location: Doncaster
-source: JobG8
-job_id: jobg8-2660799
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Payroll Administrator
 company: Portfolio Payroll - Agency - Permanent
 location: Doncaster
 source: JobG8
@@ -793,18 +817,6 @@ company: CRA Consulting - Agency - Permanent
 location: Sheffield
 source: JobG8
 job_id: jobg8-2744627
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Planning Coordinator
-company: Staffline Divisions
-location: doncaster
-source: WhatJobs
-job_id: whatjobs-612fafa8d52da51a29b82b2ad6a5c5c6ff5f18cefc4da02d425e7c73d516606f
 reason: Separate employment market.
 ---
 

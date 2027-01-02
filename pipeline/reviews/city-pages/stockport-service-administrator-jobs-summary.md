@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 6
-- automatic review: 23
+- automatic review: 21
 - automatic exclude: 0
 - effective include: 6
-- effective review: 23
+- effective review: 21
 - effective exclude: 0
 
 ## INCLUDE (6)
@@ -96,7 +96,7 @@ job_id: jobg8-23643_225950027
 reason: Exact approved Stockport workplace.
 ---
 
-## REVIEW (23)
+## REVIEW (21)
 
 ---
 action: 
@@ -191,18 +191,6 @@ company: Experis - Agency - Contract
 location: Altrincham
 source: JobG8
 job_id: jobg8-23643_225962860
-reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Financial Services Administrator
-company: NJR Recruitment - Agency - Permanent
-location: Altrincham
-source: JobG8
-job_id: jobg8-2662537
 reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -359,18 +347,6 @@ company: The Laurus Trust
 location: Cheadle
 source: Teaching Vacancies
 job_id: teaching-vacancies-trust-finance-administrator-the-laurus-trust
-reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Welding Coordinator
-company: Hyde Group Ltd
-location: dukinfield
-source: WhatJobs
-job_id: whatjobs-ab832743e1258f2dbb897e96da822e09eb64ca8e8e613aac33dace393cfd761a
 reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
 ---
 

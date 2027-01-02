@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 1
-- automatic review: 88
+- automatic review: 84
 - automatic exclude: 0
 - effective include: 1
-- effective review: 88
+- effective review: 84
 - effective exclude: 0
 
 ## INCLUDE (1)
@@ -36,7 +36,7 @@ job_id: jobg8-23643_225892281
 reason: Exact approved Wigston workplace.
 ---
 
-## REVIEW (88)
+## REVIEW (84)
 
 ---
 action: 
@@ -59,18 +59,6 @@ company: SF Partners - Agency - Permanent
 location: Coalville
 source: JobG8
 job_id: jobg8-23643_225904971
-reason: No exact Wigston workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Administrator
-company: SF Partners - Agency - Permanent
-location: Coalville
-source: JobG8
-job_id: jobg8-2658023
 reason: No exact Wigston workplace matched; local geographic review is required.
 ---
 
@@ -203,18 +191,6 @@ company: Iveshead School
 location: Loughborough
 source: Teaching Vacancies
 job_id: teaching-vacancies-administration-assistant-part-time-iveshead-school-loughborough-leicestershire
-reason: No exact Wigston workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administrative Assistant
-company: Glenfield Primary School
-location: Leicester
-source: Teaching Vacancies
-job_id: teaching-vacancies-administrative-assistant-glenfield-primary-school
 reason: No exact Wigston workplace matched; local geographic review is required.
 ---
 
@@ -534,18 +510,6 @@ reason: No exact Wigston workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Finance Assistant
-company: Macildowie Recruitment and Retention - Agency - Permanent
-location: Loughborough
-source: JobG8
-job_id: jobg8-2744729
-reason: No exact Wigston workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Finance Assistant - Credit Control
 company: Pontoon - Agency - Temporary
 location: Leicestershire
@@ -690,18 +654,6 @@ reason: No exact Wigston workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: New Homes Plot Sales Administrator
-company: Office Angels - Agency - Permanent
-location: Loughborough
-source: JobG8
-job_id: jobg8-2747808
-reason: No exact Wigston workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: NHS Coordinator
 company: Spire Healthcare - Company - Permanent
 location: Leicestershire
@@ -834,6 +786,18 @@ reason: No exact Wigston workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Planner Scheduler
+company: Interaction Recruitment - Agency - Permanent
+location: Coalville
+source: JobG8
+job_id: jobg8-23643_225969388
+reason: No exact Wigston workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Purchase Ledger Clerk
 company: Blusource Professional Services Ltd - Agency - Permanent
 location: Leicestershire
@@ -863,18 +827,6 @@ company: SF Partners - Agency - Permanent
 location: Leicester
 source: JobG8
 job_id: jobg8-23643_225939253
-reason: No exact Wigston workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Quality Administrator
-company: Bardon
-location: coalville
-source: WhatJobs
-job_id: whatjobs-6e9b5f1eebfcf34737a34d1eac396a29497846d9e2fb4983bc300a38722ba3e5
 reason: No exact Wigston workplace matched; local geographic review is required.
 ---
 

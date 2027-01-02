@@ -4,7 +4,7 @@
 - Live route: `/manchester/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 115
+- Effective included jobs: 114
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 115
+- automatic include: 114
 - automatic review: 25
 - automatic exclude: 0
-- effective include: 115
+- effective include: 114
 - effective review: 25
 - effective exclude: 0
 
-## INCLUDE (115)
+## INCLUDE (114)
 
 ---
 action: 
@@ -153,18 +153,6 @@ company: Office Angels - Agency - Permanent
 location: Manchester
 source: JobG8
 job_id: jobg8-23643_225898468
-reason: Approved conservative Manchester launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Administrator
-company: Boden Group - Agency - Contract
-location: Manchester
-source: JobG8
-job_id: jobg8-23643_225906715
 reason: Approved conservative Manchester launch catchment.
 ---
 
@@ -689,18 +677,6 @@ action:
 decision: include
 automatic_decision: include
 title: Finance Administrator
-company: Cherry Professional - Relationship Led Recruitment - Agency - Permanent
-location: Manchester
-source: JobG8
-job_id: jobg8-2699784
-reason: Approved conservative Manchester launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Finance Administrator
 company: Platinum Recruitment Group - Agency - Permanent
 location: Manchester
 source: JobG8
@@ -729,18 +705,6 @@ company: The Portfolio Group - Agency - Permanent
 location: Manchester
 source: JobG8
 job_id: jobg8-2735107
-reason: Approved conservative Manchester launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: FM Administrator
-company: Boden Group - Agency - Permanent
-location: Manchester
-source: JobG8
-job_id: jobg8-23643_225906618
 reason: Approved conservative Manchester launch catchment.
 ---
 
@@ -832,6 +796,18 @@ reason: Approved conservative Manchester launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Inside Sales Consultant
+company: Johnson Controls - Company - Permanent
+location: Manchester
+source: JobG8
+job_id: jobg8-108401607
+reason: Approved conservative Manchester launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Insolvency Administrator
 company: ECS RECRUITMENT LIMITED - Agency - Permanent
 location: Manchester
@@ -849,18 +825,6 @@ company: FRP Group - Agency - Permanent
 location: Manchester
 source: JobG8
 job_id: jobg8-2683708
-reason: Approved conservative Manchester launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Instrument Pricing Administrator
-company: AJ Bell - Agency - Permanent
-location: Manchester
-source: JobG8
-job_id: jobg8-2744781
 reason: Approved conservative Manchester launch catchment.
 ---
 
@@ -1029,6 +993,18 @@ company: Portfolio Payroll Limited - Agency - Permanent
 location: Manchester
 source: JobG8
 job_id: jobg8-23643_225936340
+reason: Approved conservative Manchester launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Payroll Administrator/Coordinator
+company: Reed - Agency - Permanent
+location: Manchester
+source: JobG8
+job_id: jobg8-2643358
 reason: Approved conservative Manchester launch catchment.
 ---
 
@@ -1329,6 +1305,18 @@ company: The Portfolio Group - Agency - Permanent
 location: Manchester
 source: JobG8
 job_id: jobg8-23643_225967627
+reason: Approved conservative Manchester launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Service Coordinator
+company: Johnson Controls - Company - Permanent
+location: Manchester
+source: JobG8
+job_id: jobg8-108432211
 reason: Approved conservative Manchester launch catchment.
 ---
 

@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 13
-- automatic review: 5
+- automatic review: 3
 - automatic exclude: 0
 - effective include: 13
-- effective review: 5
+- effective review: 3
 - effective exclude: 0
 
 ## INCLUDE (13)
@@ -45,18 +45,6 @@ company: McLaughlin & Harvey - Agency - Permanent
 location: Belfast
 source: JobG8
 job_id: jobg8-23643_225943233
-reason: Approved conservative Belfast launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Assistant accountant
-company: Black Fox Solutions
-location: belfast
-source: WhatJobs
-job_id: whatjobs-bf2cd08427c146ecd7f85eaabd3c177067ed34b82037136953e53e1e259bf192
 reason: Approved conservative Belfast launch catchment.
 ---
 
@@ -172,6 +160,18 @@ reason: Approved conservative Belfast launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: PR & Communications - Senior Manager
+company: Fieldfisher - Agency - Permanent
+location: Belfast
+source: JobG8
+job_id: jobg8-2643152
+reason: Approved conservative Belfast launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
 company: Qualify Nation Recruitment - Agency - Permanent
 location: Belfast
@@ -180,7 +180,7 @@ job_id: jobg8-2747889
 reason: Approved conservative Belfast launch catchment.
 ---
 
-## REVIEW (5)
+## REVIEW (3)
 
 ---
 action: 
@@ -198,11 +198,11 @@ reason: No approved Belfast catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Accounts Receivable Clerk
-company: McKinty Associates
-location: holywood, county down
-source: WhatJobs
-job_id: whatjobs-91c8154bde74617b8fa90e22e90f31fa260ec011e0ca513bb7fb8dbaea2a06ea
+title: Accounts Payable Administrator
+company: Douglas & Grahame - Agency - Temporary
+location: Carrickfergus
+source: JobG8
+job_id: jobg8-108477409
 reason: No approved Belfast catchment rule matched; local review required.
 ---
 
@@ -215,30 +215,6 @@ company: Rise Technical Recruitment - Agency - Permanent
 location: Antrim
 source: JobG8
 job_id: jobg8-23643_225941970
-reason: No approved Belfast catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Band 4 Administrator
-company: Honeycomb Jobs Limited
-location: lisburn
-source: WhatJobs
-job_id: whatjobs-6cee44e624fc8f6daa18e78ced616fe46f9f5c74a352c58931731a096b0a40f7
-reason: No approved Belfast catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Digital Marketing & Content Executive -Newry
-company: Haldane Fisher Ltd
-location: newry
-source: WhatJobs
-job_id: whatjobs-1efa222d7710443a0a1a3c102595ff50cf79cd7fa5c80de3a81889ba8e0bc8d3
 reason: No approved Belfast catchment rule matched; local review required.
 ---
 

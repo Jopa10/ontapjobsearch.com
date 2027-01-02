@@ -4,7 +4,7 @@
 - Live route: `/cambridge/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 33
+- Effective included jobs: 29
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 33
-- automatic review: 9
-- automatic exclude: 25
-- effective include: 33
-- effective review: 9
-- effective exclude: 25
+- automatic include: 29
+- automatic review: 8
+- automatic exclude: 24
+- effective include: 29
+- effective review: 8
+- effective exclude: 24
 
-## INCLUDE (33)
+## INCLUDE (29)
 
 ---
 action: 
@@ -112,18 +112,6 @@ reason: Approved conservative Cambridge launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Assistant Administrator
-company: Reed Specialist Recruitment
-location: cambridgeshire
-source: WhatJobs
-job_id: whatjobs-76e981fffdd4170748dd921bbeba135efd7129dd208183a39bdcac792ccd39fd
-reason: Approved conservative Cambridge launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Finance Assistant
 company: Fawkes & Reece London - Agency - Permanent
 location: Cambridge
@@ -201,30 +189,6 @@ company: ACS Recruitment Solutions Ltd - Agency - Permanent
 location: Cambridgeshire
 source: JobG8
 job_id: jobg8-2700875
-reason: Approved conservative Cambridge launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Marketing Executive - Cambridge
-company: The Royal Society of Chemistry
-location: cambridge
-source: WhatJobs
-job_id: whatjobs-e07676b7cf22ef1b3eab3ff47a32519751ab716b96f2105baa5f0580a4f2a332
-reason: Approved conservative Cambridge launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Marketing Manager
-company: Reed Specialist Recruitment
-location: cambridge
-source: WhatJobs
-job_id: whatjobs-afed83c7b958c8ef65d9a1724377931ac715114b100b0f1f3e1610792444270e
 reason: Approved conservative Cambridge launch catchment.
 ---
 
@@ -400,18 +364,6 @@ reason: Approved conservative Cambridge launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Team Administrator - Cambridge
-company: The Royal Society of Chemistry
-location: cambridge
-source: WhatJobs
-job_id: whatjobs-7969421a7d17612c7c76c6e6032f8b3434eee4709404c865e3bf5d87f2a13dc6
-reason: Approved conservative Cambridge launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Trustee (Marketing & Development)
 company: PHG Cambridge - Agency - Permanent
 location: Cambridgeshire
@@ -420,19 +372,7 @@ job_id: jobg8-2705018
 reason: Approved conservative Cambridge launch catchment.
 ---
 
-## REVIEW (9)
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Administrator
-company: CEH Recruitment Limited - Agency - Permanent
-location: St. Ives
-source: JobG8
-job_id: jobg8-2702152
-reason: No approved Cambridge catchment rule matched; local review required.
----
+## REVIEW (8)
 
 ---
 action: 
@@ -530,7 +470,7 @@ job_id: jobg8-23643_225953036
 reason: No approved Cambridge catchment rule matched; local review required.
 ---
 
-## EXCLUDE (25)
+## EXCLUDE (24)
 
 ---
 action: 
@@ -661,18 +601,6 @@ company: Infinity Recruitment Consultancy Limited - Agency - Permanent
 location: Peterborough
 source: JobG8
 job_id: jobg8-23643_225893690
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Despatch / Hampers Administrator
-company: Staffline Operations
-location: huntingdon
-source: WhatJobs
-job_id: whatjobs-6540acf98a656aeb63aa257a9206ba538d89a53a79fba6d191f5a21189de1dd4
 reason: Separate employment market.
 ---
 

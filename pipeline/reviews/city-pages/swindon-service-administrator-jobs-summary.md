@@ -4,7 +4,7 @@
 - Live route: `/swindon/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 15
+- Effective included jobs: 14
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 15
-- automatic review: 35
+- automatic include: 14
+- automatic review: 34
 - automatic exclude: 0
-- effective include: 15
-- effective review: 35
+- effective include: 14
+- effective review: 34
 - effective exclude: 0
 
-## INCLUDE (15)
+## INCLUDE (14)
 
 ---
 action: 
@@ -57,18 +57,6 @@ company: Lawn Manor Academy
 location: Swindon
 source: Teaching Vacancies
 job_id: teaching-vacancies-administrator-to-slt-and-student-support-team-lawn-manor-academy-swindon
-reason: Exact approved Swindon workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Band B - Service Adminstrator
-company: Public Sector Resourcing CWS
-location: swindon
-source: WhatJobs
-job_id: whatjobs-e69e9fc0515ec717c27597fd8e25f30a4aa5f97c8b384ac064912ddeda336e22
 reason: Exact approved Swindon workplace.
 ---
 
@@ -204,7 +192,7 @@ job_id: jobg8-23643_225958258
 reason: Exact approved Swindon workplace.
 ---
 
-## REVIEW (35)
+## REVIEW (34)
 
 ---
 action: 
@@ -263,6 +251,18 @@ company: Trial Balance Consulting - Agency - Permanent
 location: Wiltshire
 source: JobG8
 job_id: jobg8-2745988
+reason: The stated location is broader or less specific than the approved Swindon employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Activities Coordinator - Care Home
+company: Barchester Healthcare - Company - Permanent
+location: Wiltshire
+source: JobG8
+job_id: jobg8-23643_225800069
 reason: The stated location is broader or less specific than the approved Swindon employment market and needs review.
 ---
 
@@ -366,18 +366,6 @@ reason: The stated location is broader or less specific than the approved Swindo
 action: 
 decision: review
 automatic_decision: review
-title: Commercial Property Legal Assistant
-company: Yolk Recruitment Ltd - Agency - Permanent
-location: Wiltshire
-source: JobG8
-job_id: jobg8-2664034
-reason: The stated location is broader or less specific than the approved Swindon employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Corporate Paralegal
 company: Reed - Agency - Permanent
 location: Trowbridge
@@ -443,18 +431,6 @@ company: Thrive Group - Agency - Permanent
 location: Chippenham
 source: JobG8
 job_id: jobg8-23643_225966628
-reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Legal Secretary (commercial property)
-company: Thrive Group
-location: chippenham
-source: WhatJobs
-job_id: whatjobs-9dc054034cbfab76244927d4012507ffd52940831f3875e35a8197c59f3c3bd4
 reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
 ---
 

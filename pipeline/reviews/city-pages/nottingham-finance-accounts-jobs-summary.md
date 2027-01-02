@@ -4,7 +4,7 @@
 - Live route: `/nottingham/finance-accounts-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 3
+- Effective included jobs: 2
 - Threshold currently met: no
 
 ## How to review
@@ -15,26 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 3
+- automatic include: 2
 - automatic review: 0
 - automatic exclude: 11
-- effective include: 3
+- effective include: 2
 - effective review: 0
 - effective exclude: 11
 
-## INCLUDE (3)
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Accounts Assistant
-company: Cherry Professional - Relationship Led Recruitment - Agency - Permanent
-location: Nottingham
-source: JobG8
-job_id: jobg8-2699802
-reason: Exact approved Nottingham workplace.
----
+## INCLUDE (2)
 
 ---
 action: 
@@ -140,18 +128,6 @@ reason: Only an exact stated city locality is approved; no wider catchment or si
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Interim Finance Officer
-company: Hays Specialist Recruitment Limited - Agency - Permanent
-location: Nottinghamshire
-source: JobG8
-job_id: jobg8-2660192
-reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Part Time Accounts Receivable - 6 month FTC
 company: Cherry Professional - Agency - Permanent
 location: Nottinghamshire
@@ -193,5 +169,17 @@ company: Blusource Professional Services Ltd - Agency - Contract
 location: Nottinghamshire
 source: JobG8
 job_id: jobg8-23643_225915319
+reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Senior Purchase Ledger Clerk
+company: SF Partners - Agency - Permanent
+location: Nottinghamshire
+source: JobG8
+job_id: jobg8-2651969
 reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
 ---

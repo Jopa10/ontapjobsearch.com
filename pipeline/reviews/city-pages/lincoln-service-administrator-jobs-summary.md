@@ -4,7 +4,7 @@
 - Live route: `/lincoln/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 27
+- Effective included jobs: 25
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 27
-- automatic review: 18
+- automatic include: 25
+- automatic review: 15
 - automatic exclude: 0
-- effective include: 27
-- effective review: 18
+- effective include: 25
+- effective review: 15
 - effective exclude: 0
 
-## INCLUDE (27)
+## INCLUDE (25)
 
 ---
 action: 
@@ -34,18 +34,6 @@ location: Lincolnshire
 source: JobG8
 job_id: jobg8-2691891
 reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Accounts Senior
-company: Accomplish Today Limited
-location: lincoln
-source: WhatJobs
-job_id: whatjobs-cebd028b8e2b06d9569c0d16960153d98599f7ec84413ce053a14ca2ad9626e5
-reason: Exact approved Lincoln workplace.
 ---
 
 ---
@@ -141,18 +129,6 @@ company: RMS Recruitment - Agency - Permanent
 location: Lincolnshire
 source: JobG8
 job_id: jobg8-23643_225891273
-reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Customer Service Advisor
-company: Haig Legal Group Limited - Agency - Permanent
-location: Lincolnshire
-source: JobG8
-job_id: jobg8-108502086
 reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
 ---
 
@@ -348,7 +324,7 @@ job_id: jobg8-23643_225935661
 reason: Exact approved Lincoln workplace.
 ---
 
-## REVIEW (18)
+## REVIEW (15)
 
 ---
 action: 
@@ -427,34 +403,10 @@ action:
 decision: review
 automatic_decision: review
 title: Bookkeeper and Office Administrator
-company: Blusource - Agency - Permanent
-location: Louth
-source: JobG8
-job_id: jobg8-2660398
-reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Bookkeeper and Office Administrator
 company: Blusource Professional Services Ltd - Agency - Permanent
 location: Louth
 source: JobG8
 job_id: jobg8-23643_225906368
-reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Finance Assistant
-company: BTG Recruitment - Agency - Permanent
-location: Grantham
-source: JobG8
-job_id: jobg8-2743821
 reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -479,18 +431,6 @@ company: Chapel St Leonards Primary School
 location: Skegness
 source: Teaching Vacancies
 job_id: teaching-vacancies-hr-finance-administrator-chapel-st-leonards-primary-school-skegness-lincolnshire
-reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: PA to the Executive Team
-company: Inspire Education Group
-location: stamford
-source: WhatJobs
-job_id: whatjobs-c40d3ee8206f29137d0bcc28b1f683839bc0c5c171a5007bfdfc965e50e38e9b
 reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
 ---
 

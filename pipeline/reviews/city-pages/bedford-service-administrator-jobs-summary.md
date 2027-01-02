@@ -4,7 +4,7 @@
 - Live route: `/bedford/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 10
+- Effective included jobs: 8
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 10
-- automatic review: 31
+- automatic include: 8
+- automatic review: 29
 - automatic exclude: 0
-- effective include: 10
-- effective review: 31
+- effective include: 8
+- effective review: 29
 - effective exclude: 0
 
-## INCLUDE (10)
+## INCLUDE (8)
 
 ---
 action: 
@@ -33,18 +33,6 @@ company: Vision Recruitment Ltd - Agency - Permanent
 location: Bedford
 source: JobG8
 job_id: jobg8-23643_225919166
-reason: Exact approved Bedford workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Admissions and Attendance Officer
-company: Lakeview School
-location: Bedford
-source: Teaching Vacancies
-job_id: teaching-vacancies-admissions-and-attendance-officer-lakeview-school
 reason: Exact approved Bedford workplace.
 ---
 
@@ -81,18 +69,6 @@ company: Reed - Agency - Permanent
 location: Bedford
 source: JobG8
 job_id: jobg8-2689069
-reason: Exact approved Bedford workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Credit Controller
-company: Reed - Agency - Permanent
-location: Bedford
-source: JobG8
-job_id: jobg8-2660821
 reason: Exact approved Bedford workplace.
 ---
 
@@ -144,7 +120,7 @@ job_id: jobg8-2677511
 reason: Exact approved Bedford workplace.
 ---
 
-## REVIEW (31)
+## REVIEW (29)
 
 ---
 action: 
@@ -239,18 +215,6 @@ company: Hello Recruitment Associates - Agency - Permanent
 location: Leighton Buzzard
 source: JobG8
 job_id: jobg8-23643_225905053
-reason: No exact Bedford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Bookkeeper
-company: Hello Recruitment Associates Ltd - Agency - Permanent
-location: Leighton Buzzard
-source: JobG8
-job_id: jobg8-2658037
 reason: No exact Bedford workplace matched; local geographic review is required.
 ---
 
@@ -479,18 +443,6 @@ company: Neville Road Surgery
 location: Luton, LU3 2JG
 source: NHS Jobs
 job_id: nhs-5817539
-reason: No exact Bedford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Sales Support & Marketing Coordinator
-company: Hales Group - Agency - Permanent
-location: Luton
-source: JobG8
-job_id: jobg8-23643_225904949
 reason: No exact Bedford workplace matched; local geographic review is required.
 ---
 

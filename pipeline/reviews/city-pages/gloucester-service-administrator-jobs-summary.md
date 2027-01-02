@@ -4,7 +4,7 @@
 - Live route: `/gloucester/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 11
+- Effective included jobs: 10
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 11
+- automatic include: 10
 - automatic review: 54
 - automatic exclude: 0
-- effective include: 11
+- effective include: 10
 - effective review: 54
 - effective exclude: 0
 
-## INCLUDE (11)
+## INCLUDE (10)
 
 ---
 action: 
@@ -144,19 +144,19 @@ job_id: jobg8-23643_225941230
 reason: Exact approved Gloucester workplace.
 ---
 
+## REVIEW (54)
+
 ---
 action: 
-decision: include
-automatic_decision: include
-title: UK Zone HRMS Coordinator
-company: SAFRAN UK
-location: gloucester
-source: WhatJobs
-job_id: whatjobs-3799686b31876a1b1e532440076e6ed5e8d6070407cf425ff72c114778e412b2
-reason: Exact approved Gloucester workplace.
+decision: review
+automatic_decision: review
+title: Access Arrangement Coordinator (PT, 13hrs)
+company: Lift Schools - Agency - Permanent
+location: Gloucestershire
+source: JobG8
+job_id: jobg8-108468821
+reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
-
-## REVIEW (54)
 
 ---
 action: 
@@ -263,18 +263,6 @@ company: Shearer Associates - Agency - Permanent
 location: Gloucestershire
 source: JobG8
 job_id: jobg8-23643_225953591
-reason: No exact Gloucester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Senior
-company: Autograph Recruitment Ltd - Agency - Permanent
-location: Gloucestershire
-source: JobG8
-job_id: jobg8-2660191
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 

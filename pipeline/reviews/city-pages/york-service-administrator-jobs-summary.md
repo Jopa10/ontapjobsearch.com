@@ -16,11 +16,11 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 17
-- automatic review: 20
-- automatic exclude: 29
+- automatic review: 21
+- automatic exclude: 28
 - effective include: 17
-- effective review: 20
-- effective exclude: 29
+- effective review: 21
+- effective exclude: 28
 
 ## INCLUDE (17)
 
@@ -228,7 +228,7 @@ job_id: jobg8-23643_225940821
 reason: Approved York catchment.
 ---
 
-## REVIEW (20)
+## REVIEW (21)
 
 ---
 action: 
@@ -331,18 +331,6 @@ action:
 decision: review
 automatic_decision: review
 title: Office Administrator
-company: Complii
-location: knaresborough
-source: WhatJobs
-job_id: whatjobs-98ff940e7c8a14c5d92f4b4327d065a7643dbc4ad54b4fdcbc5d6daf1c10f3d0
-reason: No approved York catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Office Administrator
 company: Complii - Agency - Permanent
 location: Knaresborough
 source: JobG8
@@ -359,6 +347,18 @@ company: Malton School
 location: Malton
 source: Teaching Vacancies
 job_id: teaching-vacancies-pastoral-administrator-malton-school
+reason: No approved York catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Purchase Ledger Administrator
+company: SI RECRUITMENT LIMITED - Agency - Permanent
+location: Ripon
+source: JobG8
+job_id: jobg8-108378783
 reason: No approved York catchment rule matched; local review required.
 ---
 
@@ -470,7 +470,19 @@ job_id: jobg8-2746638
 reason: No approved York catchment rule matched; local review required.
 ---
 
-## EXCLUDE (29)
+---
+action: 
+decision: review
+automatic_decision: review
+title: Temporary Part Time Bookkeeper
+company: Pratap Partnership Ltd - Agency - Temporary
+location: Malton
+source: JobG8
+job_id: jobg8-108473362
+reason: No approved York catchment rule matched; local review required.
+---
+
+## EXCLUDE (28)
 
 ---
 action: 
@@ -481,6 +493,18 @@ company: Travail Employment Group - Agency - Permanent
 location: Harrogate
 source: JobG8
 job_id: jobg8-23643_225941763
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: ArrowSphere Onboarding Coordinator
+company: Arrow Electronics, Inc. - Company - Permanent
+location: Harrogate
+source: JobG8
+job_id: jobg8-108401175
 reason: Separate employment market.
 ---
 
@@ -572,18 +596,6 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Corporate & Commercial Paralegal
-company: qed legal - Agency - Permanent
-location: Yorkshire
-source: JobG8
-job_id: jobg8-2744770
-reason: Broad regional label; not York-city evidence.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Customer Service Advisor - Uncapped Commission
 company: EE - Company - Permanent
 location: Northallerton
@@ -626,18 +638,6 @@ location: Harrogate
 source: JobG8
 job_id: jobg8-2685090
 reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Internal Communication Business Partner
-company: McCain Foods (GB) Ltd
-location: scarborough, north yorkshire
-source: WhatJobs
-job_id: whatjobs-dec4feaf6432b735c1b42f9b46132bde9efd8cc9e7382561db4014782a0916c4
-reason: Broad county/region label; not York-city evidence.
 ---
 
 ---
@@ -740,6 +740,18 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Purchase Ledger Clerk
+company: SI RECRUITMENT LIMITED - Agency - Permanent
+location: Yorkshire
+source: JobG8
+job_id: jobg8-108441707
+reason: Broad regional label; not York-city evidence.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Receptionist
 company: York and Scarborough Teaching Hospitals NHS Foundation Trust
 location: Harrogate, HG2 7SX
@@ -782,18 +794,6 @@ location: Harrogate
 source: Teaching Vacancies
 job_id: teaching-vacancies-school-services-administrator-harrogate-grammar-school
 reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Secretary
-company: Capital Outsourcing Group Limited
-location: malton, north yorkshire
-source: WhatJobs
-job_id: whatjobs-5045039310e676af171cf569cc90d7c4ad76599163fc08f0427c43ef5231fc2a
-reason: Broad county/region label; not York-city evidence.
 ---
 
 ---

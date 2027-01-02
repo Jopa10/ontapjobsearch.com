@@ -4,7 +4,7 @@
 - Live route: `/doncaster/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 12
+- Effective included jobs: 14
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 12
-- automatic review: 17
+- automatic include: 14
+- automatic review: 16
 - automatic exclude: 48
-- effective include: 12
-- effective review: 17
+- effective include: 14
+- effective review: 16
 - effective exclude: 48
 
-## INCLUDE (12)
+## INCLUDE (14)
 
 ---
 action: 
@@ -52,6 +52,30 @@ reason: Approved Doncaster catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Call Centre Agent
+company: EE - Company - Permanent
+location: Doncaster
+source: JobG8
+job_id: jobg8-20279_63174-89740a075c6163b74ea2c52702062e5d
+reason: Approved Doncaster catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Call Centre Operator
+company: EE - Company - Permanent
+location: Doncaster
+source: JobG8
+job_id: jobg8-20279_63174-73862c8b83139033e4e4a8b6efca9a33
+reason: Approved Doncaster catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Care Navigator/Receptionist
 company: The Edlington Practice
 location: Doncaster, DN12 1BW
@@ -64,11 +88,35 @@ reason: Approved Doncaster catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Contact Centre Agent
+company: EE - Company - Permanent
+location: Doncaster
+source: JobG8
+job_id: jobg8-20279_63174-d24d3d6916a209e15b1680693740da2f
+reason: Approved Doncaster catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Customer Service & Account Executive
 company: Travail Employment Group - Agency - Permanent
 location: Doncaster
 source: JobG8
 job_id: jobg8-23643_225800042
+reason: Approved Doncaster catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Customer Service Advisor
+company: EE - Company - Permanent
+location: Doncaster
+source: JobG8
+job_id: jobg8-20279_63174-153faf593eb64b88272f45adeaa28d87
 reason: Approved Doncaster catchment.
 ---
 
@@ -125,34 +173,10 @@ action:
 decision: include
 automatic_decision: include
 title: Payroll Administrator
-company: Elevation Recruitment Group - Agency - Permanent
-location: Doncaster
-source: JobG8
-job_id: jobg8-2660799
-reason: Approved Doncaster catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Payroll Administrator
 company: Portfolio Payroll - Agency - Permanent
 location: Doncaster
 source: JobG8
 job_id: jobg8-2692514
-reason: Approved Doncaster catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Planning Coordinator
-company: Staffline Divisions
-location: doncaster
-source: WhatJobs
-job_id: whatjobs-612fafa8d52da51a29b82b2ad6a5c5c6ff5f18cefc4da02d425e7c73d516606f
 reason: Approved Doncaster catchment.
 ---
 
@@ -168,7 +192,7 @@ job_id: jobg8-23643_225923336
 reason: Approved Doncaster catchment.
 ---
 
-## REVIEW (17)
+## REVIEW (16)
 
 ---
 action: 
@@ -263,18 +287,6 @@ company: Slice Solutions - Agency - Permanent
 location: Brinsworth
 source: JobG8
 job_id: jobg8-23643_225941384
-reason: No approved Doncaster catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Marketing Executive
-company: PHS Group Limited - Company - Permanent
-location: Yorkshire
-source: JobG8
-job_id: jobg8-2746526
 reason: No approved Doncaster catchment rule matched; local review required.
 ---
 

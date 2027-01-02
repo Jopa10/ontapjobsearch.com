@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 11
-- automatic review: 83
+- automatic review: 82
 - automatic exclude: 0
 - effective include: 11
-- effective review: 83
+- effective review: 82
 - effective exclude: 0
 
 ## INCLUDE (11)
@@ -28,11 +28,11 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 action: 
 decision: include
 automatic_decision: include
-title: Accounts Receivable Specialist
+title: Accounts Payable Specialist
 company: Reed - Agency - Permanent
 location: Hemel Hempstead
 source: JobG8
-job_id: jobg8-2744575
+job_id: jobg8-2653082
 reason: Exact approved Hemel Hempstead workplace.
 ---
 
@@ -156,7 +156,7 @@ job_id: jobg8-23643_225941935
 reason: Exact approved Hemel Hempstead workplace.
 ---
 
-## REVIEW (83)
+## REVIEW (82)
 
 ---
 action: 
@@ -643,10 +643,10 @@ action:
 decision: review
 automatic_decision: review
 title: Family Legal Secretary
-company: qed legal - Agency - Permanent
+company: Reed - Agency - Permanent
 location: Hertfordshire
 source: JobG8
-job_id: jobg8-2659177
+job_id: jobg8-2751288
 reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
 ---
 
@@ -654,11 +654,11 @@ reason: No exact Hemel Hempstead workplace matched; local geographic review is r
 action: 
 decision: review
 automatic_decision: review
-title: Family Legal Secretary
+title: Family Paralegal
 company: Reed - Agency - Permanent
 location: Hertfordshire
 source: JobG8
-job_id: jobg8-2751288
+job_id: jobg8-2638022
 reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
 ---
 
@@ -822,18 +822,6 @@ reason: No exact Hemel Hempstead workplace matched; local geographic review is r
 action: 
 decision: review
 automatic_decision: review
-title: Legal Accounts Assistant
-company: Mission 4 Recruitment Ltd - Agency - Permanent
-location: Hertford
-source: JobG8
-job_id: jobg8-2664035
-reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Legal Secretary
 company: Reed - Agency - Permanent
 location: Hertfordshire
@@ -863,18 +851,6 @@ company: Reed - Agency - Permanent
 location: Hertfordshire
 source: JobG8
 job_id: jobg8-2751628
-reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Marketing Executive
-company: Pure Resourcing Limited - Agency - Permanent
-location: Hertfordshire
-source: JobG8
-job_id: jobg8-2662723
 reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
 ---
 
@@ -995,6 +971,18 @@ company: Reed - Agency - Permanent
 location: Hertfordshire
 source: JobG8
 job_id: jobg8-2748860
+reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Purchase Ledger Clerk
+company: Sterling Recruitment Solutions Ltd - Agency - Permanent
+location: Bishop'S Stortford
+source: JobG8
+job_id: jobg8-2597395
 reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
 ---
 

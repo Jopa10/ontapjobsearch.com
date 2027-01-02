@@ -4,7 +4,7 @@
 - Live route: `/southampton/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 16
+- Effective included jobs: 14
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 16
-- automatic review: 117
-- automatic exclude: 35
-- effective include: 16
-- effective review: 117
-- effective exclude: 35
+- automatic include: 14
+- automatic review: 116
+- automatic exclude: 33
+- effective include: 14
+- effective review: 116
+- effective exclude: 33
 
-## INCLUDE (16)
+## INCLUDE (14)
 
 ---
 action: 
@@ -69,18 +69,6 @@ company: Hampshire and Isle of Wight Healthcare NHS Foundation Trust
 location: Southampton, SO18 6BT, Chandlers Ford, SO53 3LG
 source: NHS Jobs
 job_id: nhs-5800461
-reason: Approved Southampton catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Complex Injury Paralegal
-company: Keoghs LLP - Agency - Permanent
-location: Southampton
-source: JobG8
-job_id: jobg8-2747683
 reason: Approved Southampton catchment.
 ---
 
@@ -197,18 +185,6 @@ action:
 decision: include
 automatic_decision: include
 title: Workplace Experience Co-ordinator
-company: Sodexo
-location: southampton
-source: WhatJobs
-job_id: whatjobs-90b7e2ae2f1159b4f78d0ef726e3baeedd4f2ca96304d363241c28acd9029a5c
-reason: Approved Southampton catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Workplace Experience Co-ordinator
 company: Sodexo - Company - Permanent
 location: Southampton
 source: JobG8
@@ -216,7 +192,7 @@ job_id: jobg8-23643_225948966
 reason: Approved Southampton catchment.
 ---
 
-## REVIEW (117)
+## REVIEW (116)
 
 ---
 action: 
@@ -288,6 +264,18 @@ location: Waterlooville
 source: JobG8
 job_id: jobg8-2722837
 reason: No approved Southampton catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Activities Coordinator - Care Home
+company: Barchester Healthcare - Company - Permanent
+location: Hampshire
+source: JobG8
+job_id: jobg8-23643_225954279
+reason: Broad location; review before city inclusion.
 ---
 
 ---
@@ -607,18 +595,6 @@ action:
 decision: review
 automatic_decision: review
 title: Customer Service Executive
-company: Dynamite Recruitment - Agency - Permanent
-location: Cosham
-source: JobG8
-job_id: jobg8-23643_225905759
-reason: No approved Southampton catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Customer Service Executive
 company: Pickfords - Agency - Permanent
 location: Hampshire
 source: JobG8
@@ -636,18 +612,6 @@ location: Alton
 source: JobG8
 job_id: jobg8-23643_225901327
 reason: No approved Southampton catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Delivery Consultant / Resourcer
-company: Find Recruitment Group LTD - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-23643_225906527
-reason: Broad location; review before city inclusion.
 ---
 
 ---
@@ -726,6 +690,18 @@ reason: Broad location; review before city inclusion.
 action: 
 decision: review
 automatic_decision: review
+title: Engagement Centre Assistant
+company: Compassion UK - Agency - Permanent
+location: Hampshire
+source: JobG8
+job_id: jobg8-108490484
+reason: Broad location; review before city inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Finance Administrator
 company: Reed - Agency - Permanent
 location: Hampshire
@@ -767,18 +743,6 @@ company: Howett Thorpe - Agency - Permanent
 location: Hampshire
 source: JobG8
 job_id: jobg8-23643_225906423
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Finance and Purchasing Assistant
-company: Howett Thorpe - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2660420
 reason: Broad location; review before city inclusion.
 ---
 
@@ -1242,6 +1206,18 @@ reason: Broad location; review before city inclusion.
 action: 
 decision: review
 automatic_decision: review
+title: Private Client Paralegal
+company: Clear Legal & Financial Recruitment - Agency - Permanent
+location: Emsworth
+source: JobG8
+job_id: jobg8-2615739
+reason: No approved Southampton catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Project Coordinator
 company: Wild Recruitment - Agency - Permanent
 location: Hampshire
@@ -1602,18 +1578,6 @@ reason: Broad location; review before city inclusion.
 action: 
 decision: review
 automatic_decision: review
-title: Workforce Planner
-company: CBSbutler Holdings Limited trading as CBSbutler
-location: romsey
-source: WhatJobs
-job_id: whatjobs-1ac2784f240d5eed5730d4155d3900699f0ded6e85373214f6e93007e544ffee
-reason: No approved Southampton catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Workplace Coordinator
 company: Invictus Group - Agency - Permanent
 location: Hampshire
@@ -1622,7 +1586,7 @@ job_id: jobg8-23643_225962968
 reason: Broad location; review before city inclusion.
 ---
 
-## EXCLUDE (35)
+## EXCLUDE (33)
 
 ---
 action: 
@@ -1832,18 +1796,6 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Entry Level Accounts with AAT study Support
-company: Source4 Personnel Solutions - Agency - Permanent
-location: Farnborough
-source: JobG8
-job_id: jobg8-2661770
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Examinations Officer
 company: Brighton Hill Community School
 location: Basingstoke
@@ -1861,18 +1813,6 @@ company: WR Logistics - Agency - Permanent
 location: Eastleigh
 source: JobG8
 job_id: jobg8-23643_225911839
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Fundraising Grants & Projects Administrator
-company: Enham Trust
-location: andover
-source: WhatJobs
-job_id: whatjobs-6f5be15fb6fe53af63192d4ba211321f8d6ba54ade0f06f8246958d5d419181e
 reason: Separate employment market.
 ---
 

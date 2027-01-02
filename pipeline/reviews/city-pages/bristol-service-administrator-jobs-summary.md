@@ -4,7 +4,7 @@
 - Live route: `/bristol/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 85
+- Effective included jobs: 81
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 85
-- automatic review: 15
+- automatic include: 81
+- automatic review: 13
 - automatic exclude: 8
-- effective include: 85
-- effective review: 15
+- effective include: 81
+- effective review: 13
 - effective exclude: 8
 
-## INCLUDE (85)
+## INCLUDE (81)
 
 ---
 action: 
@@ -57,18 +57,6 @@ company: Autograph Recruitment Ltd - Agency - Permanent
 location: Bristol
 source: JobG8
 job_id: jobg8-2718665
-reason: Approved conservative Bristol launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Accounts Payable Assistant
-company: Morgan McKinley (South West)
-location: bristol
-source: WhatJobs
-job_id: whatjobs-7c3a30265b1cb2051bd9a3407dff3946cd9eaab9238be996605d370e62ae933e
 reason: Approved conservative Bristol launch catchment.
 ---
 
@@ -184,18 +172,6 @@ reason: Approved conservative Bristol launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Administrator / Administration Assistant
-company: AWD online
-location: bristol
-source: WhatJobs
-job_id: whatjobs-fd5490878f47ec7580fd238575b6aa11c1707a26bc2d23a2be9cb311b018e93b
-reason: Approved conservative Bristol launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Attendance & Pastoral Team Administrator
 company: Oasis Academy John Williams
 location: Bristol
@@ -213,6 +189,18 @@ company: Orchard School Bristol
 location: Bristol
 source: Teaching Vacancies
 job_id: teaching-vacancies-attendance-administrator-orchard-school-bristol-bristol-bristol
+reason: Approved conservative Bristol launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Bid Coordinator
+company: Ridge & Partners LLP - Agency - Permanent
+location: Bristol
+source: JobG8
+job_id: jobg8-108499649
 reason: Approved conservative Bristol launch catchment.
 ---
 
@@ -285,18 +273,6 @@ company: Harbourside Family Practice
 location: Bristol, BS20 7QA, Bristol, BS20 7QA
 source: NHS Jobs
 job_id: nhs-5802811
-reason: Approved conservative Bristol launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Commercial Administrator
-company: Kenton Black
-location: bristol
-source: WhatJobs
-job_id: whatjobs-d3e8bc378011de2b77eb6701f416393fed75c05c5126012e5955009c147c1463
 reason: Approved conservative Bristol launch catchment.
 ---
 
@@ -928,30 +904,6 @@ reason: Approved conservative Bristol launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Service Co-ordinator
-company: JLL
-location: bristol
-source: WhatJobs
-job_id: whatjobs-f2b384c5c3e3945700e44ff9e01d941d90b99c16ebdebfcfe76da7e3db9c3356
-reason: Approved conservative Bristol launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Service Coordinator
-company: Interventions Alliance
-location: bristol
-source: WhatJobs
-job_id: whatjobs-fe7ea02e4a0799732f2ecf3149453b1656c90feefd635a7e33ce2885a63cdffb
-reason: Approved conservative Bristol launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Shipping coordinator
 company: Travail Employment Group - Agency - Permanent
 location: Bristol
@@ -1044,7 +996,7 @@ job_id: jobg8-23643_225945970
 reason: Approved conservative Bristol launch catchment.
 ---
 
-## REVIEW (15)
+## REVIEW (13)
 
 ---
 action: 
@@ -1134,18 +1086,6 @@ reason: No approved Bristol catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Digital Marketing & Influencer Manager - D2C
-company: WinWink Ltd - Agency - Permanent
-location: Somerset
-source: JobG8
-job_id: jobg8-23643_225900483
-reason: No approved Bristol catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Legal Secretary
 company: LJ Recruitment - Agency - Permanent
 location: Gloucestershire
@@ -1175,18 +1115,6 @@ company: Kingsgate Recruitment Ltd - Agency - Permanent
 location: Somerset
 source: JobG8
 job_id: jobg8-2717817
-reason: No approved Bristol catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Patent Paralegal
-company: G2 Legal Limited - Agency - Permanent
-location: Somerset
-source: JobG8
-job_id: jobg8-2660019
 reason: No approved Bristol catchment rule matched; local review required.
 ---
 

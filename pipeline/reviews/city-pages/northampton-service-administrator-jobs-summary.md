@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 10
-- automatic review: 55
+- automatic review: 52
 - automatic exclude: 0
 - effective include: 10
-- effective review: 55
+- effective review: 52
 - effective exclude: 0
 
 ## INCLUDE (10)
@@ -144,7 +144,7 @@ job_id: teaching-vacancies-send-administrator-moulton-primary-school-northampton
 reason: Exact approved Northampton workplace.
 ---
 
-## REVIEW (55)
+## REVIEW (52)
 
 ---
 action: 
@@ -271,18 +271,6 @@ action:
 decision: review
 automatic_decision: review
 title: Commercial Administrator
-company: PSR Solutions
-location: daventry
-source: WhatJobs
-job_id: whatjobs-f187aef4f909692e2b18d49db407c3c86685e3403423b4b554995990069b3562
-reason: No exact Northampton workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Commercial Administrator
 company: PSR Solutions - Agency - Contract
 location: Northamptonshire
 source: JobG8
@@ -347,18 +335,6 @@ company: JM&Co Recruitment Ltd - Agency - Permanent
 location: Northamptonshire
 source: JobG8
 job_id: jobg8-23643_225902801
-reason: No exact Northampton workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Experienced Sales Administrator
-company: Adecco
-location: corby
-source: WhatJobs
-job_id: whatjobs-28dbb0394d1af28312a915161f4387d5cd4661dc8327bb469b9971ffa32fc415
 reason: No exact Northampton workplace matched; local geographic review is required.
 ---
 
@@ -558,18 +534,6 @@ reason: No exact Northampton workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
-title: Motorsport Sales & Customer Service Advisor
-company: Rise Search Limited - Agency - Permanent
-location: Northamptonshire
-source: JobG8
-job_id: jobg8-23643_225908266
-reason: No exact Northampton workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Op Beaconport Office Assistant
 company: Adecco - Agency - Temporary
 location: Northamptonshire
@@ -635,6 +599,18 @@ company: Interaction Recruitment - Agency - Permanent
 location: Northamptonshire
 source: JobG8
 job_id: jobg8-23643_225936510
+reason: No exact Northampton workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Procurement Administrator (Helicopters)
+company: Ernest Gordon Recruitment Limited - Agency - Permanent
+location: Northamptonshire
+source: JobG8
+job_id: jobg8-2692614
 reason: No exact Northampton workplace matched; local geographic review is required.
 ---
 
@@ -755,18 +731,6 @@ company: DSLV E-ACT Academy
 location: Daventry
 source: Teaching Vacancies
 job_id: teaching-vacancies-send-administrator-dslv-e-act-academy
-reason: No exact Northampton workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Senior Coordinator
-company: DHU Healthcare
-location: corby
-source: WhatJobs
-job_id: whatjobs-b665e5610b4984092e93b5486ed1501adc38a942dacc50a248a1b528a3e257d1
 reason: No exact Northampton workplace matched; local geographic review is required.
 ---
 

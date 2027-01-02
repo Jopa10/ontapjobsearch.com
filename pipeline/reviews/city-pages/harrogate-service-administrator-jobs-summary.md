@@ -4,7 +4,7 @@
 - Live route: `/harrogate/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 11
+- Effective included jobs: 12
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 11
-- automatic review: 20
-- automatic exclude: 35
-- effective include: 11
-- effective review: 20
-- effective exclude: 35
+- automatic include: 12
+- automatic review: 21
+- automatic exclude: 33
+- effective include: 12
+- effective review: 21
+- effective exclude: 33
 
-## INCLUDE (11)
+## INCLUDE (12)
 
 ---
 action: 
@@ -33,6 +33,18 @@ company: Travail Employment Group - Agency - Permanent
 location: Harrogate
 source: JobG8
 job_id: jobg8-23643_225941763
+reason: Exact approved Harrogate workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: ArrowSphere Onboarding Coordinator
+company: Arrow Electronics, Inc. - Company - Permanent
+location: Harrogate
+source: JobG8
+job_id: jobg8-108401175
 reason: Exact approved Harrogate workplace.
 ---
 
@@ -156,7 +168,7 @@ job_id: teaching-vacancies-school-services-administrator-harrogate-grammar-schoo
 reason: Exact approved Harrogate workplace.
 ---
 
-## REVIEW (20)
+## REVIEW (21)
 
 ---
 action: 
@@ -259,18 +271,6 @@ action:
 decision: review
 automatic_decision: review
 title: Office Administrator
-company: Complii
-location: knaresborough
-source: WhatJobs
-job_id: whatjobs-98ff940e7c8a14c5d92f4b4327d065a7643dbc4ad54b4fdcbc5d6daf1c10f3d0
-reason: No approved Harrogate employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Office Administrator
 company: Complii - Agency - Permanent
 location: Knaresborough
 source: JobG8
@@ -287,6 +287,18 @@ company: Malton School
 location: Malton
 source: Teaching Vacancies
 job_id: teaching-vacancies-pastoral-administrator-malton-school
+reason: No approved Harrogate employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Purchase Ledger Administrator
+company: SI RECRUITMENT LIMITED - Agency - Permanent
+location: Ripon
+source: JobG8
+job_id: jobg8-108378783
 reason: No approved Harrogate employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -398,7 +410,19 @@ job_id: jobg8-2746638
 reason: No approved Harrogate employment-market rule matched the stated location; local geographic review is required.
 ---
 
-## EXCLUDE (35)
+---
+action: 
+decision: review
+automatic_decision: review
+title: Temporary Part Time Bookkeeper
+company: Pratap Partnership Ltd - Agency - Temporary
+location: Malton
+source: JobG8
+job_id: jobg8-108473362
+reason: No approved Harrogate employment-market rule matched the stated location; local geographic review is required.
+---
+
+## EXCLUDE (33)
 
 ---
 action: 
@@ -548,18 +572,6 @@ reason: The stated workplace belongs outside the approved Harrogate employment m
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Corporate & Commercial Paralegal
-company: qed legal - Agency - Permanent
-location: Yorkshire
-source: JobG8
-job_id: jobg8-2744770
-reason: The stated workplace belongs outside the approved Harrogate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Customer Service Advisor - Uncapped Commission
 company: EE - Company - Permanent
 location: Northallerton
@@ -613,18 +625,6 @@ company: Capital Outsourcing Group Ltd - Agency - Permanent
 location: York
 source: JobG8
 job_id: jobg8-2690606
-reason: The stated workplace belongs outside the approved Harrogate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Internal Communication Business Partner
-company: McCain Foods (GB) Ltd
-location: scarborough, north yorkshire
-source: WhatJobs
-job_id: whatjobs-dec4feaf6432b735c1b42f9b46132bde9efd8cc9e7382561db4014782a0916c4
 reason: The stated workplace belongs outside the approved Harrogate employment market.
 ---
 
@@ -716,6 +716,18 @@ reason: The stated workplace belongs outside the approved Harrogate employment m
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Purchase Ledger Clerk
+company: SI RECRUITMENT LIMITED - Agency - Permanent
+location: Yorkshire
+source: JobG8
+job_id: jobg8-108441707
+reason: The stated workplace belongs outside the approved Harrogate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Receptionist Administrator
 company: Braeburn Primary and Nursery Academy
 location: Scarborough
@@ -745,18 +757,6 @@ company: Barchester Healthcare
 location: York, YO30 5PD
 source: NHS Jobs
 job_id: nhs-5818184
-reason: The stated workplace belongs outside the approved Harrogate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Secretary
-company: Capital Outsourcing Group Limited
-location: malton, north yorkshire
-source: WhatJobs
-job_id: whatjobs-5045039310e676af171cf569cc90d7c4ad76599163fc08f0427c43ef5231fc2a
 reason: The stated workplace belongs outside the approved Harrogate employment market.
 ---
 

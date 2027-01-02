@@ -246,6 +246,18 @@ reason: No exact Warwick workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Activities Coordinator - Care Home
+company: Barchester Healthcare - Company - Permanent
+location: Warwickshire
+source: JobG8
+job_id: jobg8-23643_225956367
+reason: No exact Warwick workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Admin Assistant
 company: Woodside CofE Primary School
 location: Atherstone
@@ -335,18 +347,6 @@ company: Sytner - Company - Permanent
 location: Warwickshire
 source: JobG8
 job_id: jobg8-23643_225967746
-reason: No exact Warwick workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: BMW Corporate Administrator
-company: Sytner
-location: coventry
-source: WhatJobs
-job_id: whatjobs-1138a90749bb6b52ffed81915b8b15ac8732212c3792838e3670874d78aebb7d
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 

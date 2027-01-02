@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 8
-- automatic review: 100
+- automatic review: 94
 - automatic exclude: 0
 - effective include: 8
-- effective review: 100
+- effective review: 94
 - effective exclude: 0
 
 ## INCLUDE (8)
@@ -120,7 +120,7 @@ job_id: jobg8-2737615
 reason: Exact approved Bath workplace.
 ---
 
-## REVIEW (100)
+## REVIEW (94)
 
 ---
 action: 
@@ -167,18 +167,6 @@ company: Autograph Recruitment Ltd - Agency - Permanent
 location: Bristol
 source: JobG8
 job_id: jobg8-2718665
-reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Payable Assistant
-company: Morgan McKinley (South West)
-location: bristol
-source: WhatJobs
-job_id: whatjobs-7c3a30265b1cb2051bd9a3407dff3946cd9eaab9238be996605d370e62ae933e
 reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -354,18 +342,6 @@ reason: No approved Bath employment-market rule matched the stated location; loc
 action: 
 decision: review
 automatic_decision: review
-title: Administrator / Administration Assistant
-company: AWD online
-location: bristol
-source: WhatJobs
-job_id: whatjobs-fd5490878f47ec7580fd238575b6aa11c1707a26bc2d23a2be9cb311b018e93b
-reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Assistant Management Accountant
 company: Robert Half - Agency - Permanent
 location: Somerset
@@ -395,6 +371,18 @@ company: Orchard School Bristol
 location: Bristol
 source: Teaching Vacancies
 job_id: teaching-vacancies-attendance-administrator-orchard-school-bristol-bristol-bristol
+reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Bid Coordinator
+company: Ridge & Partners LLP - Agency - Permanent
+location: Bristol
+source: JobG8
+job_id: jobg8-108499649
 reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -467,18 +455,6 @@ company: Harbourside Family Practice
 location: Bristol, BS20 7QA, Bristol, BS20 7QA
 source: NHS Jobs
 job_id: nhs-5802811
-reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Commercial Administrator
-company: Kenton Black
-location: bristol
-source: WhatJobs
-job_id: whatjobs-d3e8bc378011de2b77eb6701f416393fed75c05c5126012e5955009c147c1463
 reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -623,18 +599,6 @@ company: Travail Employment Group - Agency - Permanent
 location: Bristol
 source: JobG8
 job_id: jobg8-23643_225964983
-reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Digital Marketing & Influencer Manager - D2C
-company: WinWink Ltd - Agency - Permanent
-location: Somerset
-source: JobG8
-job_id: jobg8-23643_225900483
 reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -954,18 +918,6 @@ reason: No approved Bath employment-market rule matched the stated location; loc
 action: 
 decision: review
 automatic_decision: review
-title: Patent Paralegal
-company: G2 Legal Limited - Agency - Permanent
-location: Somerset
-source: JobG8
-job_id: jobg8-2660019
-reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Payroll Administrator
 company: Ashley Rees Associates - Agency - Permanent
 location: Bristol
@@ -1187,30 +1139,6 @@ company: Digital Tonic - Agency - Permanent
 location: Somerset
 source: JobG8
 job_id: jobg8-2748663
-reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Service Co-ordinator
-company: JLL
-location: bristol
-source: WhatJobs
-job_id: whatjobs-f2b384c5c3e3945700e44ff9e01d941d90b99c16ebdebfcfe76da7e3db9c3356
-reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Service Coordinator
-company: Interventions Alliance
-location: bristol
-source: WhatJobs
-job_id: whatjobs-fe7ea02e4a0799732f2ecf3149453b1656c90feefd635a7e33ce2885a63cdffb
 reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
 ---
 

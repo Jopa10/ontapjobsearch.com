@@ -4,7 +4,7 @@
 - Live route: `/edinburgh/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 18
+- Effective included jobs: 16
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 18
-- automatic review: 4
+- automatic include: 16
+- automatic review: 2
 - automatic exclude: 0
-- effective include: 18
-- effective review: 4
+- effective include: 16
+- effective review: 2
 - effective exclude: 0
 
-## INCLUDE (18)
+## INCLUDE (16)
 
 ---
 action: 
@@ -64,35 +64,11 @@ reason: Approved conservative Edinburgh launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Commercial Finance Assistant
-company: Sodexo
-location: edinburgh
-source: WhatJobs
-job_id: whatjobs-5cb80afc9db2ecb589a9f9783d20bfb9457db898c6358edf342d42e2f8b47593
-reason: Approved conservative Edinburgh launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Credit Controller
 company: Anderson Knight - Agency - Contract
 location: Edinburgh
 source: JobG8
 job_id: jobg8-23643_225211705
-reason: Approved conservative Edinburgh launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Credit Controller
-company: ICONIC RESOURCING LTD - Agency - Permanent
-location: Edinburgh
-source: JobG8
-job_id: jobg8-2662569
 reason: Approved conservative Edinburgh launch catchment.
 ---
 
@@ -240,19 +216,7 @@ job_id: jobg8-23643_225917619
 reason: Approved conservative Edinburgh launch catchment.
 ---
 
-## REVIEW (4)
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant
-company: Reed - Agency - Permanent
-location: Livingston
-source: JobG8
-job_id: jobg8-2745838
-reason: No approved Edinburgh catchment rule matched; local review required.
----
+## REVIEW (2)
 
 ---
 action: 
@@ -263,18 +227,6 @@ company: Michael Page - Agency - Permanent
 location: Dalkeith
 source: JobG8
 job_id: jobg8-23643_225922936
-reason: No approved Edinburgh catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Facilities Coordinator
-company: Apleona
-location: tranent
-source: WhatJobs
-job_id: whatjobs-a2eb1a33269eea96872481a338b7f79b99a1a78ec4a217b66d50f679c3adfb13
 reason: No approved Edinburgh catchment rule matched; local review required.
 ---
 

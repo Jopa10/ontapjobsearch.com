@@ -16,11 +16,11 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 14
-- automatic review: 54
-- automatic exclude: 127
+- automatic review: 50
+- automatic exclude: 124
 - effective include: 14
-- effective review: 54
-- effective exclude: 127
+- effective review: 50
+- effective exclude: 124
 
 ## INCLUDE (14)
 
@@ -192,7 +192,7 @@ job_id: nhs-5782055
 reason: Approved Huddersfield catchment.
 ---
 
-## REVIEW (54)
+## REVIEW (50)
 
 ---
 action: 
@@ -234,18 +234,6 @@ reason: No approved Huddersfield catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Activities Coordinator
-company: Exemplar Health Care
-location: castleford
-source: WhatJobs
-job_id: whatjobs-403f1a4b70a942e0e975696689efa7fb8ddc85bbcf5e09af87c55cc3f982d123
-reason: No approved Huddersfield catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Admin Assistant
 company: NHS Professionals - Company - Temporary
 location: West Yorkshire
@@ -275,18 +263,6 @@ company: Headstar - Agency - Permanent
 location: Yorkshire
 source: JobG8
 job_id: jobg8-2701873
-reason: No approved Huddersfield catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Assistant Accountant
-company: PRATAP PARTNERSHIP LTD - Agency - Permanent
-location: Yorkshire
-source: JobG8
-job_id: jobg8-2745226
 reason: No approved Huddersfield catchment rule matched; local review required.
 ---
 
@@ -342,30 +318,6 @@ reason: No approved Huddersfield catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Commercial Co-ordinator
-company: Smurfit Westrock
-location: wetherby
-source: WhatJobs
-job_id: whatjobs-521d52b1f8fbbf0e01bc93337eca2bbe7ac6358accf323b937e12b1a1dcc1e67
-reason: No approved Huddersfield catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Complex Injury Paralegal
-company: Keoghs LLP - Agency - Permanent
-location: Yorkshire
-source: JobG8
-job_id: jobg8-2747681
-reason: No approved Huddersfield catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Contact Centre Advisor
 company: Michael Page - Agency - Permanent
 location: Morley
@@ -402,18 +354,6 @@ reason: No approved Huddersfield catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Credit Control Assistant
-company: Elevation Recruitment Group - Agency - Permanent
-location: Yorkshire
-source: JobG8
-job_id: jobg8-2744362
-reason: No approved Huddersfield catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Credit Control Coordinator
 company: PRATAP PARTNERSHIP LTD - Agency - Permanent
 location: Castleford
@@ -431,6 +371,18 @@ company: Crossroads Truck & Bus Limited - Agency - Permanent
 location: Batley
 source: JobG8
 job_id: jobg8-2745574
+reason: No approved Huddersfield catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Credit Controller
+company: Ramsay Health Care - Company - Permanent
+location: Bingley
+source: JobG8
+job_id: jobg8-108483793
 reason: No approved Huddersfield catchment rule matched; local review required.
 ---
 
@@ -467,6 +419,18 @@ company: Search Consultancy Ltd - Agency - Contract
 location: Sowerby Bridge
 source: JobG8
 job_id: jobg8-23643_225896025
+reason: No approved Huddersfield catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: GP Practice Receptionist
+company: Meltham Group Practice
+location: Holmfirth, HD9 5QQ
+source: NHS Jobs
+job_id: nhs-5818814
 reason: No approved Huddersfield catchment rule matched; local review required.
 ---
 
@@ -738,18 +702,6 @@ reason: No approved Huddersfield catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Planning Coordinator
-company: JLA Limited
-location: sowerby bridge
-source: WhatJobs
-job_id: whatjobs-662795ad37a37b738a140fb81b7138f1c8179b629f7dc571a6aa447ca1f94cbd
-reason: No approved Huddersfield catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Procurement Coordinator
 company: Checkmate Fire Solutions Ltd - Agency - Permanent
 location: Elland
@@ -842,7 +794,7 @@ job_id: jobg8-2740400
 reason: No approved Huddersfield catchment rule matched; local review required.
 ---
 
-## EXCLUDE (127)
+## EXCLUDE (124)
 
 ---
 action: 
@@ -1484,18 +1436,6 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: E-commerce Merchandiser
-company: Hackajob Ltd
-location: leeds
-source: WhatJobs
-job_id: whatjobs-0a079458b09749d2f850672927cdf3966876d7152b2618d18ad26df88a5c3851
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Exams Officer
 company: Benton Park School
 location: Leeds
@@ -1621,18 +1561,6 @@ company: Adecco - Agency - Permanent
 location: Leeds
 source: JobG8
 job_id: jobg8-2750997
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: GP Receptionist
-company: FARROW MEDICAL CENTRE
-location: Bradford, BD3 0HX
-source: NHS Jobs
-job_id: nhs-5759642
 reason: Separate employment market.
 ---
 
@@ -1892,18 +1820,6 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Part Qualified Management Accountant
-company: Marks Sattin (UK) Ltd
-location: leeds
-source: WhatJobs
-job_id: whatjobs-a3ebb42853417c254f4a76b6fefd32f148c47aaadb990f785b84cc3ab5fd55e3
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Part Time Administrator
 company: Huntress - Leeds - Agency - Permanent
 location: Leeds
@@ -2041,18 +1957,6 @@ company: The Ruth Gorse Academy
 location: Leeds
 source: Teaching Vacancies
 job_id: teaching-vacancies-personal-assistant-pa-to-the-principal-the-ruth-gorse-academy
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Personalisation Coordinator
-company: Hackajob Ltd
-location: leeds
-source: WhatJobs
-job_id: whatjobs-5399bb53dec7d6f84d8d5af46c7425dbaa5201d93d5d317bf87d2d041d27cc8d
 reason: Separate employment market.
 ---
 
@@ -2329,6 +2233,18 @@ company: Freight Personnel - Agency - Permanent
 location: Bradford
 source: JobG8
 job_id: jobg8-23643_225605406
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Senior Paid Media Executive
+company: Elevation Recruitment Group - Agency - Permanent
+location: Wakefield
+source: JobG8
+job_id: jobg8-2634567
 reason: Separate employment market.
 ---
 
