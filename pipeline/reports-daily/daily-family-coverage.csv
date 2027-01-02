@@ -135,7 +135,7 @@
 2027-01-02,Gloucestershire,finance_accounts,24
 2027-01-02,Gloucestershire,hr_recruitment,2
 2027-01-02,Gloucestershire,customer_service_contact_centre,0
-2027-01-02,Greater Manchester - Manchester & Salford,service_admin,74
+2027-01-02,Greater Manchester - Manchester & Salford,service_admin,75
 2027-01-02,Greater Manchester - Manchester & Salford,support_worker,12
 2027-01-02,Greater Manchester - Manchester & Salford,customer_sales,7
 2027-01-02,Greater Manchester - Manchester & Salford,legal_assistant_paralegal,13
@@ -167,7 +167,7 @@
 2027-01-02,Greater Manchester - Wigan & Bolton,finance_accounts,10
 2027-01-02,Greater Manchester - Wigan & Bolton,hr_recruitment,0
 2027-01-02,Greater Manchester - Wigan & Bolton,customer_service_contact_centre,1
-2027-01-02,Hampshire,service_admin,108
+2027-01-02,Hampshire,service_admin,107
 2027-01-02,Hampshire,support_worker,33
 2027-01-02,Hampshire,customer_sales,26
 2027-01-02,Hampshire,legal_assistant_paralegal,3
@@ -247,7 +247,7 @@
 2027-01-02,Leicestershire,finance_accounts,35
 2027-01-02,Leicestershire,hr_recruitment,5
 2027-01-02,Leicestershire,customer_service_contact_centre,1
-2027-01-02,Lincolnshire,service_admin,26
+2027-01-02,Lincolnshire,service_admin,27
 2027-01-02,Lincolnshire,support_worker,13
 2027-01-02,Lincolnshire,customer_sales,9
 2027-01-02,Lincolnshire,legal_assistant_paralegal,0
@@ -255,15 +255,15 @@
 2027-01-02,Lincolnshire,finance_accounts,8
 2027-01-02,Lincolnshire,hr_recruitment,3
 2027-01-02,Lincolnshire,customer_service_contact_centre,1
-2027-01-02,London,service_admin,349
+2027-01-02,London,service_admin,350
 2027-01-02,London,support_worker,102
 2027-01-02,London,customer_sales,101
 2027-01-02,London,legal_assistant_paralegal,57
 2027-01-02,London,marketing,86
 2027-01-02,London,finance_accounts,134
-2027-01-02,London,hr_recruitment,29
+2027-01-02,London,hr_recruitment,30
 2027-01-02,London,customer_service_contact_centre,17
-2027-01-02,Merseyside - Liverpool,service_admin,18
+2027-01-02,Merseyside - Liverpool,service_admin,17
 2027-01-02,Merseyside - Liverpool,support_worker,1
 2027-01-02,Merseyside - Liverpool,customer_sales,0
 2027-01-02,Merseyside - Liverpool,legal_assistant_paralegal,4
@@ -368,7 +368,7 @@
 2027-01-02,Nottinghamshire,hr_recruitment,2
 2027-01-02,Nottinghamshire,customer_service_contact_centre,2
 2027-01-02,Oxfordshire,service_admin,41
-2027-01-02,Oxfordshire,support_worker,9
+2027-01-02,Oxfordshire,support_worker,11
 2027-01-02,Oxfordshire,customer_sales,11
 2027-01-02,Oxfordshire,legal_assistant_paralegal,2
 2027-01-02,Oxfordshire,marketing,8
@@ -473,7 +473,7 @@
 2027-01-02,Somerset,customer_service_contact_centre,3
 2027-01-02,Staffordshire,service_admin,50
 2027-01-02,Staffordshire,support_worker,1
-2027-01-02,Staffordshire,customer_sales,4
+2027-01-02,Staffordshire,customer_sales,3
 2027-01-02,Staffordshire,legal_assistant_paralegal,6
 2027-01-02,Staffordshire,marketing,3
 2027-01-02,Staffordshire,finance_accounts,14
@@ -488,7 +488,7 @@
 2027-01-02,Suffolk,hr_recruitment,1
 2027-01-02,Suffolk,customer_service_contact_centre,0
 2027-01-02,Surrey,service_admin,108
-2027-01-02,Surrey,support_worker,21
+2027-01-02,Surrey,support_worker,20
 2027-01-02,Surrey,customer_sales,15
 2027-01-02,Surrey,legal_assistant_paralegal,14
 2027-01-02,Surrey,marketing,17
@@ -583,8 +583,8 @@
 2027-01-02,Wiltshire,finance_accounts,7
 2027-01-02,Wiltshire,hr_recruitment,0
 2027-01-02,Wiltshire,customer_service_contact_centre,1
-2027-01-02,Worcestershire,service_admin,17
-2027-01-02,Worcestershire,support_worker,10
+2027-01-02,Worcestershire,service_admin,18
+2027-01-02,Worcestershire,support_worker,11
 2027-01-02,Worcestershire,customer_sales,6
 2027-01-02,Worcestershire,legal_assistant_paralegal,4
 2027-01-02,Worcestershire,marketing,3

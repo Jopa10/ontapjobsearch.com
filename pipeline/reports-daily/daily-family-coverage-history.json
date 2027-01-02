@@ -10382,7 +10382,7 @@
           "customer_service_contact_centre": 0
         },
         "Greater Manchester - Manchester & Salford": {
-          "service_admin": 74,
+          "service_admin": 75,
           "support_worker": 12,
           "customer_sales": 7,
           "legal_assistant_paralegal": 13,
@@ -10422,7 +10422,7 @@
           "customer_service_contact_centre": 1
         },
         "Hampshire": {
-          "service_admin": 108,
+          "service_admin": 107,
           "support_worker": 33,
           "customer_sales": 26,
           "legal_assistant_paralegal": 3,
@@ -10522,7 +10522,7 @@
           "customer_service_contact_centre": 1
         },
         "Lincolnshire": {
-          "service_admin": 26,
+          "service_admin": 27,
           "support_worker": 13,
           "customer_sales": 9,
           "legal_assistant_paralegal": 0,
@@ -10532,17 +10532,17 @@
           "customer_service_contact_centre": 1
         },
         "London": {
-          "service_admin": 349,
+          "service_admin": 350,
           "support_worker": 102,
           "customer_sales": 101,
           "legal_assistant_paralegal": 57,
           "marketing": 86,
           "finance_accounts": 134,
-          "hr_recruitment": 29,
+          "hr_recruitment": 30,
           "customer_service_contact_centre": 17
         },
         "Merseyside - Liverpool": {
-          "service_admin": 18,
+          "service_admin": 17,
           "support_worker": 1,
           "customer_sales": 0,
           "legal_assistant_paralegal": 4,
@@ -10673,7 +10673,7 @@
         },
         "Oxfordshire": {
           "service_admin": 41,
-          "support_worker": 9,
+          "support_worker": 11,
           "customer_sales": 11,
           "legal_assistant_paralegal": 2,
           "marketing": 8,
@@ -10804,7 +10804,7 @@
         "Staffordshire": {
           "service_admin": 50,
           "support_worker": 1,
-          "customer_sales": 4,
+          "customer_sales": 3,
           "legal_assistant_paralegal": 6,
           "marketing": 3,
           "finance_accounts": 14,
@@ -10823,7 +10823,7 @@
         },
         "Surrey": {
           "service_admin": 108,
-          "support_worker": 21,
+          "support_worker": 20,
           "customer_sales": 15,
           "legal_assistant_paralegal": 14,
           "marketing": 17,
@@ -10942,8 +10942,8 @@
           "customer_service_contact_centre": 1
         },
         "Worcestershire": {
-          "service_admin": 17,
-          "support_worker": 10,
+          "service_admin": 18,
+          "support_worker": 11,
           "customer_sales": 6,
           "legal_assistant_paralegal": 4,
           "marketing": 3,
