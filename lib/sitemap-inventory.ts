@@ -1,4 +1,3 @@
-import { MetadataRoute } from 'next'
 import {
   cityPageDefinitions,
   getCityPageJobs,
@@ -53,7 +52,10 @@ const baseRoutes = [
   '/sussex/service-administrator-jobs',
 ]
 
-export default function sitemap(): MetadataRoute.Sitemap {
+export type SitemapEntry = { url: string; lastModified?: Date }
+
+// Build-only inventory: never import this module from a route handler.
+export function buildSitemap(): SitemapEntry[] {
   const jobs = getPublishedJobs()
   const activeCities = cityPageDefinitions
     .filter((definition) => isCityPageActive(definition))

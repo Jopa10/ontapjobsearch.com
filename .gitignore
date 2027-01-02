@@ -43,3 +43,6 @@ yarn-error.log*
 next-env.d.ts
 
 /app/generated/prisma
+
+# Generated on every build; never commit a stale sitemap.
+/public/sitemap.xml

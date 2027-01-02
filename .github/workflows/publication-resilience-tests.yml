@@ -4,6 +4,10 @@ on:
     paths:
       - '.github/workflows/**'
       - 'scripts/test_publication_resilience.py'
+      - 'scripts/generate-search-index.ts'
+      - 'lib/sitemap-*.ts'
+      - 'tests/sitemap.test.ts'
+      - 'app/sitemap.ts'
       - 'pipeline/scripts/optional_reporting.py'
       - 'pipeline/tests/test_optional_reporting.py'
       - 'pipeline/scripts/service_admin_pipeline_core.py'
@@ -39,3 +43,8 @@ jobs:
           node-version: '20'
       - run: npm ci --prefix database/shadow/harness --ignore-scripts --no-audit --no-fund
       - run: node --test database/shadow/harness/publisher-guard-removals.test.mjs database/shadow/harness/whatjobs-full-limit.test.mjs
+      - name: Verify static sitemap URL and date parity
+        run: |
+          npm ci --ignore-scripts --no-audit --no-fund
+          npx tsx scripts/generate-search-index.ts
+          npx tsx --test tests/sitemap.test.ts
