@@ -1,23 +1,21 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-12-31T19:03:11+00:00",
+  "generated_at": "2027-01-02T15:04:39+00:00",
   "source": "Teaching Vacancies",
   "region": "Dorset",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-12-31",
-  "review_fingerprint": "5446b6faa7c930330d7ad36751d873e5af18eb8a29e50344c72332ef9934cd42",
-  "routing_manifest_sha256": "541926a2e15037f1767a7306b072c3f1396acc0321cbc840047241ef954d2394",
-  "review_csv_sha256": "707eb31f9d8c9e871f74c47ff90a5b6faef3ab383fcec774405d341401377e6b",
-  "summary_md_sha256": "d65c078f2fb920f39f6127c147fd073e7820e954c1cc8c090640724901cda7cb",
-  "approved_snapshot_sha256": "7edaed855c52845965c385f556b45571733cc3b222720a9f0abbfd1600955822",
-  "approved_rows": 6,
+  "review_date": "2027-01-02",
+  "review_fingerprint": "f589dded14e3f8d83c1ad9bafb5816f9a9202f092bb9db377e65bf3b405d051d",
+  "routing_manifest_sha256": "485e0f091a66838e372e37d6cbe9cb5381aa33042d9f9d9f68a62be68aeff4be",
+  "review_csv_sha256": "e4b385b9f59b9a15d5846e3b4392766b16743b538c3cad155d8b067d694eade5",
+  "summary_md_sha256": "8acb5178cdd31f284871b01b913e7d6ebd3070c6cd74a1f484c214afee3745b2",
+  "approved_snapshot_sha256": "fa788d00e18c9a658c5e3535cd9139fe0be31e4817dc91ba25d56fdf2cfa1710",
+  "approved_rows": 4,
   "approved_job_ids": [
     "teaching-vacancies-261201b-administrator",
     "teaching-vacancies-administrator-castleman-learning-network",
     "teaching-vacancies-office-administrator-longspee-academy-poole-dorset",
-    "teaching-vacancies-finance-officer-poole-high-school-poole-dorset",
-    "teaching-vacancies-receptionist-oak-academy",
-    "teaching-vacancies-school-administrator-shaftesbury-school-shaftesbury-dorset"
+    "teaching-vacancies-finance-officer-poole-high-school-poole-dorset"
   ]
 }

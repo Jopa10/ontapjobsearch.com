@@ -22,9 +22,6 @@
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
     "working_arrangement_evidence": "",
-    "advertiser_name": "Malmesbury Park Primary School",
-    "advertiser_type": "",
-    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -50,9 +47,6 @@
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
     "working_arrangement_evidence": "",
-    "advertiser_name": "Broadstone Middle School",
-    "advertiser_type": "",
-    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -78,9 +72,6 @@
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
     "working_arrangement_evidence": "",
-    "advertiser_name": "Longspee Academy",
-    "advertiser_type": "",
-    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -106,65 +97,6 @@
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
     "working_arrangement_evidence": "",
-    "advertiser_name": "Poole High School",
-    "advertiser_type": "",
-    "salary_period": "",
-    "posted_date_basis": "source"
-  },
-  {
-    "job_id": "teaching-vacancies-receptionist-oak-academy",
-    "title": "Receptionist",
-    "company": "Oak Academy",
-    "location": "Bournemouth",
-    "region": "Dorset",
-    "country": "UK",
-    "category": "Admin/Service – Office Support",
-    "employment_type": "['part time']",
-    "salary_min": "",
-    "salary_max": "",
-    "salary_text": "£14,896.00 Annually (Actual)",
-    "work_pattern": "",
-    "posted_date": "2026-12-17",
-    "closing_date": "2027-01-10",
-    "closing_datetime": "2027-01-10T23:59:00+00:00",
-    "summary": "Receptionist with Oak Academy in Bournemouth. ['part time']; £14,896.00 Annually (Actual).",
-    "description": "Oak Academy is recruiting for this vacancy in Bournemouth.\n\nThe advertised position is Receptionist.\n\nThe source lists the employment type as ['part time'].\n\nThe advertised salary or pay scale is £14,896.00 Annually (Actual).\n\nThe stated application deadline is 2027-01-10T23:59:00+00:00.\n\nUse the original Teaching Vacancies advert to check the complete duties, person specification and application requirements.",
-    "apply_url": "https://teaching-vacancies.service.gov.uk/jobs/receptionist-oak-academy?utm_source=ontap&utm_medium=referral&utm_campaign=teaching_vacancies_external",
-    "source": "Teaching Vacancies",
-    "working_arrangement": "onsite_or_not_stated",
-    "working_arrangement_text": "",
-    "working_arrangement_evidence": "",
-    "advertiser_name": "Oak Academy",
-    "advertiser_type": "",
-    "salary_period": "",
-    "posted_date_basis": "source"
-  },
-  {
-    "job_id": "teaching-vacancies-school-administrator-shaftesbury-school-shaftesbury-dorset",
-    "title": "School Administrator",
-    "company": "Shaftesbury School",
-    "location": "Shaftesbury",
-    "region": "Dorset",
-    "country": "UK",
-    "category": "Admin/Service – Office Support",
-    "employment_type": "['full time']",
-    "salary_min": "",
-    "salary_max": "",
-    "salary_text": "£20,894.00 - £21,910.00 Annually (Actual) Grade 6, Point 6 - 9 (subject to experience)",
-    "work_pattern": "",
-    "posted_date": "2026-12-09",
-    "closing_date": "2027-01-11",
-    "closing_datetime": "2027-01-11T09:00:00+00:00",
-    "summary": "School Administrator with Shaftesbury School in Shaftesbury. ['full time']; £20,894.00 - £21,910.00 Annually (Actual) Grade 6, Point 6 - 9 (subject to experience).",
-    "description": "Shaftesbury School is recruiting for this vacancy in Shaftesbury.\n\nThe advertised position is School Administrator.\n\nThe source lists the employment type as ['full time'].\n\nThe advertised salary or pay scale is £20,894.00 - £21,910.00 Annually (Actual) Grade 6, Point 6 - 9 (subject to experience).\n\nThe stated application deadline is 2027-01-11T09:00:00+00:00.\n\nUse the original Teaching Vacancies advert to check the complete duties, person specification and application requirements.",
-    "apply_url": "https://teaching-vacancies.service.gov.uk/jobs/school-administrator-shaftesbury-school-shaftesbury-dorset?utm_source=ontap&utm_medium=referral&utm_campaign=teaching_vacancies_external",
-    "source": "Teaching Vacancies",
-    "working_arrangement": "onsite_or_not_stated",
-    "working_arrangement_text": "",
-    "working_arrangement_evidence": "",
-    "advertiser_name": "Shaftesbury School",
-    "advertiser_type": "",
-    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -1184,6 +1116,9 @@
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A5560-26-2027",
     "switchability": "OPEN_SWITCH",
     "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -1203,6 +1138,9 @@
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/D9467-JD075",
     "switchability": "OPEN_SWITCH",
     "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -1222,6 +1160,9 @@
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A3203-26-00000",
     "switchability": "OPEN_SWITCH",
     "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -1241,6 +1182,9 @@
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9152-26-00184",
     "switchability": "OPEN_SWITCH",
     "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -1260,6 +1204,9 @@
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/W0037-26-00007",
     "switchability": "OPEN_SWITCH",
     "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -1279,6 +1226,9 @@
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9152-26-00157",
     "switchability": "OPEN_SWITCH",
     "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -1298,6 +1248,9 @@
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9153-26-00094",
     "switchability": "OPEN_SWITCH",
     "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
     "posted_date_basis": "source"
   }
 ]

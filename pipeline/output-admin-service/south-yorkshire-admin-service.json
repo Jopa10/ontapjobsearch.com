@@ -1,33 +1,5 @@
 [
   {
-    "job_id": "teaching-vacancies-hr-administrator-76734f7c-3279-40cc-a668-2ae6ecd2f9a1",
-    "title": "HR Administrator",
-    "company": "Chorus Education Trust",
-    "location": "Sheffield",
-    "region": "Yorkshire - South",
-    "country": "UK",
-    "category": "Admin/Service – Office Support",
-    "employment_type": "['full time']",
-    "salary_min": "",
-    "salary_max": "",
-    "salary_text": "£31,015.00 - £33,673.00 Annually (Actual) Grade 5 SCP 15 to 20",
-    "work_pattern": "",
-    "posted_date": "2026-12-08",
-    "closing_date": "2027-01-03",
-    "closing_datetime": "2027-01-03T23:59:00+00:00",
-    "summary": "HR Administrator with Chorus Education Trust in Sheffield. ['full time']; £31,015.00 - £33,673.00 Annually (Actual) Grade 5 SCP 15 to 20.",
-    "description": "Chorus Education Trust is recruiting for this vacancy in Sheffield.\n\nThe advertised position is HR Administrator.\n\nThe source lists the employment type as ['full time'].\n\nThe advertised salary or pay scale is £31,015.00 - £33,673.00 Annually (Actual) Grade 5 SCP 15 to 20.\n\nThe stated application deadline is 2027-01-03T23:59:00+00:00.\n\nUse the original Teaching Vacancies advert to check the complete duties, person specification and application requirements.",
-    "apply_url": "https://teaching-vacancies.service.gov.uk/jobs/hr-administrator-76734f7c-3279-40cc-a668-2ae6ecd2f9a1?utm_source=ontap&utm_medium=referral&utm_campaign=teaching_vacancies_external",
-    "source": "Teaching Vacancies",
-    "working_arrangement": "onsite_or_not_stated",
-    "working_arrangement_text": "",
-    "working_arrangement_evidence": "",
-    "advertiser_name": "Chorus Education Trust",
-    "advertiser_type": "",
-    "salary_period": "",
-    "posted_date_basis": "source"
-  },
-  {
     "job_id": "teaching-vacancies-hr-administrator-7d07ee7c-6b3a-4b19-8f2c-e934b785b4ec",
     "title": "HR Administrator",
     "company": "Sheffield Park Academy",
@@ -49,11 +21,7 @@
     "source": "Teaching Vacancies",
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
-    "working_arrangement_evidence": "",
-    "advertiser_name": "Sheffield Park Academy",
-    "advertiser_type": "",
-    "salary_period": "",
-    "posted_date_basis": "source"
+    "working_arrangement_evidence": ""
   },
   {
     "job_id": "teaching-vacancies-receptionist-westfield-school-sheffield",
@@ -77,11 +45,7 @@
     "source": "Teaching Vacancies",
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
-    "working_arrangement_evidence": "",
-    "advertiser_name": "Westfield School",
-    "advertiser_type": "",
-    "salary_period": "",
-    "posted_date_basis": "source"
+    "working_arrangement_evidence": ""
   },
   {
     "job_id": "teaching-vacancies-receptionist-administrator-679cebdf-3983-4e98-9e3a-07a18c3f430a",
@@ -105,39 +69,7 @@
     "source": "Teaching Vacancies",
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
-    "working_arrangement_evidence": "",
-    "advertiser_name": "Sheffield Park Academy",
-    "advertiser_type": "",
-    "salary_period": "",
-    "posted_date_basis": "source"
-  },
-  {
-    "job_id": "teaching-vacancies-office-administrator-birley-primary-academy",
-    "title": "Office Administrator",
-    "company": "Birley Primary Academy",
-    "location": "Sheffield",
-    "region": "Yorkshire - South",
-    "country": "UK",
-    "category": "Admin/Service – Office Support",
-    "employment_type": "['part time']",
-    "salary_min": "",
-    "salary_max": "",
-    "salary_text": "£12,998.02",
-    "work_pattern": "",
-    "posted_date": "2026-12-17",
-    "closing_date": "2027-01-05",
-    "closing_datetime": "2027-01-05T09:00:00+00:00",
-    "summary": "Office Administrator with Birley Primary Academy in Sheffield. ['part time']; £12,998.02.",
-    "description": "Birley Primary Academy is recruiting for this vacancy in Sheffield.\n\nThe advertised position is Office Administrator.\n\nThe source lists the employment type as ['part time'].\n\nThe advertised salary or pay scale is £12,998.02.\n\nThe stated application deadline is 2027-01-05T09:00:00+00:00.\n\nUse the original Teaching Vacancies advert to check the complete duties, person specification and application requirements.",
-    "apply_url": "https://teaching-vacancies.service.gov.uk/jobs/office-administrator-birley-primary-academy?utm_source=ontap&utm_medium=referral&utm_campaign=teaching_vacancies_external",
-    "source": "Teaching Vacancies",
-    "working_arrangement": "onsite_or_not_stated",
-    "working_arrangement_text": "",
-    "working_arrangement_evidence": "",
-    "advertiser_name": "Birley Primary Academy",
-    "advertiser_type": "",
-    "salary_period": "",
-    "posted_date_basis": "source"
+    "working_arrangement_evidence": ""
   },
   {
     "job_id": "teaching-vacancies-hr-people-administrator-fixed-term",
@@ -161,11 +93,7 @@
     "source": "Teaching Vacancies",
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
-    "working_arrangement_evidence": "",
-    "advertiser_name": "Astrea Academy Trust",
-    "advertiser_type": "",
-    "salary_period": "",
-    "posted_date_basis": "source"
+    "working_arrangement_evidence": ""
   },
   {
     "job_id": "teaching-vacancies-school-administrator-whiston-worrygoose-junior-and-infant-school",
@@ -189,11 +117,7 @@
     "source": "Teaching Vacancies",
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
-    "working_arrangement_evidence": "",
-    "advertiser_name": "Whiston Worrygoose Junior and Infant School",
-    "advertiser_type": "",
-    "salary_period": "",
-    "posted_date_basis": "source"
+    "working_arrangement_evidence": ""
   },
   {
     "job_id": "teaching-vacancies-pa-hr-and-exams-officer-8154",
@@ -217,11 +141,7 @@
     "source": "Teaching Vacancies",
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
-    "working_arrangement_evidence": "",
-    "advertiser_name": "St Wilfrid's Academy, Doncaster",
-    "advertiser_type": "",
-    "salary_period": "",
-    "posted_date_basis": "source"
+    "working_arrangement_evidence": ""
   },
   {
     "job_id": "teaching-vacancies-admin-assistant-the-mcauley-catholic-high-school-doncaster-south-yorkshire",
@@ -245,11 +165,7 @@
     "source": "Teaching Vacancies",
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
-    "working_arrangement_evidence": "",
-    "advertiser_name": "The McAuley Catholic High School",
-    "advertiser_type": "",
-    "salary_period": "",
-    "posted_date_basis": "source"
+    "working_arrangement_evidence": ""
   },
   {
     "job_id": "teaching-vacancies-administration-assistant-6f6163cf-9767-477a-86df-bba876aba53a",
@@ -273,39 +189,7 @@
     "source": "Teaching Vacancies",
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
-    "working_arrangement_evidence": "",
-    "advertiser_name": "Kingfisher Primary Academy",
-    "advertiser_type": "",
-    "salary_period": "",
-    "posted_date_basis": "source"
-  },
-  {
-    "job_id": "teaching-vacancies-send-administrator-aa7fd2ca-797a-49b8-881c-a28b286209de",
-    "title": "SEND Administrator",
-    "company": "Aston Academy",
-    "location": "Sheffield",
-    "region": "Yorkshire - South",
-    "country": "UK",
-    "category": "Admin/Service – Office Support",
-    "employment_type": "['full time']",
-    "salary_min": "",
-    "salary_max": "",
-    "salary_text": "£23,199.00 - £23,315.00 Annually (Actual) Band D Points 6 - 7. Based on full time salary of £26,340 - £26,472 - pay award pending. (plus an additional 1 week of pay if the appointee has 5 years or more continuous service with the Local Authority)",
-    "work_pattern": "",
-    "posted_date": "2026-12-08",
-    "closing_date": "2027-01-11",
-    "closing_datetime": "2027-01-11T23:59:00+00:00",
-    "summary": "SEND Administrator with Aston Academy in Sheffield. ['full time']; £23,199.00 - £23,315.00 Annually (Actual) Band D Points 6 - 7. Based on full time salary of £26,340 - £26,472 - pay award pending. (plus an additional 1 week of pay if the appointee has 5 years or more continuous service with the Local Authority).",
-    "description": "Aston Academy is recruiting for this vacancy in Sheffield.\n\nThe advertised position is SEND Administrator.\n\nThe source lists the employment type as ['full time'].\n\nThe advertised salary or pay scale is £23,199.00 - £23,315.00 Annually (Actual) Band D Points 6 - 7. Based on full time salary of £26,340 - £26,472 - pay award pending. (plus an additional 1 week of pay if the appointee has 5 years or more continuous service with the Local Authority).\n\nThe stated application deadline is 2027-01-11T23:59:00+00:00.\n\nUse the original Teaching Vacancies advert to check the complete duties, person specification and application requirements.",
-    "apply_url": "https://teaching-vacancies.service.gov.uk/jobs/send-administrator-aa7fd2ca-797a-49b8-881c-a28b286209de?utm_source=ontap&utm_medium=referral&utm_campaign=teaching_vacancies_external",
-    "source": "Teaching Vacancies",
-    "working_arrangement": "onsite_or_not_stated",
-    "working_arrangement_text": "",
-    "working_arrangement_evidence": "",
-    "advertiser_name": "Aston Academy",
-    "advertiser_type": "",
-    "salary_period": "",
-    "posted_date_basis": "source"
+    "working_arrangement_evidence": ""
   },
   {
     "job_id": "teaching-vacancies-administrative-assistant-stocksbridge-junior-school",
@@ -329,11 +213,7 @@
     "source": "Teaching Vacancies",
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
-    "working_arrangement_evidence": "",
-    "advertiser_name": "Stocksbridge Junior School",
-    "advertiser_type": "",
-    "salary_period": "",
-    "posted_date_basis": "source"
+    "working_arrangement_evidence": ""
   },
   {
     "job_id": "teaching-vacancies-receptionist-admin-assistant-31009fe4-5772-4936-8c25-09cdbe707c09",
@@ -357,11 +237,7 @@
     "source": "Teaching Vacancies",
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
-    "working_arrangement_evidence": "",
-    "advertiser_name": "Willow Tree Academy",
-    "advertiser_type": "",
-    "salary_period": "",
-    "posted_date_basis": "source"
+    "working_arrangement_evidence": ""
   },
   {
     "job_id": "23643_225334218",

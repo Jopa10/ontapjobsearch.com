@@ -1,27 +1,24 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-12-31T19:03:17+00:00",
+  "generated_at": "2027-01-02T15:04:44+00:00",
   "source": "Teaching Vacancies",
   "region": "West Midlands - Coventry & Warwickshire",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-12-31",
-  "review_fingerprint": "8d017e2bd5380683520d8207eec5d05299787940e271f4884ef4fdb50ef4e89f",
-  "routing_manifest_sha256": "541926a2e15037f1767a7306b072c3f1396acc0321cbc840047241ef954d2394",
-  "review_csv_sha256": "98614fcce262ea0be534d7221f34653c0d926ed50d11aaaacfb6d8169816a475",
-  "summary_md_sha256": "b0fe90481229fc30e598f80785099ed897a1b217d055fb671799735f8987105d",
-  "approved_snapshot_sha256": "9562d24750d332c6a2720fd36840953286f8daf8fb361ea26eb6553c2104a1bf",
-  "approved_rows": 10,
+  "review_date": "2027-01-02",
+  "review_fingerprint": "3c9b1968b74af2e5cafdef031b820b9d943d55f9a63c108714f975fdf8cb3907",
+  "routing_manifest_sha256": "485e0f091a66838e372e37d6cbe9cb5381aa33042d9f9d9f68a62be68aeff4be",
+  "review_csv_sha256": "b6da921830eb7aa0751db5e445c3e5ae74eca40af7ff68885803c01fd203509d",
+  "summary_md_sha256": "238ed612bf809d2be893da105b7dc7b7a72f5e213472fb167119c5e7126a30c3",
+  "approved_snapshot_sha256": "d95daf872d1a05fdb7349b2a1bf1680b1d821458ca92d8e2b5bf870eb4164cb1",
+  "approved_rows": 7,
   "approved_job_ids": [
     "teaching-vacancies-admin-assistant-woodside-cofe-primary-school",
     "teaching-vacancies-administration-assistant-st-john-fisher-catholic-primary-school",
     "teaching-vacancies-attendance-officer-shipston-high-school-shipston-on-stour-warwickshire",
-    "teaching-vacancies-office-administrator-st-anthony-s-catholic-primary-academy-leamington-spa-warwickshire",
-    "teaching-vacancies-office-administrator-tudor-grange-primary-academy-meon-vale-stratford-upon-avon",
     "teaching-vacancies-pa-to-principal-fixed-term",
     "teaching-vacancies-receptionist-administrator-seva-school",
     "teaching-vacancies-administration-assistant-higham-lane-school",
-    "teaching-vacancies-technical-services-team-administrator-exams-and-data",
-    "teaching-vacancies-office-administrator-st-joseph-s-catholic-primary-academy-leamington-spa-warwickshire"
+    "teaching-vacancies-technical-services-team-administrator-exams-and-data"
   ]
 }

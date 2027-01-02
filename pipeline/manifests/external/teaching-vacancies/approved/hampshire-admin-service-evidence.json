@@ -1,23 +1,24 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-12-31T19:03:12+00:00",
+  "generated_at": "2027-01-02T15:04:40+00:00",
   "source": "Teaching Vacancies",
   "region": "Hampshire",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-12-31",
-  "review_fingerprint": "2c148361f7a3de0fbb34c251d1daddbf94e6d0b6c6058a83d99f053ff27f74ac",
-  "routing_manifest_sha256": "541926a2e15037f1767a7306b072c3f1396acc0321cbc840047241ef954d2394",
-  "review_csv_sha256": "76204d8fb34994627c8897afa60e668ddaa1e0063437c40a646d2721b3211435",
-  "summary_md_sha256": "707db55c01d1106ff8586289aa5d7dff8eb02d705616638c16b11a3622e19011",
-  "approved_snapshot_sha256": "27a9fa66cce7376970a68e48a3eb2b21021aae7164b932a67da75ef5e954107b",
-  "approved_rows": 6,
+  "review_date": "2027-01-02",
+  "review_fingerprint": "4e146885ff3e5d9d49f5714d7363cd7be58f751ba6f1da44e76c53b374871522",
+  "routing_manifest_sha256": "485e0f091a66838e372e37d6cbe9cb5381aa33042d9f9d9f68a62be68aeff4be",
+  "review_csv_sha256": "94cd3a22986b82c0f8b4b0130cd0aa7bba66f4e053e91b5be8bb0cf0960e958c",
+  "summary_md_sha256": "6c585345c7d3e7656b13a1d0d088721efb71a866461003ada3f8f7c4beda27f0",
+  "approved_snapshot_sha256": "857e2e5eea0ba526fb327d18f710b7cecb38e7e19c8b86eb43cb13735ffbb95d",
+  "approved_rows": 7,
   "approved_job_ids": [
     "teaching-vacancies-admin-assistant-bordon-infant-school",
     "teaching-vacancies-send-administrator-brockenhurst-college",
     "teaching-vacancies-attendance-officer-weston-park-primary-school",
     "teaching-vacancies-receptionist-robert-may-s-school",
     "teaching-vacancies-examinations-officer-brighton-hill-community-school",
+    "teaching-vacancies-finance-assistant-amery-hill-school",
     "teaching-vacancies-sixth-form-study-supervisor-administrator-and-mentor"
   ]
 }

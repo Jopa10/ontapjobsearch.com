@@ -1,22 +1,20 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-12-31T19:03:09+00:00",
+  "generated_at": "2027-01-02T15:04:38+00:00",
   "source": "Teaching Vacancies",
   "region": "Buckinghamshire",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-12-31",
-  "review_fingerprint": "b64ef94aea49e35cd6c9de5894653ee25e3b45faf340757f232b2afeecdae4c3",
-  "routing_manifest_sha256": "541926a2e15037f1767a7306b072c3f1396acc0321cbc840047241ef954d2394",
-  "review_csv_sha256": "3b81732f2df70ca1ad3a6ba05b678ae961286a51270381033806797948f5404f",
-  "summary_md_sha256": "735d75a1fc24d23e233ad6ea571f29f33f9c7d06948a861a268a78242ce7b2fb",
-  "approved_snapshot_sha256": "c78edf95844558275ec9ee6dabdc03db35b363b67ad6a190ed08110100365f48",
-  "approved_rows": 5,
+  "review_date": "2027-01-02",
+  "review_fingerprint": "d55fd059cd00a98d75965104319b1e534cc09e3633f9e4f08241b4831bbf1a94",
+  "routing_manifest_sha256": "485e0f091a66838e372e37d6cbe9cb5381aa33042d9f9d9f68a62be68aeff4be",
+  "review_csv_sha256": "b58d10d79189f1160cba2a232d2fa7c49aff236acffd1e6cedf3d762c1b0c73b",
+  "summary_md_sha256": "12da6762899612889cdc66dd04e918e6790f443e37a0c15397275b10d4fdb5ed",
+  "approved_snapshot_sha256": "fadbb629b3ccd81dd2175ed2cc50a577f0e2522dfc6fec7c5689a6b964e128cc",
+  "approved_rows": 3,
   "approved_job_ids": [
-    "teaching-vacancies-attendance-officer-st-michael-s-catholic-school-high-wycombe-buckinghamshire",
-    "teaching-vacancies-administrator-e-act-ousedale-school-newport-pagnell-buckinghamshire",
     "teaching-vacancies-office-administrator-019d0e2c-babe-4ef9-ae0c-8ce11a0932c9",
     "teaching-vacancies-exams-officer-kents-hill-park-all-through-school",
-    "teaching-vacancies-administrator-oakgrove-school"
+    "teaching-vacancies-receptionist-admissions-officer-bearbrook-combined-school-aylesbury-buckinghamshire"
   ]
 }

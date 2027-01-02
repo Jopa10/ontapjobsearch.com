@@ -1,19 +1,18 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-12-31T19:03:12+00:00",
+  "generated_at": "2027-01-02T15:04:40+00:00",
   "source": "Teaching Vacancies",
   "region": "Greater Manchester - South",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-12-31",
-  "review_fingerprint": "1b683c3688ee49f0663b7055d8ba07319a8e4f0a43a4d05344481034ff421988",
-  "routing_manifest_sha256": "541926a2e15037f1767a7306b072c3f1396acc0321cbc840047241ef954d2394",
-  "review_csv_sha256": "2ccd472e3451358007c40894f0cb2a364f01da86236ca2f92cc59b9c3f7f050b",
-  "summary_md_sha256": "b39305d4c061170b656f54829dbf04916decfbbe46ebbef42ba38812539548d4",
-  "approved_snapshot_sha256": "a47b4a20c4a33f12f817da26a982b38f16686ea467cf547ec50ad4bb32651151",
-  "approved_rows": 2,
+  "review_date": "2027-01-02",
+  "review_fingerprint": "247b921a2bd0490150ae8eca080e47c74632c8c7372112c7193d0ab4b7dde0c5",
+  "routing_manifest_sha256": "485e0f091a66838e372e37d6cbe9cb5381aa33042d9f9d9f68a62be68aeff4be",
+  "review_csv_sha256": "b606660f52a29bcc9ca39af36fc826416fc5983d481ba67fc2d0bf59cc40b53f",
+  "summary_md_sha256": "17e09c9f02ca9e6129603d06347675ba7b841cbcd9bc12b265fe9acec92daa50",
+  "approved_snapshot_sha256": "74e56947faffc29b614e670450d58959b740e6b8f7f8c9d6c3e7a029ecc6c30c",
+  "approved_rows": 1,
   "approved_job_ids": [
-    "teaching-vacancies-hr-administrator-the-laurus-trust-cheadle-not-recorded",
     "teaching-vacancies-trust-finance-administrator-the-laurus-trust"
   ]
 }
