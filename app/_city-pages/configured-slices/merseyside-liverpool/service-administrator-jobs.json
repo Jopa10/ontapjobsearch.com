@@ -491,6 +491,9 @@
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A5035-26-00013",
     "switchability": "OPEN_SWITCH",
     "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -510,6 +513,9 @@
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A2318-26-00000",
     "switchability": "OPEN_SWITCH",
     "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -529,27 +535,9 @@
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A2621-26-0001",
     "switchability": "OPEN_SWITCH",
     "hc_tier": "B",
-    "posted_date_basis": "source"
-  },
-  {
-    "title": "Construction Project Planner",
-    "job_id": "whatjobs-07f6a8b4a99a6d7b5d756d0034d21bcddd6027c2e700b857886c3caee02be687",
-    "region": "Merseyside - Liverpool",
-    "source": "WhatJobs",
-    "company": "MJ Quinn",
-    "country": "UK",
-    "category": "Admin/Service – Office Support",
-    "location": "liverpool",
-    "apply_url": "https://uk.whatjobs.com/coopob__cpl___747_31485252__4280?utm_source=4280&utm_medium=feed&keyword=Construction-Project-Planner&location=liverpool&geoID=413",
-    "salary_max": "",
-    "salary_min": "",
-    "description": "MJ Quinn Energy Department are looking for a Construction Project Planner. The Construction Project Planner will be responsible for compiling, coordinating internal timelines and subcontractor programmes to provide and continuously update comprehensive programmes for complex construction projects.\n\nRoles & Responsibilities:\n- Develop and maintain detailed plans for all project phases, progressively integrating contractor and service provider schedules into the overall project plans.\n- Ensure that all programmes comply with contractual and project requirements.\n- Monitor project schedules from consent through to handover, identifying key milestones and highlighting critical path activities.\n- Maintain risk registers for all projects within the portfolio.\n- Liaise with project teams, subcontractors, and suppliers—closely monitoring contractor schedules and reports. Identify and analyse potential delays, proposing corrective or mitigation actions.\n- Produce planning reports for monthly management meetings and other project control purposes.\n- Identify and implement project planning processes and procedures, including regular reporting on planning developments and overall progress.\n- Maintain accurate programme records and project history documentation.\n- Coordinate project planning systems and tools, including onboarding and training of new users.\n- Conduct schedule risk analysis as part of periodic cost and schedule risk reviews.\n- Maintain an overview of the Work Breakdown Structure (WBS) for each project, ensuring updates are communicated to relevant stakeholders.\n- Identify programme risks and develop contingency plans where appropriate.\n- Provide background information for delay notices and requests for extension of time\n- Produce progress reports and forecasts\n\nCandidate Requirements:\n- Familiarity with NEC contract requirements in relation to programme\n- 5+ years’ experience as a planner in complex projects within the construction / renewable energy sector.\n- Proven experience managing risk processes, risk assessments and risk registers.\n- Advanced knowledge of MS Project\n- Strong coordination and management skills across multiple departments.\n- Ability to work to fixed monthly timelines\n- Degree in construction management, project management, comparable subject, and relevant experience as project planner on construction sites\n- High level of proficiency in MS Project and MS Office programmes\n- Numerical and analytical skills with the ability to interpret data and information and produce it in a clear and logical format\n- Good oral and written communication skills, interpersonal and influencing skills with the ability to take a confident and diplomatic approach with colleagues, contractors, the customer, and senior managers\n- Basic knowledge of construction HSSE requirements and UK CDM regulations\n- Full UK Driving license and willingness to travel\n\nDiversity Statement\n\nMJ Quinn’s are committed to promoting an environment that values diversity. All staff are responsible for ensuring that all employees, customers, suppliers, and visitors are treated equally and fairly and not discriminated against on the grounds of age, disability, gender reassignment, marriage & civil partnerships, pregnancy & maternity, race, religion or belief, sex or sexual orientation.\n\nWe welcome applications from a diverse range of candidates regardless of their background, disability or gender and is committed to creating a workforce as diverse as the communities we serve.",
-    "posted_date": "2027-01-01",
-    "salary_text": "",
-    "closing_date": "",
+    "advertiser_type": "",
+    "work_pattern": "",
     "salary_period": "",
-    "advertiser_name": "MJ Quinn",
-    "employment_type": "",
     "posted_date_basis": "source"
   }
 ]

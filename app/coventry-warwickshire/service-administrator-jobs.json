@@ -1791,6 +1791,9 @@
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9203-26-00062",
     "switchability": "OPEN_SWITCH",
     "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -1810,6 +1813,9 @@
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/L0034-26-00811",
     "switchability": "OPEN_SWITCH",
     "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -1829,48 +1835,9 @@
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A1546-26-00000",
     "switchability": "OPEN_SWITCH",
     "hc_tier": "B",
-    "posted_date_basis": "source"
-  },
-  {
-    "title": "Access Coordinator",
-    "job_id": "whatjobs-8bfcad0d2e90a42bafa6a523c619e6d7f8d5f5ecb1e233ab8674861abeab8d79",
-    "region": "West Midlands - Coventry & Warwickshire",
-    "source": "WhatJobs",
-    "company": "COM Group Telecom",
-    "country": "UK",
-    "category": "Admin/Service – Office Support",
-    "location": "royal leamington spa",
-    "apply_url": "https://uk.whatjobs.com/coopob__cpl___747_31517881__4280?utm_source=4280&utm_medium=feed&keyword=Access-Coordinator&location=royal-leamington-spa&geoID=33163",
-    "salary_max": "",
-    "salary_min": "",
-    "description": "🚨 WE'RE HIRING – EXPERIENCED TELECOMS ACCESS COORDINATORS\n\nDue to continued growth at COM Group Telecom , we are looking for experienced Telecoms Access Coordinators to join our expanding operations team.\n\nWe are looking for individuals who understand the telecommunications industry and have experience arranging site access for build teams, surveyors, maintenance engineers and electricians across the UK.\n\nThe role will include:\n- ️ Arranging and securing access to telecoms sites.\n- ️ Liaising with site providers, landlords and managing agents.\n- ️ Managing access requests across multiple client portals.\n- ️ Coordinating permits, keys, escorts and site-specific access requirements.\n- ️ Working closely with our planning and delivery teams.\n- ️ Proactively resolving access issues and minimising aborted visits.\n\nWhat we're looking for:\n- ️ Previous telecoms site access experience is essential.\n- ️ Knowledge of MBNL, Cornerstone, Cellnex, Arqiva, WIG and other site providers.\n- ️ Strong organisational and communication skills.\n- ️ Ability to manage high volumes of access requests in a fast-paced environment.\n- ️ A proactive approach to problem-solving.\n\nThis is a fantastic opportunity to join an established and growing telecommunications business, supporting major infrastructure programmes across the UK.\n\nPlease forward CV to\n\nCompetitive salary, dependent on experience.\n\nIf you're interested or know someone who might be, please get in touch directly or send us your CV.\n\nCome and be part of our continued growth at COM Group Telecom.\n\n#Hiring #Telecoms #Telecommunications #Recruitment #SiteAccess #AccessCoordinator #COMGroupTelecom #WeAreHiring #TelecomsJobs",
-    "posted_date": "2027-01-01",
-    "salary_text": "Competitive",
-    "closing_date": "",
+    "advertiser_type": "",
+    "work_pattern": "",
     "salary_period": "",
-    "advertiser_name": "COM Group Telecom",
-    "employment_type": "",
-    "posted_date_basis": "source"
-  },
-  {
-    "title": "Accounts Assistant",
-    "job_id": "whatjobs-0f3b72b0ef22b4210e10b7254a807aadca4dce17c37ef30532705ae9c3595cc2",
-    "region": "West Midlands - Coventry & Warwickshire",
-    "source": "WhatJobs",
-    "company": "Shearer Associates",
-    "country": "UK",
-    "category": "Admin/Service – Office Support",
-    "location": "royal leamington spa",
-    "apply_url": "https://uk.whatjobs.com/coopob__cpl___756_462386__4280?utm_source=4280&utm_medium=feed&keyword=Accounts-Assistant&location=royal-leamington-spa&geoID=33163",
-    "salary_max": "31000.0",
-    "salary_min": "30000.0",
-    "description": "PHA+U2hlYXJlciBBc 3 NvY2lhdGVzIGFyZSBkZWxpZ2h 0 ZWQgdG8gYmUgd 29ya 2luZyB3aXRoIGEg\nTGVhbWluZ3 RvbiBTcGEgYmFzZWQgYnVzaW5lc 3 MgdG8gcmVjcnVpdCBhIEZpbmFuY2 UgQXNzaXN0\nYW50 IHRvIGpvaW4gdGhlaXIgZmluYW5jZSB0 ZWFtLjwvcD4 KCjxwPlRoaXMgaXMgYSB2 YXJpZWQs\nIGhhbmRzLW9uIGZpbmFuY2 Ugcm 9sZSBvZmZlcmluZyBleHBvc 3 VyZSB0byBhIGJyb 2 FkIHJhbmdl\nIG9mIGFjY291bnRpbmcgcmVzcG9uc 2liaWxpdGllcywgaW5jbHVkaW5nIHB1cmNoYXNlIGxlZGdl\nciwgc 2 FsZXMgbGVkZ2 VyLCBjcmVkaXQgY29udHJvbCwgcGF5cm 9sbCBhbmQgZmluYW5jaWFsIHJl\ncG9ydGluZy 48 L3 A+Cgo 8cD5 Xb 3 JraW5nIGNsb 3 NlbHkgd 2l 0aCB0aGUgRmluYW5jZSBNYW5hZ2 Vy\nIGFuZCBNYW5hZ2luZyBEaXJlY3 RvciwgeW91 IHdpbGwgcGxheSBhbiBpbXBvcnRhbnQgcm 9sZSBp\nbiBzdXBwb 3 J0aW5nIHRoZSBkYXktdG8tZGF5 IGZpbmFuY2lhbCBvcGVyYXRpb 25zIG9mIHRoZSBi\ndXNpbmVzcy 48 L3 A+Cgo 8cD48c 3 Ryb 25nPktleSByZXNwb 25zaWJpbGl 0aWVzOjwvc 3 Ryb 25nPjwv\ncD4 KCjx 1bD4 KIDxsaT4 KIDxwPlByb 2 Nlc 3 NpbmcgcHVyY2hhc 2 UgYW5kIHNhbGVzIGludm 9pY2 Vz\nIHVzaW5nIFhlcm 8uPC9wPgogPC9saT4 KIDxsaT4 KIDxwPk 1hbmFnaW5nIHRoZSBzYWxlcyBsZWRn\nZXIsIG1vbml 0b 3 Jpbmcgb 3 V0c 3 RhbmRpbmcgcGF5bWVudHMgYW5kIGNoYXNpbmcgb 3 ZlcmR1 ZSBk\nZWJ0 LjwvcD4 KIDwvbGk+CiA8bGk+CiA8cD5 QcmVwYXJpbmcgc 3 VwcGxpZXIgcGF5bWVudCBydW5z\nIGFuZCBlbnN1cmluZyBpbnZvaWNlcyBhcmUgYWNjdXJhdGVseSBhdXRob 3 Jpc 2 VkLjwvcD4 KIDwv\nbGk+CiA8bGk+CiA8cD5 QZXJmb 3 JtaW5nIGJhbmsgcmVjb 25jaWxpYXRpb 25zIGFuZCBtb 25pdG9y\naW5nIGRhaWx 5 IGJhbmsgdHJhbnNhY3 Rpb 25zLjwvcD4 KIDwvbGk+CiA8bGk+CiA8cD5 TdXBwb 3 J0\naW5nIHRoZSBwcmVwYXJhdGlvbiBhbmQgcHJvY2 Vzc 2luZyBvZiBtb 250aGx 5 IHBheXJvbGwuPC9w\nPgogPC9saT4 KIDxsaT4 KIDxwPk 1haW50 YWluaW5nIGFjY3 VyYXRlIGZpbmFuY2lhbCByZWNvcmRz\nIGFuZCBhY2 NvdW50aW5nIGluZm 9ybWF0aW9uLjwvcD4 KIDwvbGk+CiA8bGk+CiA8cD5 Bc 3 Npc 3 Rp\nbmcgd 2l 0aCBtb 250aGx 5 IGZpbmFuY2lhbCByZXBvcnRpbmcgYW5kIGV4cGVuZGl 0dXJlIGFuYWx 5\nc 2lzLjwvcD4 KIDwvbGk+CiA8bGk+CiA8cD5 NYW5hZ2luZyBhbmQgcmVjb 25jaWxpbmcgcGV0dHkg\nY2 FzaCByZWNvcmRzLjwvcD4 KIDwvbGk+CiA8bGk+CiA8cD5 TdXBwb 3 J0aW5nIGludGVybmFsIGF1\nZGl 0cyBhbmQgcHJvdmlkaW5nIGluZm 9ybWF0aW9uIHRvIGV4dGVybmFsIGFjY291bnRhbnRzLjwv\ncD4 KIDwvbGk+CiA8bGk+CiA8cD5 MaWFpc 2luZyB3aXRoIHN1cHBsaWVycywgY3 VzdG9tZXJzIGFu\nZCBpbnRlcm 5hbCBzdGFrZWhvbGRlcnMuPC9wPgogPC9saT4 KIDxsaT4 KIDxwPlByb 3 ZpZGluZyB3\naWRlciBhY2 NvdW50aW5nIGFuZCBhZG1pbmlzdHJhdGl 2 ZSBzdXBwb 3 J0 IHRvIHRoZSBmaW5hbmNl\nIHRlYW0uPC9wPgogPC9saT4 KPC91bD4 KCjxwPjxzdHJvbmc+QWJvdXQgeW91 Ojwvc 3 Ryb 25nPjwv\ncD4 KCjx 1bD4 KIDxsaT4 KIDxwPlByZXZpb 3 VzIGV4cGVyaWVuY2 Ugd 2l 0aGluIGEgRmluYW5jZSBB\nc 3 Npc 3 RhbnQsIEFjY291bnRzIEFzc 2lzdGFudCBvciBzaW1pbGFyIGFjY291bnRpbmcgcm 9sZS48\nL3 A+CiA8 L2xpPgogPGxpPgogPHA+RXhwZXJpZW5jZSBvZiBwdXJjaGFzZSBsZWRnZXIsIHNhbGVz\nIGxlZGdlciBhbmQgYmFuayByZWNvbmNpbGlhdGlvbnMuPC9wPgogPC9saT4 KIDxsaT4 KIDxwPktu\nb 3dsZWRnZSBvZiBYZXJvIG9yIHNpbWlsYXIgYWNjb 3 VudGluZyBzb 2 Z0d 2 FyZSB3b 3 VsZCBiZSBh\nZHZhbnRhZ2 VvdXMuPC9wPgogPC9saT4 KIDxsaT4 KIDxwPlN0cm 9uZyBhdHRlbnRpb 24gdG8gZGV0\nYWlsIGFuZCBhIGhpZ2ggbGV2 ZWwgb 2 YgYWNjdXJhY3kuPC9wPgogPC9saT4 KIDxsaT4 KIDxwPkV4\nY2 VsbGVudCBvcmdhbmlzYXRpb 25hbCBhbmQgY29tbXVuaWNhdGlvbiBza 2lsbHMuPC9wPgogPC9s\naT4 KIDxsaT4 KIDxwPkFiaWxpdHkgdG8gbWFuYWdlIG11bHRpcGxlIHByaW9yaXRpZXMgYW5kIG1l\nZXQgZGVhZGxpbmVzLjwvcD4 KIDwvbGk+CiA8bGk+CiA8cD5 BIHByb 2 FjdGl 2 ZSBhcHByb 2 FjaCB0\nbyBwcm 9ibGVtLXNvbHZpbmcgYW5kIHdvcmtpbmcgaW5kZXBlbmRlbnRseS48 L3 A+CiA8 L2xpPgog\nPGxpPgogPHA+QUFUIHF1 YWxpZmllZCwgc 3 R1 ZHlpbmcgdG93 YXJkcyBBQVQgb 3 IgcXVhbGlmaWVk\nIGJ5 IGV4cGVyaWVuY2 Ugd 291bGQgYmUgYWR2 YW50 YWdlb 3 VzLjwvcD4 KIDwvbGk+CjwvdWw+Cgo 8\ncD5 UaGlzIGlzIGFuIGV4 Y2 VsbGVudCBvcHBvcnR1bml 0eSBmb 3 Igc 29tZW9uZSBsb 29raW5nIHRv\nIGJyb 2 FkZW4gdGhlaXIgYWNjb 3 VudGluZyBleHBlcmllbmNlIHdpdGhpbiBhbiBlc 3 RhYmxpc 2hl\nZCBidXNpbmVzcyBhbmQgdGFrZSBvd 25lcnNoaXAgb 2 YgYSB2 YXJpZWQgZmluYW5jZSByb 2xlLjwv\ncD4 KCjxwPklmIHlvdSBhcmUgaW50 ZXJlc 3 RlZCBpbiBmaW5kaW5nIG91dCBtb 3 JlLCBwbGVhc 2 Ug\nYXBwbHkgd 2l 0aCB5b 3 VyIENWIG9yIGNvbnRhY3 QgSGFycnkgYXQgU2hlYXJlciBBc 3 NvY2lhdGVz\nIGZvciBhIGNvbmZpZGVudGlhbCBjb 252 ZXJzYXRpb 24uPC9wPg",
-    "posted_date": "2027-01-02",
-    "salary_text": "£30000 - £31000 per year",
-    "closing_date": "",
-    "salary_period": "annual",
-    "advertiser_name": "Shearer Associates",
-    "employment_type": "Permanent",
     "posted_date_basis": "source"
   }
 ]

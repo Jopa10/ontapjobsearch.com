@@ -941,6 +941,9 @@
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9179-26-00083",
     "switchability": "OPEN_SWITCH",
     "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -960,6 +963,9 @@
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/B0142-26-00004",
     "switchability": "OPEN_SWITCH",
     "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -979,6 +985,9 @@
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A2466-26-00003",
     "switchability": "OPEN_SWITCH",
     "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -998,6 +1007,9 @@
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/B9849-26-00016",
     "switchability": "OPEN_SWITCH",
     "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -1017,48 +1029,9 @@
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/M0038-26-00078",
     "switchability": "OPEN_SWITCH",
     "hc_tier": "B",
-    "posted_date_basis": "source"
-  },
-  {
-    "title": "Operations Assistant",
-    "job_id": "whatjobs-5087040255f35a12658384138cc38284d75512cd5c1c5510a6a10e9061184353",
-    "region": "Suffolk",
-    "source": "WhatJobs",
-    "company": "Wolseley",
-    "country": "UK",
-    "category": "Admin/Service – Office Support",
-    "location": "lowestoft",
-    "apply_url": "https://uk.whatjobs.com/coopob__cpl___5745_1830148__4280?utm_source=4280&utm_medium=feed&keyword=Operations-Assistant&location=lowestoft&geoID=230",
-    "salary_max": "",
-    "salary_min": "26695.0",
-    "description": "Salary:\n\n£26,695 + Bonus + Excellent Benefits\n\nOperations Assistant - Lowestoft - Plumb Centre\n\nSo, who are we? We are Wolseley, a leading specialist trade merchant across the UK and Ireland. We pride ourselves in putting our people and customers at the heart of everything we do – and best of all, provide opportunities to develop skills and build careers through our award-winning Wolseley Talent Guild....\n\nCRWG1_UKTJ",
-    "posted_date": "2027-01-02",
-    "salary_text": "£26695 per year",
-    "closing_date": "",
-    "salary_period": "annual",
-    "advertiser_name": "Wolseley",
-    "employment_type": "",
-    "posted_date_basis": "source"
-  },
-  {
-    "title": "Marketing Coordinator",
-    "job_id": "whatjobs-1b9fa0245de00ec052a3f54da2ecb5d1da7fcf708e1739cf226049dea03f8627",
-    "region": "Suffolk",
-    "source": "WhatJobs",
-    "company": "AWD Online",
-    "country": "UK",
-    "category": "Admin/Service – Office Support",
-    "location": "lowestoft",
-    "apply_url": "https://uk.whatjobs.com/coopob__cpl___638_4339689__4280?utm_source=4280&utm_medium=feed&keyword=Marketing-Coordinator&location=lowestoft&geoID=230",
-    "salary_max": "",
-    "salary_min": "",
-    "description": "Marketing Coordinator\n\nBring creative thinking and careful coordination to a varied role spanning social media, copywriting, awards, tenders and website content. This is an opportunity to make practical marketing activity clearer, more consistent and easier to deliver across the business.\n\nIf you've worked in any of the following roles, we'd also like to hear from you: Marketing Executive, Marketing O...\n\nWHJS1_UKTJ",
-    "posted_date": "2027-01-01",
-    "salary_text": "",
-    "closing_date": "",
+    "advertiser_type": "",
+    "work_pattern": "",
     "salary_period": "",
-    "advertiser_name": "AWD Online",
-    "employment_type": "",
     "posted_date_basis": "source"
   }
 ]

@@ -991,6 +991,9 @@
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/D9644-26-00010",
     "switchability": "OPEN_SWITCH",
     "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -1010,6 +1013,9 @@
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A1809-26-00004",
     "switchability": "OPEN_SWITCH",
     "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -1029,27 +1035,9 @@
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A1809-26-00002",
     "switchability": "OPEN_SWITCH",
     "hc_tier": "B",
-    "posted_date_basis": "source"
-  },
-  {
-    "title": "Fundraising Data and Finance Administrator",
-    "job_id": "whatjobs-16f8bbdb534fdcbb4a6acc4e8ccb4fb09bbe64d6005376a0cad4b92743141162",
-    "region": "Cambridgeshire",
-    "source": "WhatJobs",
-    "company": "Enham Trust",
-    "country": "UK",
-    "category": "Admin/Service – Office Support",
-    "location": "cambridge",
-    "apply_url": "https://uk.whatjobs.com/coopob__cpl___2741_2178614__4280?utm_source=4280&utm_medium=feed&keyword=Fundraising-Data-and&location=cambridge&geoID=126",
-    "salary_max": "",
-    "salary_min": "",
-    "description": "Job Title: Fundraising Data and Finance Administrator Location: Enham Trust, Andover, Hampshire Salary: £18,608 per annum (FTE £29,075) Job type: Permanent, Part Time.\nHave you got what it takes to succeed The following information should be read carefully by all candidates.\n24 hours per week.\nClosing Date: 11th January 2027.\nWe are looking for a Fundraising Data and Finance Administrator to join our Fundraising Team! This is a part-time position, working 24 hours per week across four days, based on site at our Enham Resource Centre.\nAre you organised, numerically confident and have a good eye for detail? This is an opportunity to support fundraising at Enham Trust by ensuring income and donor records are accurately maintained.\nWhat you'll be doing: You'll support the administration of fundraising income and donor information, working closely with colleagues in fundraising and finance.\nYour responsibilities will include: Processing and recording fundraising income across different channels.\nMaintaining accurate donor and Gift Aid records within our systems.\nSupporting banking and reconciliation activity, ensuring income is correctly allocated.\nProducing reports and information to support fundraising activity.\nAdministering donor acknowledgements, receipts and communication preferences.\nMaintaining accurate records to support financial reporting and audits.\nInvestigating discrepancies and identifying opportunities to improve processes.\nAbout you: You'll have experience in financial or data administration or a similar role, with strong numerical skills and excellent attention to detail.\nYou'll be comfortable working with detailed information and managing regular deadlines.\nYou'll also have: Experience using a database or finance system.\nGood organisational and administration skills.\nConfidence using Microsoft 365, particularly spreadsheets.\nA methodical approach and the confidence to investigate issues and know when to escalate them.\nGood communication skills and the ability to work with colleagues across different teams.\nExperience in charity finance or fundraising administration would be useful but isn't essential.\nKnowledge of Gift Aid or restricted funding would also be beneficial. \nLocation and travel: You'll be based within or near Hampshire, working from our Enham Trust office around 3 to 4 days a week.\nAbout Enham Trust",
-    "posted_date": "2027-01-01",
-    "salary_text": "£18,608 per year",
-    "closing_date": "",
+    "advertiser_type": "",
+    "work_pattern": "",
     "salary_period": "",
-    "advertiser_name": "Enham Trust",
-    "employment_type": "",
     "posted_date_basis": "source"
   }
 ]

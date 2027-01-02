@@ -1991,6 +1991,9 @@
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A5477-2027-00000",
     "switchability": "OPEN_SWITCH",
     "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -2010,6 +2013,9 @@
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0422-26-00000",
     "switchability": "OPEN_SWITCH",
     "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -2029,6 +2035,9 @@
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A4456-27-00000",
     "switchability": "OPEN_SWITCH",
     "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -2048,6 +2057,9 @@
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A2366-26-00001",
     "switchability": "OPEN_SWITCH",
     "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -2067,69 +2079,9 @@
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A4025-26-00001",
     "switchability": "OPEN_SWITCH",
     "hc_tier": "B",
-    "posted_date_basis": "source"
-  },
-  {
-    "title": "Operations Coordinator",
-    "job_id": "whatjobs-930a4546cf2352ccb7679e205bebc7253d7e39be8f5336653fb80c27b34f2b8e",
-    "region": "Greater Manchester - Manchester & Salford",
-    "source": "WhatJobs",
-    "company": "Johnson Controls",
-    "country": "UK",
-    "category": "Admin/Service – Office Support",
-    "location": "manchester",
-    "apply_url": "https://uk.whatjobs.com/coopob__cpl___635_2823660__4280?utm_source=4280&utm_medium=feed&keyword=Operations-Coordinator&location=manchester&geoID=19285",
-    "salary_max": "",
-    "salary_min": "",
-    "description": "What you will do\n\nWe are looking for a Service Coordinator to join our team in Newton Heath, Manchester. As a Customer Service Coordinator, you will be responsible for scheduling routine service visits and remedial work visits for subcontractors, dispatching callouts, completing subcontractor monthly work orders, fulfilling paperwork requests including chasing documentation, organising future dates,...\n\nWHJS1_UKTJ",
-    "posted_date": "2027-01-02",
-    "salary_text": "",
-    "closing_date": "",
+    "advertiser_type": "",
+    "work_pattern": "",
     "salary_period": "",
-    "advertiser_name": "Johnson Controls",
-    "employment_type": "",
-    "posted_date_basis": "source"
-  },
-  {
-    "title": "Plant Administrator",
-    "job_id": "whatjobs-23578f20fa385a14431274474abc4530dcb1039c5f7b5e4117b1182d8761c143",
-    "region": "Greater Manchester - Manchester & Salford",
-    "source": "WhatJobs",
-    "company": "Network Plus",
-    "country": "UK",
-    "category": "Admin/Service – Office Support",
-    "location": "manchester",
-    "apply_url": "https://uk.whatjobs.com/coopob__cpl___5744_3684135__4280?utm_source=4280&utm_medium=feed&keyword=Plant-Administrator&location=manchester&geoID=1790",
-    "salary_max": "",
-    "salary_min": "",
-    "description": "Job Description\n\nDescription\n\nAs a Plant Administrator, you will provide administrative support the Plant Department, ensuring accurate records, efficient processes and effective communication across the business. Supporting the day-to-day administration of plant assets, supplier records and operational reporting.\n\nKey Responsibilities\n- Work as part of the team to support the day to day admin of the Plant Department\n- Completing weekly live hire checks and producing reports\n- Liaise with suppliers to ensure all paperwork is correct\n- Field internal and external calls to deliver all business requirements\n- Ensure our asset management system is always up to date\n- Ensure all contract costs are accurately allocated to the correct project codes and in the correct weeks\n- Liaise with other departments to ensure data integrity is correct and any discrepancies are identified, and re-occurrence is avoided\n\nExperience and Qualifications\n- Previous Plant Hire / Hire Desk experience is essential\n- Strong IT Skills (Outlook / Word / Excel)\n- Ability to prioritise workload, multi-task and work under tight time pressures\n- Excellent communication skills\n- High attention to detail\n\nSalary and Benefits\n\nWe offer a competitive salary based on experience along with a full benefits package.\n\nNetwork Plus is proud to be an Equal Opportunity Employer. We celebrate diversity and do not discriminate based on race, religion, colour, nationality, sex, sexual orientation, age, veteran status, disability status, or any other applicable characteristics protected by law.\n\nWe are Armed Forces-friendly. We welcome applications from ex-Armed Forces personnel, reservists, armed forces veterans, cadet instructors and military spouses/partners.\n\nWe understand that privacy and the security of your personal information is extremely important. By applying for this role, you agree to the terms of our privacy policy.\n\nAbout Network Plus\n\nNetwork Plus is an award-winning business delivering essential utility and infrastructure services for the UK’s major providers of gas, power, telecoms, transport, water, and wastewater.\n\nWe value the variety of experience, perspective, and other points of difference our workforce, clients, and supply chain offer.\n\nWe are actively working with colleagues across the Network Plus Group to develop an inclusive environment – we want all our employees to feel valued and included to enable everyone to thrive at work and understand the value of their contribution matters no matter their background, identity, or circumstances.",
-    "posted_date": "2027-01-02",
-    "salary_text": "competitive",
-    "closing_date": "",
-    "salary_period": "",
-    "advertiser_name": "Network Plus",
-    "employment_type": "Full Time",
-    "posted_date_basis": "source"
-  },
-  {
-    "title": "Utilities Administrator",
-    "job_id": "whatjobs-7dcbf9f736b19846beb44a3826422a95580a867cfc58d2f34d84c51a2d1c1216",
-    "region": "Greater Manchester - Manchester & Salford",
-    "source": "WhatJobs",
-    "company": "Network Plus",
-    "country": "UK",
-    "category": "Admin/Service – Office Support",
-    "location": "manchester",
-    "apply_url": "https://uk.whatjobs.com/coopob__cpl___5745_1842100__4280?utm_source=4280&utm_medium=feed&keyword=Utilities-Administrator&location=manchester&geoID=19285",
-    "salary_max": "",
-    "salary_min": "",
-    "description": "Description\n\nAs a Streetworks Administrator, you will support the Operational Support team. You will provide support to ensure that the company’s work is effectively programmed by submitting notices/permits, responding to council comments and jeopardy managing notices/permits to minimise the risk of Streetworks non-compliance.\n\nKey Responsibilities\n\nWe are looking for someone to:\n- Schedule work in accordance with SLA and permits\n- Understand the works system and work to the processes accordingly\n- Maintain timely and accurate input and uploading of information into the works management systems, ensuring that all issues are recorded and escalated.\n- Understand and use the Symology system – training will be given on this\n- Be responsible for Streetworks performance and driving continual improvements with the Operational teams\n- Liaise with Supervisors and sub-contract teams to ensure programmes are delivered ensuring that all the client and operational requirements are met in a professional and efficient manner.\n- Validate and transmit notice/permit requests in a timely manor\n- Open and close off street work notices/permits, submit final registrations, identify street works issues and apply early intervention and escalate street works compliance issues where appropriate\n- Liaise with local authority’s and client representatives\n- Coordinate with other 3rd parties e.g. Parking suspensions, bus stop suspensions, road closures etc\n- Analyse and respond to Section 74 charges & fixed penalty offences\n- Run and circulate daily jeopardy reports as required\n- Monitor and chase any outstanding issues\n- Provide general admin support\n- Provide a positive and innovative input into the team, through provision of solutions to problems and embracing change\n- Ensure that safety issues are reported in line with Company procedures\n\nSkills, Knowledge & Expertise\n- Experience of working within the Utilities sector\n- Streetworks and Symology experience with sound knowledge and understanding of statutory requirements\n- Strong written and verbal communication skills\n- Able to work in an organised manner to meet important deadlines\n- In depth understanding of the operational activity\n- Exceptional organisational skills\n- Good working knowledge of Microsoft Office systems\n- Strong planning and organisational skills\n- Ability to communicate effectively under pressure\n\nJob Benefits\n\nWe offer a competitive salary based on experience along with a full benefits package.\n\nNetwork Plus is proud to be an Equal Opportunity Employer. We celebrate diversity and do not discriminate based on race, religion, colour, nationality, sex, sexual orientation, age, veteran status, disability status, or any other applicable characteristics protected by law.\n\nWe are Armed Forces-friendly. We welcome applications from ex-Armed Forces personnel, reservists, armed forces veterans, cadet instructors and military spouses/partners.\n\nWe understand that privacy and the security of your personal information is extremely important. By applying for this role, you agree to the terms of our privacy policy.\n\nAbout Network Plus\n\nNetwork Plus is an award-winning business delivering essential utility and infrastructure services for the UK’s major providers of gas, power, telecoms, transport, water, and wastewater.\n\nWe value the variety of experience, perspective, and other points of difference our workforce, clients, and supply chain offer.\n\nWe are actively working with colleagues across the Network Plus Group to develop an inclusive environment – we want all our employees to feel valued and included to enable everyone to thrive at work and understand the value of their contribution matters no matter their background, identity, or circumstances.",
-    "posted_date": "2027-01-02",
-    "salary_text": "competitive",
-    "closing_date": "",
-    "salary_period": "",
-    "advertiser_name": "Network Plus",
-    "employment_type": "Contract",
     "posted_date_basis": "source"
   }
 ]
