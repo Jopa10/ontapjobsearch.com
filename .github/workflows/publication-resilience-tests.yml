@@ -11,6 +11,9 @@ on:
       - 'database/shadow/harness/whatjobs*'
       - 'pipeline/scripts/support_worker_pipeline.py'
       - 'pipeline/scripts/persistent_jobg8_review.py'
+      - 'pipeline/scripts/jobg8_fast_path_guard.py'
+      - 'pipeline/scripts/jobg8_fast_path_evidence.py'
+      - 'pipeline/tests/test_jobg8_fast_path_evidence.py'
       - 'database/shadow/harness/publisher-guard-removals*'
 permissions:
   contents: read
