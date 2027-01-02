@@ -11,6 +11,14 @@ import subprocess
 from pathlib import Path
 
 MASTER = "pipeline/reviews/daily/ontap-daily-review.md"
+# Exactly these files are generated reports, not JobG8 selection inputs.
+# The master review is independently rebuilt and checked by evaluate().
+REPORT_ONLY = frozenset({
+    MASTER,
+    "pipeline/reports-daily/decision-report-whatjobs.csv",
+    "pipeline/reports-daily/decision-report-whatjobs-summary.json",
+})
+NHS_REVIEW_EXPORT = "pipeline/reviews/external/nhs-jobs-review.csv"
 HEX = re.compile(r"[0-9a-f]{64}")
 FAMILIES = {"admin": "output-admin-service", "support": "output-support-worker"}
 
@@ -31,9 +39,11 @@ def inventory(root, artifact=False):
             result[group + "/" + path.name] = rows
     return result
 
-def state(root):
-    # Fingerprint the entire committed checkout, excluding only the master
-    # review surface that is independently parsed and validated.
+def state(root, *, recompose_external=False):
+    # Strict reuse still fingerprints every selection input, all inventory,
+    # and external review decisions. Only the archive-backed reuse path may
+    # ignore the NHS review export: that path must recompose external sources.
+    ignored = REPORT_ONLY | ({NHS_REVIEW_EXPORT} if recompose_external else set())
     def git(*args):
         return subprocess.check_output(["git", "-C", str(root), *args])
     changes = git("status", "--porcelain=v1", "--untracked-files=all", "-z").split(b"\0")
@@ -45,7 +55,7 @@ def state(root):
         if not entry:
             continue
         meta, path = entry.split(b"\t", 1)
-        if path.decode() != MASTER:
+        if path.decode() not in ignored:
             relevant.append((path.decode(), meta.decode()))
     return digest(relevant)
 
