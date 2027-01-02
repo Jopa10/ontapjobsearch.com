@@ -2,11 +2,11 @@
 
 review_date: 2027-01-02
 
-- Open Administrative & Clerical rows reviewed: 1947
+- Open Administrative & Clerical rows reviewed: 1943
 - Auto/remembered selected: 306
 - Selected HC Tier A: 157
 - Selected HC Tier B: 149
-- POSS awaiting decision: 1529
+- POSS awaiting decision: 1525
 - Excluded: 0
 - HARD_PASS: 112
 
@@ -82,18 +82,6 @@ region: Lancashire - Central
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9438-26-00143
 factual_fingerprint: 222ffdc69a3e0af4fced81de6a4b1b211693fa6e45b2246e0f65230f891763d4
----
-
----
-action:
-POSS | NHS Jobs | Hertfordshire | Welwyn Garden City, AL7 1BW | £28392.00 to £31157.00 | HCT Systems Support Officer
-source_job_id: 5818689
-title: HCT Systems Support Officer
-employer: Hertfordshire Community NHS Trust
-region: Hertfordshire
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9812-26-00040
-factual_fingerprint: 3b1ede7fce14e0061934f45c33c4f316e2c2a64e156875e35ce3dcd8f7420efe
 ---
 
 ---
@@ -274,18 +262,6 @@ region: Bristol & Bath
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/A1833-26-00003
 factual_fingerprint: ee116d34d1fc3735e51661e363a65e6f6bc18fb970b7f777b51f75d4ef15ec5c
----
-
----
-action:
-POSS | NHS Jobs | London | London, SW17 0QT | £31066.00 | Admin & Clerical Assistant
-source_job_id: 5818433
-title: Admin & Clerical Assistant
-employer: St George's University Hospitals NHS Foundation Trust
-region: London
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9200-26-00149
-factual_fingerprint: 5b554a7ded03b6b0b05756209da19dce7d4d3875122c9aa64621b6bc43a9cb15
 ---
 
 ---
@@ -802,18 +778,6 @@ region: Merseyside - Liverpool
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9287-26-00219
 factual_fingerprint: 11bcd93cc85b9984f096d5589f845eaaccd0c4ec8d5a2fe513192c6ef0057580
----
-
----
-action:
-POSS | NHS Jobs | Merseyside - Liverpool | Liverpool, L14 3LB | £25272.00 | Booking Clerk
-source_job_id: 5817485
-title: Booking Clerk
-employer: Liverpool University Hospitals NHS Foundation Trust
-region: Merseyside - Liverpool
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9287-26-00269
-factual_fingerprint: f26af599601cd320f28daebe224d07a5e6cab7bcd12b82997449934c0c3964f7
 ---
 
 ---
@@ -11206,18 +11170,6 @@ region: Bristol & Bath
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9427-26-00042
 factual_fingerprint: 50f95233eb9c4ed74c4068f0c9a1652e9826d59977aad00ee8f9fbe4818237ab
----
-
----
-action:
-POSS | NHS Jobs | Oxfordshire | Oxford, OX3 7LE | £28392.00 to £39043.00 | Trial Administrator- Haematology Trials Unit
-source_job_id: 5798010
-title: Trial Administrator- Haematology Trials Unit
-employer: Oxford University Hospitals NHS Foundation Trust
-region: Oxfordshire
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9321-26-00236
-factual_fingerprint: 3cdf98922d6a5a65ee15bfa94e4bc903baf8ec99f5a74fb8a1de50b7e4d0a482
 ---
 
 ---
