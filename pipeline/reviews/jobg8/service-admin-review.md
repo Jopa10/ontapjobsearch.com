@@ -3667,6 +3667,12 @@ SELECTED | London | Bromley | no salary in JobG8 salary fields; no supported sal
 job_id: 23643_225908915
 ---
 
+---
+action:
+SELECTED | London | London | £32000 - £35000 per year [JobG8 salary fields] | Talent Acquisition Coordinator
+job_id: 23643_225969414
+---
+
 ## LONDON — POSSIBLES
 
 ---
@@ -4455,12 +4461,6 @@ job_id: 23643_225956359
 action:
 SELECTED | Hampshire | Hampshire | £27000 - £30000 per year [JobG8 salary fields] | Sales Coordinator
 job_id: 23643_225928518
----
-
----
-action:
-SELECTED | Hampshire | Hampshire | £30000 per year [JobG8 salary fields] | Sales Administrator
-job_id: 23643_225913149
 ---
 
 ---
@@ -10393,6 +10393,12 @@ SELECTED | Greater Manchester - Manchester & Salford | Manchester |  | Service C
 job_id: 108432211
 ---
 
+---
+action:
+SELECTED | Greater Manchester - Manchester & Salford | Manchester |  | Resource Planner
+job_id: 108401610
+---
+
 ## GREATER MANCHESTER - MANCHESTER & SALFORD — POSSIBLES
 
 ---
@@ -11875,6 +11881,12 @@ SELECTED | Lincolnshire | Lincolnshire | £20.00 per hour | Administrator - Supp
 job_id: 23643_225906447
 ---
 
+---
+action:
+SELECTED | Lincolnshire | Lincolnshire | Up to £35000 per year | Product Development Coordinator
+job_id: 108481151
+---
+
 ## LINCOLNSHIRE — POSSIBLES
 
 ---
@@ -11991,12 +12003,6 @@ job_id: 23643_225938971
 action:
 SELECTED | Merseyside - Liverpool | Liverpool | £15.97 per hour | Executive Assistant
 job_id: 23643_225925921
----
-
----
-action:
-SELECTED | Merseyside - Liverpool | Liverpool | £30000 per year | Welfare Benefits Administrator
-job_id: 23643_225905807
 ---
 
 ## MERSEYSIDE - LIVERPOOL — POSSIBLES
@@ -16365,6 +16371,12 @@ job_id: 23643_225955882
 action:
 SELECTED | Worcestershire | Worcestershire | £28000 - £30000 per year | Operations and Customer Service Coordinator
 job_id: 23643_225949688
+---
+
+---
+action:
+SELECTED | Worcestershire | Worcestershire | £ | Care Coordinator
+job_id: 108517053
 ---
 
 ## WORCESTERSHIRE — POSSIBLES

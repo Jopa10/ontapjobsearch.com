@@ -2027,12 +2027,6 @@ job_id: 23643_225905564
 
 ---
 action:
-POSS - LONDON | London | London | £38000 - £43000 per year | Personal Assistant to the Executive Team
-job_id: 23643_225937673
----
-
----
-action:
 POSS - LONDON | London | London | £19 per hour | Social Care Worker
 job_id: 23643_225404276
 ---
@@ -2375,6 +2369,18 @@ SELECTED | Oxfordshire | Oxford | £85 - £100 per daily | Behaviour Support Ass
 job_id: 23643_225906546
 ---
 
+---
+action:
+SELECTED | Oxfordshire | Thame | £29999 per year | Care Assistant
+job_id: 108491946
+---
+
+---
+action:
+SELECTED | Oxfordshire | Abingdon | £15999 per year | Care Assistant
+job_id: 108494242
+---
+
 ## OXFORDSHIRE — POSSIBLES
 
 ---
@@ -2485,12 +2491,6 @@ job_id: 23643_225962980
 action:
 SELECTED | Surrey | Surrey | £15 - £16 per hour (Benefits) | Support Worker
 job_id: 23643_225952592
----
-
----
-action:
-SELECTED | Surrey | Cranleigh | £32624 per year | Residential Childcare Support Worker
-job_id: 108489969
 ---
 
 ---
