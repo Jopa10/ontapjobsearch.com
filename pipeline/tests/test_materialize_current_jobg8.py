@@ -36,10 +36,10 @@ class MaterializeCurrentJobG8Tests(unittest.TestCase):
                 self.assertEqual("https://example.test/feed", feed_url)
                 target.write_bytes(b"zip")
 
-            def fake_convert(source: Path, target: Path, minimum: int, maximum: int) -> int:
+            def fake_convert(source: Path, target: Path, minimum: int, maximum: int | None) -> int:
                 self.assertEqual(zip_path, source)
                 self.assertEqual(5000, minimum)
-                self.assertEqual(60000, maximum)
+                self.assertIsNone(maximum)
                 target.write_bytes(b"xlsx")
                 return 9876
 

@@ -259,7 +259,7 @@ jobs:
               if isolated:
                   handle.write("\n### Source isolation\n\n")
                   handle.write(
-                      "More than 15 unresolved/problem jobs or a source-integrity mismatch isolated: "
+                      "Source-integrity mismatch isolated: "
                       + ", ".join(isolated)
                       + ". Other clean sources continue.\n"
                   )
