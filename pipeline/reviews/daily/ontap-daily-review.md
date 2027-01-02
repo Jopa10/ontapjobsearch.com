@@ -3,10 +3,10 @@
 > **NOT READY TO REVIEW — waiting for: NEJobs, VONNE, Teaching Vacancies**
 > Do not start reviewing yet. Rebuild this review after those source refreshes complete.
 
-review_date: 2027-01-01
-generated_at: 2027-01-01T08:00:04+00:00
+review_date: 2027-01-02
+generated_at: 2027-01-02T08:08:29+00:00
 
-**170 job(s) await a human decision; 0 already answered (170 review rows).**
+**174 job(s) await a human decision; 0 already answered (174 review rows).**
 
 Edit only each `action:` line:
 - `action: sel` (or `action: select`) = include the vacancy.
@@ -21,15 +21,15 @@ Edit only each `action:` line:
 
 | Source | Status | Review date | Needs review | Note |
 |---|---|---|---:|---|
-| JobG8 | OK | 2027-01-01 | 170 | — |
+| JobG8 | OK | 2027-01-02 | 174 | — |
 | NEJobs | STALE | 2026-09-18 | 0 | — |
-| VONNE | STALE | 2026-12-29 | 0 | — |
-| Teaching Vacancies | STALE | 2026-12-31 | 0 | — |
-| NHS Jobs | OK | 2027-01-01 | 0 | automatic Tier A/B publish; NHS POSS stays in the NHS-specific review and is optional |
+| VONNE | STALE | 2027-01-01 | 0 | — |
+| Teaching Vacancies | STALE | 2027-01-01 | 0 | — |
+| NHS Jobs | OK | 2027-01-02 | 0 | automatic Tier A/B publish; NHS POSS stays in the NHS-specific review and is optional |
 
 > **Attention:** one or more active source reviews are stale or missing. Those sources contribute no jobs to this file and must not be treated as zero inventory.
 
-## JobG8 — 170 to review
+## JobG8 — 174 to review
 
 ---
 action:
@@ -285,6 +285,42 @@ hub_fingerprint: 16db0f0bbb5fc70bbace9b7ec91dbf91a65d6e0857723e78425de7fd32283c2
 
 ---
 action:
+POSS | JobG8 | Cumbria - South | Appleby-in-westmorland | £32211 - £34811 per year | Childrens Residential Support Worker
+source_key: jobg8
+source: JobG8
+category: support_worker
+source_job_id: 23643_225942344
+title: Childrens Residential Support Worker
+employer: 
+location: Appleby-in-westmorland
+region: Cumbria - South
+salary: £32211 - £34811 per year
+closing_date: 
+reason: JobG8 selector marked this vacancy POSS
+source_url: 
+hub_fingerprint: 5efd549c7e4762227b08b03dff43fe07a36da6f03c83674148733d86a96dde7e
+---
+
+---
+action:
+POSS | JobG8 | Cumbria - South | Kirkby Stephen | £32211 - £34811 per year | Childrens Residential Support Worker
+source_key: jobg8
+source: JobG8
+category: support_worker
+source_job_id: 23643_225942341
+title: Childrens Residential Support Worker
+employer: 
+location: Kirkby Stephen
+region: Cumbria - South
+salary: £32211 - £34811 per year
+closing_date: 
+reason: JobG8 selector marked this vacancy POSS
+source_url: 
+hub_fingerprint: b4fc2c302a6bb567a97e9f20b8d3ccbcfcf44deca83633b72c3bceb40c02effc
+---
+
+---
+action:
 POSS | JobG8 | Cumbria - South | Millom | £26425 per year | Housing Management Worker
 source_key: jobg8
 source: JobG8
@@ -339,6 +375,24 @@ hub_fingerprint: 988013b8d2f21f268e99d4a2b38b973d8074c9f04b7212a738b311dd611091c
 
 ---
 action:
+POSS | JobG8 | Dorset | Dorset | £16.47 per hour | Care Assistant - Bank - Care Home
+source_key: jobg8
+source: JobG8
+category: support_worker
+source_job_id: 23643_225968875
+title: Care Assistant - Bank - Care Home
+employer: 
+location: Dorset
+region: Dorset
+salary: £16.47 per hour
+closing_date: 
+reason: JobG8 selector marked this vacancy POSS
+source_url: 
+hub_fingerprint: f6b93cc192ac9b8e03ec0a1bd77e36626b8939310e0aa8350afa38dfe8de8891
+---
+
+---
+action:
 POSS | JobG8 | Dorset | Dorset | £22 - £24 per hour (great permanent benefits) | Part-Time Finance Manager - Bookkeeper
 source_key: jobg8
 source: JobG8
@@ -353,6 +407,24 @@ closing_date:
 reason: manual review required: title classification: HIGH_CONFIDENCE - explicit part-time finance role rule; manual review required: part-time manager role requires owner review
 source_url: 
 hub_fingerprint: 29015f1de05a5dcac77889982d2fbac1965118345cb5176fd8cfc7b466137e81
+---
+
+---
+action:
+POSS | JobG8 | Dorset | Ferndown | £15.47 per hour | Care Assistant - Bank - Care Home
+source_key: jobg8
+source: JobG8
+category: support_worker
+source_job_id: 23643_225754044
+title: Care Assistant - Bank - Care Home
+employer: 
+location: Ferndown
+region: Dorset
+salary: £15.47 per hour
+closing_date: 
+reason: JobG8 selector marked this vacancy POSS
+source_url: 
+hub_fingerprint: 872e905e232e44937c1772e71d5e369806a1895d6a9b0b5e1fe8e827ddeab7c0
 ---
 
 ---
@@ -843,6 +915,24 @@ hub_fingerprint: d59175bae2ebc65aa7cd0fe382fcd6fcbb6f4a18f1cfffed0f030f4d40bf03d
 
 ---
 action:
+POSS | JobG8 | Kent | Ashford | Dependent on experience | Construction Accounts and Office Manager
+source_key: jobg8
+source: JobG8
+category: admin_service
+source_job_id: 108497299
+title: Construction Accounts and Office Manager
+employer: 
+location: Ashford
+region: Kent
+salary: Dependent on experience
+closing_date: 
+reason: manual review required: title classification: HIGH_CONFIDENCE - explicit part-time finance role rule; manual review required: part-time earnings are unclear
+source_url: 
+hub_fingerprint: 9b88b2b4440186a3728f343fd5cd2db31c9b36251073661c9e9b89235fc8281d
+---
+
+---
+action:
 POSS | JobG8 | Kent | Kent | £19.00 per hour | Children support worker - weekends
 source_key: jobg8
 source: JobG8
@@ -1253,6 +1343,24 @@ closing_date:
 reason: JobG8 selector marked this vacancy POSS
 source_url: 
 hub_fingerprint: 38bc75a711ed1f7777cddf72054dcff1ba58af817f7d50145753f26251b35446
+---
+
+---
+action:
+POSS | JobG8 | London | Isleworth | £25405.27 per year | Pastoral Support Worker
+source_key: jobg8
+source: JobG8
+category: support_worker
+source_job_id: 20091_333941
+title: Pastoral Support Worker
+employer: 
+location: Isleworth
+region: London
+salary: £25405.27 per year
+closing_date: 
+reason: JobG8 selector marked this vacancy POSS
+source_url: 
+hub_fingerprint: 1291d474d5c0f3d4d5556728197b4fb351c353c003d4bc5b9841fa75502b5147
 ---
 
 ---
@@ -1797,42 +1905,6 @@ hub_fingerprint: 0030f77508d4a15493e77d0a6447d5221919ac8946b5ef269f9c3d26fe407f3
 
 ---
 action:
-POSS | JobG8 | London | London | — | Part Time Bookkeeper / Finance Manager
-source_key: jobg8
-source: JobG8
-category: admin_service
-source_job_id: 2658230
-title: Part Time Bookkeeper / Finance Manager
-employer: 
-location: London
-region: London
-salary: 
-closing_date: 
-reason: manual review required: title classification: HIGH_CONFIDENCE - explicit part-time finance role rule; manual review required: part-time earnings are unclear
-source_url: 
-hub_fingerprint: d2eed52efeae6d19facb883d38ccd0755c631bbb92cd0f0329d58634d0196e2f
----
-
----
-action:
-POSS | JobG8 | London | London | — | Part Time Finance Manager / Financial Controller
-source_key: jobg8
-source: JobG8
-category: admin_service
-source_job_id: 2698434
-title: Part Time Finance Manager / Financial Controller
-employer: 
-location: London
-region: London
-salary: 
-closing_date: 
-reason: manual review required: title classification: HIGH_CONFIDENCE - explicit part-time finance role rule; manual review required: financial controller duties need specialist/seniority review; part-time earnings are unclear
-source_url: 
-hub_fingerprint: 1119d6f225e26e01efb8373225a89b846976a814559bca56d586123dada1e240
----
-
----
-action:
 POSS | JobG8 | London | London | £50000 per year (Salary) | Payroll Coordinator
 source_key: jobg8
 source: JobG8
@@ -2193,6 +2265,24 @@ hub_fingerprint: 5506c1c161970c690f37af55578ba8c1e0948c83d915c3645b0d13cf7f1e450
 
 ---
 action:
+POSS | JobG8 | North East - County Durham & Darlington/Hartlepool | Darlington | £15.58 per hour | Care Assistant - Bank - Care Home
+source_key: jobg8
+source: JobG8
+category: support_worker
+source_job_id: 23643_225912672
+title: Care Assistant - Bank - Care Home
+employer: 
+location: Darlington
+region: North East - County Durham & Darlington/Hartlepool
+salary: £15.58 per hour
+closing_date: 
+reason: JobG8 selector marked this vacancy POSS
+source_url: 
+hub_fingerprint: c3bb3a0a24edeaeea24926c6ceab46fa9c99e52fb833acf2bcbbe94cfaadf520
+---
+
+---
+action:
 POSS | JobG8 | North East - County Durham & Darlington/Hartlepool | Durham | £82.62 - £120 per daily | Learning Support Assistant
 source_key: jobg8
 source: JobG8
@@ -2427,24 +2517,6 @@ hub_fingerprint: df7fd5cba5b0264abcfd3acfbb54dab817c7a38f340350cdb3449e86f88849f
 
 ---
 action:
-POSS | JobG8 | Oxfordshire | Oxfordshire | Competitive | HR Manager
-source_key: jobg8
-source: JobG8
-category: admin_service
-source_job_id: 2747577
-title: HR Manager
-employer: 
-location: Oxfordshire
-region: Oxfordshire
-salary: Competitive
-closing_date: 
-reason: manual review required: title classification: HIGH_CONFIDENCE - explicit part-time finance role rule; manual review required: part-time earnings are unclear
-source_url: 
-hub_fingerprint: 5e0add1bfd5defa67e1c68d8466ebb3c801d44f6d2818204d3e417674039db87
----
-
----
-action:
 POSS | JobG8 | Oxfordshire | Oxfordshire | £40000 - £50000 per year (Dependent on Experience) | QA Coordinator
 source_key: jobg8
 source: JobG8
@@ -2463,20 +2535,20 @@ hub_fingerprint: 49539383678ad83c4ffe7ad13e4db5eabbdd12177ec2c8895477fc4fdbadc1d
 
 ---
 action:
-POSS | JobG8 | Scotland Central - Edinburgh & Lothians | Edinburgh | £38000 - £48000 per year | Payroll Coordinator
+POSS | JobG8 | Scotland West - Ayrshire | Prestwick | Up to £47000 per year | Service Manager
 source_key: jobg8
 source: JobG8
 category: admin_service
-source_job_id: 2745730
-title: Payroll Coordinator
+source_job_id: 108489631
+title: Service Manager
 employer: 
-location: Edinburgh
-region: Scotland Central - Edinburgh & Lothians
-salary: £38000 - £48000 per year
+location: Prestwick
+region: Scotland West - Ayrshire
+salary: Up to £47000 per year
 closing_date: 
-reason: manual review required: title classification: HIGH_CONFIDENCE - high-confidence title pattern: payroll coordinator; manual review required: annualised upper salary £48,000 exceeds regional review point £37,000
+reason: manual review required: title classification: HIGH_CONFIDENCE - explicit part-time finance role rule; manual review required: part-time manager role requires owner review
 source_url: 
-hub_fingerprint: 05635e2c7474c546848a2b9f45f40dec6ab482be80541083dd12d169fa1ebb7f
+hub_fingerprint: 4ea18748a65a3181711f74c316f346f71166cc1e427a6fe532da8df106414e46
 ---
 
 ---
