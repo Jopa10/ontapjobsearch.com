@@ -21,7 +21,11 @@
     "source": "Teaching Vacancies",
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
-    "working_arrangement_evidence": ""
+    "working_arrangement_evidence": "",
+    "advertiser_name": "South Bromsgrove High",
+    "advertiser_type": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "teaching-vacancies-school-receptionist-baxter-college",
@@ -45,7 +49,11 @@
     "source": "Teaching Vacancies",
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
-    "working_arrangement_evidence": ""
+    "working_arrangement_evidence": "",
+    "advertiser_name": "Baxter College",
+    "advertiser_type": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "23643_225911322",
@@ -273,31 +281,6 @@
     "posted_date_basis": ""
   },
   {
-    "job_id": "2748071",
-    "title": "Credit Controller",
-    "company": "Hays Specialist Recruitment Limited - Agency - Permanent",
-    "location": "Worcestershire",
-    "region": "Worcestershire",
-    "country": "UK",
-    "category": "Admin/Service – Office Support",
-    "employment_type": "Permanent",
-    "salary_min": "",
-    "salary_max": "",
-    "salary_text": "£29,000 per year",
-    "posted_date": "",
-    "description": "Your new company\nCredit ControllerLocation: Worcester Area\nSalary: £29,000\nJob Type: Permanent, Full-Time\nWorking Pattern: Hybrid, 3 days in the office and 2 days from home\nHours: 35 hours per week, Monday to Friday, 9:00am to 5:00pm\nWe are recruiting for a Credit Controller to join the finance team of a well-established and growing organisation based in the Worcester area.This is an excellent opportunity for someone with strong credit control experience who enjoys taking ownership of customer accounts, resolving complex queries and building positive relationships with customers.\nWorking closely with the Credit Control Manager, you will be responsible for managing outstanding debt, maintaining accurate customer accounts and supporting the wider finance team.\nThe successful candidate will need to be confident working independently, with strong reconciliation skills, excellent attention to detail and the ability to investigate and resolve complex account queries.\nYour new role\n- Managing the collection of outstanding invoices across a portfolio of customer accounts, including key accounts.\n- Contacting customers by telephone and email to chase overdue payments and agree suitable payment arrangements.\n- Reviewing aged debt reports and prioritising outstanding balances.\n- Reconciling customer accounts and investigating discrepancies, including missing payments, invoice disputes and incorrect allocations.\n- Resolving complex customer queries by liaising with internal departments and external customers.\n- Maintaining accurate sales ledger records and updating customer account information.\n- Following established credit control procedures, including issuing reminder letters, final demands and escalating overdue accounts where necessary.\n- Reviewing customer credit limits and authorising the release of orders in accordance with company procedures.\n- Preparing Excel spreadsheets, reconciliations and management information to support the resolution of customer queries.\n- Identifying recurring invoice issues and recommending improvements to existing processes.\n- Maintaining accurate records of customer contact, payment commitments and collection activity.\n- Supporting the Credit Control Manager and wider finance team with additional accounting responsibilities when required.\n\nWhat you'll need to succeed\n- Previous experience in a Credit Controller or Senior Credit Controller position.\n- Strong experience managing customer accounts and collecting outstanding debt.\n- Proven experience completing customer account reconciliations and investigating complex ledger discrepancies.\n- Confidence managing a portfolio of accounts independently.\n- Experience resolving invoice disputes and working with customers to reach appropriate solutions.\n- Good Excel skills, including the ability to manipulate financial data and prepare reconciliations.\n\nWhat you'll get in return\n- Permanent, full-time position\n- Hybrid working: 3 days in the office and 2 days from home\n- 35-hour working week\n- 25 days' annual leave plus bank holidays, increasing with length of service\n- Free onsite parking\n- Auto-enrolment pension scheme + many more benefits\n\nWhat you need to do now\nIf you're interested in this role, click 'apply now' to forward an up-to-date copy of your CV, or call us now.\nIf this job isn't quite right for you, but you are looking for a new position, please contact us for a confidential discussion about your career.\n\nHays Specialist Recruitment Limited acts as an employment agency for permanent recruitment and employment business for the supply of temporary workers. By applying for this job you accept the T&C's, Privacy Policy and Disclaimers which can be found at hays.co.uk",
-    "apply_url": "https://www.jobg8.com/Traffic.aspx?wcSLro6HHF52aGeJMiVY5vl%2bHHHaifdom",
-    "source": "JobG8",
-    "working_arrangement": "hybrid",
-    "working_arrangement_text": "2 days from home / 3 days in office",
-    "working_arrangement_evidence": "Credit Controller Your new company Credit Controller Location: Worcester Area Salary: £29,000 Job Type: Permanent, Full-Time Working Pattern: Hybrid, 3 days in the office and 2 days from home Hours: 35 hours per week, Monday to Friday, 9:00am to 5:00pm We are recruiting for a Credit Controller to join the finance team of a well-established and growing organisation based in the Worcester area.This is an excellent opportunity for someone with strong credit control experience who enjoys taking ownership of customer accounts, resolving complex queries and building positive relationships with customers.",
-    "advertiser_name": "Hays Specialist Recruitment Limited",
-    "advertiser_type": "Agency",
-    "work_pattern": "Full Time",
-    "salary_period": "Annual",
-    "posted_date_basis": ""
-  },
-  {
     "job_id": "23643_225896679",
     "title": "Sales Administrator",
     "company": "Workforce Staffing Ltd - Agency - Permanent",
@@ -513,7 +496,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A4443-270105",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A4443-270105",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5809646",
@@ -531,7 +518,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9798-26-00081",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9798-26-00081",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5806492",
@@ -549,7 +540,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0132-26-00320",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0132-26-00320",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5783991",
@@ -567,24 +562,10 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0875-26-00001",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0875-26-00001",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
-  },
-  {
-    "job_id": "nhs-5806494",
-    "source": "NHS Jobs",
-    "title": "Mental Health Act Administrator",
-    "company": "Elysium Healthcare",
-    "advertiser_name": "Elysium Healthcare",
-    "location": "Redditch, B975PD",
-    "region": "Worcestershire",
-    "salary": "£28716.00",
-    "employment_type": "Permanent",
-    "posted_date": "2026-12-23T10:39:07.269990121",
-    "closing_date": "2027-01-22",
-    "description": "Saltways is a new specialist CYPMHS hospital in Redditch, supporting children and young people aged 13-17 with severe eating disorders and complex mental health needs as a Mental Health Act Administrator and enjoy a career where you are valued and supported to be the best you can be. Working alongside the multidisciplinary team, you will be responsible for organising and coordinating First Tier Tribunals Section Renewal and Hospital Manager Appeal meetings for service users, this will see you prepare and arrange paperwork to support the meetings. As a Mental Health Act Administrator, you will process hearings for Mental Health Tribunals and Hospital Managers Reviews, and will be responsible for notifying all parties, obtaining reports, negotiate hearing dates and venue, and providing and processing documentation in line with MHA Code of Practice an procedures. At Elysium, we want the best for you. Thats why you will have continuous access to a range of training courses to enabl Saltways is a new specialist CYPMHS hospital supporting children aged 13-17 with severe eating disorders and complex mental health needs. As a Mental Health Act Administrator, you will organize tribunals and appeal meetings for service users, prepare necessary paperwork, process hearings, notify parties, and ensure documentation aligns with MHA Code of Practice. You'll attend Managers Review Hearings to ensure reviews satisfy legal requirements. Additionally, you will liaise with consultants, inform service users about IMHA services, and follow up on action points from Care Quality Commission reports. Elysium offers training for career growth, and a comprehensive benefits package, including annual leave, wellbeing support, life assurance, pension contributions, and more, to support employees' wellbeing and professional development. Saltways is a new specialist CYPMHS hospital in Redditch, supporting children and young people aged 13-17 with severe eating disorders and complex mental health needs as a Mental Health Act Administrator and enjoy a career where you are valued and supported to be the best you can be. Working alongside the multidisciplinary team, you will be responsible for organising and coordinating First Tier Tribunals Section Renewal and Hospital Manager Appeal meetings for service users, this will see you prepare and arrange paperwork to support the meetings. As a Mental Health Act Administrator, you will process hearings for Mental Health Tribunals and Hospital Managers Reviews, and will be responsible for notifying all parties, obtaining reports, negotiate hearing dates and venue, and providing and processing documentation in line with MHA Code of Practice an procedures. At Elysium, we want the best for you. That’s why you will have continuous access to a range of training courses to enable you to reach your career goals. After all, a better you means better care. That’s what delivering great healthcare should feel like. As a Medical Health Act Administrator you will be: Attending Managers Review Hearings in the capacity of the MHA Administrator/Clerk and ensure the review satisfies the fundamental legal requirements of fairness reasonableness and lawfulness. Following up MHA action points included in the Care Quality Commission reports submitted following visits to clinical areas. Liaising with the consultants and nursing team to update service users information regarding renewal of sections and consent to treatments. Providing information to service users about their access to Independent Mental Heal Advocacy Services (IMHA). To be successful in this role, you'll need: Confidence to liaise and give advice to a wide range of people from different profession Experience within a similar role Knowledge of the relevant legislation and current case law relating to the Act. Where you will be working: Saltways is a new specialist CYPMHS hospital in Redditch, supporting children and young people aged 13-17 with severe eating disorders and complex mental health needs. Alongside specialist inpatient treatment, Saltways includes an on-site school, helping young people maintain routine, continue their learning and focus on their future while receiving care. As a 20-bed independent mental health hospital, we've brought together a 12-bed specialist Eating Disorder Ward and an 8-bed Enhanced Care Unit (ECU), providing highly specialised care for young people whose needs require a higher level of support than a general CYPMHS setting can offer. Our Eating Disorder Ward supports young people requiring specialist inpatient treatment, combining nutritional rehabilitation, physical health monitoring, psychological therapies and family involvement within a structured therapeutic environment. Alongside this, the Enhanced Care Unit provides a low-stimulus setting for young people with highly complex needs, including those who have experienced significant trauma, are autistic, self-harm, or require enhanced therapeutic support and observation. At Saltways, we deliver trauma-informed, formulation-led care tailored to the individual needs of every young person. Our multidisciplinary team includes psychiatrists, psychologists, nurses, occupational therapists, speech and language therapists, family therapists, positive behaviour support practitioners, dietitians, qualified teachers, teaching assistants and education professionals, working together to provide safe, compassionate and recovery-focused care. With specialist therapeutic facilities and outdoor spaces, Saltways offers a unique opportunity to be part of a service dedicated to helping young people achieve lasting recovery and positive futures. What You’ll Get At Elysium Healthcare, we believe in taking care of the people who care for others, you’ll enjoy a comprehensive benefits package designed to support your wellbeing, growth, and future: Annual base salary of £28,716 The equivalent of 33 days annual leave (including bank holidays) – plus your birthday off and the option to buy additional annual leave, in our annual selection window. Career development and training to help you achieve your professional goals Access to our Rewards & Benefits platform Ely-Vate; Your one-stop destination for everyday savings, exclusive benefits, and wellbeing hub! Wellbeing support and activities to help you maintain a healthy work-life balance Access to Blue Light Card, which provides a range of exclusive offers and discounts Life Assurance, for added peace of mind Stream – instant access to earned wages when you need it, plus access to save, directly from your wages, alongside financial wellbeing support. 24/7 GP service and second medical opinion, to ensure you are the best you can be Enhanced Maternity Package, so you can truly enjoy this special time Pension contribution, to help secure your future Free/ meals and onsite free parking About your next employer: Elysium Health care has over 8,000 employees and a unique approach to the delivery of care. With a network of over 80 services across England and Wales covering Mental Health, Neurological, Learning Disabilities & Autism, Children & Education, there is opportunity for you to grow and move. Elysium Healthcare is part of Ramsay Health Care with a global network that extends across 10 countries and employs over 86,000 people globally. Elysium Healthcare follows safer recruitment of staff for all appointments and is a Disability Confident employer, committed to inclusive and accessible recruitment. It is a requirement that all staff understand it is each person’s individual responsibility to promote and safeguard the welfare of service users. All candidates will be subject to a DBS disclosure.",
-    "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0132-26-00321",
-    "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0132-26-00321",
-    "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   }
 ]

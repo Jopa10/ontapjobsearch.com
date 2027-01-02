@@ -1,12 +1,12 @@
 ﻿metric,value
-total rows input,35526
+total rows input,35389
 total rows included,340
-total rows dropped,35105
-title classification count - HIGH_CONFIDENCE,834
-title classification count - ELASTIC_FIT,253
+total rows dropped,34968
+title classification count - HIGH_CONFIDENCE,831
+title classification count - ELASTIC_FIT,251
 title classification count - REVIEW_CONTEXT_DEPENDENT,149
-title classification count - HARD_PASS,18170
-title classification count - OUT_OF_SCOPE,16120
+title classification count - HARD_PASS,18116
+title classification count - OUT_OF_SCOPE,16042
 selection scenario - Yorkshire - West,SCENARIO_1_COMPLETE_HC_ONLY
 selection message - Yorkshire - West,Yorkshire - West selection complete: HIGH_CONFIDENCE roles selected.
 credible total - Yorkshire - West,7

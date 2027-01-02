@@ -21,7 +21,11 @@
     "source": "Teaching Vacancies",
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
-    "working_arrangement_evidence": ""
+    "working_arrangement_evidence": "",
+    "advertiser_name": "The Marches School",
+    "advertiser_type": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "teaching-vacancies-attendance-officer-d0713985-2f13-47be-936c-2a3e313c655b",
@@ -45,7 +49,11 @@
     "source": "Teaching Vacancies",
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
-    "working_arrangement_evidence": ""
+    "working_arrangement_evidence": "",
+    "advertiser_name": "William Brookes School",
+    "advertiser_type": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "teaching-vacancies-part-time-administrative-assistant-allscott-meads-primary-academy",
@@ -69,7 +77,11 @@
     "source": "Teaching Vacancies",
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
-    "working_arrangement_evidence": ""
+    "working_arrangement_evidence": "",
+    "advertiser_name": "Allscott Meads Primary Academy",
+    "advertiser_type": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "23643_225913291",
@@ -497,31 +509,6 @@
     "posted_date_basis": ""
   },
   {
-    "job_id": "23643_225905415",
-    "title": "Depot Administrator",
-    "company": "Hough Green Garage Ltd - Agency - Permanent",
-    "location": "Shropshire",
-    "region": "Shropshire",
-    "country": "UK",
-    "category": "Admin/Service – Office Support",
-    "employment_type": "Permanent",
-    "salary_min": "13",
-    "salary_max": "13",
-    "salary_text": "£13 per hour",
-    "posted_date": "",
-    "description": "Depot Administrator\n\nLocation: Telford TR3 3 BN\n\nSalary: £13.00 per hour\n\nVacancy Type: Permanent, Full time\n\nAdditional Requirement: Occasional Saturday mornings\n\nHough Green Garage is a market leader in the provision of 24-hour Breakdown and Recovery Services, with over 40 years of industry experience. We operate 365 days a year, supporting Local Authorities, Emergency Services, Motoring Organisations, private companies, and members of the public on a national basis.\n\nDue to continued business growth and the award of new contracts, we are seeking an additional Depot Administrator to join our busy team at our Telford depot. This is a varied and fast-paced role that plays a key part in the smooth day-to-day operation of our site.\n\nThe Role\n\nAs a Depot Administrator, you will be the first point of contact for customers and stakeholders, providing professional front-of-house support in a busy operational environment. This role requires strong organisational skills, attention to detail, and the ability to communicate confidently, including in challenging situations.\n\nYou will work both independently and as part of a small, supportive team to ensure the efficient running of depot operations\n\nKey Responsibilities\n- Booking vehicles in and out of internal and external systems\n- Ensuring correct charges are applied and paperwork matches system records\n- Processing payments via online portals and over the counter\n- Performing general administrative duties including data entry, filing, and task coordination\n- Handling inbound and outbound telephone calls and accurately recording information\n- Liaising with customers, emergency services, authorities, insurance companies, and colleagues\n- Supporting the efficient day-to-day operation of the depot\n- Communicating effectively with drivers and managers\n- Ensuring all documentation is processed in accordance with company procedures and GDPR requirements\n- Reconciling daily payments and financial records\n- Following company policies, procedures, and relevant legislation\n\nWhat We re Looking For\n\nWe are looking for a reliable and motivated individual who thrives in a busy environment and takes pride in delivering excellent customer service.\n\nSkills and Experience\n- Excellent telephone manner and communication skills\n- Strong attention to detail and accuracy\n- Ability to work under pressure and manage competing priorities\n- Positive attitude and willingness to support team members\n- Good organisational and problem-solving skills\n- Strong customer service and interpersonal skills\n- Commercial awareness and understanding of operational costs\n- Computer literate with experience using Windows-based applications (full system training provided)\n- Ability to work both independently and as part of a team\n- Full, clean driving licence\n- Ability to pass Police National Vetting (essential requirement)\n\nWhat We Offer\n- Stable, full-time employment in a well-established company\n- Competitive hourly rate\n- Overtime opportunities\n- Supportive team environment\n- Full training on company systems\n- Opportunity to develop within a growing business\n\nTo Apply\n\nIf you feel you are a suitable candidate and would like to work for Hough Green Garage, please do not hesitate to apply.",
-    "apply_url": "https://www.jobg8.com/Traffic.aspx?r8ZOrXHhud8iMt4GniET6scUL9cTTF3er",
-    "source": "JobG8",
-    "working_arrangement": "onsite_or_not_stated",
-    "working_arrangement_text": "",
-    "working_arrangement_evidence": "",
-    "advertiser_name": "Hough Green Garage Ltd",
-    "advertiser_type": "Agency",
-    "work_pattern": "Full Time",
-    "salary_period": "Hourly",
-    "posted_date_basis": ""
-  },
-  {
     "job_id": "23643_225919822",
     "title": "Part Time Accounts Administrator",
     "company": "Office Angels - Agency - Permanent",
@@ -787,7 +774,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9301-26-00209",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9301-26-00209",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5794751",
@@ -805,7 +796,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9825-26-00025",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9825-26-00025",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5765913",
@@ -823,6 +818,10 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0177-26-00695",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0177-26-00695",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   }
 ]

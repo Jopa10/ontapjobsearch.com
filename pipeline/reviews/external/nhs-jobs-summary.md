@@ -2,11 +2,11 @@
 
 review_date: 2027-01-02
 
-- Open Administrative & Clerical rows reviewed: 1942
+- Open Administrative & Clerical rows reviewed: 1940
 - Auto/remembered selected: 307
 - Selected HC Tier A: 157
 - Selected HC Tier B: 150
-- POSS awaiting decision: 1523
+- POSS awaiting decision: 1521
 - Excluded: 0
 - HARD_PASS: 112
 
@@ -514,18 +514,6 @@ region: Yorkshire - West
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9298-26-00224
 factual_fingerprint: b1f4b8149a5b854a79682eb87bc7717621586c88b6650c50613c3489b06961a3
----
-
----
-action:
-POSS | NHS Jobs | London | London,, NW1 0DU | £58133.00 to £65261.00 | Commercial and Contract Lead
-source_job_id: 5815169
-title: Commercial and Contract Lead
-employer: North London NHS Foundation Trust
-region: London
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9455-26-00157
-factual_fingerprint: ee30cf097b0350c0ba81f759afa1b456ef23e743d69ebbd3b7383c7b00307074
 ---
 
 ---
@@ -9514,18 +9502,6 @@ region: Essex
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9390-26-00388
 factual_fingerprint: 97534fea7badb2cd752ba841d7dab32527a6f1b0f255206475a1b5613fde6cbe
----
-
----
-action:
-POSS | NHS Jobs | Essex | Chelmsford, CM1 1GZ | £25760.00 | (**) Admin and Clerical Visits Coordinator
-source_job_id: 5801508
-title: (**) Admin and Clerical Visits Coordinator
-employer: Mid and South Essex NHS Foundation Trust
-region: Essex
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9390-26-00385
-factual_fingerprint: 7e02f6ef41156e7e723ad0933b24b53c2b69110b02106979e573d36319a4d6dd
 ---
 
 ---

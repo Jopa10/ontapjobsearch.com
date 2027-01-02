@@ -48,6 +48,13 @@
       "date": "2027-01-02",
       "reason": "Owner authorised full recovery after merged PR #465 (60-minute WhatJobs staging limit) and PR #464 salary correction; publish only after both verified receipts.",
       "run_id": "53291062453"
+    },
+    "53321564731": {
+      "actor": "Jopa10",
+      "completed_at": "2027-01-02T16:37:50.046173+00:00",
+      "date": "2027-01-02",
+      "reason": "Owner authorised uncapped WhatJobs publication after PR #466; preserve all feed safeguards and verified receipts.",
+      "run_id": "53321564731"
     }
   },
   "schema_version": 1
