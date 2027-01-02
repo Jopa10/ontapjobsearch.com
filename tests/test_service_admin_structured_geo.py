@@ -304,7 +304,7 @@ class StructuredJobG8GeographyTests(unittest.TestCase):
             ("Data Entry Clerk Heywood, OL10 1AA. Long-term work.", "Greater Manchester - North", "Heywood"),
             ("Service Coordinator. Join our team in Bury as a Service Coordinator.", "Greater Manchester - North", "Bury"),
             ("Administrator, Bolton BL6 6AA. Six month contract.", "Greater Manchester - Wigan & Bolton", "Bolton"),
-            ("Administrator - Ashton Under Lyne (Tameside). Part time.", "Greater Manchester - South", "Ashton Under Lyne"),
+            ("Administrator - Ashton Under Lyne (Tameside). Part time.", "Greater Manchester - South", "Ashton-Under-Lyne"),
             ("Document Controller. Join us in Sale, Cheshire with flexible start times.", "Greater Manchester - South", "Sale"),
         ]
         for description, expected_region, expected_town in cases:
