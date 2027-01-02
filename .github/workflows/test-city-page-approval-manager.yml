@@ -10,7 +10,7 @@ on:
       - "lib/city-page-data.ts"
       - "app/page.tsx"
       - "app/browse-jobs/page.tsx"
-      - "app/sitemap.ts"
+      - "lib/sitemap-inventory.ts"
       - ".github/workflows/apply-city-page-approvals.yml"
       - ".github/workflows/refresh-city-page-approval-review.yml"
       - ".github/workflows/test-city-page-approval-manager.yml"

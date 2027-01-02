@@ -59,3 +59,21 @@ try {
 const financeTrial = buildFinanceTrial(publishedJobs);
 fs.writeFileSync(path.join(process.cwd(), "generated", "finance-discovery-trial.json"), JSON.stringify(financeTrial) + "\n", "utf8");
 console.log("FINANCE_DISCOVERY_TRIAL " + JSON.stringify(financeTrial));
+
+// Sitemap is a static public asset, rebuilt from the same canonical inventory
+// on every build. Import only after writing the canonical JSON above:
+// published-jobs loads that generated JSON when its module is first evaluated.
+async function writeStaticSitemap(): Promise<void> {
+  const { buildSitemap } = await import("../lib/sitemap-inventory");
+  const { renderSitemap } = await import("../lib/sitemap-xml");
+  const entries = buildSitemap();
+  const sitemapTarget = path.join(process.cwd(), "public", "sitemap.xml");
+  fs.mkdirSync(path.dirname(sitemapTarget), { recursive: true });
+  fs.writeFileSync(sitemapTarget, renderSitemap(entries), "utf8");
+  console.log(`Generated static sitemap: ${entries.length} URLs, ${fs.statSync(sitemapTarget).size} bytes.`);
+}
+
+writeStaticSitemap().catch((error: unknown) => {
+  console.error("Static sitemap generation failed:", error);
+  process.exitCode = 1;
+});

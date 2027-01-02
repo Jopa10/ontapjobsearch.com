@@ -557,10 +557,10 @@ def _load_statuses() -> dict[tuple[str, str], str]:
 
 def _published_page_inventory() -> tuple[list[list[object]], dict[str, int]]:
     """Mirror the public sitemap's non-job routes and published job-page gate."""
-    sitemap_source = (REPO_ROOT / "app" / "sitemap.ts").read_text(encoding="utf-8")
+    sitemap_source = (REPO_ROOT / "lib" / "sitemap-inventory.ts").read_text(encoding="utf-8")
     base_match = re.search(r"const baseRoutes = \[(.*?)\]", sitemap_source, re.S)
     if not base_match:
-        raise RuntimeError("Could not read baseRoutes from app/sitemap.ts")
+        raise RuntimeError("Could not read baseRoutes from lib/sitemap-inventory.ts")
     base_routes = re.findall(r"['\"](/[^'\"]*)['\"]", base_match.group(1))
 
     route_catalog = _load_json(PIPELINE_ROOT / "config" / "job_slice_catalog.json") or {}

@@ -53,7 +53,10 @@ on:
       - 'app/north-yorkshire/**'
       - 'app/browse-jobs/page.tsx'
       - 'app/page.tsx'
-      - 'app/sitemap.ts'
+      - 'lib/sitemap-inventory.ts'
+      - 'next.config.ts'
+      - 'lib/job-slice-jobs.ts'
+      - 'scripts/check-route-traces.py'
       - 'lib/configured-job-slices.ts'
       - 'lib/city-page-data.ts'
       - 'lib/published-jobs.ts'
@@ -127,7 +130,10 @@ on:
       - 'app/north-yorkshire/**'
       - 'app/browse-jobs/page.tsx'
       - 'app/page.tsx'
-      - 'app/sitemap.ts'
+      - 'lib/sitemap-inventory.ts'
+      - 'next.config.ts'
+      - 'lib/job-slice-jobs.ts'
+      - 'scripts/check-route-traces.py'
       - 'lib/configured-job-slices.ts'
       - 'lib/city-page-data.ts'
       - 'lib/published-jobs.ts'
@@ -246,3 +252,5 @@ jobs:
         run: |
           npm ci
           npm run build
+      - name: Audit server route trace footprints
+        run: python scripts/check-route-traces.py

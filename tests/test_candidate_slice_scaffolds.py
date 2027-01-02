@@ -37,7 +37,7 @@ class SliceActivationTests(unittest.TestCase):
         live_surfaces = (
             ROOT / "app" / "page.tsx",
             ROOT / "app" / "browse-jobs" / "page.tsx",
-            ROOT / "app" / "sitemap.ts",
+            ROOT / "lib" / "sitemap-inventory.ts",
         )
 
         for surface in live_surfaces:

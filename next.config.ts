@@ -5,11 +5,16 @@ import type { NextConfig } from "next";
 const nextConfig: NextConfig = {
   outputFileTracingExcludes: {
     "/*": [
-      "./pipeline/input-jobg8-archive/**/*",
-      "./pipeline/manifests/external/**/*",
-      "./pipeline/reviews/external/**/*",
-      "./pipeline/reports-daily/decision-report-admin-service.csv",
-      "./pipeline/reports-daily/decision-report-support-worker.csv",
+      // Runtime readers use only config, registers, city-page definitions
+      // and the published-job history ledger. Other pipeline data is build-only.
+      "./pipeline/!(config|registers|city_pages|reports-daily)",
+      "./pipeline/!(config|registers|city_pages|reports-daily)/**/*",
+      "./pipeline/reports-daily/!(published-job-first-seen-history.csv)",
+      "./pipeline/reports-daily/*/**/*",
+      "./database/shadow/**/*",
+      "./tests/**/*",
+      "./scripts/**/*",
+      "./.github/**/*",
     ],
   },
 

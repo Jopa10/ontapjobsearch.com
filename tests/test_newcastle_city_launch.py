@@ -112,7 +112,7 @@ class NewcastleCityLaunchTests(unittest.TestCase):
         self.assertIn("active: true", city_data_source)
         self.assertIn("cityPageDefinitions", city_data_source)
 
-        sitemap_source = (REPO_ROOT / "app/sitemap.ts").read_text(encoding="utf-8")
+        sitemap_source = (REPO_ROOT / "lib/sitemap-inventory.ts").read_text(encoding="utf-8")
         self.assertIn("cityPageDefinitions", sitemap_source)
         self.assertIn("isCityPageActive", sitemap_source)
         self.assertIn("definition.route", sitemap_source)

@@ -36,7 +36,9 @@ export type JobRow = {
 
 
 function readJobsJson(jsonPath: readonly string[], region: string): JobRow[] {
-  const filePath = path.join(process.cwd(), ...jsonPath);
+  // Restrict the file trace to published page data, not pipeline files.
+  if (jsonPath[0] !== 'app') return [];
+  const filePath = path.join(process.cwd(), 'app', ...jsonPath.slice(1));
   if (!fs.existsSync(filePath)) return [];
 
   let parsed: unknown;

@@ -268,7 +268,9 @@ function usableJob(value: unknown): value is CityPageJob {
 export function getCityPageJobs(
   definition: CityPageDefinition = newcastleServiceAdministratorPage
 ): CityPageJob[] {
-  const filePath = path.join(process.cwd(), ...definition.jsonPath);
+  // Every published city slice is rooted under app, not the repository root.
+  if (definition.jsonPath[0] !== 'app') return [];
+  const filePath = path.join(process.cwd(), 'app', ...definition.jsonPath.slice(1));
   if (!fs.existsSync(filePath)) return [];
 
   try {

@@ -1,6 +1,7 @@
 import os
 import json
 import tempfile
+import subprocess
 from pathlib import Path
 import sys
 import unittest
@@ -8,7 +9,7 @@ from unittest.mock import patch
 
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"scripts"))
 import jobg8_fast_path_evidence as e
-from jobg8_fast_path_guard import evaluate,receipt
+from jobg8_fast_path_guard import evaluate,receipt,state,REPORT_ONLY,NHS_REVIEW_EXPORT
 
 class EvidenceTests(unittest.TestCase):
     def state(self, *rows):
@@ -60,6 +61,79 @@ class EvidenceTests(unittest.TestCase):
                 expected["tree_digest"]="c"*64
                 self.assertFalse(e.audit(root,None,today,"withhold")[0])
                 self.assertFalse(e.audit(root,None,today,"quarantine")[0])
+
+    def test_fingerprints_ignore_only_known_supplier_reports(self):
+        with tempfile.TemporaryDirectory() as d:
+            root=Path(d)
+            def git(*args):
+                subprocess.run(["git","-C",d,*args],check=True,capture_output=True)
+            git("init","-q")
+            git("config","user.email","test@example.com")
+            git("config","user.name","Test")
+            def commit(path, text):
+                target=root/path
+                target.parent.mkdir(parents=True,exist_ok=True)
+                target.write_text(text)
+                git("add","--",path)
+                git("commit","-qm",path)
+            commit("pipeline/scripts/selection.py","original")
+            strict=state(root)
+            relaxed=state(root,recompose_external=True)
+            for path in REPORT_ONLY:
+                commit(path,"report changed")
+                self.assertEqual(strict,state(root))
+                self.assertEqual(relaxed,state(root,recompose_external=True))
+            commit(NHS_REVIEW_EXPORT,"NHS review refreshed")
+            self.assertNotEqual(strict,state(root))
+            self.assertEqual(relaxed,state(root,recompose_external=True))
+            for path in ("pipeline/reviews/external/nhs-jobs-decisions.csv",
+                         "pipeline/reviews/jobg8/service-admin-review.md",
+                         "pipeline/reports-daily/jobg8-encoding-quarantine.csv",
+                         "pipeline/output-admin-service/scope.json",
+                         "pipeline/scripts/selection.py"):
+                before=state(root,recompose_external=True)
+                commit(path,"changed input")
+                self.assertNotEqual(before,state(root,recompose_external=True))
+            (root/"uncommitted.txt").write_text("unsafe")
+            with self.assertRaises(ValueError):
+                state(root,recompose_external=True)
+
+    def test_nhs_export_reuse_needs_exact_archive_and_full_external_recomposition(self):
+        from datetime import datetime
+        today=datetime.now(e.LONDON).date().isoformat()
+        rows={"admin/a.json":[{"job_id":"1","source":"JobG8"}],"support/s.json":[]}
+        expected=receipt(today,"a"*64,"20","b"*64,rows)
+        expected["recompose_tree_digest"]="c"*64
+        plan={"review_date":today,"unresolved_policy":"withhold","actions":0,"selected":0,
+              "excluded":0,"quarantined":0,"unapplied":0,"quarantined_jobs":[],
+              "unapplied_jobs":[],"isolated_sources":[],"withheld_jobs":[],"withheld":0,
+              "review_items":0,"publish":[{"source":"jobg8","workflow":"apply-jobg8-review-decisions.yml"}]}
+        with tempfile.TemporaryDirectory() as d:
+            root=Path(d)
+            state_path=root/e.CYCLE_STATE
+            state_path.parent.mkdir(parents=True)
+            state_path.write_text("{}")
+            def cmd(*args,cwd=None):
+                if args[:2]==("gh","api"):
+                    return json.dumps({"id":20,"head_branch":"main","path":e.WORKFLOW,"status":"completed","conclusion":"success","event":"schedule","run_attempt":1})
+                if args[:3]==("gh","run","download"):
+                    (Path(args[-1])/"receipt.json").write_text(json.dumps(expected))
+                elif "apply" in args:
+                    Path(args[-1]).write_text(json.dumps(plan))
+                return ""
+            def fingerprint(root,*,recompose_external=False):
+                return "c"*64 if recompose_external else "d"*64
+            with patch.dict(os.environ,{"GITHUB_REPOSITORY":"test/fixture"}), patch.object(e,"latest_cycle",return_value="20"), patch.object(e,"command",side_effect=cmd), patch.object(e,"inventory",return_value=rows), patch.object(e,"state",side_effect=fingerprint), patch.object(e,"archive_hash",return_value="a"*64) as archive:
+                self.assertFalse(e.audit(root,None,today,"withhold")[0])
+                self.assertTrue(e.audit(root,root/"archive",today,"withhold")[0])
+                archive.return_value="f"*64
+                self.assertFalse(e.audit(root,root/"archive",today,"withhold")[0])
+                archive.return_value="a"*64
+                plan["actions"]=1
+                self.assertFalse(e.audit(root,root/"archive",today,"withhold")[0])
+                plan["actions"]=0
+                expected["recompose_tree_digest"]="e"*64
+                self.assertFalse(e.audit(root,root/"archive",today,"withhold")[0])
 
     def test_prepare_strips_only_external_rows_and_preserves_order(self):
         with tempfile.TemporaryDirectory() as directory:
