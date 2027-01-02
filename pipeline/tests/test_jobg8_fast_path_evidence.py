@@ -30,6 +30,37 @@ class EvidenceTests(unittest.TestCase):
     def test_manual_mode_cannot_fast_path(self):
         with patch.object(e,"command",side_effect=AssertionError("must not access external evidence")):
             self.assertFalse(e.audit(Path("."),Path("missing"),"2026-12-11","quarantine")[0])
+    def test_snapshot_audit_needs_no_archive_but_requires_exact_state_and_no_actions(self):
+        from datetime import datetime
+        today=datetime.now(e.LONDON).date().isoformat()
+        rows={"admin/a.json":[{"job_id":"1","source":"JobG8"}], "support/s.json":[]}
+        expected=receipt(today,"a"*64,"20","b"*64,rows)
+        plan={"review_date":today,"unresolved_policy":"withhold","actions":0,"selected":0,
+              "excluded":0,"quarantined":0,"unapplied":0,"quarantined_jobs":[],
+              "unapplied_jobs":[],"isolated_sources":[],"withheld_jobs":[],"withheld":0,
+              "review_items":0,"publish":[{"source":"jobg8","workflow":"apply-jobg8-review-decisions.yml"}]}
+        with tempfile.TemporaryDirectory() as d:
+            root=Path(d)
+            state_path=root/e.CYCLE_STATE
+            state_path.parent.mkdir(parents=True)
+            state_path.write_text("{}")
+            def cmd(*args,cwd=None):
+                if args[:2]==("gh","api"):
+                    return json.dumps({"id":20,"head_branch":"main","path":e.WORKFLOW,"status":"completed","conclusion":"success","event":"schedule","run_attempt":1})
+                if args[:3]==("gh","run","download"):
+                    (Path(args[-1])/"receipt.json").write_text(json.dumps(expected))
+                elif "apply" in args:
+                    Path(args[-1]).write_text(json.dumps(plan))
+                return ""
+            with patch.dict(os.environ,{"GITHUB_REPOSITORY":"test/fixture"}), patch.object(e,"latest_cycle",return_value="20"), patch.object(e,"command",side_effect=cmd), patch.object(e,"inventory",return_value=rows), patch.object(e,"state",return_value="b"*64), patch.object(e,"archive_hash",side_effect=AssertionError("archive must not be read")):
+                self.assertTrue(e.audit(root,None,today,"withhold")[0])
+                plan["actions"]=1
+                self.assertFalse(e.audit(root,None,today,"withhold")[0])
+                plan["actions"]=0
+                expected["tree_digest"]="c"*64
+                self.assertFalse(e.audit(root,None,today,"withhold")[0])
+                self.assertFalse(e.audit(root,None,today,"quarantine")[0])
+
     def test_prepare_strips_only_external_rows_and_preserves_order(self):
         with tempfile.TemporaryDirectory() as directory:
             root=Path(directory)
@@ -81,12 +112,14 @@ class EvidenceTests(unittest.TestCase):
         root=Path(__file__).parents[2]/".github/workflows"
         apply=(root/"apply-jobg8-review-decisions.yml").read_text()
         self.assertIn("Audit guarded no-op eligibility",apply)
+        self.assertLess(apply.index("Verify unchanged current first-pass snapshot before AWS"),apply.index("Configure AWS credentials"))
+        self.assertIn("steps.snapshot-audit.outputs.eligible != 'true'",apply)
         self.assertIn("Prepare guarded JobG8 reuse",apply)
         self.assertEqual(apply.count("steps.prepare-reuse.outputs.eligible != 'true'"),2)
         self.assertIn("steps.fast-path-audit.outputs.eligible == 'true'",apply)
         self.assertLess(apply.index("Snapshot last approved NHS state"),apply.index("Prepare guarded JobG8 reuse"))
         self.assertLess(apply.index("Prepare guarded JobG8 reuse"),apply.index("Reattach approved external-source vacancies"))
-        self.assertIn("python -m external_sources.compose_nhs_admin_daily --write",apply)
+        self.assertIn("python -m scripts.isolated_external_composition nhs",apply)
         self.assertIn("--fallback-output-dir",apply)
         for step in ("Run service-admin pipeline","Run support-worker pipeline","Reattach approved external-source vacancies"):
             self.assertIn(step,apply)

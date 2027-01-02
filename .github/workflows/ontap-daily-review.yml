@@ -115,8 +115,9 @@ jobs:
           exit 1
 
 
-      - name: Start automatic publish after morning review is saved
+      - name: Start automatic publish after verified morning cycle
         if: >-
+          always() && !cancelled() && steps.cycle.outcome == 'success' &&
           github.event_name == 'workflow_run' &&
           (steps.cycle.outputs.cycle == 'morning' ||
            steps.cycle.outputs.cycle == 'changeover')
@@ -126,7 +127,7 @@ jobs:
         run: |
           set -euo pipefail
           if gh workflow run apply-publish-ontap-daily-review.yml --ref main -f approval=AUTOMATIC_FALLBACK; then
-            echo "Dispatched automatic publication after the required morning review was committed."
+            echo "Dispatched automatic publication after the verified morning cycle; the publisher validates review independently."
           else
             echo "::warning::Could not dispatch automatic publication; the scheduled 11:45 safety net remains available."
           fi

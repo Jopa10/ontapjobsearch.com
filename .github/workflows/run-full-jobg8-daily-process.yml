@@ -248,15 +248,15 @@ jobs:
         if: steps.slice-register.outputs.admin_service == 'true'
         working-directory: pipeline
         run: |
-          python -m external_sources.compose_northeast_admin --write
-          python -m external_sources.compose_west_yorkshire_admin --write
-          python -m external_sources.compose_teaching_vacancies_regional --write
+          python -m scripts.isolated_external_composition northeast
+          python -m scripts.isolated_external_composition west-yorkshire
+          python -m scripts.isolated_external_composition teaching
 
       - name: Refresh and compose reviewed NHS admin/service vacancies
         if: steps.slice-register.outputs.admin_service == 'true'
         working-directory: pipeline
         run: |
-          python -m external_sources.compose_nhs_admin_daily --write \
+          python -m scripts.isolated_external_composition nhs \
             --fallback-output-dir "$RUNNER_TEMP/approved-admin-service"
 
       - name: Enrich service-admin job metadata

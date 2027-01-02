@@ -28,7 +28,7 @@ jobs:
       - name: Test row isolation, review queues and WhatJobs quality safeguards
         env:
           PYTHONPATH: .:pipeline
-        run: python -m pytest -q pipeline/tests/test_jobg8_encoding_quarantine.py pipeline/tests/test_review_hub.py pipeline/whatjobs/test_quality_gate.py
+        run: python -m pytest -q pipeline/tests/test_jobg8_encoding_quarantine.py pipeline/tests/test_review_hub.py pipeline/whatjobs/test_quality_gate.py pipeline/tests/test_isolated_external_composition.py pipeline/tests/test_jobg8_fast_path_evidence.py
       - uses: actions/setup-node@v4
         with:
           node-version: '20'

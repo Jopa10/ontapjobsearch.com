@@ -186,37 +186,22 @@ jobs:
         if: steps.mode.outputs.skip != 'true'
         working-directory: pipeline
         run: |
-          python -m review_hub.master_review build
-
-      - name: Commit reconciled master review
-        if: steps.mode.outputs.skip != 'true'
-        run: |
           set -euo pipefail
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add pipeline/reviews/daily/ontap-daily-review.md
-          if git diff --cached --quiet; then
-            echo "Master review already matches current source state"
-            exit 0
+          # The master report is a presentation surface, not a publication
+          # transaction. Preserve existing human edits and build a temporary
+          # current review; the owning source review changes are still committed.
+          review="$RUNNER_TEMP/reconciled-master-review.md"
+          if [ -f reviews/daily/ontap-daily-review.md ]; then
+            cp reviews/daily/ontap-daily-review.md "$review"
           fi
-          git commit -m "Reconcile Ontap daily review before publish"
-          for attempt in 1 2 3; do
-            if git pull --rebase origin main && git push origin HEAD:main; then
-              echo "Reconciled master review committed"
-              exit 0
-            fi
-            if [ "$attempt" -lt 3 ]; then
-              sleep 5
-            fi
-          done
-          echo "::error::Could not safely push reconciled master review after 3 attempts."
-          exit 1
+          python -m review_hub.master_review build --output "$review"
 
       - name: Validate review with job-level isolation and fan out decisions
         if: steps.mode.outputs.skip != 'true'
         working-directory: pipeline
         run: |
           python -m review_hub.master_review apply \
+            --input "$RUNNER_TEMP/reconciled-master-review.md" \
             --require-complete \
             --write \
             --unresolved-policy "${{ steps.mode.outputs.unresolved_policy }}" \
@@ -523,16 +508,6 @@ jobs:
             [[ "$verified_pages_sha" =~ ^[0-9a-f]{40}$ ]]
             dispatch_one "production deployment" "deploy-vercel-after-publish.yml" "false"
             deployment_run_id="$LAST_RUN_ID"
-            # Reporting is now downstream of verified deployment. Neither its
-            # dispatch nor its completion can affect the live website.
-            reports_started_epoch="$(date -u +%s)"
-            if gh workflow run verified-publication-analytical-reports.yml --ref main -f "deployment_run_id=$deployment_run_id"; then
-              if ! wait_for_dispatched_run verified-publication-analytical-reports.yml "$reports_started_epoch"; then
-                echo "::warning::Analytical reporting failed after verified deployment; site remains live."
-              fi
-            else
-              echo "::warning::Analytical reporting dispatch failed; site remains live."
-            fi
             if gh workflow run google-indexing-api.yml --ref main -f "deployment_run_id=$deployment_run_id" -f dry_run=false -f smoke_test=false; then
               echo "Dispatched Google Indexing API after verified Production deployment $deployment_run_id."
             else
@@ -545,6 +520,16 @@ jobs:
             else
               echo "::warning::Private alert window could not be dispatched; published jobs remain live."
               echo "- Private alert window dispatch failed after deployment $deployment_run_id." >> "$GITHUB_STEP_SUMMARY"
+            fi
+            # Reporting is now downstream of verified deployment. Neither its
+            # dispatch nor its completion can affect the live website.
+            reports_started_epoch="$(date -u +%s)"
+            if gh workflow run verified-publication-analytical-reports.yml --ref main -f "deployment_run_id=$deployment_run_id"; then
+              if ! wait_for_dispatched_run verified-publication-analytical-reports.yml "$reports_started_epoch"; then
+                echo "::warning::Analytical reporting failed after verified deployment; site remains live."
+              fi
+            else
+              echo "::warning::Analytical reporting dispatch failed; site remains live."
             fi
             cpc_alert_started_epoch="$(date -u +%s)"
             if gh workflow run send-cpc-job-alerts.yml --ref main -f "report_date=$(TZ=Europe/London date +%Y-%m-%d)" -f "deployment_run_id=$deployment_run_id"; then
@@ -586,7 +571,7 @@ jobs:
             if [ "${{ steps.mode.outputs.unresolved_policy }}" = "withhold" ]; then
               echo "Withhold mode selected by explicit PUBLISH_AVAILABLE or the automatic safety net. Blank review jobs were withheld without becoming remembered exclusions; clean and automatic inventory continued."
             else
-              echo "Up to 15 unresolved or malformed review actions per source were withheld fail-closed at job level and flagged; more than 15 isolates that source under the normal manual policy."
+              echo "Unresolved or malformed review actions are withheld fail-closed at job level and flagged; source integrity failures remain isolated."
             fi
             echo "Unchanged manual decisions were retained; jobs no longer requiring review were removed."
             echo "A source-level integrity mismatch isolates that source rather than blocking unrelated inventory."

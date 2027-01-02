@@ -65,8 +65,14 @@ class PublicationResilience(unittest.TestCase):
     def test_review_email_does_not_gate_publication(self):
         rows=steps("ontap-daily-review.yml","build-review")
         names=[s.get("name") for s in rows]
-        self.assertLess(names.index("Start automatic publish after morning review is saved"),names.index("Email daily review"))
+        self.assertLess(names.index("Start automatic publish after verified morning cycle"),names.index("Email daily review"))
         self.assertTrue(by_name(rows,"Email daily review")["continue-on-error"])
+        self.assertIn("always()",by_name(rows,"Start automatic publish after verified morning cycle")["if"])
+        self.assertIn("steps.cycle.outcome == 'success'",by_name(rows,"Start automatic publish after verified morning cycle")["if"])
+        orchestrator=(WORKFLOWS/"apply-publish-ontap-daily-review.yml").read_text()
+        self.assertNotIn("Commit reconciled master review",orchestrator)
+        self.assertIn('--input "$RUNNER_TEMP/reconciled-master-review.md"',orchestrator)
+        self.assertLess(orchestrator.index("gh workflow run google-indexing-api.yml"),orchestrator.index("if ! wait_for_dispatched_run verified-publication-analytical-reports.yml"))
 
     def test_report_consumers_require_same_cycle(self):
         w=(WORKFLOWS/"build-daily-region-overview.yml").read_text()
