@@ -84,7 +84,25 @@ jobs:
         env:
           WHATJOBS_FEED_URL: ${{ secrets.WHATJOBS_FEED_URL }}
         run: |
-          PYTHONPATH=. python whatjobs/select_trial.py --primary "$RUNNER_TEMP/primary.json" --website-root .. --output-dir "$RUNNER_TEMP/whatjobs" --limit "$ONTAP_WHATJOBS_MAX_LIVE" --rules-revision "$(git rev-parse HEAD)"
+          set -euo pipefail
+          ready="$RUNNER_TEMP/whatjobs-package-ready"
+          done_file="$RUNNER_TEMP/whatjobs-selection-done"
+          log="$RUNNER_TEMP/whatjobs-selection.log"
+          # Keep the same selector process and feed in memory; the package
+          # marker is written only after every mandatory check has passed.
+          (
+            set +e
+            PYTHONPATH=. python whatjobs/select_trial.py --primary "$RUNNER_TEMP/primary.json" --website-root .. --output-dir "$RUNNER_TEMP/whatjobs" --limit "$ONTAP_WHATJOBS_MAX_LIVE" --rules-revision "$(git rev-parse HEAD)" --package-ready-marker "$ready"
+            result=$?
+            printf '%s\n' "$result" > "$done_file"
+            exit "$result"
+          ) > "$log" 2>&1 < /dev/null &
+          while [ ! -f "$ready" ]; do
+            if [ -s "$done_file" ]; then cat "$log"; exit 1; fi
+            sleep 2
+          done
+          test -s "$RUNNER_TEMP/whatjobs/second-package.json"
+          echo "Verified selection package ready; report export runs separately."
       - name: Write and verify independent supplier receipt
         env:
           ONTAP_NEON_PROD_DAILY_WRITE_URL: ${{ secrets.ONTAP_NEON_PROD_DAILY_WRITE_URL }}
@@ -97,6 +115,14 @@ jobs:
           path: ${{ runner.temp }}/whatjobs-ready.json
           if-no-files-found: error
           retention-days: 1
+      - name: Collect the optional report after verified receipt transfer
+        timeout-minutes: 10
+        continue-on-error: true
+        run: |
+          set -euo pipefail
+          while [ ! -s "$RUNNER_TEMP/whatjobs-selection-done" ]; do sleep 2; done
+          cat "$RUNNER_TEMP/whatjobs-selection.log"
+          test "$(cat "$RUNNER_TEMP/whatjobs-selection-done")" = 0
       - name: Preserve daily full-feed decision report
         uses: actions/upload-artifact@v4
         continue-on-error: true

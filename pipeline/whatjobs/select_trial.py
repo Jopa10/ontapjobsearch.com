@@ -171,10 +171,12 @@ def main():
     mode.add_argument('--limit',type=parse_publication_limit)
     mode.add_argument('--audit-only',action='store_true')
     parser.add_argument('--shadow-limit',type=parse_publication_limit)
+    parser.add_argument('--package-ready-marker',type=Path)
     parser.add_argument('--audit-feed-file',type=Path)
     parser.add_argument('--audit-as-of')
     parser.add_argument('--allow-prior-day-baseline',action='store_true')
     args=parser.parse_args()
+    if args.package_ready_marker and args.audit_only: parser.error('readiness marker is for staging only')
     if args.shadow_limit and not args.audit_only: parser.error('--shadow-limit is audit-only')
     if (args.audit_feed_file or args.audit_as_of or args.allow_prior_day_baseline) and (not args.audit_only or args.shadow_limit):
         parser.error('frozen feed/date/baseline options are audit-only and cannot create a staging package')
@@ -593,6 +595,9 @@ def main():
         return {r['job_id'] for r in additions}
     if not args.audit_only:
         capped_ids=prepare_capped_stage()
+        if args.package_ready_marker:
+            # The complete package is on disk; transfer can proceed independently.
+            args.package_ready_marker.touch(exist_ok=False)
         # Reporting must not prevent the already prepared publication package.
         try:
             export_daily_decision_report(capped_ids)

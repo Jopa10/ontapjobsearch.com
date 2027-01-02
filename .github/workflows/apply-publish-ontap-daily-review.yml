@@ -62,12 +62,6 @@ jobs:
             echo "skip_reason=UK time safeguard: premature publication skipped ($uk_hhmm before $earliest)." >> "$GITHUB_OUTPUT"
             exit 0
           fi
-          if [ "$EVENT_NAME" = "workflow_run" ]; then
-            echo "skip=false" >> "$GITHUB_OUTPUT"
-            echo "late=true" >> "$GITHUB_OUTPUT"
-            echo "unresolved_policy=withhold" >> "$GITHUB_OUTPUT"
-            exit 0
-          fi
           if [ "$EVENT_NAME" = "workflow_dispatch" ] && [ "$APPROVAL" = "PUBLISH" ]; then
             echo "skip=false" >> "$GITHUB_OUTPUT"
             echo "unresolved_policy=quarantine" >> "$GITHUB_OUTPUT"
@@ -82,6 +76,12 @@ jobs:
             exit 0
           fi
 
+          if [ "$EVENT_NAME" = "workflow_run" ]; then
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+            echo "late=true" >> "$GITHUB_OUTPUT"
+            echo "unresolved_policy=withhold" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
           if [ "$EVENT_NAME" = "workflow_dispatch" ]; then
             echo "Authenticated automatic-fallback mode selected."
           fi
@@ -463,7 +463,7 @@ jobs:
                 if gh workflow run "$workflow" --ref main -f review_policy=withhold; then
                   dispatched=true
                 fi
-              elif [ "$workflow" = "publish-verified-pages.yml" ] && [ -n "$LATE_STAGE_RUN_ID" ]; then
+              elif [ "$workflow" = "publish-verified-pages.yml" ] && [ -n "${LATE_STAGE_RUN_ID:-}" ]; then
                 if gh workflow run "$workflow" --ref main -f "whatjobs_stage_run_id=$LATE_STAGE_RUN_ID" -f "late_expected_sha=$LATE_EXPECTED_SHA"; then
                   dispatched=true
                 fi
@@ -517,7 +517,7 @@ jobs:
           PY
 
           shared_publish=false
-          if [ -n "$LATE_STAGE_RUN_ID" ]; then shared_publish=true; fi
+          if [ -n "${LATE_STAGE_RUN_ID:-}" ]; then shared_publish=true; fi
           while IFS=$'\t' read -r source workflow approval; do
             [ -n "$workflow" ] || continue
 
@@ -568,7 +568,7 @@ jobs:
               echo "::warning::Google Indexing API could not be dispatched; published jobs remain live and evening safety net remains available."
               echo "- Google Indexing API dispatch failed after deployment $deployment_run_id." >> "$GITHUB_STEP_SUMMARY"
             fi
-            if [ -z "$LATE_STAGE_RUN_ID" ]; then
+            if [ -z "${LATE_STAGE_RUN_ID:-}" ]; then
             if gh workflow run send-private-cpc-job-alerts.yml --ref main -f "deployment_run_id=$deployment_run_id" -f mode=start_one_hour_window; then
               echo "Dispatched private one-hour alert window after verified Production deployment $deployment_run_id."
               echo "- Private alert window dispatched; delivery completes independently after the deadline." >> "$GITHUB_STEP_SUMMARY"
@@ -587,7 +587,7 @@ jobs:
             else
               echo "::warning::Analytical reporting dispatch failed; site remains live."
             fi
-            if [ -z "$LATE_STAGE_RUN_ID" ]; then
+            if [ -z "${LATE_STAGE_RUN_ID:-}" ]; then
             cpc_alert_started_epoch="$(date -u +%s)"
             if gh workflow run send-cpc-job-alerts.yml --ref main -f "report_date=$(TZ=Europe/London date +%Y-%m-%d)" -f "deployment_run_id=$deployment_run_id"; then
               if wait_for_dispatched_run "send-cpc-job-alerts.yml" "$cpc_alert_started_epoch"; then
